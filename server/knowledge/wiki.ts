@@ -66,6 +66,9 @@ export function writeArticle(x: Write, by: string): { slug: string; revision: nu
   if (unknown.length) throw new Error(`These entities do not exist: ${unknown.join(", ")}. kb_search finds entity ids; leave about empty for general culture.`);
   const facts = [...new Set([...(x.evidence ?? []), ...marksIn(x.body)])], missing = facts.filter((f) => !one("SELECT 1 FROM fact WHERE id=?", f));
   if (missing.length) throw new Error(`These fact ids do not exist: ${missing.map((f) => "f" + f).join(", ")}. Cite only facts you read.`);
+  // Live market data (Soundcharts, Chartmetric) is read, never stored: articles may say what it shows, not quote its figures.
+  for (const para of x.body.split(/\n{2,}/)) if (/soundcharts|chartmetric/i.test(para) && /\d[\d.,]*\s?%|\d[\d.,]*\s?(k|m|million|thousand)\b|\b\d{4,}\b(?!\s*(?:–|-)?\s*\d{0,4}\b)/i.test(para.replace(/\b(19|20)\d\d\b/g, "")))
+    throw new Error("Live figures from Soundcharts or Chartmetric cannot be stored in the wiki. Describe what they show in words (\"TikTok followers are mostly young Romanians\"), without the numbers, and say it was read live on a date.");
   const had = one("SELECT * FROM article WHERE slug=?", slug), t = now();
   if (had && x.base_revision !== had.revision) throw new Error(`"${had.title}" already exists at revision ${had.revision}${x.base_revision ? ` (you read ${x.base_revision})` : ""}. wiki_read it, then revise it with base_revision ${had.revision}, keeping what still holds.`);
   const revision = had ? had.revision + 1 : 1;
