@@ -1,0 +1,235 @@
+{
+ "signature": {
+  "label": "Romanian club-pop",
+  "tagline": "Sensual vocals over Latin-tinged club beats.",
+  "description": "Radio-friendly club production with house and Latin-pop touches, carried by a sensual, powerful voice rooted in Romanian popcorn dance."
+ },
+ "genres": [
+  {
+   "name": "Dance-pop",
+   "why": "Her catalogue is built on radio-friendly singles with club-influenced production."
+  },
+  {
+   "name": "Latin pop",
+   "why": "Latin-pop elements and Spanish-titled singles run through her releases."
+  },
+  {
+   "name": "House / EDM",
+   "why": "Her productions draw on house and EDM club rhythms."
+  },
+  {
+   "name": "Popcorn (Romanian dance)",
+   "why": "Her sound is rooted in the Romanian 'popcorn' dance scene that produced Morena."
+  }
+ ],
+ "contexts": [
+  {
+   "name": "Nightlife",
+   "why": "Club rhythms under a sensual voice suit club and party content built around dancing.",
+   "evidence": "suggested",
+   "basis": "Rests on her club-oriented dance-pop and on Morena winning Best Dance at the 2010 Romanian Music Awards.",
+   "songs": [
+    "Morena",
+    "Clap Clap",
+    "Trika Trika"
+   ],
+   "photo": "crowd dancing club lights"
+  },
+  {
+   "name": "Summer",
+   "why": "Playful, flirtatious Latin-pop singles fit warm-weather and holiday-trip content.",
+   "evidence": "suggested",
+   "basis": "Rests on the Latin-pop elements and flirtatious, playful tone described in the facts.",
+   "songs": [
+    "Una Favela",
+    "Jameia",
+    "Trika Trika"
+   ],
+   "photo": "beach party sunset"
+  },
+  {
+   "name": "Holiday",
+   "why": "Her recurring Christmas recordings make the festive season a repeatable content moment.",
+   "evidence": "suggested",
+   "basis": "Rests on her regular Christmas releases such as 'Santa Baby' and 'Iarăși e Crăciunul', none of which are in our catalogue list.",
+   "songs": [],
+   "photo": "family christmas tree lights"
+  },
+  {
+   "name": "Throwback",
+   "why": "Her older hits keep listeners engaged, so 2010s nostalgia content can reuse them.",
+   "evidence": "suggested",
+   "basis": "Rests on This Is Antonia drawing about 13.1K Last.fm listeners against roughly 2–4K for recent singles.",
+   "songs": [
+    "Morena",
+    "Jameia",
+    "Hurricane"
+   ],
+   "photo": "cassette tapes"
+  }
+ ],
+ "sound": [
+  {
+   "name": "Edward Maya",
+   "tag": "Romanian club export",
+   "why": "He comes from the same Romanian dance scene that shaped her breakout.",
+   "similar": "Both pair melodic club production with pop hooks aimed at radio.",
+   "different": "He works as a producer-led act, while her records centre on her voice.",
+   "use": "Present her club singles alongside the Romanian dance sound international listeners already know.",
+   "song": "Stereo Love",
+   "ours": "Morena"
+  },
+  {
+   "name": "Alexandra Stan",
+   "tag": "Popcorn-house roots",
+   "why": "Both are female singers who broke out of Romanian popcorn-style dance-pop.",
+   "similar": "Both sing over bright, hook-driven club beats built for radio and dancefloors.",
+   "different": "Antonia leans more on Latin-pop elements and a sensual vocal tone.",
+   "use": "Use the sensual-voice-over-club-beat contrast that critics credited for Morena.",
+   "song": "Mr. Saxobeat",
+   "ours": "Jameia"
+  },
+  {
+   "name": "DJ Project",
+   "tag": "Romanian dance-pop",
+   "why": "Both sit in the Romanian dance-pop sound and share listeners.",
+   "similar": "Both blend dance production with pop vocals for local radio.",
+   "different": "DJ Project is a production act; Antonia is a solo singer with a fashion image.",
+   "use": "Target the same Romanian dance-radio audience with her catchiest singles.",
+   "song": "Șoapte",
+   "ours": "Iubirea Mea"
+  }
+ ],
+ "audience": [
+  {
+   "name": "DJ Sava",
+   "tag": "Romanian dance fans",
+   "why": "Deezer shows his listeners also play Antonia, pointing to a shared Romanian dance-pop fanbase.",
+   "similar": "Both serve listeners of Romanian club-ready pop.",
+   "different": "He is a DJ-producer act, while she is a featured vocalist and solo star.",
+   "use": "Place her singles in the same Romanian dance playlists his audience follows.",
+   "song": null,
+   "ours": "Clap Clap"
+  },
+  {
+   "name": "Lidia Buble",
+   "tag": "Romanian pop listeners",
+   "why": "Her listeners also play Antonia on Deezer, showing an overlapping local pop audience.",
+   "similar": "Both are female voices in current Romanian pop.",
+   "different": "Antonia's image leans more on club, Latin and fashion elements.",
+   "use": "Reach her listeners with Antonia's Romanian-language releases.",
+   "song": null,
+   "ours": "Ne certăm să ne împăcăm"
+  },
+  {
+   "name": "Irina Rimes",
+   "tag": "Romanian pop listeners",
+   "why": "Deezer shows shared listeners between the two in Romanian pop.",
+   "similar": "Both are female singers in mainstream Romanian pop.",
+   "different": "Antonia's catalogue is more club- and dance-oriented.",
+   "use": "Use her Romanian-language singles to cross over to this audience.",
+   "song": "Visele",
+   "ours": "Si te-as suna iubirea mea"
+  },
+  {
+   "name": "Matteo",
+   "tag": "Latin-tinged Romanian pop",
+   "why": "His listeners also play Antonia, suggesting overlap around Latin-flavoured Romanian pop.",
+   "similar": "Both use Latin-pop flavours in Romanian pop releases.",
+   "different": "Antonia adds a strong fashion and TV-personality image.",
+   "use": "Pair her Latin-pop singles with this audience's summer listening.",
+   "song": "Panama",
+   "ours": "Una Favela"
+  }
+ ],
+ "positioning": [
+  {
+   "name": "INNA",
+   "tag": "Romanian pop export",
+   "why": "Both are presented as Romanian dance-pop names with international appeal.",
+   "similar": "Both built careers on singles and shared Romanian dance-pop listeners.",
+   "different": "Antonia's brand leans on fashion entrepreneurship, modelling and a public family life.",
+   "use": "Frame Antonia as part of the Romanian dance-pop export story.",
+   "song": "Hot",
+   "ours": "Morena"
+  },
+  {
+   "name": "Alexandra Stan",
+   "tag": "Singles-led career",
+   "why": "Both broke through with a producer-driven club hit around 2010–2011.",
+   "similar": "Both rely on radio singles more than album statements.",
+   "different": "Antonia adds a clothing line and TV presence to her music career.",
+   "use": "Keep a steady flow of singles instead of album campaigns.",
+   "song": "Mr. Saxobeat",
+   "ours": "Hurricane"
+  },
+  {
+   "name": "Andreea Banica",
+   "tag": "Glamour pop star",
+   "why": "Both are Romanian female pop stars whose image matters as much as the music.",
+   "similar": "Both share an audience and a glamour-driven dance-pop image.",
+   "different": "Antonia's US upbringing and multilingual releases give her a more international angle.",
+   "use": "Tie releases to fashion and lifestyle content, including her MOJA line.",
+   "song": "Sexy",
+   "ours": "Iubirea Mea"
+  }
+ ],
+ "eras": [
+  {
+   "years": "2009–2011",
+   "title": "Club breakout",
+   "sound": "Popcorn club-pop",
+   "description": "Discovered by Tom Boxer, she broke through with Morena, which reached number 2 in Romania and topped the chart in Poland.",
+   "track": "Morena"
+  },
+  {
+   "years": "2013–2015",
+   "title": "Brand building",
+   "sound": "English-language club pop",
+   "description": "She launched her MOJA clothing line in 2013 and gathered her hits on her only album, This Is Antonia, released on Roton in 2015.",
+   "track": "Hurricane"
+  },
+  {
+   "years": "2017–2022",
+   "title": "Latin-pop singles",
+   "sound": "Latin-flavoured dance-pop",
+   "description": "A steady run of singles, many with Latin or Spanish-titled material, kept her active through 2022.",
+   "track": "Una Favela"
+  },
+  {
+   "years": "2026",
+   "title": "Romanian-language return",
+   "sound": "Romanian and Spanish pop",
+   "description": "Recent releases include Romanian-titled singles and 'A media luz', showing she remains active on Global Records.",
+   "track": "Si te-as suna iubirea mea"
+  }
+ ],
+ "continuity": [
+  "Sensual vocals",
+  "Club rhythms",
+  "Singles-first"
+ ],
+ "tracks": [
+  {
+   "title": "Morena",
+   "year": "2010",
+   "role": "Breakout club hit"
+  },
+  {
+   "title": "Jameia",
+   "year": "2011",
+   "role": "Early club follow-up"
+  },
+  {
+   "title": "Una Favela",
+   "year": "2022",
+   "role": "Latin-pop era single"
+  },
+  {
+   "title": "Si te-as suna iubirea mea",
+   "year": "2026",
+   "role": "Current Romanian-language release"
+  }
+ ],
+ "madeAt": "2026-12-10T19:46:11.670Z"
+}

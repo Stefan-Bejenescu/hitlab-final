@@ -1,0 +1,245 @@
+{
+ "signature": {
+  "label": "Melancholic poetic pop",
+  "tagline": "Fragile, intimate, hopeful love songs.",
+  "description": "Delicate yet powerful vocals over pop production that moves into folk and electronic, carrying intimate, melancholic love lyrics rooted in poetry."
+ },
+ "genres": [
+  {
+   "name": "Pop",
+   "why": "Her catalogue is mainstream Romanian-language pop that has topped the Romanian charts since her 2016 debut."
+  },
+  {
+   "name": "Folk pop",
+   "why": "The Origini direction brings Romanian and Moldovan folk roots, learned from her grandmother's carols, into pop songs."
+  },
+  {
+   "name": "Electropop",
+   "why": "Her work also moves into electronic sound, shown by 'Dudădu' being remixed by Steve Aoki and Tiësto."
+  },
+  {
+   "name": "Singer-songwriter",
+   "why": "She writes her own poetic lyrics and also writes hits for other Romanian pop artists."
+  }
+ ],
+ "contexts": [
+  {
+   "name": "Heartbreak",
+   "why": "Her fragile, hopeful songs about love and loss suit private listening after a breakup, which suggests lyric-led, confessional content.",
+   "evidence": "observed",
+   "basis": "Listeners treat her heartbreak songs as personal anthems because they recognise their own stories in the lyrics.",
+   "songs": [
+    "Să nu uiți cât te-am iubit",
+    "Ce S-A Intamplat Cu Noi",
+    "Bolnavi Amandoi"
+   ],
+   "photo": "woman alone window rain"
+  },
+  {
+   "name": "TikTok",
+   "why": "Her songs work as audio for fan-made clips, which suggests seeding lyric snippets and sped-up versions.",
+   "evidence": "observed",
+   "basis": "Fans build TikTok content from her songs, such as sped-up lyric audios of 'Visele', and fan-filmed live moments perform well there.",
+   "songs": [
+    "Cosmos",
+    "Piesa Noastra",
+    "Bolnavi Amandoi"
+   ],
+   "photo": "teenager filming phone bedroom"
+  },
+  {
+   "name": "Street",
+   "why": "Her melodies are easy to sing with one guitar, which suggests joining buskers for spontaneous, fan-filmed moments.",
+   "evidence": "observed",
+   "basis": "Young fans busk and cover her songs, and joining them in person has produced goodwill and viral reach.",
+   "songs": [
+    "Piesa Noastra",
+    "Pentru totdeauna",
+    "Cosmos"
+   ],
+   "photo": "street musician guitar crowd"
+  },
+  {
+   "name": "Roots",
+   "why": "Her folk direction fits family gatherings and holiday seasons, which suggests content around her grandmother's carols and home.",
+   "evidence": "suggested",
+   "basis": "Rests on the Origini album, the remixed folk song 'Dudădu' and her family story of a grandmother who sang carols in a church choir.",
+   "songs": [],
+   "photo": "family village table celebration"
+  }
+ ],
+ "sound": [
+  {
+   "name": "Theo Rose",
+   "tag": "Folk-tinged Romanian pop",
+   "why": "Theo Rose is listed as culturally close and shares a listener base with Irina Rimes.",
+   "similar": "Both sing emotional Romanian-language pop that draws on local tradition.",
+   "different": "Irina Rimes adds electronic remixes and a French-language line that Theo Rose is not described with here.",
+   "use": "Study how Theo Rose presents tradition to a mainstream pop audience when positioning Origini.",
+   "song": null,
+   "ours": "Să nu uiți cât te-am iubit"
+  },
+  {
+   "name": "Zdob și Zdub",
+   "tag": "Moldovan folk roots",
+   "why": "A Moldovan collaborator whose music is built on folk elements, matching her Origini turn.",
+   "similar": "Both draw on Moldovan folk heritage and speak to audiences on both sides of the Prut.",
+   "different": "Zdob și Zdub work in a band format, while Irina Rimes stays a solo singer-songwriter with fragile pop ballads.",
+   "use": "Use the collaboration to give the folk direction credibility with Moldovan audiences.",
+   "song": null,
+   "ours": null
+  },
+  {
+   "name": "Andia",
+   "tag": "Emotional Romanian pop",
+   "why": "Andia appears among the artists whose Deezer listeners also play Irina Rimes, inside the same emotional Romanian pop field.",
+   "similar": "Both reach listeners of melodic, feeling-led Romanian-language pop.",
+   "different": "Irina Rimes adds a strong songwriter-for-others profile and a folk and French expansion.",
+   "use": "Track Andia's playlist placements as targets for Irina Rimes' new singles.",
+   "song": null,
+   "ours": "Pentru totdeauna"
+  }
+ ],
+ "audience": [
+  {
+   "name": "Carla's Dreams",
+   "tag": "Moldovan melancholic pop",
+   "why": "Carla's Dreams listeners also play Irina Rimes, likely drawn by Moldovan-rooted pop with dark, emotional love lyrics.",
+   "similar": "Both come from Moldova and built large followings in Romania with emotional pop.",
+   "different": "Irina Rimes presents herself openly as a poet and songwriter, with a folk and French direction.",
+   "use": "Target Carla's Dreams listeners with her most melancholic love songs.",
+   "song": "Sub pielea mea",
+   "ours": "Bolnavi Amandoi"
+  },
+  {
+   "name": "The Motans",
+   "tag": "Shared audience, collaborato",
+   "why": "The Motans share an audience with her and are also a direct collaborator.",
+   "similar": "Both are Moldovan-rooted acts writing romantic pop for Romanian and Moldovan listeners.",
+   "different": "The Motans are a band, while Irina Rimes is a solo singer-songwriter.",
+   "use": "Use joint content and cross-promotion to move listeners between the two catalogues.",
+   "song": null,
+   "ours": "Piesa Noastra"
+  },
+  {
+   "name": "Smiley",
+   "tag": "Romanian pop mainstream",
+   "why": "Smiley listeners also play Irina Rimes, placing her in the core of Romanian mainstream pop.",
+   "similar": "Both are established Romanian pop names with radio-friendly songs.",
+   "different": "Irina Rimes' tone is more fragile and melancholic, with folk roots.",
+   "use": "Aim at the broad mainstream radio and playlist audience that Smiley reaches.",
+   "song": null,
+   "ours": "Cosmos"
+  },
+  {
+   "name": "Alina Eremia",
+   "tag": "Female pop, collaborator",
+   "why": "Alina Eremia listeners also play Irina Rimes, and the two have collaborated.",
+   "similar": "Both are leading female voices in Romanian pop with emotional love songs.",
+   "different": "Irina Rimes is positioned more strongly as an author who writes hits for others.",
+   "use": "Use the collaboration and the shared female pop audience for joint promotion.",
+   "song": null,
+   "ours": "Pentru totdeauna"
+  }
+ ],
+ "positioning": [
+  {
+   "name": "INNA",
+   "tag": "Romanian pop abroad",
+   "why": "INNA is commercially comparable and shows a Romanian pop artist building an international career.",
+   "similar": "Both are top Romanian pop names reaching beyond the home market.",
+   "different": "INNA's breakout was club-led, while Irina Rimes' move abroad is a French-language, songwriter-led restart.",
+   "use": "Learn how INNA kept her home audience while building foreign markets.",
+   "song": "Hot",
+   "ours": null
+  },
+  {
+   "name": "Alexandra Stan",
+   "tag": "Export pop path",
+   "why": "Alexandra Stan is commercially comparable as a Romanian pop artist who reached foreign markets.",
+   "similar": "Both are Romanian pop acts with a reach outside Romania.",
+   "different": "Alexandra Stan is known for dance-pop, while Irina Rimes leans on poetic, melancholic songwriting.",
+   "use": "Use her case to plan how electronic remixes like 'Dudădu' can open foreign club and playlist markets.",
+   "song": "Mr. Saxobeat",
+   "ours": null
+  },
+  {
+   "name": "Antonia",
+   "tag": "Romanian female pop",
+   "why": "Antonia is commercially comparable as a leading female pop artist in Romania.",
+   "similar": "Both hold a strong position in the Romanian female pop market.",
+   "different": "Irina Rimes adds a songwriter-for-others role and a folk and French direction.",
+   "use": "Benchmark brand partnerships and media presence against Antonia's position.",
+   "song": null,
+   "ours": "Nu Stii Tu Sa Fii Barbat"
+  },
+  {
+   "name": "Dan Balan",
+   "tag": "Moldovan international caree",
+   "why": "A Moldovan-born collaborator who built a career beyond Romania and Moldova.",
+   "similar": "Both are Moldovan-born, multilingual artists working across several markets.",
+   "different": "Irina Rimes' expansion is a French-language restart framed as a personal challenge.",
+   "use": "Use the Moldova-to-international story as a reference for her France narrative.",
+   "song": null,
+   "ours": null
+  }
+ ],
+ "eras": [
+  {
+   "years": "2012–2015",
+   "title": "Talent show start",
+   "sound": "Early pop performer",
+   "description": "She was a finalist on Fabrica de staruri in 2012 before moving to Romania.",
+   "track": null
+  },
+  {
+   "years": "2016–2018",
+   "title": "Pop breakthrough",
+   "sound": "Melancholic Romanian pop",
+   "description": "After signing with Quantum Music she had a #1 debut with 'Visele' and won a best-debut award, followed by Despre el and Cosmos.",
+   "track": "Bolnavi Amandoi"
+  },
+  {
+   "years": "2020–2022",
+   "title": "Established songwriter",
+   "sound": "Mature emotional pop",
+   "description": "With Pastila and Acasă she kept a steady album cadence while writing hits for other artists and coaching on Vocea României.",
+   "track": "Pentru totdeauna"
+  },
+  {
+   "years": "2024–2026",
+   "title": "Folk roots",
+   "sound": "Folk-pop and electronic",
+   "description": "Origini turned deliberately to Romanian and Moldovan folk roots, with 'Dudădu' remixed by Steve Aoki and Tiësto, alongside a French-language expansion.",
+   "track": "Să nu uiți cât te-am iubit"
+  }
+ ],
+ "continuity": [
+  "Melancholic love lyrics",
+  "Self-written songs",
+  "Delicate, powerful voice"
+ ],
+ "tracks": [
+  {
+   "title": "Bolnavi Amandoi",
+   "year": "2017",
+   "role": "Early melancholic love song"
+  },
+  {
+   "title": "Cosmos",
+   "year": "2017",
+   "role": "Breakthrough-era title track"
+  },
+  {
+   "title": "Pentru totdeauna",
+   "year": "2021",
+   "role": "Established-era love song"
+  },
+  {
+   "title": "Să nu uiți cât te-am iubit",
+   "year": "2025",
+   "role": "Recent heartbreak anthem"
+  }
+ ],
+ "madeAt": "2026-12-10T19:47:00.944Z"
+}

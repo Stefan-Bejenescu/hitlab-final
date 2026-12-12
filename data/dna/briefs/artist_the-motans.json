@@ -1,0 +1,195 @@
+{
+ "positioning": "Self-written Moldovan pop; Romania's go-to male duet partner",
+ "stage": "Established",
+ "genres": [
+  "Pop",
+  "Hip hop",
+  "Rock",
+  "R&B",
+  "Alternative pop"
+ ],
+ "soundsLike": [
+  "INNA",
+  "Delia",
+  "Irina Rimes",
+  "Carla's Dreams"
+ ],
+ "moods": [
+  {
+   "word": "Bittersweet",
+   "weight": 3
+  },
+  {
+   "word": "Introspective",
+   "weight": 3
+  },
+  {
+   "word": "Melancholic",
+   "weight": 3
+  },
+  {
+   "word": "Emotional",
+   "weight": 2
+  },
+  {
+   "word": "Danceable",
+   "weight": 2
+  },
+  {
+   "word": "Intense",
+   "weight": 1
+  }
+ ],
+ "themes": [
+  "Love",
+  "Heartbreak",
+  "Introspection",
+  "Urban life",
+  "Destructive love",
+  "Male-female dialogue"
+ ],
+ "visual": [
+  "Official music videos",
+  "Duet videos",
+  "Tomcat motif"
+ ],
+ "cultural": [
+  "Moldovans in Romania",
+  "Chișinău to Bucharest",
+  "Romanian-language pop",
+  "Romanian rap and alternative scenes",
+  "Vocea României",
+  "Learning Romanian through songs"
+ ],
+ "sensitivities": [
+  "Death of his father",
+  "Faith",
+  "Wife Bianca and children",
+  "Intense fandom and fan intimacy",
+  "Songwriting credit must stay his"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 25
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 60
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 40
+  }
+ ],
+ "map": null,
+ "milestones": [
+  {
+   "year": "2016",
+   "label": "\"Versus\" opens Romanian market"
+  },
+  {
+   "year": "2017",
+   "label": "\"Weekend\" duet with Delia"
+  },
+  {
+   "year": "2018",
+   "label": "Debut album on Global"
+  },
+  {
+   "year": "2019",
+   "label": "\"Poem\" tops summer chart"
+  },
+  {
+   "year": "2019",
+   "label": "Sold-out Arenele Romane show"
+  },
+  {
+   "year": "2025",
+   "label": "Prelude lead-in singles"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "Matei Dima launch",
+   "what": "Vlogger promotes \"Versus\" on YouTube",
+   "outcome": "worked",
+   "lesson": "Creator endorsement bridged an unknown Moldovan act into Romania."
+  },
+  {
+   "name": "\"Weekend\" with Delia",
+   "what": "Self-written duet with established star",
+   "outcome": "worked",
+   "lesson": "Pairing with an established female star gave fast day-one momentum."
+  },
+  {
+   "name": "Inna duet series",
+   "what": "Repeat duet with proven partner",
+   "outcome": "worked",
+   "lesson": "Returning to a proven duet partner delivered another chart-topper."
+  },
+  {
+   "name": "\"Poem\" with Irina Rimes",
+   "what": "Summer duet plus awards push",
+   "outcome": "worked",
+   "lesson": "An emotional duet with a Moldovan-Romanian female partner is his best format."
+  },
+  {
+   "name": "Grand Concert",
+   "what": "Headline show at Arenele Romane",
+   "outcome": "worked",
+   "lesson": "His hit run converted into ticket sales."
+  },
+  {
+   "name": "Prelude lead-in",
+   "what": "Pre-release singles on streaming",
+   "outcome": "no data",
+   "lesson": "No results are recorded yet."
+  }
+ ],
+ "hits": [
+  {
+   "title": "Poem",
+   "year": "2019"
+  },
+  {
+   "title": "Weekend",
+   "year": "2017"
+  },
+  {
+   "title": "Versus",
+   "year": "2016"
+  },
+  {
+   "title": "Ramai",
+   "year": "2019"
+  }
+ ],
+ "formats": [
+  "Music videos",
+  "Duet singles",
+  "Long-form podcast interviews",
+  "Live concerts",
+  "Remixes and acoustic versions"
+ ],
+ "resources": [
+  "YouTube channel and back catalogue",
+  "Self-written song catalogue",
+  "Producer Alex Cotoi",
+  "Roster of Romanian producers",
+  "Vocea României coach role",
+  "Award-winning live show"
+ ],
+ "markets": [
+  "Romania",
+  "Moldova",
+  "Europe"
+ ],
+ "ambition": "Release the album Prelude",
+ "madeAt": "2026-12-10T15:21:05.371Z",
+ "statement": "Self-written Romanian-language pop blending hip hop, rock and R&B, with bittersweet love and hit duets.",
+ "scope": "Regional"
+}

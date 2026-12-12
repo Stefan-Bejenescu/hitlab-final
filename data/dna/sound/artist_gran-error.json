@@ -1,0 +1,249 @@
+{
+ "signature": {
+  "label": "Guest-led club-pop",
+  "tagline": "Carefree, flirtatious, made for dance floors.",
+  "description": "Producer-built club tracks with rotating guest vocalists, English and Spanish lyrics, techno touches and remade classics, aimed at nonstop party energy."
+ },
+ "genres": [
+  {
+   "name": "Dance-pop",
+   "why": "Pop songs fronted by guest singers like Antonia and Elvana Gjata, built for the dance floor."
+  },
+  {
+   "name": "Commercial EDM",
+   "why": "Club-ready electronic production from a hitmaking producer duo, not a band or a solo singer."
+  },
+  {
+   "name": "Latin-flavored pop",
+   "why": "Its biggest collaboration is sung in English and Spanish, not Romanian, which places it next to Latin party music."
+  },
+  {
+   "name": "Techno-tinged club",
+   "why": "The duo experiments with techno-inspired textures inside its pop tracks."
+  }
+ ],
+ "contexts": [
+  {
+   "name": "Pregame",
+   "why": "The party-anthem energy suits getting ready to go out, which points to short pre-party clips and playlist pitches.",
+   "evidence": "observed",
+   "basis": "The music circulates in pregame party playlists.",
+   "songs": [
+    "Clap Clap",
+    "Chop Chop",
+    "Shukar"
+   ],
+   "photo": "friends getting ready party"
+  },
+  {
+   "name": "Nightlife",
+   "why": "Club-ready tracks that keep people moving fit DJ sets, which suggests remix packs and DJ outreach.",
+   "evidence": "observed",
+   "basis": "The music appears heavily in DJ remix and mashup playlists.",
+   "songs": [
+    "Clap Clap",
+    "Pa Mi",
+    "Feel It in Your Body"
+   ],
+   "photo": "crowd dancing club lights"
+  },
+  {
+   "name": "Radio hits",
+   "why": "Big-name Romanian pop features make the songs fit hit radio and local chart playlists, which suggests radio-first promotion in Romania and Moldova.",
+   "evidence": "observed",
+   "basis": "Clap Clap reached #3 on Romanian airplay, and the music sits in Romanian hits playlists.",
+   "songs": [
+    "Clap Clap",
+    "Levitate",
+    "Unde mi-am dorit"
+   ],
+   "photo": "woman singing car radio"
+  },
+  {
+   "name": "Workout",
+   "why": "Steady high-energy dance beats fit training sessions, which suggests pitching to fitness playlists.",
+   "evidence": "suggested",
+   "basis": "Deezer listeners of Gran Error also play Remix Sport Workout and Motivation Sport Fitness, but no workout placements are documented.",
+   "songs": [
+    "Clap Clap",
+    "Chop Chop",
+    "Feel It in Your Body"
+   ],
+   "photo": "people training gym"
+  }
+ ],
+ "sound": [
+  {
+   "name": "Farruko",
+   "tag": "Latin party sound",
+   "why": "The knowledge base lists Farruko as sounding like Gran Error.",
+   "similar": "Both make Spanish-language party music for dancing.",
+   "different": "Farruko is a singer-led act, while Gran Error is a producer duo with rotating guest voices.",
+   "use": "Pitch Spanish-language Gran Error tracks to Latin party playlists where this sound already works.",
+   "song": null,
+   "ours": "Clap Clap"
+  },
+  {
+   "name": "INNA",
+   "tag": "Romanian dance-pop",
+   "why": "The same producers built INNA's hits, so the club-pop production style is shared.",
+   "similar": "Both combine Romanian-made dance production with catchy, export-ready pop hooks.",
+   "different": "INNA is one recognisable voice and face, while Gran Error changes vocalists on each release.",
+   "use": "Point to the INNA connection in DJ and playlist pitches to explain the sound quickly.",
+   "song": null,
+   "ours": "Pa Mi"
+  },
+  {
+   "name": "Minelli",
+   "tag": "Romanian club-pop",
+   "why": "Minelli is a Gran Error collaborator and listed as commercially comparable, working in the same Romanian dance-pop space.",
+   "similar": "Both make danceable Romanian pop aimed at radio and playlists.",
+   "different": "Minelli is a singer-songwriter front person, while Gran Error is a production brand.",
+   "use": "Use Minelli features to reach her vocal-pop audience on top of the club audience.",
+   "song": null,
+   "ours": "Unde mi-am dorit"
+  },
+  {
+   "name": "Sasha Lopez",
+   "tag": "Shared club audience",
+   "why": "Sasha Lopez shares an audience with Gran Error and appears among its Deezer co-listened artists.",
+   "similar": "Both serve listeners of Romanian commercial club music.",
+   "different": "The facts do not document how Sasha Lopez's project is set up, so only the shared audience is confirmed.",
+   "use": "Target playlists and DJ circles that already play Sasha Lopez.",
+   "song": null,
+   "ours": "Chop Chop"
+  }
+ ],
+ "audience": [
+  {
+   "name": "Minelli",
+   "tag": "Collaborator fanbase",
+   "why": "Minelli is the first artist on the Deezer co-listening list and has featured on Gran Error releases, so her fans carry over.",
+   "similar": "Both draw a Romanian dance-pop audience.",
+   "different": "Minelli's fans follow a singer, while Gran Error's reach depends on whoever features.",
+   "use": "Run joint promotion with Minelli to turn her listeners into repeat Gran Error listeners.",
+   "song": null,
+   "ours": "Unde mi-am dorit"
+  },
+  {
+   "name": "Alexandra Stan",
+   "tag": "Romanian dance-pop fans",
+   "why": "Alexandra Stan is the second artist on the Deezer co-listening list, which shows overlap with Romanian dance-pop listeners.",
+   "similar": "Both appeal to fans of upbeat Romanian dance-pop.",
+   "different": "Alexandra Stan is a solo singer brand, not a producer project.",
+   "use": "Target audiences and playlists built around Alexandra Stan for ads and pitching.",
+   "song": null,
+   "ours": "Clap Clap"
+  },
+  {
+   "name": "SICKOTOY",
+   "tag": "Collaborator crossover",
+   "why": "SICKOTOY is third on the Deezer list, a Gran Error collaborator and listed as sharing an audience.",
+   "similar": "Both reach listeners of Romanian club-oriented pop.",
+   "different": "The facts confirm shared listeners and a collaboration, not an identical project setup.",
+   "use": "Use the existing SICKOTOY link for cross-promotion and joint playlist pushes.",
+   "song": null,
+   "ours": "Chop Chop"
+  },
+  {
+   "name": "Triplo Max",
+   "tag": "Club playlist listeners",
+   "why": "Triplo Max is fourth on the Deezer co-listening list, showing the same listeners play both.",
+   "similar": "Both appear in the listening habits of the same dance-music audience.",
+   "different": "The facts give no further detail on Triplo Max beyond the shared listeners.",
+   "use": "Include Triplo Max listeners in ad targeting for new Gran Error releases.",
+   "song": null,
+   "ours": "Feel It in Your Body"
+  }
+ ],
+ "positioning": [
+  {
+   "name": "INNA",
+   "tag": "Same hit factory",
+   "why": "Marco & Seba produced INNA's hits, and Gran Error trades on that track record.",
+   "similar": "Both come from the same producers and the same export-minded Romanian dance-pop approach.",
+   "different": "INNA is built around one star, while Gran Error is the producers' own brand with guest vocalists.",
+   "use": "Lead press and pitch copy with 'from the producers behind INNA's hits' to give the project credibility.",
+   "song": null,
+   "ours": "Clap Clap"
+  },
+  {
+   "name": "Play & Win",
+   "tag": "Sister producer project",
+   "why": "Play & Win is the duo's other act, so it shows the path of producers stepping out under their own name.",
+   "similar": "Both are vehicles for Marcel Botezan and Sebastian Barac's own music.",
+   "different": "Gran Error is the duo's club-focused brand built on rotating guest singers.",
+   "use": "Present Gran Error as the next step of a proven producer team, not a new unknown act.",
+   "song": null,
+   "ours": "Pa Mi"
+  },
+  {
+   "name": "Minelli",
+   "tag": "Commercial peer",
+   "why": "The knowledge base lists Minelli as commercially comparable, competing for the same Romanian radio and playlist space.",
+   "similar": "Both depend on Romanian radio, streaming playlists and regional pop audiences.",
+   "different": "Minelli builds a direct fan relationship as a singer, which Gran Error currently lacks.",
+   "use": "Copy the direct fan-facing activity that a singer-led act like Minelli relies on, since Gran Error shows none.",
+   "song": null,
+   "ours": "Levitate"
+  }
+ ],
+ "eras": [
+  {
+   "years": "2019",
+   "title": "Project launch",
+   "sound": "Club bangers",
+   "description": "The duo launched Gran Error with Pa Mi on a brand-new YouTube channel, moving beyond producing for others.",
+   "track": "Pa Mi"
+  },
+  {
+   "years": "2020–2021",
+   "title": "Remakes and experiments",
+   "sound": "Classic remakes, club-pop",
+   "description": "Buona Sera modernised a Dean Martin-associated classic, while Runnin' and Shukar continued the club direction with lesser-known features.",
+   "track": "Shukar"
+  },
+  {
+   "years": "2022",
+   "title": "Regional breakout",
+   "sound": "Bilingual party anthem",
+   "description": "Clap Clap with Elvana Gjata, sung in English and Spanish, went #1 in Albania and #3 on Romanian airplay and remains the top Spotify track.",
+   "track": "Clap Clap"
+  },
+  {
+   "years": "2026",
+   "title": "Big-name return",
+   "sound": "Star-fronted dance-pop",
+   "description": "After a gap, the project returned with Levitate featuring Antonia, which reached 1.3M YouTube views and shows the shift to major regional pop collaborators.",
+   "track": "Levitate"
+  }
+ ],
+ "continuity": [
+  "Guest vocalists",
+  "Dance-floor energy",
+  "Cross-border reach"
+ ],
+ "tracks": [
+  {
+   "title": "Clap Clap",
+   "year": "2022",
+   "role": "Signature party anthem"
+  },
+  {
+   "title": "Levitate",
+   "year": "2026",
+   "role": "Current momentum single"
+  },
+  {
+   "title": "Pa Mi",
+   "year": "2019",
+   "role": "Debut release"
+  },
+  {
+   "title": "Shukar",
+   "year": "2021",
+   "role": "Early club era"
+  }
+ ],
+ "madeAt": "2026-12-10T19:47:40.712Z"
+}

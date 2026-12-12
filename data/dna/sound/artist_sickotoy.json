@@ -1,0 +1,239 @@
+{
+ "signature": {
+  "label": "Hook-led dance-pop",
+  "tagline": "Catchy, melodic, built for instant hooks.",
+  "description": "Polished house-based dance-pop led by guest vocalists, built on simple acoustic-born hooks, upbeat energy and bittersweet romantic themes."
+ },
+ "genres": [
+  {
+   "name": "Dance-pop",
+   "why": "Tracks are built around one catchy vocal hook with dance production underneath."
+  },
+  {
+   "name": "Romanian pop",
+   "why": "He writes for and with Romania's main pop names and charts mostly at home."
+  },
+  {
+   "name": "Deep house",
+   "why": "Parts of his catalogue are tagged deep house, with steady house grooves under the vocal."
+  },
+  {
+   "name": "Tropical house",
+   "why": "Some releases are tagged tropical and future house, giving a lighter, warmer club sound."
+  }
+ ],
+ "contexts": [
+  {
+   "name": "Nightlife",
+   "why": "Energetic house-based singles with club edits fit bar and club sets, suggesting DJ-set and club clips.",
+   "evidence": "suggested",
+   "basis": "Rests on his EDM and house tagging and the club edits he releases alongside originals.",
+   "songs": [
+    "Addicted",
+    "Feel It in Your Body",
+    "Touché"
+   ],
+   "photo": "crowd dancing club lights"
+  },
+  {
+   "name": "Summer",
+   "why": "Bright tropical-leaning dance-pop suits warm-weather playlists and outdoor party content.",
+   "evidence": "suggested",
+   "basis": "Rests on the tropical house tagging and upbeat, hook-first sound.",
+   "songs": [
+    "Papa",
+    "Too Deep",
+    "Nobody"
+   ],
+   "photo": "beach club sunset"
+  },
+  {
+   "name": "Heartbreak",
+   "why": "Titles about unrequited love and dancing to forget suit sad-but-danceable playlists and slowed versions.",
+   "evidence": "suggested",
+   "basis": "Rests on recurring song themes and the slowed alternate versions he releases.",
+   "songs": [
+    "You Don't Love Me",
+    "Dancin' to Forget",
+    "Yesterday"
+   ],
+   "photo": "woman alone city night"
+  },
+  {
+   "name": "Workout",
+   "why": "Steady house tempos and sped-up edits fit gym and running playlists.",
+   "evidence": "suggested",
+   "basis": "Rests on the energetic sound and the sped-up versions in his release pattern.",
+   "songs": [
+    "Feel It in Your Body",
+    "Said and Done",
+    "Touché"
+   ],
+   "photo": "people running gym"
+  }
+ ],
+ "sound": [
+  {
+   "name": "DJ Project",
+   "tag": "Romanian dance sound",
+   "why": "The knowledge base lists DJ Project as sounding like SICKOTOY.",
+   "similar": "Both make melodic Romanian dance music fronted by vocals.",
+   "different": "SICKOTOY rotates many guest vocalists rather than presenting a fixed act.",
+   "use": "Pitch SICKOTOY to the same Romanian dance radio and playlist slots DJ Project fits.",
+   "song": null,
+   "ours": "Addicted"
+  },
+  {
+   "name": "INNA",
+   "tag": "Romanian house-pop",
+   "why": "INNA is a direct collaborator and a Romanian dance-pop star working in a similar house-based sound.",
+   "similar": "Both deliver hook-led house-pop aimed at clubs and radio.",
+   "different": "INNA is a singer-led star act, while SICKOTOY is a producer alias with rotating voices.",
+   "use": "Use INNA's export audience as a reference for where his house-pop can travel.",
+   "song": null,
+   "ours": "Too Deep"
+  },
+  {
+   "name": "Alexandra Stan",
+   "tag": "Hook-first Euro-pop",
+   "why": "He has written for Alexandra Stan, and both rely on one strong dance hook.",
+   "similar": "Both build tracks around an immediate, repeatable hook.",
+   "different": "SICKOTOY leans more on house subgenres and moodier romantic themes.",
+   "use": "Lead promotion with the hook itself, in short clips, as her releases do.",
+   "song": null,
+   "ours": "Touché"
+  }
+ ],
+ "audience": [
+  {
+   "name": "Minelli",
+   "tag": "Shared hit collaborator",
+   "why": "Minelli sings on his 2019 top-three hit, so her fans follow his releases.",
+   "similar": "Both sit in emotional, melodic Romanian dance-pop.",
+   "different": "Minelli is a singer-songwriter front, he is the producer behind the track.",
+   "use": "Re-engage Minelli's listeners with joint content around Addicted.",
+   "song": null,
+   "ours": "Addicted"
+  },
+  {
+   "name": "Monoir",
+   "tag": "Producer-led dance-pop",
+   "why": "Listeners who like producer-fronted Romanian dance-pop play both on Deezer.",
+   "similar": "Both release dance-pop tracks under a producer name with vocalists up front.",
+   "different": "SICKOTOY adds the songwriter-for-stars story to his profile.",
+   "use": "Target Deezer playlists and ads at Monoir's listeners.",
+   "song": null,
+   "ours": "Nobody"
+  },
+  {
+   "name": "Olivia Addams",
+   "tag": "Romanian pop crossover",
+   "why": "Her listeners share a taste for melodic Romanian pop with international appeal.",
+   "similar": "Both sit in catchy, English-language Romanian pop.",
+   "different": "She is a vocalist act, while he is a producer working through features.",
+   "use": "Consider vocalist features that bridge into her listener base.",
+   "song": null,
+   "ours": "Yesterday"
+  },
+  {
+   "name": "Imanbek",
+   "tag": "Producer dance export",
+   "why": "Shared listeners point to the Eastern Europe and CIS pockets where his singles chart.",
+   "similar": "Both are producer names known for dance tracks with outside vocalists.",
+   "different": "SICKOTOY's base is Romanian pop rather than remix culture.",
+   "use": "Prioritise CIS-facing playlists and partners when promoting new singles.",
+   "song": null,
+   "ours": "Feel It in Your Body"
+  }
+ ],
+ "positioning": [
+  {
+   "name": "INNA",
+   "tag": "Commercial peer",
+   "why": "The knowledge base lists INNA as commercially comparable, and he has written for her.",
+   "similar": "Both are Global Records-linked Romanian dance-pop names aiming beyond Romania.",
+   "different": "INNA is a frontline star, he is a behind-the-scenes hitmaker stepping forward.",
+   "use": "Frame him as the producer behind INNA's world to borrow her credibility.",
+   "song": null,
+   "ours": "Too Deep"
+  },
+  {
+   "name": "Alexandra Stan",
+   "tag": "Romanian pop export",
+   "why": "She is culturally close and part of the Romanian pop export story his searchers follow.",
+   "similar": "Both are tied to Romanian dance-pop reaching foreign listeners.",
+   "different": "Her export came as a singer, his reputation rests on writing and production.",
+   "use": "Use the Romanian-pop-export angle in international press pitches.",
+   "song": null,
+   "ours": "Touché"
+  },
+  {
+   "name": "Carla's Dreams",
+   "tag": "Shared Romanian audience",
+   "why": "The two share an audience in Romanian pop.",
+   "similar": "Both build on melodic hooks and romantic themes for the Romanian market.",
+   "different": "SICKOTOY works through rotating guest vocalists instead of one consistent voice.",
+   "use": "Place his singles next to Carla's Dreams on Romanian pop playlists.",
+   "song": null,
+   "ours": "You Don't Love Me"
+  }
+ ],
+ "eras": [
+  {
+   "years": "2003–2011",
+   "title": "Songwriter roots",
+   "sound": "Romanian pop songwriting",
+   "description": "He began as a songwriter in 2003 and played in the band Sonichouse as 'Kotto', releasing an album in 2011.",
+   "track": null
+  },
+  {
+   "years": "2019",
+   "title": "Solo breakthrough",
+   "sound": "Vocal-led dance-pop",
+   "description": "Under the Sickotoy alias he scored two Airplay 100 top-three hits with Minelli and Roxen, setting his producer-plus-vocalist model.",
+   "track": "Addicted"
+  },
+  {
+   "years": "2020–2023",
+   "title": "Repeating the model",
+   "sound": "House-pop with features",
+   "description": "He kept releasing featured-vocalist singles across house subgenres, with chart peaks still listed up to 2023.",
+   "track": "Dancin' to Forget"
+  },
+  {
+   "years": "2024–2026",
+   "title": "Steady singles",
+   "sound": "Multi-version dance-pop",
+   "description": "He kept a steady single cadence with alternate versions, though no listed chart peaks appear after 2023.",
+   "track": "Yesterday"
+  }
+ ],
+ "continuity": [
+  "Hook-first songwriting",
+  "Guest vocalists",
+  "Romantic tension"
+ ],
+ "tracks": [
+  {
+   "title": "Addicted",
+   "year": "2019",
+   "role": "Breakthrough top-three hit"
+  },
+  {
+   "title": "You Don't Love Me",
+   "year": "2019",
+   "role": "Second top-three hit"
+  },
+  {
+   "title": "Dancin' to Forget",
+   "year": "2021",
+   "role": "Bittersweet dance theme"
+  },
+  {
+   "title": "Yesterday",
+   "year": "2026",
+   "role": "Current single"
+  }
+ ],
+ "madeAt": "2026-12-10T19:47:42.301Z"
+}

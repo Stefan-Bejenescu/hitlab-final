@@ -1,0 +1,190 @@
+{
+ "positioning": "Anonymous masked pop collective where the music speaks first",
+ "stage": "Established",
+ "genres": [
+  "pop",
+  "hip hop",
+  "alternative rock",
+  "trip hop",
+  "jazz"
+ ],
+ "soundsLike": [
+  "The Motans",
+  "Irina Rimes",
+  "Delia",
+  "INNA"
+ ],
+ "moods": [
+  {
+   "word": "Heartbreak",
+   "weight": 3
+  },
+  {
+   "word": "Nostalgic",
+   "weight": 3
+  },
+  {
+   "word": "Mysterious",
+   "weight": 3
+  },
+  {
+   "word": "Intense",
+   "weight": 2
+  },
+  {
+   "word": "Vulnerable",
+   "weight": 2
+  },
+  {
+   "word": "Introspective",
+   "weight": 2
+  }
+ ],
+ "themes": [
+  "Intense love",
+  "Heartbreak",
+  "Secrecy",
+  "Everyday life",
+  "Street slang",
+  "Introspection"
+ ],
+ "visual": [
+  "Hooded sweatshirt",
+  "Sunglasses",
+  "Painted makeup mask",
+  "Night shoots",
+  "Cinematic serials"
+ ],
+ "cultural": [
+  "Moldova–Romania bridge",
+  "Russian-speaking audiences",
+  "Global Records pop roster",
+  "Romanian talent-show TV",
+  "le Carré's spymaster Karla",
+  "TikTok covers and sped-up edits"
+ ],
+ "sensitivities": [
+  "Members' real identities",
+  "Images or footage showing unmasked faces",
+  "Names attributed to members by third-party wikis",
+  "Fan speculation about members' family",
+  "Generic, conformist pop framing"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 60
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 55
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 40
+  }
+ ],
+ "map": null,
+ "milestones": [
+  {
+   "year": "2012",
+   "label": "Free online debut album"
+  },
+  {
+   "year": "2013",
+   "label": "Breakthrough with Inna"
+  },
+  {
+   "year": "2016",
+   "label": "Eight Media Music Awards"
+  },
+  {
+   "year": "2016",
+   "label": "Shazam worldwide #11"
+  },
+  {
+   "year": "2018",
+   "label": "Sold-out Arenele Romane"
+  },
+  {
+   "year": "2019",
+   "label": "Nocturn album released"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "Nocturn",
+   "what": "Linked night-shot video series, 13 songs over ~200 days",
+   "outcome": "worked",
+   "lesson": "Serialized story videos can carry a long single rollout and produce a #1."
+  },
+  {
+   "name": "Sub pielea mea #Eroina",
+   "what": "Hashtag-titled single plus Midi Culture remix",
+   "outcome": "worked",
+   "lesson": "A remix and hashtag title can carry a Romanian-language song abroad."
+  },
+  {
+   "name": "Arena to Romexpo",
+   "what": "Sold-out arena run, then bigger venue with upgraded producti",
+   "outcome": "worked",
+   "lesson": "Sell bigger venues with a new production concept, not just more seats."
+  },
+  {
+   "name": "TV juror visibility",
+   "what": "Masked singer as prime-time talent-show juror",
+   "outcome": "worked",
+   "lesson": "The disguise works on family TV and leaves long-tail clip content."
+  }
+ ],
+ "hits": [
+  {
+   "title": "Sub Pielea Mea",
+   "year": "2016"
+  },
+  {
+   "title": "Te Rog",
+   "year": "2015"
+  },
+  {
+   "title": "Acele",
+   "year": "2016"
+  },
+  {
+   "title": "Imperfect",
+   "year": "2016"
+  },
+  {
+   "title": "Cum Ne Noi",
+   "year": "2016"
+  }
+ ],
+ "formats": [
+  "Music video series",
+  "Singles",
+  "Remixes",
+  "TV appearances",
+  "Concerts"
+ ],
+ "resources": [
+  "Global Records",
+  "Director Roman Burlacă",
+  "YouTube",
+  "Spotify profile",
+  "TV talent-show clip archive"
+ ],
+ "markets": [
+  "Romania",
+  "Moldova",
+  "Russian-speaking markets",
+  "Ukraine",
+  "Poland"
+ ],
+ "ambition": null,
+ "madeAt": "2026-12-10T15:20:46.322Z",
+ "statement": "Anonymous, genre-blending Moldovan pop about intense love and heartbreak, with proven Romanian hits.",
+ "scope": "Regional"
+}

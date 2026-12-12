@@ -1,0 +1,157 @@
+{
+ "positioning": "Romanian dance-pop voice with glamour and Latin flair",
+ "stage": "Established",
+ "genres": [
+  "dance-pop",
+  "Latin pop",
+  "house",
+  "EDM",
+  "Romanian popcorn"
+ ],
+ "soundsLike": [
+  "INNA",
+  "Alexandra Stan",
+  "Edward Maya",
+  "Andreea Banica"
+ ],
+ "moods": [
+  {
+   "word": "sensual",
+   "weight": 3
+  },
+  {
+   "word": "playful",
+   "weight": 3
+  },
+  {
+   "word": "flirtatious",
+   "weight": 2
+  },
+  {
+   "word": "innocent",
+   "weight": 2
+  },
+  {
+   "word": "glamorous",
+   "weight": 2
+  },
+  {
+   "word": "romantic",
+   "weight": 1
+  }
+ ],
+ "themes": [
+  "love",
+  "longing",
+  "Latin romance",
+  "holiday romance",
+  "Christmas"
+ ],
+ "visual": [
+  "telenovela narrative",
+  "glamour",
+  "street style",
+  "Mediterranean aesthetic",
+  "provocative shoots"
+ ],
+ "cultural": [
+  "Romanian popcorn scene",
+  "Romanian dance-pop export",
+  "Romanian-American upbringing",
+  "US R'n'B and soul",
+  "Romanian TV",
+  "Christian faith"
+ ],
+ "sensitivities": [
+  "religion and faith themes",
+  "provocative imagery and past church conflict",
+  "exposure of her children and family life",
+  "framing of the Morena video kiss controversy"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 30
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 25
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 20
+  }
+ ],
+ "map": null,
+ "milestones": [
+  {
+   "year": "2009",
+   "label": "Discovered by Tom Boxer"
+  },
+  {
+   "year": "2010",
+   "label": "Morena wins Best Dance"
+  },
+  {
+   "year": "2013",
+   "label": "Launches MOJA clothing line"
+  },
+  {
+   "year": "2014",
+   "label": "Judge on Kids Sing"
+  },
+  {
+   "year": "2015",
+   "label": "Debut album This Is Antonia"
+  },
+  {
+   "year": "2017",
+   "label": "Judge on The Four"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "Morena breakthrough rollout",
+   "what": "Narrative video, exclusive TV premiere, radio push",
+   "outcome": "worked",
+   "lesson": "A controversial, story-driven video boosted airplay, and cover singers kept concert dates going when she was unavailable"
+  }
+ ],
+ "hits": [
+  {
+   "title": "Morena",
+   "year": "2010"
+  },
+  {
+   "title": "Jameia",
+   "year": "2011"
+  }
+ ],
+ "formats": [
+  "music video",
+  "TV premiere",
+  "live performance",
+  "digital release",
+  "Christmas recordings"
+ ],
+ "resources": [
+  "MOJA clothing line",
+  "Global Records",
+  "Duets with Alex Velea",
+  "Christmas catalogue"
+ ],
+ "markets": [
+  "Romania",
+  "Poland",
+  "Bulgaria",
+  "Europe",
+  "Spanish-language markets"
+ ],
+ "ambition": null,
+ "madeAt": "2026-12-10T15:20:38.715Z",
+ "statement": "Romanian dance-pop with Latin flair, sensual romance and glamour, built for European and Spanish-language markets.",
+ "scope": "International"
+}

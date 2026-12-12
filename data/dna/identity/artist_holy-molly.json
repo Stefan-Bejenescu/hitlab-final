@@ -1,0 +1,944 @@
+{
+ "emotions": [
+  {
+   "word": "Intense",
+   "meaning": "Her stated mission is to spread intense feelings, so content should go big on emotion and lean on her powerful voice rather than lightness.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Her stated mission is to transmit intense feelings. Emotional intensity, not lightness, is the core of the brand.",
+     "quote": "As a musician and creator, I live to express and spread intense feelings through my music.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Holy Molly - The Rundown New Music",
+      "url": "https://rundownnewmusic.co.uk/artists/holy-molly"
+     }
+    },
+    {
+     "text": "Dance-pop vocalist-songwriter whose selling point is a big, powerful voice paired with hypnotic electronic beats. Her vocals and lyrics, not production, are the lead hook.",
+     "quote": "never ceases to amaze with her seismic vocals, intriguing lyrics and hypnotizing beats",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Holy Molly - Global Records",
+      "url": "https://globalrecords.com/our-artists/holy-molly"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Longing",
+   "meaning": "Missing someone you love who is out of reach is pitched as a core feeling, and content can show it as quiet waiting or distance over a danceable beat.",
+   "songs": [
+    "Plouă"
+   ],
+   "evidence": [
+    {
+     "text": "She can deliver longing and bittersweet romance on danceable tracks. 'Plouă' is pitched as a song of longing and love for any mood.",
+     "quote": "este o piesă de dor și iubire",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Holy Molly vs Tata Vlad: The Interview",
+      "url": "https://www.youtube.com/watch?v=9vSQpV3Qe4Y"
+     }
+    },
+    {
+     "text": "Love strained by distance is an explicit theme: 'Plouă' is about inner rain for couples kept apart by circumstance.",
+     "quote": "este o piesă specială pentru cuplurile care se iubesc dar sunt despărțite de situație",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Holy Molly vs Tata Vlad: The Interview",
+      "url": "https://www.youtube.com/watch?v=9vSQpV3Qe4Y"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Sensual",
+   "meaning": "The label frames her around femininity and sexuality, so content can carry confident, provocative allure tied to titles like this one.",
+   "songs": [
+    "Menage A Trois"
+   ],
+   "evidence": [
+    {
+     "text": "The label frames her themes around femininity and sexuality. Provocative titles such as 'Ménage à trois' and 'Douche' fit that framing.",
+     "quote": "managing to be the definition of femininity and sexuality",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Holy Molly - Global Records",
+      "url": "https://globalrecords.com/our-artists/holy-molly"
+     }
+    },
+    {
+     "text": "Her visuals are built on femininity and sensuality, in line with the label's positioning.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "Holy Molly - Global Records",
+      "url": "https://globalrecords.com/our-artists/holy-molly"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Empowered",
+   "meaning": "Fans take strength and inspiration from her mental-health messaging, so content can turn her words into encouragement.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "She speaks openly about mental health. Fans read her message as powerful and inspiring.",
+     "quote": "shares her essentials when it comes to #mentalhealth",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Instagram",
+      "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+     }
+    },
+    {
+     "text": "Fans see her as a source of strength and inspiration, especially around her mental-health messaging.",
+     "quote": "tu mereu esti forta si inspiratie",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Instagram",
+      "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Bittersweet",
+   "meaning": "Romance and sadness sit together on dance tracks, so clips can pair a sad lyric moment with movement.",
+   "songs": [
+    "Plouă"
+   ],
+   "evidence": [
+    {
+     "text": "She can deliver longing and bittersweet romance on danceable tracks. 'Plouă' is pitched as a song of longing and love for any mood.",
+     "quote": "este o piesă de dor și iubire",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Holy Molly vs Tata Vlad: The Interview",
+      "url": "https://www.youtube.com/watch?v=9vSQpV3Qe4Y"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "sourced"
+  },
+  {
+   "word": "Determined",
+   "meaning": "Her 'all on the table' drive gives content a push-forward, won't-stop energy suited to ambition and self-belief posts.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Her persona is ambitious and determined, with an 'all on the table' attitude.",
+     "quote": "Now I’m putting it all on the table and I won’t stop until you know my name.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Holy Molly - The Rundown New Music",
+      "url": "https://rundownnewmusic.co.uk/artists/holy-molly"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "sourced"
+  }
+ ],
+ "narratives": [
+  {
+   "title": "Love apart",
+   "description": "Couples who love each other but are kept apart by circumstance.",
+   "songs": [
+    "Plouă"
+   ],
+   "photo": "woman window rain longing",
+   "evidence": [
+    {
+     "text": "She can deliver longing and bittersweet romance on danceable tracks. 'Plouă' is pitched as a song of longing and love for any mood.",
+     "quote": "este o piesă de dor și iubire",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Holy Molly vs Tata Vlad: The Interview",
+      "url": "https://www.youtube.com/watch?v=9vSQpV3Qe4Y"
+     }
+    },
+    {
+     "text": "Love strained by distance is an explicit theme: 'Plouă' is about inner rain for couples kept apart by circumstance.",
+     "quote": "este o piesă specială pentru cuplurile care se iubesc dar sunt despărțite de situație",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Holy Molly vs Tata Vlad: The Interview",
+      "url": "https://www.youtube.com/watch?v=9vSQpV3Qe4Y"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Seduction",
+   "description": "Bold, provocative feminine desire and sexuality.",
+   "songs": [
+    "Menage A Trois"
+   ],
+   "photo": "woman red lipstick mirror",
+   "evidence": [
+    {
+     "text": "The label frames her themes around femininity and sexuality. Provocative titles such as 'Ménage à trois' and 'Douche' fit that framing.",
+     "quote": "managing to be the definition of femininity and sexuality",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Holy Molly - Global Records",
+      "url": "https://globalrecords.com/our-artists/holy-molly"
+     }
+    },
+    {
+     "text": "Her visuals are built on femininity and sensuality, in line with the label's positioning.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "Holy Molly - Global Records",
+      "url": "https://globalrecords.com/our-artists/holy-molly"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Chasing ambition",
+   "description": "Putting everything on the table and refusing to stop until recognised.",
+   "songs": [],
+   "photo": "woman stage spotlight determined",
+   "evidence": [
+    {
+     "text": "Her persona is ambitious and determined, with an 'all on the table' attitude.",
+     "quote": "Now I’m putting it all on the table and I won’t stop until you know my name.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Holy Molly - The Rundown New Music",
+      "url": "https://rundownnewmusic.co.uk/artists/holy-molly"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Inner strength",
+   "description": "Speaking openly about mental health and finding strength in it.",
+   "songs": [],
+   "photo": "woman journaling calm morning",
+   "evidence": [
+    {
+     "text": "She speaks openly about mental health. Fans read her message as powerful and inspiring.",
+     "quote": "shares her essentials when it comes to #mentalhealth",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Instagram",
+      "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+     }
+    },
+    {
+     "text": "Fans see her as a source of strength and inspiration, especially around her mental-health messaging.",
+     "quote": "tu mereu esti forta si inspiratie",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Instagram",
+      "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+     }
+    }
+   ],
+   "status": "sourced"
+  }
+ ],
+ "cultural": [
+  {
+   "name": "Romanian dance-pop export",
+   "description": "Her home scene, built to take Romanian electronic pop abroad.",
+   "status": "established",
+   "communities": [
+    "Romanian pop fans"
+   ],
+   "codes": [
+    "songs in both Romanian and English",
+    "hypnotic electronic beats with big vocals"
+   ],
+   "references": [
+    "Global Records"
+   ],
+   "creators": [
+    "Romanian music and dance creators",
+    "dance-pop cover singers"
+   ],
+   "opportunity": "Seed Romanian-language and English tracks side by side to creators at home and abroad, framing her as part of the Romanian dance export wave.",
+   "evidence": [
+    {
+     "text": "She is a Bucharest-born Romanian artist working in both Romanian and English.",
+     "quote": "Limbi vorbite | romnă engleză",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Holy Molly - Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Holy_Molly"
+     }
+    },
+    {
+     "text": "She belongs to the Romanian dance-pop export scene anchored by Global Records, a label known for taking Romanian electronic pop abroad.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Meet 7 Central & Eastern European electronic music artists - Believe",
+      "url": "https://www.believe.com/newsroom/meet-7-central-eastern-european-artists-shaping-regional-electronic-music-scene"
+     }
+    },
+    {
+     "text": "Genres on Wikidata: dance-pop.",
+     "quote": null,
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Wikidata: Holy Molly",
+      "url": "https://www.wikidata.org/wiki/Q108532280"
+     }
+    },
+    {
+     "text": "Dance-pop vocalist-songwriter whose selling point is a big, powerful voice paired with hypnotic electronic beats. Her vocals and lyrics, not production, are the lead hook.",
+     "quote": "never ceases to amaze with her seismic vocals, intriguing lyrics and hypnotizing beats",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Holy Molly - Global Records",
+      "url": "https://globalrecords.com/our-artists/holy-molly"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Mental-health conversation",
+   "description": "Fans already find her openness on mental health powerful.",
+   "status": "opportunity",
+   "communities": [
+    "mental-health awareness communities"
+   ],
+   "codes": [
+    "#mentalhealth",
+    "sharing personal essentials"
+   ],
+   "references": [],
+   "creators": [
+    "wellbeing creators",
+    "talk and interview creators"
+   ],
+   "opportunity": "Pair her spoken mental-health messages with wellbeing creators who stitch or respond with their own essentials.",
+   "evidence": [
+    {
+     "text": "She speaks openly about mental health. Fans read her message as powerful and inspiring.",
+     "quote": "shares her essentials when it comes to #mentalhealth",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Instagram",
+      "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+     }
+    },
+    {
+     "text": "Her content mix includes playful duet interviews with collaborators, long-form talk about mental health, and live sessions tied to releases such as the PULS launch.",
+     "quote": "Holy Molly - Bine rău | Live - Lansare PULS.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "HOLY MOLLY",
+      "url": "https://www.youtube.com/channel/UCzdJryaKfOpxiH3kYLNmAQQ"
+     }
+    },
+    {
+     "text": "Fans see her as a source of strength and inspiration, especially around her mental-health messaging.",
+     "quote": "tu mereu esti forta si inspiratie",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Instagram",
+      "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "English-speaking pop audience",
+   "description": "Fans ask for more English interviews; spoken content travels.",
+   "status": "opportunity",
+   "communities": [
+    "international dance-pop listeners"
+   ],
+   "codes": [
+    "English-language interviews"
+   ],
+   "references": [],
+   "creators": [
+    "English-language music commentary creators",
+    "pop interview channels"
+   ],
+   "opportunity": "Produce short English-language interview clips and seed them to international music creators.",
+   "evidence": [
+    {
+     "text": "She is a Bucharest-born Romanian artist working in both Romanian and English.",
+     "quote": "Limbi vorbite | romnă engleză",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Holy Molly - Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/Holy_Molly"
+     }
+    },
+    {
+     "text": "Fans ask for more English-language interviews, which suggests spoken content has an international pull.",
+     "quote": "We want more interviews in English!! Your message is so powerful",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "Instagram",
+      "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+     }
+    }
+   ],
+   "basis": "sourced"
+  }
+ ],
+ "visual": {
+  "traits": [
+   {
+    "aspect": "styling",
+    "label": "Sensual feminine glamour",
+    "text": "Style her in a confident, seductive register that reads clearly as feminine and sensual, not cute, sporty or casual.",
+    "recurs": "Label positioning across her catalogue; provocative release framing ('Ménage à trois', 'Douche')",
+    "years": null,
+    "evidence": [
+     {
+      "text": "The label frames her themes around femininity and sexuality. Provocative titles such as 'Ménage à trois' and 'Douche' fit that framing.",
+      "quote": "managing to be the definition of femininity and sexuality",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "Holy Molly - Global Records",
+       "url": "https://globalrecords.com/our-artists/holy-molly"
+      }
+     },
+     {
+      "text": "Her visuals are built on femininity and sensuality, in line with the label's positioning.",
+      "quote": null,
+      "basis": "inferred",
+      "period": null,
+      "confidence": 0.4,
+      "source": {
+       "title": "Holy Molly - Global Records",
+       "url": "https://globalrecords.com/our-artists/holy-molly"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "attitude",
+    "label": "Actress-level emotional intensit",
+    "text": "Direct her as the trained actress she is: she should play each song's emotion (longing, desire, determination) at full intensity on camera rather than offering light party energy.",
+    "recurs": "Stated artistic mission; longing-driven singles like 'Plouă'; 'all on the table' self-presentation",
+    "years": null,
+    "evidence": [
+     {
+      "text": "Her stated mission is to transmit intense feelings. Emotional intensity, not lightness, is the core of the brand.",
+      "quote": "As a musician and creator, I live to express and spread intense feelings through my music.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "Holy Molly - The Rundown New Music",
+       "url": "https://rundownnewmusic.co.uk/artists/holy-molly"
+      }
+     },
+     {
+      "text": "She can deliver longing and bittersweet romance on danceable tracks. 'Plouă' is pitched as a song of longing and love for any mood.",
+      "quote": "este o piesă de dor și iubire",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.65,
+      "source": {
+       "title": "Holy Molly vs Tata Vlad: The Interview",
+       "url": "https://www.youtube.com/watch?v=9vSQpV3Qe4Y"
+      }
+     },
+     {
+      "text": "She is a trained actress (Caragiale University graduate). Acting is part of how she describes her expression, which supports narrative videos and on-camera content.",
+      "quote": "she graduated from Caragiale National University of Theatre and Film in Bucharest, an acting speciality",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "Holy Molly",
+       "url": "https://en.wikipedia.org/wiki/Holy_Molly"
+      }
+     },
+     {
+      "text": "Her persona is ambitious and determined, with an 'all on the table' attitude.",
+      "quote": "Now I’m putting it all on the table and I won’t stop until you know my name.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "Holy Molly - The Rundown New Music",
+       "url": "https://rundownnewmusic.co.uk/artists/holy-molly"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "attitude",
+    "label": "Playful, self-deprecating candou",
+    "text": "In interviews and duet chats, let her be loose, funny and self-mocking; this warm, unguarded side contrasts with the intense music persona and drives fan affection.",
+    "recurs": "Duet interviews with collaborators; Romanian interview appearances; fan responses addressing her as 'Mary/Maria'",
+    "years": null,
+    "evidence": [
+     {
+      "text": "In interviews she is playful and self-deprecating, saying she would rather be the silly one at the table than the smartest. The source is an auto-transcript, so wording may be imperfect.",
+      "quote": "să fiu mai degrabă prostuță de la masă decât cea mai deșteaptă de la masă",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.5,
+      "source": {
+       "title": "Holy Molly vs Tata Vlad: The Interview",
+       "url": "https://www.youtube.com/watch?v=9vSQpV3Qe4Y"
+      }
+     },
+     {
+      "text": "Her content mix includes playful duet interviews with collaborators, long-form talk about mental health, and live sessions tied to releases such as the PULS launch.",
+      "quote": "Holy Molly - Bine rău | Live - Lansare PULS.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "HOLY MOLLY",
+       "url": "https://www.youtube.com/channel/UCzdJryaKfOpxiH3kYLNmAQQ"
+      }
+     },
+     {
+      "text": "Romanian fans respond with personal pride and call her by her real name (Maria/Mary). The fanbase is close and affectionate.",
+      "quote": "Holy molly speaks the truth 😍 bravo, mary!!! Suntem mandri de tine!!",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Instagram",
+       "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "environments",
+    "label": "Live vocal sessions",
+    "text": "Film her in live-performance settings where she visibly sings live, so her voice is the hook and her trained musicianship shows.",
+    "recurs": "Release-tied live sessions, e.g. 'Bine rău' live at the PULS launch",
+    "years": null,
+    "evidence": [
+     {
+      "text": "Her content mix includes playful duet interviews with collaborators, long-form talk about mental health, and live sessions tied to releases such as the PULS launch.",
+      "quote": "Holy Molly - Bine rău | Live - Lansare PULS.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "HOLY MOLLY",
+       "url": "https://www.youtube.com/channel/UCzdJryaKfOpxiH3kYLNmAQQ"
+      }
+     },
+     {
+      "text": "Dance-pop vocalist-songwriter whose selling point is a big, powerful voice paired with hypnotic electronic beats. Her vocals and lyrics, not production, are the lead hook.",
+      "quote": "never ceases to amaze with her seismic vocals, intriguing lyrics and hypnotizing beats",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "Holy Molly - Global Records",
+       "url": "https://globalrecords.com/our-artists/holy-molly"
+      }
+     },
+     {
+      "text": "She is a classically grounded musician (piano, guitar, music theory, canto from childhood) who writes her own material. This gives credibility for stripped-down or live formats.",
+      "quote": "she learned how to play piano, and guitar and took music theory and canto lessons at a very young age",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "Holy Molly - The Rundown New Music",
+       "url": "https://rundownnewmusic.co.uk/artists/holy-molly"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "environments",
+    "label": "Seated conversation sets",
+    "text": "Use simple sit-down interview setups for long-form talk about mental health and her process, and make English-language versions for international fans.",
+    "recurs": "Recurring mental-health talks and interviews; fan requests for more English interviews",
+    "years": null,
+    "evidence": [
+     {
+      "text": "She speaks openly about mental health. Fans read her message as powerful and inspiring.",
+      "quote": "shares her essentials when it comes to #mentalhealth",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "Instagram",
+       "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+      }
+     },
+     {
+      "text": "Her content mix includes playful duet interviews with collaborators, long-form talk about mental health, and live sessions tied to releases such as the PULS launch.",
+      "quote": "Holy Molly - Bine rău | Live - Lansare PULS.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "HOLY MOLLY",
+       "url": "https://www.youtube.com/channel/UCzdJryaKfOpxiH3kYLNmAQQ"
+      }
+     },
+     {
+      "text": "Fans ask for more English-language interviews, which suggests spoken content has an international pull.",
+      "quote": "We want more interviews in English!! Your message is so powerful",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.6,
+      "source": {
+       "title": "Instagram",
+       "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+      }
+     },
+     {
+      "text": "Fans see her as a source of strength and inspiration, especially around her mental-health messaging.",
+      "quote": "tu mereu esti forta si inspiratie",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.65,
+      "source": {
+       "title": "Instagram",
+       "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ],
+  "eras": [],
+  "rejected": [
+   {
+    "observation": "Strong lipstick look",
+    "why": "one-off: the only evidence is a single fan comment, too weak to brief as a signature"
+   },
+   {
+    "observation": "Rain / lovers-kept-apart imagery of 'Plouă'",
+    "why": "one-off: the concept of a single song, not a recurring visual"
+   },
+   {
+    "observation": "Collaboration with Tata Vlad",
+    "why": "one-off collaboration"
+   },
+   {
+    "observation": "2019 rebrand toward bolder, introspective themes",
+    "why": "wrong aspect: it describes songwriting, not a documented change in look, so no visual era can be dra"
+   },
+   {
+    "observation": "PULS (2025) electro-dance plus personal storytelling",
+    "why": "wrong aspect: it describes the music, and the facts give no visual look for this era"
+   },
+   {
+    "observation": "Romanian/English bilingualism and Global Records export context",
+    "why": "wrong aspect: cultural and market positioning, not a visual pattern"
+   },
+   {
+    "observation": "Cinematography (framing, light, grade, editing)",
+    "why": "no facts describe how her images are made, so this aspect is left out rather than invented"
+   }
+  ],
+  "madeAt": "2026-12-11T10:29:48.971Z"
+ },
+ "persona": {
+  "words": [
+   "Intense",
+   "Determined",
+   "Playful"
+  ],
+  "summary": "In public she speaks with emotional intensity and ambition, open about mental health, while staying playful and self-deprecating in interviews. Fans treat her as close, calling her Maria or Mary, and draw strength from h",
+  "traits": [
+   {
+    "aspect": "tone",
+    "label": "Intense and driven",
+    "text": "Her voice is about strong feelings and an 'all on the table' drive to be known.",
+    "write": [
+     "Lead with strong feeling, not lightness",
+     "Use direct, bold first-person lines",
+     "Speak openly about inner life"
+    ],
+    "evidence": [
+     {
+      "text": "Her stated mission is to transmit intense feelings. Emotional intensity, not lightness, is the core of the brand.",
+      "quote": "As a musician and creator, I live to express and spread intense feelings through my music.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "Holy Molly - The Rundown New Music",
+       "url": "https://rundownnewmusic.co.uk/artists/holy-molly"
+      }
+     },
+     {
+      "text": "She speaks openly about mental health. Fans read her message as powerful and inspiring.",
+      "quote": "shares her essentials when it comes to #mentalhealth",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "Instagram",
+       "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+      }
+     },
+     {
+      "text": "Her persona is ambitious and determined, with an 'all on the table' attitude.",
+      "quote": "Now I’m putting it all on the table and I won’t stop until you know my name.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "Holy Molly - The Rundown New Music",
+       "url": "https://rundownnewmusic.co.uk/artists/holy-molly"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "humor",
+    "label": "Playful self-deprecation",
+    "text": "In interviews she jokes that she would rather be the silly one at the table than the smartest.",
+    "write": [
+     "Let her poke fun at herself",
+     "Keep duet chats loose and playful"
+    ],
+    "evidence": [
+     {
+      "text": "In interviews she is playful and self-deprecating, saying she would rather be the silly one at the table than the smartest. The source is an auto-transcript, so wording may be imperfect.",
+      "quote": "să fiu mai degrabă prostuță de la masă decât cea mai deșteaptă de la masă",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.5,
+      "source": {
+       "title": "Holy Molly vs Tata Vlad: The Interview",
+       "url": "https://www.youtube.com/watch?v=9vSQpV3Qe4Y"
+      }
+     },
+     {
+      "text": "Her content mix includes playful duet interviews with collaborators, long-form talk about mental health, and live sessions tied to releases such as the PULS launch.",
+      "quote": "Holy Molly - Bine rău | Live - Lansare PULS.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "HOLY MOLLY",
+       "url": "https://www.youtube.com/channel/UCzdJryaKfOpxiH3kYLNmAQQ"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "presence",
+    "label": "Trained on-camera performer",
+    "text": "As a trained actress and classically grounded musician, she holds narrative videos, interviews and stripped-down live formats.",
+    "write": [
+     "Brief acted, story-led scenes",
+     "Use stripped-down live or piano moments",
+     "Include English-language talking clips"
+    ],
+    "evidence": [
+     {
+      "text": "She is a trained actress (Caragiale University graduate). Acting is part of how she describes her expression, which supports narrative videos and on-camera content.",
+      "quote": "she graduated from Caragiale National University of Theatre and Film in Bucharest, an acting speciality",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "Holy Molly",
+       "url": "https://en.wikipedia.org/wiki/Holy_Molly"
+      }
+     },
+     {
+      "text": "Her content mix includes playful duet interviews with collaborators, long-form talk about mental health, and live sessions tied to releases such as the PULS launch.",
+      "quote": "Holy Molly - Bine rău | Live - Lansare PULS.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "HOLY MOLLY",
+       "url": "https://www.youtube.com/channel/UCzdJryaKfOpxiH3kYLNmAQQ"
+      }
+     },
+     {
+      "text": "Fans ask for more English-language interviews, which suggests spoken content has an international pull.",
+      "quote": "We want more interviews in English!! Your message is so powerful",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.6,
+      "source": {
+       "title": "Instagram",
+       "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+      }
+     },
+     {
+      "text": "She is a classically grounded musician (piano, guitar, music theory, canto from childhood) who writes her own material. This gives credibility for stripped-down or live formats.",
+      "quote": "she learned how to play piano, and guitar and took music theory and canto lessons at a very young age",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "Holy Molly - The Rundown New Music",
+       "url": "https://rundownnewmusic.co.uk/artists/holy-molly"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "relationship",
+    "label": "Close and inspiring",
+    "text": "Romanian fans call her Maria or Mary, voice pride in her and see her as a source of strength.",
+    "write": [
+     "Invite fans to share what gives them strength",
+     "Speak to fans as close friends",
+     "Reply in both Romanian and English"
+    ],
+    "evidence": [
+     {
+      "text": "She speaks openly about mental health. Fans read her message as powerful and inspiring.",
+      "quote": "shares her essentials when it comes to #mentalhealth",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "Instagram",
+       "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+      }
+     },
+     {
+      "text": "Romanian fans respond with personal pride and call her by her real name (Maria/Mary). The fanbase is close and affectionate.",
+      "quote": "Holy molly speaks the truth 😍 bravo, mary!!! Suntem mandri de tine!!",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Instagram",
+       "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+      }
+     },
+     {
+      "text": "Fans see her as a source of strength and inspiration, especially around her mental-health messaging.",
+      "quote": "tu mereu esti forta si inspiratie",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.65,
+      "source": {
+       "title": "Instagram",
+       "url": "https://www.instagram.com/reel/DQg6rPgjNRA"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ]
+ },
+ "gaps": [
+  {
+   "section": "emotions",
+   "question": "What emotions do Shot a friend, Twinkle Twinkle, Bang Bang, Spune-mi, Facem cum vrei tu, ascunsă, proasta and am ajuns carry?"
+  },
+  {
+   "section": "narratives",
+   "question": "What are the lyrical themes of the catalogue songs beyond Plouă and Menage A Trois, especially the PULS album tracks?"
+  },
+  {
+   "section": "cultural",
+   "question": "What fan communities, codes and creators drive her success in Poland and the CIS?"
+  },
+  {
+   "section": "cultural",
+   "question": "Is there documented fan or creator activity around her in English-speaking markets?"
+  },
+  {
+   "section": "visual",
+   "question": "How did her look change with the 2019 rebrand and the 2025 PULS era?"
+  },
+  {
+   "section": "visual",
+   "question": "What colour palettes, locations and camera styles recur in her music videos?"
+  },
+  {
+   "section": "persona",
+   "question": "Are there more examples of her humour and on-camera style in short-form content, beyond auto-transcribed interviews?"
+  }
+ ],
+ "madeAt": "2026-12-10T20:34:36.856Z"
+}

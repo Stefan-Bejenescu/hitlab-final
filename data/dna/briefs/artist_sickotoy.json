@@ -1,0 +1,222 @@
+{
+ "positioning": "The hook-led hitmaker behind Romania's biggest pop voices",
+ "stage": "Established",
+ "genres": [
+  "Dance-pop",
+  "Romanian pop",
+  "Progressive house",
+  "Deep house",
+  "Tropical house"
+ ],
+ "soundsLike": [
+  "INNA",
+  "Alexandra Stan",
+  "Carla's Dreams",
+  "DJ Project"
+ ],
+ "moods": [
+  {
+   "word": "Catchy",
+   "weight": 3
+  },
+  {
+   "word": "Melodic",
+   "weight": 3
+  },
+  {
+   "word": "Energetic",
+   "weight": 2
+  },
+  {
+   "word": "Bittersweet",
+   "weight": 2
+  },
+  {
+   "word": "Sexy",
+   "weight": 1
+  },
+  {
+   "word": "Futuristic",
+   "weight": 1
+  }
+ ],
+ "themes": [
+  "Unrequited love",
+  "Obsession",
+  "Heartbreak",
+  "Dancing to forget",
+  "Latin flavour"
+ ],
+ "visual": [
+  "Club setting",
+  "Strobe lighting",
+  "Futuristic fashion",
+  "Guitar and keyboard",
+  "Studio imagery"
+ ],
+ "cultural": [
+  "Romanian pop export",
+  "Global Records writing camps",
+  "Oslo writing sessions",
+  "Pitbull Grammy story",
+  "Rock and metal guitar roots",
+  "One True Singer"
+ ],
+ "sensitivities": [
+  "Grammy claim: frame as composer contribution to Pitbull's album Dale, not a personal Grammy",
+  "Always render the name as SICKOTOY in capitals",
+  "Credit the featured vocalist on every release",
+  "No listed chart peaks after 2023; avoid implying recent chart hits"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 40
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 55
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 30
+  }
+ ],
+ "map": {
+  "x": [
+   "Producer-led",
+   "Artist-fronted"
+  ],
+  "y": [
+   "Romania-focused",
+   "International reach"
+  ],
+  "points": [
+   {
+    "name": "SICKOTOY",
+    "x": 15,
+    "y": 45
+   },
+   {
+    "name": "INNA",
+    "x": 90,
+    "y": 85
+   },
+   {
+    "name": "Alexandra Stan",
+    "x": 90,
+    "y": 75
+   },
+   {
+    "name": "Carla's Dreams",
+    "x": 75,
+    "y": 35
+   },
+   {
+    "name": "DJ Project",
+    "x": 25,
+    "y": 30
+   }
+  ]
+ },
+ "milestones": [
+  {
+   "year": "2003",
+   "label": "Starts as songwriter"
+  },
+  {
+   "year": "2011",
+   "label": "Sonichouse album as Kotto"
+  },
+  {
+   "year": "2019",
+   "label": "Addicted hits #2"
+  },
+  {
+   "year": "2019",
+   "label": "You Don't Love Me #3"
+  },
+  {
+   "year": "2021",
+   "label": "Papa passes 20M views"
+  },
+  {
+   "year": "2026",
+   "label": "New singles with Minelli"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "You Don't Love Me",
+   "what": "Single, club video, radio/TV, later edits",
+   "outcome": "worked",
+   "lesson": "Radio and TV rotation drove the peak, and alternate versions kept the song alive for years."
+  },
+  {
+   "name": "VKTM",
+   "what": "INNA and TAG feature with high-concept video",
+   "outcome": "mixed",
+   "lesson": "A star feature and strong video alone did not secure airplay."
+  },
+  {
+   "name": "Papa",
+   "what": "Three-artist single with YouTube video",
+   "outcome": "worked",
+   "lesson": "Multi-star collaborations can draw large video audiences even with moderate airplay."
+  },
+  {
+   "name": "Bad Girls interviews",
+   "what": "English long-form interviews on Grammy story",
+   "outcome": "mixed",
+   "lesson": "The Grammy angle opens international press, but niche channels gave limited reach."
+  },
+  {
+   "name": "Como El Agua versions",
+   "what": "Slowed and sped-up versions with original",
+   "outcome": "no data",
+   "lesson": "Alternate-tempo versions are standard release packaging, but results were not reported."
+  }
+ ],
+ "hits": [
+  {
+   "title": "Addicted",
+   "year": "2019"
+  },
+  {
+   "title": "You Don't Love Me",
+   "year": "2019"
+  },
+  {
+   "title": "Papa",
+   "year": "2021"
+  }
+ ],
+ "formats": [
+  "Single",
+  "Music video",
+  "Club edit and remix",
+  "Slowed and sped-up versions",
+  "Long-form interview"
+ ],
+ "resources": [
+  "Global Records",
+  "Loops Production",
+  "Alexandru Mureșan",
+  "NGM Creative",
+  "YouTube",
+  "Instagram"
+ ],
+ "markets": [
+  "Romania",
+  "Bulgaria",
+  "Moldova",
+  "Russia and CIS"
+ ],
+ "ambition": null,
+ "madeAt": "2026-12-10T15:20:38.294Z",
+ "statement": "Hook-led Romanian dance-pop about love, obsession and heartbreak, sung by featured guest vocalists.",
+ "scope": "Regional"
+}

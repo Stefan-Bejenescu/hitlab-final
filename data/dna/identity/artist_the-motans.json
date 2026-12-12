@@ -1,0 +1,2502 @@
+{
+ "emotions": [
+  {
+   "word": "Bittersweet",
+   "meaning": "Sad, personal lyrics sit on catchy, danceable pop, so content can pair a moving beat with a line that hurts.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Bittersweet heartbreak delivered as danceable pop: melancholic lyrics on top of catchy melodies.",
+     "quote": "turning personal heartache into something listeners can dance to while still feeling every word",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "The Motans - Întâmplător - SONG LESSONS",
+      "url": "https://lyricfluent.com/lessons/the_motans_intamplator_english"
+     }
+    },
+    {
+     "text": "Love is often written as a sudden, destructive force told in cinematic imagery, as in \"Întâmplător\".",
+     "quote": "bittersweet pop confession about a love that hits like a stray bullet",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "The Motans - Întâmplător - SONG LESSONS",
+      "url": "https://lyricfluent.com/lessons/the_motans_intamplator_english"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Introspective",
+   "meaning": "Even uptempo singles keep an inward, thinking tone, so content can hold a quiet, reflective moment inside an upbeat clip.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Introspection is a constant tone across the albums, including on uptempo singles.",
+     "quote": "songs that explore themes of love, introspection, and urban life",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "The Motans — Grokipedia",
+      "url": "https://grokipedia.com/page/The_Motans"
+     }
+    },
+    {
+     "text": "Core themes are love, introspection and urban life.",
+     "quote": "songs that explore themes of love, introspection, and urban life, achieving significant popularity in Romania and Moldova",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "The Motans — Grokipedia",
+      "url": "https://grokipedia.com/page/The_Motans"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Tender",
+   "meaning": "He is publicly framed as a sensitive artist whose lyrics carry open feeling, so content can put the words up front and let them land.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "He is publicly framed as a sensitive, emotional artist, and the emotion in his lyrics is a talking point in interviews.",
+     "quote": "Denis, The Motans, un artist sensibil",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "The Motans, despre viața din spatele scenei: Dumnezeu, familie și echilibru | Podcast #261",
+      "url": "https://www.youtube.com/watch?v=rVTGyUla13Y"
+     }
+    },
+    {
+     "text": "Bittersweet heartbreak delivered as danceable pop: melancholic lyrics on top of catchy melodies.",
+     "quote": "turning personal heartache into something listeners can dance to while still feeling every word",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "The Motans - Întâmplător - SONG LESSONS",
+      "url": "https://lyricfluent.com/lessons/the_motans_intamplator_english"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Romantic",
+   "meaning": "Love songs often play out as a man and a woman answering each other, so content can use two voices or two-person reactions.",
+   "songs": [
+    "Weekend",
+    "Poem",
+    "Ramai"
+   ],
+   "evidence": [
+    {
+     "text": "Duet titles and pairings (\"Weekend\", \"Poem\", \"Rămâi\", \"Nota de plată\") suggest his love songs are often staged as male-female dialogues.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "The Motans - Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/The_Motans"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "inferred"
+  }
+ ],
+ "narratives": [
+  {
+   "title": "Love that hits",
+   "description": "Love arrives suddenly and does damage, told in vivid, film-like images.",
+   "songs": [],
+   "photo": "couple intense embrace city",
+   "evidence": [
+    {
+     "text": "Love is often written as a sudden, destructive force told in cinematic imagery, as in \"Întâmplător\".",
+     "quote": "bittersweet pop confession about a love that hits like a stray bullet",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "The Motans - Întâmplător - SONG LESSONS",
+      "url": "https://lyricfluent.com/lessons/the_motans_intamplator_english"
+     }
+    },
+    {
+     "text": "Bittersweet heartbreak delivered as danceable pop: melancholic lyrics on top of catchy melodies.",
+     "quote": "turning personal heartache into something listeners can dance to while still feeling every word",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "The Motans - Întâmplător - SONG LESSONS",
+      "url": "https://lyricfluent.com/lessons/the_motans_intamplator_english"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Lovers' dialogue",
+   "description": "A man and a woman trade lines about the same relationship.",
+   "songs": [
+    "Weekend",
+    "Poem",
+    "Ramai"
+   ],
+   "photo": "couple talking face to face",
+   "evidence": [
+    {
+     "text": "Duet titles and pairings (\"Weekend\", \"Poem\", \"Rămâi\", \"Nota de plată\") suggest his love songs are often staged as male-female dialogues.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "The Motans - Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/The_Motans"
+     }
+    }
+   ],
+   "status": "inferred"
+  },
+  {
+   "title": "Urban life",
+   "description": "Love and self-reflection set against everyday life in the city.",
+   "songs": [],
+   "photo": "young man city street evening",
+   "evidence": [
+    {
+     "text": "Core themes are love, introspection and urban life.",
+     "quote": "songs that explore themes of love, introspection, and urban life, achieving significant popularity in Romania and Moldova",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "The Motans — Grokipedia",
+      "url": "https://grokipedia.com/page/The_Motans"
+     }
+    },
+    {
+     "text": "Introspection is a constant tone across the albums, including on uptempo singles.",
+     "quote": "songs that explore themes of love, introspection, and urban life",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "The Motans — Grokipedia",
+      "url": "https://grokipedia.com/page/The_Motans"
+     }
+    }
+   ],
+   "status": "sourced"
+  }
+ ],
+ "cultural": [
+  {
+   "name": "Moldovans in Romania",
+   "description": "He can speak for Moldovans building lives and careers in Romania.",
+   "status": "established",
+   "communities": [
+    "Moldovans living in Romania",
+    "Moldovan artists working in Romania"
+   ],
+   "codes": [
+    "the 'Romanian dream' of Moldovans",
+    "Romanian-language lyrics"
+   ],
+   "references": [
+    "Visul românesc pentru moldoveni",
+    "Versus as his move into the Romanian market"
+   ],
+   "creators": [
+    "Moldovan diaspora creators in Romania"
+   ],
+   "opportunity": "Seed songs with Moldovan creators in Romania sharing their own 'Romanian dream' stories, using his move from Chișinău as the anchor.",
+   "evidence": [
+    {
+     "text": "A Moldovan artist from Chișinău whose career was built in Romania. \"Versus\" marked his move from Moldova into the Romanian market.",
+     "quote": "a reprezentat pentru The Motans tranziția din Moldova în România dar și prima dată când a apărut în clasamentele muzicii românești",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "The Motans - Wikipedia",
+      "url": "https://ro.wikipedia.org/wiki/The_Motans"
+     }
+    },
+    {
+     "text": "He openly discusses the 'Romanian dream' of Moldovans and the friendships among Moldovan artists in Romania, so he can speak for that cross-border community.",
+     "quote": "Visul românesc pentru moldoveni",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "The Motans, despre viața din spatele scenei: Dumnezeu, familie și echilibru | Podcast #261",
+      "url": "https://www.youtube.com/watch?v=rVTGyUla13Y"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Romanian language learners",
+   "description": "His lyrics are recommended first for learning Romanian.",
+   "status": "established",
+   "communities": [
+    "people learning Romanian"
+   ],
+   "codes": [
+    "learning through song lyrics"
+   ],
+   "references": [
+    "listed first among 35 artists for learning Romanian"
+   ],
+   "creators": [
+    "Romanian language teachers and tutors"
+   ],
+   "opportunity": "Brief language creators to teach words and phrases from his lyrics in short lessons built around a song.",
+   "evidence": [
+    {
+     "text": "His Romanian-language lyrics are recommended for learning Romanian; he is listed first among 35 artists.",
+     "quote": "1 The Motans (Pop | Moldova)",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Learn Romanian With Song Lyrics",
+      "url": "https://lyricfluent.com/blog/artist_recommendations/learn_romanian_with_song_lyrics_best_artist_recommendations"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Romanian TV talent audience",
+   "description": "Coaching on Vocea României reaches broad TV viewers beyond streaming fans.",
+   "status": "established",
+   "communities": [
+    "Vocea României viewers"
+   ],
+   "codes": [
+    "coach role on a singing show"
+   ],
+   "references": [
+    "Vocea României season 10 coach"
+   ],
+   "creators": [
+    "talent-show recap and reaction creators"
+   ],
+   "opportunity": "Use his coach visibility to point TV viewers to catalogue songs through recap and reaction creators.",
+   "evidence": [
+    {
+     "text": "His mainstream TV profile comes from coaching on Vocea României.",
+     "quote": "In June 2022, he was announced as one of the four coaches of season 10 of Vocea României.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "The Motans",
+      "url": "https://en.wikipedia.org/wiki/The_Motans"
+     }
+    },
+    {
+     "text": "His Vocea României coaching role and family-oriented interviews give him reach with broad TV audiences beyond streaming fans.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.45,
+     "source": {
+      "title": "The Motans, despre viața din spatele scenei: Dumnezeu, familie și echilibru | Podcast #261",
+      "url": "https://www.youtube.com/watch?v=rVTGyUla13Y"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Romanian podcast culture",
+   "description": "Long personal interviews on popular podcasts reach large audiences.",
+   "status": "established",
+   "communities": [
+    "Romanian podcast listeners"
+   ],
+   "codes": [
+    "long-form personal conversation",
+    "ticket calls-to-action"
+   ],
+   "references": [
+    "The Motans, despre viața din spatele scenei: Dumnezeu, famil"
+   ],
+   "creators": [
+    "Romanian interview podcasters",
+    "podcast clip accounts"
+   ],
+   "opportunity": "Cut short clips from his podcast interviews where he talks about a song's meaning and pair them with that song.",
+   "evidence": [
+    {
+     "text": "Long-form personal interviews on popular Romanian podcasts reach large audiences and carry ticket calls-to-action.",
+     "quote": "449298 views",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "The Motans, despre viața din spatele scenei: Dumnezeu, familie și echilibru | Podcast #261",
+      "url": "https://www.youtube.com/watch?v=rVTGyUla13Y"
+     }
+    },
+    {
+     "text": "In recent media he presents himself as a family man of faith: his wife Bianca, his children, God and the loss of his father at age seven.",
+     "quote": "The Motans, despre viața din spatele scenei: Dumnezeu, familie și echilibru",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "The Motans, despre viața din spatele scenei: Dumnezeu, familie și echilibru | Podcast #261",
+      "url": "https://www.youtube.com/watch?v=rVTGyUla13Y"
+     }
+    }
+   ],
+   "basis": "sourced"
+  }
+ ],
+ "visual": {
+  "eras": [
+   {
+    "id": "e1",
+    "years": "2016–2018",
+    "label": "Cat emblem & surreal concepts",
+    "look": "Heavily graded, painterly or sepia concept videos built around the cat-and-bow-tie emblem, art references and an obscured face.",
+    "current": false
+   },
+   {
+    "id": "e2",
+    "years": "2019–2022",
+    "label": "Monochrome tailoring & casual ro",
+    "look": "Black-and-white tailored studio portraits alongside warm, casual white-tee-and-denim duet imagery and vintage film textures.",
+    "current": false
+   },
+   {
+    "id": "e3",
+    "years": "2023–2026",
+    "label": "Cinematic 'Experience' films",
+    "look": "Film-still compositions with low-key or shallow-focus lighting, light neutral layers or a black coat, plus warm live footage on social.",
+    "current": true
+   }
+  ],
+  "traits": [
+   {
+    "era": "all",
+    "aspect": "styling",
+    "label": "Dark tailored minimalism",
+    "descriptors": [
+     "Black coats and suits",
+     "Turtleneck or bow tie"
+    ],
+    "text": "Dress the artist in all-black tailoring—overcoat, double-breasted suit or high-collared coat—with no visible logos or accessories beyond a bow tie.",
+    "context": "official",
+    "use": "How to style the artist for portraits, covers and key art.",
+    "contradicts": "N1: he says he prefers simple jeans and T-shirts; casual looks in 5, 13, 20, 24, 25.",
+    "basis": "observed",
+    "observed": "2016–2024",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/aITtaa90GBU/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aITtaa90GBU",
+      "title": "The Motans - Versus | Videoclip Oficial",
+      "year": 2016,
+      "kind": "Music video",
+      "note": "Cat face drawn on artist in marker, bow tie, sepia-green grade"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/BCA-O0eJQzE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BCA-O0eJQzE",
+      "title": "The Motans feat. INNA - Nota de Plata | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Composite with INNA, roses, black high-neck jacket"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/UcaWGdvSFl8/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UcaWGdvSFl8",
+      "title": "The Motans - Inainte Sa Ne Fi Nascut | Videoclip Oficial",
+      "year": 2018,
+      "kind": "Music video",
+      "note": "Magritte homage: apple over face, black overcoat, bowler hat"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1231.jpg",
+      "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+      "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (published 2019; the filename suggests a shoot dated 2018-01-29)",
+      "year": 2019,
+      "kind": "Press photo",
+      "note": "B&W studio portrait, black suit and turtleneck, mannequins"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1678-1024x683.jpg",
+      "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+      "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (second photo from the same shoot)",
+      "year": 2019,
+      "kind": "Press photo",
+      "note": "B&W top-down, lying among mannequins, black tailoring"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/mail-2-3-e1730273450113.jpg",
+      "url": "https://fpm.ro/the-motans-revine-la-chisinau-cu-grand-concert/",
+      "title": "The Motans revine la Chișinău cu Grand Concert (caption: 'The Motans')",
+      "year": 2024,
+      "kind": "Press photo",
+      "note": "Over-shoulder portrait, black wool coat, black backdrop"
+     }
+    ],
+    "sources": [
+     {
+      "text": "In his FPM cover interview, Roabeș says fashion is not really his thing. He knows exactly what he feels comfortable in: simple jeans and T-shirts, preferably black.",
+      "quote": "Eu știu exact în ce mă simt bine, jeanși și tricourile simple, de preferat negre.",
+      "url": "https://fpm.ro/interviu-denis-roabes-the-motans-cover-story-fpm/",
+      "title": "INTERVIU | Denis Roabeș, The Motans – Cover Story Fashion Premium Magazine iarnă 2022/2023",
+      "date": "2022-12-23"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "styling",
+    "label": "Cat-and-bow-tie emblem",
+    "descriptors": [
+     "Line-drawn cat face",
+     "Bow tie as signature"
+    ],
+    "text": "Anchor artwork with the line-drawn cat face wearing a bow tie, rendered in ink, neon or worn as make-up and a bow tie on the artist.",
+    "context": "official",
+    "use": "How to brand release art, posters and graphics so they read instantly as The Motans.",
+    "contradicts": "Fact 2 infers the tomcat motif is not used visually; these images show it is.",
+    "basis": "observed",
+    "observed": "2016–2024",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/aITtaa90GBU/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aITtaa90GBU",
+      "title": "The Motans - Versus | Videoclip Oficial",
+      "year": 2016,
+      "kind": "Music video",
+      "note": "Cat face drawn on artist in marker, bow tie, sepia-green grade"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/K1E8LyfRi-Q/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=K1E8LyfRi-Q",
+      "title": "The Motans - August | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Hands cover face of man in white tee, painterly filter, cat logo"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/V2FFpnVvyXs/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=V2FFpnVvyXs",
+      "title": "The Motans - Povestea Unui Naufragiat | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Still artist in cream sweater amid tulle dancers, aged sepia texture"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/00Oefe2d3PI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=00Oefe2d3PI",
+      "title": "The Motans - A mea | Official Music Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Purple concert crowd, red script title, neon cat logo"
+     },
+     {
+      "src": "https://www.europafm.ro/wp-content/uploads/2018/11/The-Motans-Maraton.jpg",
+      "url": "https://www.europafm.ro/the-motans-lanseaza-maraton/",
+      "title": "The Motans lansează “Maraton”",
+      "year": 2018,
+      "kind": "Press photo",
+      "note": "Silhouette from behind in orange-graded train corridor"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/mail-3-2.jpg",
+      "url": "https://fpm.ro/the-motans-revine-la-chisinau-cu-grand-concert/",
+      "title": "The Motans revine la Chișinău cu Grand Concert (caption: 'The Motans Grand Concert')",
+      "year": 2024,
+      "kind": "Campaign",
+      "note": "Concert poster: cat-with-bow-tie emblem on paper texture"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/fa2a8ecc8e65e622f7c58b939c294254/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "My Rhythm & Soul",
+      "year": 2020,
+      "kind": "Release artwork",
+      "note": "Hand-drawn cat-and-bow-tie emblem on white plaster"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/0c92cedab198a1715082d4bbdd9c139b/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Midnight Gems",
+      "year": 2023,
+      "kind": "Release artwork",
+      "note": "Neon cat emblem over rainy purple city night"
+     }
+    ],
+    "sources": [],
+    "evidence": [
+     {
+      "text": "His signature origin story: he dreamed only of tomcats and cats every night for seven years, the dreams stopped when he started singing, and that gave him the name.",
+      "quote": "Roabeș only dreamed of tomcats and cats every night for seven years. When he began singing, these dreams disappeared",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "The Motans",
+       "url": "https://en.wikipedia.org/wiki/The_Motans"
+      }
+     }
+    ]
+   },
+   {
+    "era": "e2",
+    "aspect": "styling",
+    "label": "Casual denim and tees",
+    "descriptors": [
+     "White T-shirt",
+     "Denim jacket or jeans"
+    ],
+    "text": "For relaxed content, pair a plain T-shirt with jeans or a denim jacket, keeping it simple and unbranded.",
+    "context": "official",
+    "use": "How to style the artist for approachable, everyday or duet content.",
+    "contradicts": "N1 says he prefers black tees, but the images show white; same era features black tailoring in 14, 15.",
+    "basis": "observed",
+    "observed": "2019–2022-12-23",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/t8jTcGwuUjA/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=t8jTcGwuUjA",
+      "title": "The Motans feat. Irina Rimes - POEM | Official Video",
+      "year": 2019,
+      "kind": "Music video",
+      "note": "Warm bedroom scene with Irina Rimes, white tee, jeans"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/IMG_4872-1-min.jpg",
+      "url": "https://fpm.ro/interviu-denis-roabes-the-motans-cover-story-fpm/",
+      "title": "INTERVIU | Denis Roabeș, The Motans – Cover Story Fashion Premium Magazine iarnă 2022/2023",
+      "year": 2022,
+      "kind": "Magazine cover",
+      "note": "Magazine cover: denim sherpa jacket, hoodie, against Ferrari"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/6c5e7469d72ff907abb6b6a426dfa092/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "POEM",
+      "year": 2019,
+      "kind": "Release artwork",
+      "note": "Seated with Irina Rimes, white tees, jeans, teal wall"
+     }
+    ],
+    "sources": [
+     {
+      "text": "In his FPM cover interview, Roabeș says fashion is not really his thing. He knows exactly what he feels comfortable in: simple jeans and T-shirts, preferably black.",
+      "quote": "Eu știu exact în ce mă simt bine, jeanși și tricourile simple, de preferat negre.",
+      "url": "https://fpm.ro/interviu-denis-roabes-the-motans-cover-story-fpm/",
+      "title": "INTERVIU | Denis Roabeș, The Motans – Cover Story Fashion Premium Magazine iarnă 2022/2023",
+      "date": "2022-12-23"
+     },
+     {
+      "text": "In the same interview, he says Vocea României was a style challenge: he left his comfort zone and wore many colours. He also says he felt good in the styling proposed for the cover shoot (stylist Cristina Anty, Levi's outfit).",
+      "quote": "m-am simțit bine cu styling-ul propus",
+      "url": "https://fpm.ro/interviu-denis-roabes-the-motans-cover-story-fpm/",
+      "title": "INTERVIU | Denis Roabeș, The Motans – Cover Story Fashion Premium Magazine iarnă 2022/2023",
+      "date": "2022-12-23"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "styling",
+    "label": "Light neutral layers",
+    "descriptors": [
+     "White tee base",
+     "Cream knit or beige jacket"
+    ],
+    "text": "Build looks from a white T-shirt layered under cream knitwear or a beige jacket for daylight and live content.",
+    "context": "both",
+    "use": "How to style the artist in current videos, collaborations and stage/social clips.",
+    "contradicts": "Image 18 (2024) uses a black wool coat.",
+    "basis": "observed",
+    "observed": "2025–2026-12-04",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/bAJBHwqV0mE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bAJBHwqV0mE",
+      "title": "The Motáns - Minunata lume noua",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Sunglasses, cream cardigan, calm before burning building"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/a2c8ab99b36a7e5282b129630bb90966/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Neintenționat",
+      "year": 2025,
+      "kind": "Release artwork",
+      "note": "With Holy Molly in teal room, beige jacket"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/YiDollQd16s/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/YiDollQd16s",
+      "title": "Versus, cântată de voi",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Smiling in white tee at intimate acoustic club gig"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/kIQsCoubQPE/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/kIQsCoubQPE",
+      "title": "29 November 2026",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Singing on stage, white tee, orange light, reaching to crowd"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "cinematography",
+    "label": "Stylised vintage grading",
+    "descriptors": [
+     "Sepia and painterly filters",
+     "Aged film texture"
+    ],
+    "text": "Treat footage with a strong single-hue grade, film grain, aged-paper texture or a painterly filter rather than clean digital colour.",
+    "context": "official",
+    "use": "How to grade and finish visuals so they match the artist's catalogue.",
+    "contradicts": "Clean, naturalistic colour in 5, 12, 18.",
+    "basis": "observed",
+    "observed": "2016–2022",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/aITtaa90GBU/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aITtaa90GBU",
+      "title": "The Motans - Versus | Videoclip Oficial",
+      "year": 2016,
+      "kind": "Music video",
+      "note": "Cat face drawn on artist in marker, bow tie, sepia-green grade"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/K1E8LyfRi-Q/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=K1E8LyfRi-Q",
+      "title": "The Motans - August | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Hands cover face of man in white tee, painterly filter, cat logo"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/V2FFpnVvyXs/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=V2FFpnVvyXs",
+      "title": "The Motans - Povestea Unui Naufragiat | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Still artist in cream sweater amid tulle dancers, aged sepia texture"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/eDG3cXLNsVo/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eDG3cXLNsVo",
+      "title": "The Motans x Irina Rimes - Gata De Zbor | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Vintage 4:3 film look, garden party, blindfolded bride"
+     },
+     {
+      "src": "https://www.europafm.ro/wp-content/uploads/2018/11/The-Motans-Maraton.jpg",
+      "url": "https://www.europafm.ro/the-motans-lanseaza-maraton/",
+      "title": "The Motans lansează “Maraton”",
+      "year": 2018,
+      "kind": "Press photo",
+      "note": "Silhouette from behind in orange-graded train corridor"
+     }
+    ],
+    "sources": [
+     {
+      "text": "The 'Invitat' video, directed by Bogdan Păun, was billed as Romania's first music video made with AI. A style-transfer algorithm trained on paintings applied a Picasso-inspired painted look. It was shot on green screen overnight (about 21:0",
+      "quote": "Primul videoclip din România realizat cu ajutorul inteligenţei artificiale",
+      "url": "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/ce-ce-este-atipic-cel-mai-nou-videoclip-semnat-the-motans-1103691",
+      "title": "De ce este atipic cel mai nou videoclip semnat The Motans",
+      "date": "2019-03-30"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "cinematography",
+    "label": "Black-and-white portraiture",
+    "descriptors": [
+     "High-contrast monochrome"
+    ],
+    "text": "Shoot or grade portraits and performance moments in black and white with deep blacks and soft side light.",
+    "context": "both",
+    "use": "How to create premium portrait and teaser content.",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2019–2026-11-21",
+    "images": [
+     {
+      "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1231.jpg",
+      "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+      "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (published 2019; the filename suggests a shoot dated 2018-01-29)",
+      "year": 2019,
+      "kind": "Press photo",
+      "note": "B&W studio portrait, black suit and turtleneck, mannequins"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1678-1024x683.jpg",
+      "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+      "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (second photo from the same shoot)",
+      "year": 2019,
+      "kind": "Press photo",
+      "note": "B&W top-down, lying among mannequins, black tailoring"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/aBwh7BiUTh8/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/aBwh7BiUTh8",
+      "title": "\"TELEFONUL\", cu @zodierofficial  OUT NOW",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Glitchy B&W profile at studio microphone"
+     }
+    ],
+    "sources": [
+     {
+      "text": "In 'Minunata lume nouă' he sits calmly at a café terrace in sunglasses while the city burns and bystanders film on their phones. An explosion switches the black-and-white footage to colour and reveals him as a charred skeleton, with nuclear",
+      "quote": "un videoclip care atrage atenția prin imagini neobișnuite",
+      "url": "https://evz.ro/surpriza-pentru-fanii-the-motans-denis-roabes-lanseaza-o-piesa-diferita-de-tot-ce-a-facut-pana-acum-video.html",
+      "title": "Surpriză pentru fanii The Motans: Denis Roabeș lansează o piesă diferită de tot ce a făcut până acum",
+      "date": "2026-10-28"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "cinematography",
+    "label": "Film-still composition",
+    "descriptors": [
+     "Low-key lighting",
+     "Shallow depth of field"
+    ],
+    "text": "Compose each frame like a cinema still: single motivated light in dark interiors, or wide landscapes and shallow-focus close-ups with a blurred backdrop.",
+    "context": "official",
+    "use": "How to shoot new video content compatible with the 'Official Experience' releases.",
+    "contradicts": "Handheld, candid live footage in 24, 25.",
+    "basis": "observed",
+    "observed": "2023–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/Lgpm7e17kvQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Lgpm7e17kvQ",
+      "title": "The Motans x Delia - Tu O'clock | Official Experience",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Hand over face in hazy, dim train carriage, teal tones"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/v_rikR4w4sM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=v_rikR4w4sM",
+      "title": "The Motáns – Rămâi cu bine (Official Experience)",
+      "year": 2025,
+      "kind": "Music video",
+      "note": "Woman in white dress, cliff landscape, distant castle"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/NHEI8QDty3Y/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NHEI8QDty3Y",
+      "title": "The Motáns - Cămașa (Official Experience)",
+      "year": 2025,
+      "kind": "Music video",
+      "note": "Nun with red Stratocaster, low-key lighting"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/bAJBHwqV0mE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bAJBHwqV0mE",
+      "title": "The Motáns - Minunata lume noua",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Sunglasses, cream cardigan, calm before burning building"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Kiss FM describes 'Cămașa' as a cinematic work in which each frame is built like a film image, showing the artist in unexpected, grand and sophisticated poses, with the shirt as a symbol of memories. It says the clip was directed by The Mot",
+      "quote": "Videoclip regizat chiar de The Motáns",
+      "url": "https://www.kissfm.md/articol/3153/the-motns-lanseaza-camasa-o-capodopera-muzicala-si-vizuala-care-te-seduce-din-prima",
+      "title": "Kiss FM - The Motáns lansează “Cămașa”",
+      "date": "2025-10-30"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "environments",
+    "label": "Minimal studio backdrops",
+    "descriptors": [
+     "Seamless grey or black"
+    ],
+    "text": "Place the artist against a plain seamless backdrop, black or grey, with only sculptural props if any.",
+    "context": "official",
+    "use": "Where to shoot press portraits and announcement imagery.",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2019–2024",
+    "images": [
+     {
+      "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1231.jpg",
+      "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+      "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (published 2019; the filename suggests a shoot dated 2018-01-29)",
+      "year": 2019,
+      "kind": "Press photo",
+      "note": "B&W studio portrait, black suit and turtleneck, mannequins"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1678-1024x683.jpg",
+      "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+      "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (second photo from the same shoot)",
+      "year": 2019,
+      "kind": "Press photo",
+      "note": "B&W top-down, lying among mannequins, black tailoring"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/mail-2-3-e1730273450113.jpg",
+      "url": "https://fpm.ro/the-motans-revine-la-chisinau-cu-grand-concert/",
+      "title": "The Motans revine la Chișinău cu Grand Concert (caption: 'The Motans')",
+      "year": 2024,
+      "kind": "Press photo",
+      "note": "Over-shoulder portrait, black wool coat, black backdrop"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "environments",
+    "label": "Dim train interiors",
+    "descriptors": [
+     "Hazy carriages and corridors"
+    ],
+    "text": "Use empty, hazy train carriages or corridors lit by practical lamps for introspective scenes.",
+    "context": "official",
+    "use": "Which locations suit moody, narrative video and artwork.",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2018–2023",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/Lgpm7e17kvQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Lgpm7e17kvQ",
+      "title": "The Motans x Delia - Tu O'clock | Official Experience",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Hand over face in hazy, dim train carriage, teal tones"
+     },
+     {
+      "src": "https://www.europafm.ro/wp-content/uploads/2018/11/The-Motans-Maraton.jpg",
+      "url": "https://www.europafm.ro/the-motans-lanseaza-maraton/",
+      "title": "The Motans lansează “Maraton”",
+      "year": 2018,
+      "kind": "Press photo",
+      "note": "Silhouette from behind in orange-graded train corridor"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "attitude",
+    "label": "Composed still centre",
+    "descriptors": [
+     "Direct, unsmiling gaze",
+     "Calm amid surreal chaos"
+    ],
+    "text": "Keep the artist motionless and expressionless at the centre while the surroundings—dancers, mannequins, fire—carry the drama.",
+    "context": "official",
+    "use": "How to direct the artist's presence in key visuals.",
+    "contradicts": "Smiling, animated social clips 24, 25.",
+    "basis": "observed",
+    "observed": "2018–2026-10-28",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/UcaWGdvSFl8/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UcaWGdvSFl8",
+      "title": "The Motans - Inainte Sa Ne Fi Nascut | Videoclip Oficial",
+      "year": 2018,
+      "kind": "Music video",
+      "note": "Magritte homage: apple over face, black overcoat, bowler hat"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/V2FFpnVvyXs/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=V2FFpnVvyXs",
+      "title": "The Motans - Povestea Unui Naufragiat | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Still artist in cream sweater amid tulle dancers, aged sepia texture"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/bAJBHwqV0mE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bAJBHwqV0mE",
+      "title": "The Motáns - Minunata lume noua",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Sunglasses, cream cardigan, calm before burning building"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1231.jpg",
+      "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+      "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (published 2019; the filename suggests a shoot dated 2018-01-29)",
+      "year": 2019,
+      "kind": "Press photo",
+      "note": "B&W studio portrait, black suit and turtleneck, mannequins"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1678-1024x683.jpg",
+      "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+      "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (second photo from the same shoot)",
+      "year": 2019,
+      "kind": "Press photo",
+      "note": "B&W top-down, lying among mannequins, black tailoring"
+     }
+    ],
+    "sources": [
+     {
+      "text": "In 'Minunata lume nouă' he sits calmly at a café terrace in sunglasses while the city burns and bystanders film on their phones. An explosion switches the black-and-white footage to colour and reveals him as a charred skeleton, with nuclear",
+      "quote": "un videoclip care atrage atenția prin imagini neobișnuite",
+      "url": "https://evz.ro/surpriza-pentru-fanii-the-motans-denis-roabes-lanseaza-o-piesa-diferita-de-tot-ce-a-facut-pana-acum-video.html",
+      "title": "Surpriză pentru fanii The Motans: Denis Roabeș lansează o piesă diferită de tot ce a făcut până acum",
+      "date": "2026-10-28"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "attitude",
+    "label": "Duets with female artists",
+    "descriptors": [
+     "Shared frame"
+    ],
+    "text": "For collaborations, present the artist side by side with the female featured artist, both looking at camera or at each other.",
+    "context": "official",
+    "use": "How to represent the artist in collaboration releases.",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2017–2025",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/BCA-O0eJQzE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BCA-O0eJQzE",
+      "title": "The Motans feat. INNA - Nota de Plata | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Composite with INNA, roses, black high-neck jacket"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/t8jTcGwuUjA/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=t8jTcGwuUjA",
+      "title": "The Motans feat. Irina Rimes - POEM | Official Video",
+      "year": 2019,
+      "kind": "Music video",
+      "note": "Warm bedroom scene with Irina Rimes, white tee, jeans"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/7428fa1d8eb79a601a7a79705cae5086/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Weekend",
+      "year": 2017,
+      "kind": "Release artwork",
+      "note": "Double exposure with Delia, pale grey palette"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/6c5e7469d72ff907abb6b6a426dfa092/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "POEM",
+      "year": 2019,
+      "kind": "Release artwork",
+      "note": "Seated with Irina Rimes, white tees, jeans, teal wall"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/a2c8ab99b36a7e5282b129630bb90966/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Neintenționat",
+      "year": 2025,
+      "kind": "Release artwork",
+      "note": "With Holy Molly in teal room, beige jacket"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Review of the 'Nota de Plata' video with Inna, directed by Ionut Trandafir. It is set around a restaurant: Denis performs in the kitchen while cooking for a couple, intercut with bedroom scenes and dream sequences with shiny silver fabric.",
+      "quote": "this music video is set around a restaurant and a couple who are out of sorts",
+      "url": "https://criticjonni.com/2017/10/the-motans-inna-nota-de-plata.html",
+      "title": "The Motans Featuring Inna - Nota de Plata",
+      "date": "2017-10-14"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e1",
+    "aspect": "attitude",
+    "label": "Mystery through concealment",
+    "descriptors": [
+     "Obscured face",
+     "Silhouette"
+    ],
+    "text": "Hide the artist's face—with a drawn mask, covering hands, an object or a backlit silhouette—to build mystery.",
+    "context": "official",
+    "use": "How to create teaser and concept imagery with intrigue.",
+    "contradicts": "Same-era artwork 3, 19 shows his face clearly.",
+    "basis": "observed",
+    "observed": "2016–2019-05-22",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/aITtaa90GBU/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aITtaa90GBU",
+      "title": "The Motans - Versus | Videoclip Oficial",
+      "year": 2016,
+      "kind": "Music video",
+      "note": "Cat face drawn on artist in marker, bow tie, sepia-green grade"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/K1E8LyfRi-Q/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=K1E8LyfRi-Q",
+      "title": "The Motans - August | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Hands cover face of man in white tee, painterly filter, cat logo"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/UcaWGdvSFl8/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UcaWGdvSFl8",
+      "title": "The Motans - Inainte Sa Ne Fi Nascut | Videoclip Oficial",
+      "year": 2018,
+      "kind": "Music video",
+      "note": "Magritte homage: apple over face, black overcoat, bowler hat"
+     },
+     {
+      "src": "https://www.europafm.ro/wp-content/uploads/2018/11/The-Motans-Maraton.jpg",
+      "url": "https://www.europafm.ro/the-motans-lanseaza-maraton/",
+      "title": "The Motans lansează “Maraton”",
+      "year": 2018,
+      "kind": "Press photo",
+      "note": "Silhouette from behind in orange-graded train corridor"
+     }
+    ],
+    "sources": [
+     {
+      "text": "OK! Magazine describes him as a mix of mystery and sensitivity, discreet offstage. He explains that the brand is himself but that a team of about 30 people works on the project, and says his concert would bring visual surprises.",
+      "quote": "Eu fac muzica, dar pentru ca ea să ajungă la cât mai mulţi ascultători, e nevoie de o echipă întreagă.",
+      "url": "https://okmagazine.ro/vedete/interviu/interviu-cu-denis-roabes-artistul-the-motans-527618.html",
+      "title": "INTERVIU cu Denis Roabeş, artistul The Motans: \"M-am străduit să-mi trăiesc viaţa din plin\"",
+      "date": "2019-05-22"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "attitude",
+    "label": "Warm live connection",
+    "descriptors": [
+     "Smiling, crowd-facing"
+    ],
+    "text": "In social clips, capture him smiling, singing and reaching out to the audience in warm stage or club light.",
+    "context": "social",
+    "use": "How to make compatible social and live content.",
+    "contradicts": "Unsmiling official imagery in 12, 18.",
+    "basis": "observed",
+    "observed": "2024-10-30–2026-12-04",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/YiDollQd16s/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/YiDollQd16s",
+      "title": "Versus, cântată de voi",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Smiling in white tee at intimate acoustic club gig"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/kIQsCoubQPE/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/kIQsCoubQPE",
+      "title": "29 November 2026",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Singing on stage, white tee, orange light, reaching to crowd"
+     }
+    ],
+    "sources": [
+     {
+      "text": "The Chișinău Arena Grand Concert (14 February) was announced as the largest The Motans production to date, relevant to his award-winning live show.",
+      "quote": "cea mai amplă producție The Motans de până acum",
+      "url": "https://fpm.ro/the-motans-revine-la-chisinau-cu-grand-concert/",
+      "title": "The Motans revine la Chișinău cu Grand Concert - Revista FPM",
+      "date": "2024-10-30"
+     }
+    ],
+    "evidence": []
+   }
+  ],
+  "mosaic": {
+   "e1": [
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/UcaWGdvSFl8/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=UcaWGdvSFl8",
+     "title": "The Motans - Inainte Sa Ne Fi Nascut | Videoclip Oficial",
+     "year": 2018,
+     "source": "official",
+     "credit": "THE MOTANS Official",
+     "era": "e1",
+     "note": "Magritte homage: apple over face, black overcoat, bowler hat",
+     "issues": [],
+     "usable": true
+    }
+   ],
+   "e2": [
+    {
+     "kind": "Press photo",
+     "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1231.jpg",
+     "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+     "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (published 2019; the filename suggests a shoot dated 2018-01-29)",
+     "year": 2019,
+     "source": "official",
+     "credit": "Published by Fashion Premium Magazine; photographer not credited",
+     "era": "e2",
+     "note": "B&W studio portrait, black suit and turtleneck, mannequins",
+     "issues": [],
+     "usable": true
+    }
+   ],
+   "e3": [
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/bAJBHwqV0mE/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=bAJBHwqV0mE",
+     "title": "The Motáns - Minunata lume noua",
+     "year": 2026,
+     "source": "official",
+     "credit": "THE MOTANS Official",
+     "era": "e3",
+     "note": "Sunglasses, cream cardigan, calm before burning building",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Press photo",
+     "src": "https://fpm.ro/wp-content/uploads/mail-2-3-e1730273450113.jpg",
+     "url": "https://fpm.ro/the-motans-revine-la-chisinau-cu-grand-concert/",
+     "title": "The Motans revine la Chișinău cu Grand Concert (caption: 'The Motans')",
+     "year": 2024,
+     "source": "official",
+     "credit": "Fashion Premium Magazine; photographer not credited",
+     "era": "e3",
+     "note": "Over-shoulder portrait, black wool coat, black backdrop",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/Lgpm7e17kvQ/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=Lgpm7e17kvQ",
+     "title": "The Motans x Delia - Tu O'clock | Official Experience",
+     "year": 2023,
+     "source": "official",
+     "credit": "THE MOTANS Official",
+     "era": "e3",
+     "note": "Hand over face in hazy, dim train carriage, teal tones",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Short",
+     "src": "https://i.ytimg.com/vi/kIQsCoubQPE/oardefault.jpg",
+     "url": "https://www.youtube.com/shorts/kIQsCoubQPE",
+     "title": "29 November 2026",
+     "year": 2026,
+     "date": "2026-11-29",
+     "source": "social",
+     "credit": "The Motans's YouTube channel",
+     "era": "e3",
+     "note": "Singing on stage, white tee, orange light, reaching to crowd",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Short",
+     "src": "https://i.ytimg.com/vi/YiDollQd16s/oardefault.jpg",
+     "url": "https://www.youtube.com/shorts/YiDollQd16s",
+     "title": "Versus, cântată de voi",
+     "year": 2026,
+     "date": "2026-12-04",
+     "source": "social",
+     "credit": "The Motans's YouTube channel",
+     "era": "e3",
+     "note": "Smiling in white tee at intimate acoustic club gig",
+     "issues": [],
+     "usable": true
+    }
+   ]
+  },
+  "assets": [
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/aITtaa90GBU/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=aITtaa90GBU",
+    "title": "The Motans - Versus | Videoclip Oficial",
+    "year": 2016,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e1",
+    "note": "Cat face drawn on artist in marker, bow tie, sepia-green grade",
+    "issues": [
+     "burned-in text",
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/K1E8LyfRi-Q/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=K1E8LyfRi-Q",
+    "title": "The Motans - August | Videoclip Oficial",
+    "year": 2017,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e1",
+    "note": "Hands cover face of man in white tee, painterly filter, cat logo",
+    "issues": [
+     "burned-in text",
+     "watermark",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/BCA-O0eJQzE/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=BCA-O0eJQzE",
+    "title": "The Motans feat. INNA - Nota de Plata | Videoclip Oficial",
+    "year": 2017,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e1",
+    "note": "Composite with INNA, roses, black high-neck jacket",
+    "issues": [
+     "burned-in text",
+     "watermark",
+     "collage"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/UcaWGdvSFl8/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=UcaWGdvSFl8",
+    "title": "The Motans - Inainte Sa Ne Fi Nascut | Videoclip Oficial",
+    "year": 2018,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e1",
+    "note": "Magritte homage: apple over face, black overcoat, bowler hat",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/t8jTcGwuUjA/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=t8jTcGwuUjA",
+    "title": "The Motans feat. Irina Rimes - POEM | Official Video",
+    "year": 2019,
+    "source": "official",
+    "credit": "Global Records",
+    "era": "e2",
+    "note": "Warm bedroom scene with Irina Rimes, white tee, jeans",
+    "issues": [
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/V2FFpnVvyXs/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=V2FFpnVvyXs",
+    "title": "The Motans - Povestea Unui Naufragiat | Official Video",
+    "year": 2021,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e2",
+    "note": "Still artist in cream sweater amid tulle dancers, aged sepia texture",
+    "issues": [
+     "burned-in text",
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/00Oefe2d3PI/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=00Oefe2d3PI",
+    "title": "The Motans - A mea | Official Music Video",
+    "year": 2021,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e2",
+    "note": "Purple concert crowd, red script title, neon cat logo",
+    "issues": [
+     "burned-in text",
+     "watermark",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/eDG3cXLNsVo/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=eDG3cXLNsVo",
+    "title": "The Motans x Irina Rimes - Gata De Zbor | Official Video",
+    "year": 2022,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e2",
+    "note": "Vintage 4:3 film look, garden party, blindfolded bride",
+    "issues": [
+     "artist barely visibl",
+     "letterboxed",
+     "mid-motion"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/Lgpm7e17kvQ/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Lgpm7e17kvQ",
+    "title": "The Motans x Delia - Tu O'clock | Official Experience",
+    "year": 2023,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e3",
+    "note": "Hand over face in hazy, dim train carriage, teal tones",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/v_rikR4w4sM/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=v_rikR4w4sM",
+    "title": "The Motáns – Rămâi cu bine (Official Experience)",
+    "year": 2025,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e3",
+    "note": "Woman in white dress, cliff landscape, distant castle",
+    "issues": [
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/NHEI8QDty3Y/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=NHEI8QDty3Y",
+    "title": "The Motáns - Cămașa (Official Experience)",
+    "year": 2025,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e3",
+    "note": "Nun with red Stratocaster, low-key lighting",
+    "issues": [
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/bAJBHwqV0mE/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=bAJBHwqV0mE",
+    "title": "The Motáns - Minunata lume noua",
+    "year": 2026,
+    "source": "official",
+    "credit": "THE MOTANS Official",
+    "era": "e3",
+    "note": "Sunglasses, cream cardigan, calm before burning building",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Magazine cover",
+    "src": "https://fpm.ro/wp-content/uploads/IMG_4872-1-min.jpg",
+    "url": "https://fpm.ro/interviu-denis-roabes-the-motans-cover-story-fpm/",
+    "title": "INTERVIU | Denis Roabeș, The Motans – Cover Story Fashion Premium Magazine iarnă 2022/2023",
+    "year": 2022,
+    "source": "official",
+    "credit": "Fashion Premium Magazine (FPM) no. 14. Photo: @bogdan_petrice; styling: @cristina_anty; make-up: @yonamogan; hair: @geor",
+    "era": "e2",
+    "note": "Magazine cover: denim sherpa jacket, hoodie, against Ferrari",
+    "issues": [
+     "burned-in text"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1231.jpg",
+    "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+    "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (published 2019; the filename suggests a shoot dated 2018-01-29)",
+    "year": 2019,
+    "source": "official",
+    "credit": "Published by Fashion Premium Magazine; photographer not credited",
+    "era": "e2",
+    "note": "B&W studio portrait, black suit and turtleneck, mannequins",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://fpm.ro/wp-content/uploads/The_Motans_20180129_1678-1024x683.jpg",
+    "url": "https://fpm.ro/denis-roabes-the-motans-indemn-la-sinceritate/",
+    "title": "Denis Roabeș – The Motans – Îndemn la sinceritate (second photo from the same shoot)",
+    "year": 2019,
+    "source": "official",
+    "credit": "Published by Fashion Premium Magazine; photographer not credited",
+    "era": "e2",
+    "note": "B&W top-down, lying among mannequins, black tailoring",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://www.europafm.ro/wp-content/uploads/2018/11/The-Motans-Maraton.jpg",
+    "url": "https://www.europafm.ro/the-motans-lanseaza-maraton/",
+    "title": "The Motans lansează “Maraton”",
+    "year": 2018,
+    "source": "official",
+    "credit": "Europa FM (main article image; photographer not credited)",
+    "era": "e1",
+    "note": "Silhouette from behind in orange-graded train corridor",
+    "issues": [
+     "burned-in text",
+     "watermark",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Campaign",
+    "src": "https://fpm.ro/wp-content/uploads/mail-3-2.jpg",
+    "url": "https://fpm.ro/the-motans-revine-la-chisinau-cu-grand-concert/",
+    "title": "The Motans revine la Chișinău cu Grand Concert (caption: 'The Motans Grand Concert')",
+    "year": 2024,
+    "source": "official",
+    "credit": "Fashion Premium Magazine; photographer not credited",
+    "era": "e3",
+    "note": "Concert poster: cat-with-bow-tie emblem on paper texture",
+    "issues": [
+     "burned-in text",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://fpm.ro/wp-content/uploads/mail-2-3-e1730273450113.jpg",
+    "url": "https://fpm.ro/the-motans-revine-la-chisinau-cu-grand-concert/",
+    "title": "The Motans revine la Chișinău cu Grand Concert (caption: 'The Motans')",
+    "year": 2024,
+    "source": "official",
+    "credit": "Fashion Premium Magazine; photographer not credited",
+    "era": "e3",
+    "note": "Over-shoulder portrait, black wool coat, black backdrop",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/7428fa1d8eb79a601a7a79705cae5086/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Weekend",
+    "year": 2017,
+    "source": "official",
+    "credit": "",
+    "era": "e1",
+    "note": "Double exposure with Delia, pale grey palette",
+    "issues": [
+     "burned-in text",
+     "collage"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/6c5e7469d72ff907abb6b6a426dfa092/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "POEM",
+    "year": 2019,
+    "source": "official",
+    "credit": "",
+    "era": "e2",
+    "note": "Seated with Irina Rimes, white tees, jeans, teal wall",
+    "issues": [
+     "burned-in text"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/fa2a8ecc8e65e622f7c58b939c294254/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "My Rhythm & Soul",
+    "year": 2020,
+    "source": "official",
+    "credit": "",
+    "era": "e2",
+    "note": "Hand-drawn cat-and-bow-tie emblem on white plaster",
+    "issues": [
+     "burned-in text",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/0c92cedab198a1715082d4bbdd9c139b/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Midnight Gems",
+    "year": 2023,
+    "source": "official",
+    "credit": "",
+    "era": "e3",
+    "note": "Neon cat emblem over rainy purple city night",
+    "issues": [
+     "burned-in text",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/a2c8ab99b36a7e5282b129630bb90966/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Neintenționat",
+    "year": 2025,
+    "source": "official",
+    "credit": "",
+    "era": "e3",
+    "note": "With Holy Molly in teal room, beige jacket",
+    "issues": [
+     "burned-in text"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Short",
+    "src": "https://i.ytimg.com/vi/YiDollQd16s/oardefault.jpg",
+    "url": "https://www.youtube.com/shorts/YiDollQd16s",
+    "title": "Versus, cântată de voi",
+    "year": 2026,
+    "date": "2026-12-04",
+    "source": "social",
+    "credit": "The Motans's YouTube channel",
+    "era": "e3",
+    "note": "Smiling in white tee at intimate acoustic club gig",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Short",
+    "src": "https://i.ytimg.com/vi/kIQsCoubQPE/oardefault.jpg",
+    "url": "https://www.youtube.com/shorts/kIQsCoubQPE",
+    "title": "29 November 2026",
+    "year": 2026,
+    "date": "2026-11-29",
+    "source": "social",
+    "credit": "The Motans's YouTube channel",
+    "era": "e3",
+    "note": "Singing on stage, white tee, orange light, reaching to crowd",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Short",
+    "src": "https://i.ytimg.com/vi/aBwh7BiUTh8/oardefault.jpg",
+    "url": "https://www.youtube.com/shorts/aBwh7BiUTh8",
+    "title": "\"TELEFONUL\", cu @zodierofficial  OUT NOW",
+    "year": 2026,
+    "date": "2026-11-21",
+    "source": "social",
+    "credit": "The Motans's YouTube channel",
+    "era": "e3",
+    "note": "Glitchy B&W profile at studio microphone",
+    "issues": [
+     "subtitles",
+     "blurry"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Post",
+    "src": "https://i.ytimg.com/vi/bAJBHwqV0mE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=bAJBHwqV0mE",
+    "title": "The Motáns - Minunata lume noua",
+    "year": 2026,
+    "date": "2026-10-27",
+    "source": "social",
+    "credit": "The Motans's YouTube channel",
+    "era": "e3",
+    "note": "Low-res duplicate of image 12 frame",
+    "issues": [
+     "letterboxed",
+     "blurry"
+    ],
+    "usable": false
+   }
+  ],
+  "rejected": [
+   {
+    "observation": "Cat face drawn on the artist's face with marker (1)",
+    "why": "isolated: one video concept"
+   },
+   {
+    "observation": "Magritte 'Son of Man' homage with apple and bowler hat (4)",
+    "why": "isolated: one video concept"
+   },
+   {
+    "observation": "Nun playing a red Stratocaster (11)",
+    "why": "isolated: one video concept, artist absent"
+   },
+   {
+    "observation": "Burning city, sunglasses, charred-skeleton reveal (12, N15)",
+    "why": "isolated: one video"
+   },
+   {
+    "observation": "Mannequins as props (14, 15)",
+    "why": "isolated: one photo shoot"
+   },
+   {
+    "observation": "AI Picasso-style painted look (N5)",
+    "why": "isolated: one video, note only"
+   },
+   {
+    "observation": "Tulle-clad dancer choreography (6)",
+    "why": "isolated: one choreography"
+   },
+   {
+    "observation": "Purple neon night palette in release art (7, 22)",
+    "why": "wrong aspect: graphic artwork with artist absent"
+   },
+   {
+    "observation": "Classic Ferrari setting (13)",
+    "why": "isolated: one shoot"
+   },
+   {
+    "observation": "Bedroom/domestic interiors (5, N3)",
+    "why": "generic"
+   },
+   {
+    "observation": "Open landscapes (10, N4)",
+    "why": "isolated: artist absent in 10, other location note-only"
+   },
+   {
+    "observation": "Colourful styling on Vocea României (N2)",
+    "why": "isolated: note only, not shown in images"
+   },
+   {
+    "observation": "Fatherhood and family tenderness (N8, N14, fact 12)",
+    "why": "isolated: not visible in any image"
+   }
+  ],
+  "method": "Web research of the catalogue's visual material, then a look at the images themselves; a characteristic needs two images, or an image and a source.",
+  "madeAt": "2026-12-11T15:18:48.047Z"
+ },
+ "persona": {
+  "words": [
+   "Sincere",
+   "Aphoristic",
+   "Self-effacing"
+  ],
+  "summary": "Denis Roabeș speaks in short, plain Romanian sentences, tells personal moments as step-by-step anecdotes that undercut themselves, and then closes on one quotable maxim. He promotes music by saying it should leave the listener a little better as a person, not through numbers. He addresses fans with thanks and invitations, never demands.",
+  "traits": [
+   {
+    "aspect": "tone",
+    "label": "Lands moments in maxims",
+    "text": "He compresses a personal moment, such as tears on set, a proposal or a single's title, into a one-line saying ('Sensibilitatea nu e vulnerabilitate', 'Viitorul sună bine, dar depinde de noi', 'sufletul meu e îngenuncheat",
+    "write": [
+     "End on one short maxim drawn from the story, not on a slogan",
+     "Use concrete images (kitchen, stadium, book, film) instead of specs",
+     "Use 'noi' for life lessons and 'eu' for creative choices"
+    ],
+    "basis": "observed",
+    "contradicts": "R11: he says he 'might not speak as beautifully as in my songs', and R1 shows many flat one-line replies with no imagery.",
+    "refs": [
+     "https://www.unimedia.info/ro/news/0fb207fcc352d849/video-nu-m-am-pus-in-genunchi-dar-sufletul-meu-e-ingenuncheat-demult-the-motans-despre-cum-si-a-cerut-iubita-in-casatorie-am-o-poveste.html",
+     "https://www.bucurestifm.ro/2024/10/31/video-denis-roabes-de-la-the-motans-viitorul-suna-bine-dar-depinde-de-noi/",
+     "https://www.urban.ro/interviu-denis-roabes-the-motans/",
+     "https://hotnews.ro/?p=90013",
+     "https://www.fanatik.ro/motan-in-lacrimi-la-vocea-romaniei-irina-rimes-sunt-o-nesimtita-20243019"
+    ],
+    "evidence": []
+   },
+   {
+    "aspect": "humor",
+    "label": "Mocks his own mishaps",
+    "text": "He laughs at himself through understatement and anecdote: a proposal done 'din topor', a ring bought with his last money, a healthy newborn taken to the neonatologist 'because it wasn't crying', starting his career 'old'",
+    "write": [
+     "Let him undercut the big moment before the payoff",
+     "Tell the mishap in short chronological steps, quoting his own past lines",
+     "Turn the anecdote into a gentle second-person lesson ('nu-ți dă nimeni un manual')"
+    ],
+    "basis": "observed",
+    "contradicts": null,
+    "refs": [
+     "https://www.unimedia.info/ro/news/0fb207fcc352d849/video-nu-m-am-pus-in-genunchi-dar-sufletul-meu-e-ingenuncheat-demult-the-motans-despre-cum-si-a-cerut-iubita-in-casatorie-am-o-poveste.html",
+     "https://www.profm.ro/stiri/denis-roabes-the-motans-a-anuntat-in-direct-ca-a-devenit-tata-din-nou-sunt-de-doua-ori-mai-fericit-246117",
+     "https://www.urban.ro/interviu-denis-roabes-the-motans/"
+    ],
+    "evidence": []
+   },
+   {
+    "aspect": "presence",
+    "label": "Speaks in short bursts",
+    "text": "He delivers news, praise and deflections in runs of very short sentences, often with repetition for emphasis ('Fac foarte, foarte bine. Am devenit tată.', 'Sunt adorabile, sunt feerice, le iubesc. Sunt geniale.', 'Habar ",
+    "write": [
+     "Write in runs of three- to six-word sentences",
+     "Repeat one word for emphasis, once per piece",
+     "Let a short 'I don't know, ask the audience' stand in for self-praise"
+    ],
+    "basis": "observed",
+    "contradicts": "R8: he states he usually writes long posts on social media, and R2 shows longer stacked comparisons when promoting.",
+    "refs": [
+     "https://www.unimedia.info/ro/news/0fb207fcc352d849/video-nu-m-am-pus-in-genunchi-dar-sufletul-meu-e-ingenuncheat-demult-the-motans-despre-cum-si-a-cerut-iubita-in-casatorie-am-o-poveste.html",
+     "https://www.profm.ro/stiri/denis-roabes-the-motans-a-anuntat-in-direct-ca-a-devenit-tata-din-nou-sunt-de-doua-ori-mai-fericit-246117",
+     "https://www.fanatik.ro/motan-in-lacrimi-la-vocea-romaniei-irina-rimes-sunt-o-nesimtita-20243019",
+     "https://stirileprotv.ro/stiri/interviurile-lui-vitalie/interviu-cu-denis-de-la-the-motans-cand-scriam-unele-versuri-imi-dadeau-lacrimile.html"
+    ],
+    "evidence": []
+   },
+   {
+    "aspect": "relationship",
+    "label": "Thanks, invites, thanks again",
+    "text": "In his own posts he addresses fans in the first person: he opens with thanks, frames the ask as an invitation (turn birthday wishes into donations), closes with thanks again, and signs off with an open door ('inboxul meu",
+    "write": [
+     "Open and close with thanks to fans",
+     "Phrase every CTA as an invitation, never a demand",
+     "Sign off with an in-person promise ('Ne vedem')"
+    ],
+    "basis": "observed",
+    "contradicts": null,
+    "refs": [
+     "https://perfecte.md/lifestyle/gest-impresionant-facut-de-the-motans-de-ziua-lui-artistul-isi-doneaza-aniversarea-pentru-copiii-cu-boli-grave-video---2764215.html",
+     "https://www.aquarelle.md/denis-de-la-the-motans-isi-ia-adio-de-la-vocea-romaniei-de-ce-nu-va-mai-fi-in-juriu-88908",
+     "https://stirileprotv.ro/stiri/interviurile-lui-vitalie/interviu-cu-denis-de-la-the-motans-cand-scriam-unele-versuri-imi-dadeau-lacrimile.html"
+    ],
+    "evidence": [
+     {
+      "text": "The relationship with fans is strongest live. He is a captivating performer who tours Europe.",
+      "quote": "the \"Geographic 2025\" series announced for European dates starting in March 2025",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "The Motans — Grokipedia",
+       "url": "https://grokipedia.com/page/The_Motans"
+      }
+     },
+     {
+      "text": "He speaks openly about intense fandom, which suggests a devoted, emotionally invested fan base and a reason to handle fan intimacy carefully.",
+      "quote": null,
+      "basis": "inferred",
+      "period": null,
+      "source": {
+       "title": "The Motans, despre viața din spatele scenei: Dumnezeu, familie și echilibru | Podcast #261",
+       "url": "https://www.youtube.com/watch?v=rVTGyUla13Y"
+      }
+     }
+    ]
+   }
+  ],
+  "languages": [
+   {
+    "language": "Romanian",
+    "contexts": "All interviews, podcasts, morning-show appearances, Instagram posts and Vocea României coaching, for Moldovan and Romanian audiences. Some phrasing departs from",
+    "refs": [
+     "https://www.unimedia.info/ro/news/0fb207fcc352d849/video-nu-m-am-pus-in-genunchi-dar-sufletul-meu-e-ingenuncheat-demult-the-motans-despre-cum-si-a-cerut-iubita-in-casatorie-am-o-poveste.html",
+     "https://www.bucurestifm.ro/2026/05/26/video-la-galop-deschide-drumul-catre-la-vita-e-bella-noul-univers-muzical-the-motans/",
+     "https://perfecte.md/lifestyle/gest-impresionant-facut-de-the-motans-de-ziua-lui-artistul-isi-doneaza-aniversarea-pentru-copiii-cu-boli-grave-video---2764215.html",
+     "https://www.kanald.ro/exclusiv-ce-nume-poarta-baietelul-lui-denis-the-motans-artistul-si-a-numit-fiul-in-memoria-tatalui-sau-de-cand-eram-mic-am-stiut-20500493",
+     "https://www.profm.ro/stiri/denis-roabes-the-motans-a-anuntat-in-direct-ca-a-devenit-tata-din-nou-sunt-de-doua-ori-mai-fericit-246117",
+     "https://www.bucurestifm.ro/2024/10/31/video-denis-roabes-de-la-the-motans-viitorul-suna-bine-dar-depinde-de-noi/",
+     "https://www.urban.ro/interviu-denis-roabes-the-motans/",
+     "https://www.aquarelle.md/denis-de-la-the-motans-isi-ia-adio-de-la-vocea-romaniei-de-ce-nu-va-mai-fi-in-juriu-88908",
+     "https://hotnews.ro/?p=90013",
+     "https://www.fanatik.ro/motan-in-lacrimi-la-vocea-romaniei-irina-rimes-sunt-o-nesimtita-20243019",
+     "https://stirileprotv.ro/stiri/interviurile-lui-vitalie/interviu-cu-denis-de-la-the-motans-cand-scriam-unele-versuri-imi-dadeau-lacrimile.html"
+    ]
+   },
+   {
+    "language": "English",
+    "contexts": "Only as isolated loanwords dropped into Romanian sentences in casual interview talk ('fresh', 'fast-food', 'basic').",
+    "refs": [
+     "https://www.bucurestifm.ro/2026/05/26/video-la-galop-deschide-drumul-catre-la-vita-e-bella-noul-univers-muzical-the-motans/",
+     "https://www.urban.ro/interviu-denis-roabes-the-motans/",
+     "https://stirileprotv.ro/stiri/interviurile-lui-vitalie/interviu-cu-denis-de-la-the-motans-cand-scriam-unele-versuri-imi-dadeau-lacrimile.html"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "text": "La Vita e Bella",
+    "meaning": "Album title he uses as a life stance, explained as 'our goal: to enjoy life'; it echoes his earlier line 'Viața e frumoasă când păstrezi luc",
+    "refs": [
+     "https://www.bucurestifm.ro/2026/05/26/video-la-galop-deschide-drumul-catre-la-vita-e-bella-noul-univers-muzical-the-motans/",
+     "https://www.kanald.ro/exclusiv-ce-nume-poarta-baietelul-lui-denis-the-motans-artistul-si-a-numit-fiul-in-memoria-tatalui-sau-de-cand-eram-mic-am-stiut-20500493",
+     "https://www.bucurestifm.ro/2024/10/31/video-denis-roabes-de-la-the-motans-viitorul-suna-bine-dar-depinde-de-noi/",
+     "https://hotnews.ro/?p=90013"
+    ]
+   },
+   {
+    "text": "cel mai frumos",
+    "meaning": "'The most beautiful': his top-level praise for things tied to family and giving, such as the birthday fundraiser and the album dedicated to ",
+    "refs": [
+     "https://perfecte.md/lifestyle/gest-impresionant-facut-de-the-motans-de-ziua-lui-artistul-isi-doneaza-aniversarea-pentru-copiii-cu-boli-grave-video---2764215.html",
+     "https://www.kanald.ro/exclusiv-ce-nume-poarta-baietelul-lui-denis-the-motans-artistul-si-a-numit-fiul-in-memoria-tatalui-sau-de-cand-eram-mic-am-stiut-20500493"
+    ]
+   }
+  ],
+  "modes": {
+   "promotional": "He stacks comparisons and images instead of specs ('ca o carte, ca o poveste, ca un film'). He frames releases around the listener becoming 'un pic mai bun ca om' and asserts creative independence with 'eu' declaratives ('Fac muzica în ritmul meu'). He hedges dates and features openly ('nu promit nimic') and ties the album to his children",
+   "conversational": "He tells chronological anecdotes, quotes his own past dialogue and gives many very short replies to the host. He mocks himself, then draws a gentle second-person lesson. He deflects questions about his success toward luck, God and the audience, and sidesteps politics with a personal one-liner ('Eu deja am făcut unirea') (R1, R5, R7, R9, R",
+   "performance": "As a TV coach he praises contestants with stacked superlatives in rhythmic short sentences, uses youth slang ('O să rupă tot') and cries openly. He frames the tears as joy for the contestants and caps the moment with a maxim ('Sensibilitatea nu e vulnerabilitate') (R10). Stage evidence beyond TV is limited to his reputation as a captivati"
+  },
+  "references": [
+   {
+    "url": "https://perfecte.md/lifestyle/gest-impresionant-facut-de-the-motans-de-ziua-lui-artistul-isi-doneaza-aniversarea-pentru-copiii-cu-boli-grave-video---2764215.html",
+    "sourceTitle": "Gest impresionant făcut de The Motans de ziua lui. Artistul își marchează aniversarea printr-o campanie de sprijin pentru copiii cu boli grave – VIDEO",
+    "date": "2026-08-02",
+    "kind": "Social post",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Anul acesta, în loc de cadouri și felicitări, vreau să organizez o strângere de fonduri",
+      "english": "This year, instead of gifts and birthday wishes, I want to organise a fundraiser",
+      "verified": true
+     },
+     {
+      "text": "Este cel mai frumos lucru pe care aș putea să-l fac de ziua mea",
+      "english": "It's the most beautiful thing I could do on my birthday",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "The post speaks to fans directly in the first person and opens by thanking them for the birthday messages they send every year.",
+     "The call to action is framed as an invitation, not a demand: fans are asked to turn their good wishes into a donation.",
+     "The children are described with warm, admiring adjectives (the article renders them as wonderful, strong, brave), not with pity language.",
+     "It closes by thanking the people who take part, so the post follows a gratitude → ask → gratitude structure."
+    ],
+    "timestamp": null,
+    "checked": "2 of 2 quotes found on the page",
+    "thumb": "https://assets.protv.md/articles/files/thumbs/1200x/2026/08/02/1785661951-712af96d-e05b-4edf-a8b2-b3aa7537c9c7.webp",
+    "title": "Gratitude-framed fan invitation",
+    "demonstrates": "Thanks fans before and after the ask"
+   },
+   {
+    "url": "https://www.bucurestifm.ro/2026/05/26/video-la-galop-deschide-drumul-catre-la-vita-e-bella-noul-univers-muzical-the-motans/",
+    "sourceTitle": "„La Galop” deschide drumul către „La Vita e Bella”, noul univers muzical The Motans (VIDEO)",
+    "date": "2026-05-26",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "La Vita e Bella va fi ca o carte, ca o poveste, ca un film.",
+      "english": "La Vita e Bella will be like a book, like a story, like a film.",
+      "verified": true
+     },
+     {
+      "text": "Ce vreau eu este ca după ce asculți albumul să simți că ai devenit un pic mai bun ca om.",
+      "english": "What I want is that after you listen to the album you feel you've become a little bit better as a person.",
+      "verified": true
+     },
+     {
+      "text": "Cred că obosesc mai tare dacă stau pe loc. Pentru mine cel mai obositor este să aștept",
+      "english": "I think I get more tired if I stand still. For me the most tiring thing is waiting",
+      "verified": true
+     },
+     {
+      "text": "Știu că uneori sunt cuvinte mari. Dar dacă nu le rostești, ele nu ajung unde trebuie",
+      "english": "I know sometimes these are big words. But if you don't say them, they don't get where they need to go",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "He promotes through comparison stacks and images rather than specs: book, story, film; 'foarte vizual și foarte introspectiv' (very visual and very introspective).",
+     "He frames the release around the listener's inner change ('să devii un pic mai bun ca om'), not around charts or numbers.",
+     "He keeps repeating a stance of artistic independence in short declaratives: 'Am preferat mereu să fac muzică așa cum vreau eu', 'Am făcut o piesă care să îmi placă mie'.",
+     "He names a personal influence openly (the single is an homage to Vladimir Vîsoțki, 'artistul meu preferat'). He also gets playful on light morning-show topics, calling a phone game 'foarte basic și de relaxare' and mixin"
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.bucurestifm.ro/wp-content/uploads/2026/05/d58ea7d1-6421-4fc6-bab6-9e23260727e3-1024x576.png",
+    "title": "Image-led album promotion",
+    "demonstrates": "Sells music through comparisons, not numbers"
+   },
+   {
+    "url": "https://www.unimedia.info/ro/news/0fb207fcc352d849/video-nu-m-am-pus-in-genunchi-dar-sufletul-meu-e-ingenuncheat-demult-the-motans-despre-cum-si-a-cerut-iubita-in-casatorie-am-o-poveste.html",
+    "sourceTitle": "„Nu m-am pus în genunchi, dar sufletul meu e îngenuncheat demult.” The Motans, despre cum și-a cerut iubita în căsătorie: Am o poveste",
+    "date": "2026-02-24",
+    "kind": "Podcast",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Nu m-am pus în genunchi, dar sufletul meu e îngenuncheat demult",
+      "english": "I didn't get down on one knee, but my soul has been kneeling for a long time",
+      "verified": true
+     },
+     {
+      "text": "Eram logodiți din pandemie.",
+      "english": "We'd been engaged since the pandemic.",
+      "verified": true
+     },
+     {
+      "text": "Nu, ca mine, adică, din topor.",
+      "english": "No, my way, I mean, bluntly / with no ceremony.",
+      "verified": true
+     },
+     {
+      "text": "De ultimii bani care îmi mai rămăseseră pe cont i-am cumpărat inelul de logodnă.",
+      "english": "I bought her the engagement ring with the last money I had left in my account.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "He answers as a story told in short, chronological steps (pandemic, Venice, the Tiffany shop, Piazza San Marco), and he quotes his own past dialogue directly („Acesta e momentul, acum trebuie să se întâmple”).",
+     "His humour is self-deprecating and comes from understatement. He calls his own proposal 'din topor' (rough-hewn/blunt) and admits the ring was bought with his last money.",
+     "He turns the punchline into a poetic image ('sufletul meu e îngenuncheat demult'), and the outlet used that line as the headline.",
+     "Many answers are very short replies to the host's prompts ('Erau.', 'Inelul l-am cumpărat de acolo.'), so the exchange reads as casual back-and-forth. The article describes him as discreet about his private life but sinc"
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://media.unimedia.info/unimedia/2026022419024/7c6b42206d6c1b8817a26bfbee612fa08acd9b2e3edbebc9dab4b16d1046f779.png",
+    "title": "Self-deprecating storytelling",
+    "demonstrates": "Undercuts a big moment, ends on image"
+   },
+   {
+    "url": "https://www.fanatik.ro/motan-in-lacrimi-la-vocea-romaniei-irina-rimes-sunt-o-nesimtita-20243019",
+    "sourceTitle": "„Motan”, în lacrimi, la Vocea României! Irina Rimes: „Sunt o nesimțită”",
+    "date": "2022-11-25",
+    "kind": "TV appearance",
+    "language": "Romanian",
+    "context": "performance",
+    "quotes": [
+     {
+      "text": "Sunt adorabile, sunt feerice, le iubesc. Sunt geniale.",
+      "english": "They're adorable, they're magical, I love them. They're brilliant.",
+      "verified": true
+     },
+     {
+      "text": "O să rupă tot. Există o chimie între ele.",
+      "english": "They're going to smash it. There's chemistry between them.",
+      "verified": true
+     },
+     {
+      "text": "Nu m-a văzut, în genere, cineva plângând aici în România.",
+      "english": "Nobody here in Romania has really ever seen me cry.",
+      "verified": true
+     },
+     {
+      "text": "Le-am ținut pumnii și nu e rușine să plângi. Sensibilitatea nu e vulnerabilitate",
+      "english": "I kept my fingers crossed for them, and there's no shame in crying. Sensitivity isn't vulnerability",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "As coach he praises contestants with stacked superlatives in short, rhythmic sentences ('Sunt adorabile, sunt feerice, le iubesc. Sunt geniale.').",
+     "He uses Romanian youth slang ('O să rupă tot').",
+     "On camera he left his chair in tears and hugged his two contestants. He then defined the moment in a maxim ('Sensibilitatea nu e vulnerabilitate'), which became a quotable line.",
+     "He calls the tears 'lacrimi de bucurie' (tears of joy) for the contestants, framing his emotion around them rather than himself."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.fanatik.ro/wp-content/uploads/2022/11/vocea-romaniei-denis-roabes-irina-rimes.jpg",
+    "title": "Emotion turned maxim",
+    "demonstrates": "Names his tears in one quotable line"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.unimedia.info/ro/news/0fb207fcc352d849/video-nu-m-am-pus-in-genunchi-dar-sufletul-meu-e-ingenuncheat-demult-the-motans-despre-cum-si-a-cerut-iubita-in-casatorie-am-o-poveste.html",
+    "sourceTitle": "„Nu m-am pus în genunchi, dar sufletul meu e îngenuncheat demult.” The Motans, despre cum și-a cerut iubita în căsătorie: Am o poveste",
+    "date": "2026-02-24",
+    "kind": "Podcast",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Nu m-am pus în genunchi, dar sufletul meu e îngenuncheat demult",
+      "english": "I didn't get down on one knee, but my soul has been kneeling for a long time",
+      "verified": true
+     },
+     {
+      "text": "Eram logodiți din pandemie.",
+      "english": "We'd been engaged since the pandemic.",
+      "verified": true
+     },
+     {
+      "text": "Nu, ca mine, adică, din topor.",
+      "english": "No, my way, I mean, bluntly / with no ceremony.",
+      "verified": true
+     },
+     {
+      "text": "De ultimii bani care îmi mai rămăseseră pe cont i-am cumpărat inelul de logodnă.",
+      "english": "I bought her the engagement ring with the last money I had left in my account.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "He answers as a story told in short, chronological steps (pandemic, Venice, the Tiffany shop, Piazza San Marco), and he quotes his own past dialogue directly („Acesta e momentul, acum trebuie să se întâmple”).",
+     "His humour is self-deprecating and comes from understatement. He calls his own proposal 'din topor' (rough-hewn/blunt) and admits the ring was bought with his last money.",
+     "He turns the punchline into a poetic image ('sufletul meu e îngenuncheat demult'), and the outlet used that line as the headline.",
+     "Many answers are very short replies to the host's prompts ('Erau.', 'Inelul l-am cumpărat de acolo.'), so the exchange reads as casual back-and-forth. The article describes him as discreet about his private life but sinc"
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://media.unimedia.info/unimedia/2026022419024/7c6b42206d6c1b8817a26bfbee612fa08acd9b2e3edbebc9dab4b16d1046f779.png"
+   },
+   {
+    "url": "https://www.bucurestifm.ro/2026/05/26/video-la-galop-deschide-drumul-catre-la-vita-e-bella-noul-univers-muzical-the-motans/",
+    "sourceTitle": "„La Galop” deschide drumul către „La Vita e Bella”, noul univers muzical The Motans (VIDEO)",
+    "date": "2026-05-26",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "La Vita e Bella va fi ca o carte, ca o poveste, ca un film.",
+      "english": "La Vita e Bella will be like a book, like a story, like a film.",
+      "verified": true
+     },
+     {
+      "text": "Ce vreau eu este ca după ce asculți albumul să simți că ai devenit un pic mai bun ca om.",
+      "english": "What I want is that after you listen to the album you feel you've become a little bit better as a person.",
+      "verified": true
+     },
+     {
+      "text": "Cred că obosesc mai tare dacă stau pe loc. Pentru mine cel mai obositor este să aștept",
+      "english": "I think I get more tired if I stand still. For me the most tiring thing is waiting",
+      "verified": true
+     },
+     {
+      "text": "Știu că uneori sunt cuvinte mari. Dar dacă nu le rostești, ele nu ajung unde trebuie",
+      "english": "I know sometimes these are big words. But if you don't say them, they don't get where they need to go",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "He promotes through comparison stacks and images rather than specs: book, story, film; 'foarte vizual și foarte introspectiv' (very visual and very introspective).",
+     "He frames the release around the listener's inner change ('să devii un pic mai bun ca om'), not around charts or numbers.",
+     "He keeps repeating a stance of artistic independence in short declaratives: 'Am preferat mereu să fac muzică așa cum vreau eu', 'Am făcut o piesă care să îmi placă mie'.",
+     "He names a personal influence openly (the single is an homage to Vladimir Vîsoțki, 'artistul meu preferat'). He also gets playful on light morning-show topics, calling a phone game 'foarte basic și de relaxare' and mixin"
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.bucurestifm.ro/wp-content/uploads/2026/05/d58ea7d1-6421-4fc6-bab6-9e23260727e3-1024x576.png"
+   },
+   {
+    "url": "https://perfecte.md/lifestyle/gest-impresionant-facut-de-the-motans-de-ziua-lui-artistul-isi-doneaza-aniversarea-pentru-copiii-cu-boli-grave-video---2764215.html",
+    "sourceTitle": "Gest impresionant făcut de The Motans de ziua lui. Artistul își marchează aniversarea printr-o campanie de sprijin pentru copiii cu boli grave – VIDEO",
+    "date": "2026-08-02",
+    "kind": "Social post",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Anul acesta, în loc de cadouri și felicitări, vreau să organizez o strângere de fonduri",
+      "english": "This year, instead of gifts and birthday wishes, I want to organise a fundraiser",
+      "verified": true
+     },
+     {
+      "text": "Este cel mai frumos lucru pe care aș putea să-l fac de ziua mea",
+      "english": "It's the most beautiful thing I could do on my birthday",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "The post speaks to fans directly in the first person and opens by thanking them for the birthday messages they send every year.",
+     "The call to action is framed as an invitation, not a demand: fans are asked to turn their good wishes into a donation.",
+     "The children are described with warm, admiring adjectives (the article renders them as wonderful, strong, brave), not with pity language.",
+     "It closes by thanking the people who take part, so the post follows a gratitude → ask → gratitude structure."
+    ],
+    "timestamp": null,
+    "checked": "2 of 2 quotes found on the page",
+    "thumb": "https://assets.protv.md/articles/files/thumbs/1200x/2026/08/02/1785661951-712af96d-e05b-4edf-a8b2-b3aa7537c9c7.webp"
+   },
+   {
+    "url": "https://www.kanald.ro/exclusiv-ce-nume-poarta-baietelul-lui-denis-the-motans-artistul-si-a-numit-fiul-in-memoria-tatalui-sau-de-cand-eram-mic-am-stiut-20500493",
+    "sourceTitle": "EXCLUSIV Ce nume poartă băiețelul lui Denis, The Motans. Artistul și-a numit fiul în memoria tatălui său: „De când eram mic am știut”",
+    "date": "2025-10-09",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Este numele pe care îl purta și tatăl meu, Vladimir. Toți îl alintau Vlad.",
+      "english": "It's the name my father had too, Vladimir. Everyone called him Vlad.",
+      "verified": false
+     },
+     {
+      "text": "Nu pot să redau în cuvinte, sper că o să pot măcar 1% să redau prin albumul ”La vita e bella”",
+      "english": "I can't put it into words; I hope I'll manage to convey at least 1% of it through the album 'La vita e bella'",
+      "verified": true
+     },
+     {
+      "text": "Mi-aș dori ca Tania Turtureanu să fie pe album, însă nu promit nimic.",
+      "english": "I'd like Tania Turtureanu to be on the album, but I'm not promising anything.",
+      "verified": true
+     },
+     {
+      "text": "O să fie cel mai frumos album al meu de până acum pentru că va fi dedicat copiilor mei.",
+      "english": "It will be my most beautiful album so far because it will be dedicated to my children.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "He links family to the music in one breath: the son is named after his late father, and the album is dedicated to his children.",
+     "He hedges his plans openly ('nu promit nimic', 'O să trag foarte tare să lansăm în primăvară') and admits the album needs more time ('Simt nevoia să lucrez mai mult pe el').",
+     "He uses the modesty-of-language device 'Nu pot să redau în cuvinte' together with a playful quantifier ('măcar 1%').",
+     "His evaluations are short and emphatic ('Este extraordinar.'), and he describes his sound with a self-referential brand phrase: 'în stilul ”The Motans” ... doar că actualizat'."
+    ],
+    "timestamp": null,
+    "checked": "3 of 4 quotes found on the page",
+    "thumb": "https://cdn.knd.ro/media/521/2862/1775/20500493/1/denis-the-motans-si-sotia.jpg"
+   },
+   {
+    "url": "https://www.profm.ro/stiri/denis-roabes-the-motans-a-anuntat-in-direct-ca-a-devenit-tata-din-nou-sunt-de-doua-ori-mai-fericit-246117",
+    "sourceTitle": "Denis Roabeș (The Motans) a anunțat în direct la WTFun că a devenit tată din nou: „Sunt de două ori mai fericit!”",
+    "date": "2025-10-02",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Bine v-am găsit. Fac foarte, foarte bine. Am devenit tată. Sunt de două ori mai fericit.",
+      "english": "Good to be with you. I'm doing very, very well. I've become a father. I'm twice as happy.",
+      "verified": true
+     },
+     {
+      "text": "Când iei copilul de la maternitate nu-ți dă nimeni un manual.",
+      "english": "When you take the baby home from the maternity ward, nobody gives you a manual.",
+      "verified": true
+     },
+     {
+      "text": "Aici e și magia, pentru că la fiecare e diferit. Important e să nu te sperii și să nu-ți faci așteptări nerealiste.",
+      "english": "That's where the magic is too, because it's different for everyone. The important thing is not to panic and not to have unrealistic expectations.",
+      "verified": true
+     },
+     {
+      "text": "Ne-a întrebat ce are și i-am spus că nu plânge.",
+      "english": "He asked us what was wrong and I told him the baby wasn't crying.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "He opens with a greeting ('Bine v-am găsit'), then delivers the news in a run of very short sentences. Repetition is used for emphasis ('foarte, foarte bine').",
+     "His humour is self-mocking anecdote: as a new parent he took a perfectly healthy baby to the neonatologist because it wasn't crying.",
+     "He moves from a personal anecdote to a gentle general lesson in second person ('nu-ți dă nimeni un manual', 'să nu te sperii').",
+     "This was live on the ProFM WTFun morning show. The article describes him as visibly moved ('vizibil emoționat'), and he gratefully credits family support ('Avem mare noroc că suntem ajutați de familie')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZXByb2ZtMS5yY3MtcmRzLnJv/JTJGc3RvcmFnZSUyRjIwMjUlMkYxMCUy/RjAyJTJGMjM2NjkxN18yMzY2OTE3X0Rl/bmlzLVRoZS1Nb3RhbnMtYS1kZXZlbml0/LXRhdGEtcGVudHJ1LWEtZG91YS1vYXJh/LmpwZyZ3PTY0MCZoPTQ4MCZ6Yz0xJmhh/c2g9YTYxOGFjODdlMDUzZTE1ODJlYWZkYmFlOTlkODk0MjQ=.thumb.jpg"
+   },
+   {
+    "url": "https://www.bucurestifm.ro/2024/10/31/video-denis-roabes-de-la-the-motans-viitorul-suna-bine-dar-depinde-de-noi/",
+    "sourceTitle": "VIDEO – Denis Roabeș de la The Motans: „Viitorul sună bine, dar depinde de noi”",
+    "date": "2024-10-31",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Viitorul sună bine, dar depinde de noi.",
+      "english": "The future sounds good, but it depends on us.",
+      "verified": true
+     },
+     {
+      "text": "Noul album va fi fără compromisuri.",
+      "english": "The new album will be without compromises.",
+      "verified": true
+     },
+     {
+      "text": "Fac muzica în ritmul meu, la calitatea pe care o vreau eu.",
+      "english": "I make music at my own pace, at the quality I want.",
+      "verified": true
+     },
+     {
+      "text": "Albumul se numește La Vita e Bella pentru că asta ar trebui să fie scopul nostru: să ne bucurăm de viață.",
+      "english": "The album is called La Vita e Bella because that should be our goal: to enjoy life.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "He plays on the single's title ('Viitorul sună bine') and extends it into a civic message about each person's responsibility ('Schimbarea vine de la fiecare dintre noi, pas cu pas').",
+     "He uses the inclusive 'noi' (we/us) for life lessons and the assertive 'eu' (I) when he talks about creative control.",
+     "He talks about his process in terms of no rush and perfection ('nu mă mai grăbesc', 'finisate la perfecțiune').",
+     "He moves easily from music to lifestyle topics (fasting, health and creativity) in short, explanatory sentences. The article calls the conversation friendly and sincere."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.bucurestifm.ro/wp-content/uploads/2024/10/image0-2-1-scaled.jpeg"
+   },
+   {
+    "url": "https://www.urban.ro/interviu-denis-roabes-the-motans/",
+    "sourceTitle": "Interviu Denis Roabes, The Motans: Daca vrei sa faci ceva mare, trebuie sa iesi in afara personalitatii tale. Cand intelegi ca de fapt totul porneste de la tine si trebuie sa te schimbi, totul se simp",
+    "date": "2024-08-12",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Eu nu vreau sa transform bucataria in stadion, eu vreau sa transform stadionul intr-o bucatarie.",
+      "english": "I don't want to turn the kitchen into a stadium, I want to turn the stadium into a kitchen.",
+      "verified": true
+     },
+     {
+      "text": "Daca vrei sa faci ceva mare, in primul rand trebuie sa iesi in afara personalitatii tale.",
+      "english": "If you want to do something big, first of all you have to step outside your own personality.",
+      "verified": true
+     },
+     {
+      "text": "Sa nu asculte niciun sfat. Fiecare are drumul lui.",
+      "english": "They shouldn't listen to any advice. Everyone has their own path.",
+      "verified": true
+     },
+     {
+      "text": "Pentru ca te tine fresh. E foarte benefic pentru inspiratie.",
+      "english": "Because it keeps you fresh. It's very good for inspiration.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "The recurring 'kitchen' image (he started out singing for one or two friends in a kitchen) is used as a mission statement through a mirrored-phrase reversal (kitchen → stadium / stadium → kitchen).",
+     "He mixes English loanwords into Romanian ('fresh').",
+     "The article says his years working in Moscow, where his adult working language wasn't Romanian, are 'vizibil din modul in care vorbeste' (visible in the way he speaks). Some phrasing departs from standard Romanian word o",
+     "He gives blunt, paradoxical advice in very short sentences ('Sa nu asculte niciun sfat.') and makes light fun of himself for starting his career at 26 ('batran pentru parametrii aia')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.urban.ro/wp-content/uploads/2024/08/the-motans-denis-roabes-close-up.jpg"
+   },
+   {
+    "url": "https://www.aquarelle.md/denis-de-la-the-motans-isi-ia-adio-de-la-vocea-romaniei-de-ce-nu-va-mai-fi-in-juriu-88908",
+    "sourceTitle": "Denis de la The Motans își ia adio de la Vocea României. De ce nu va mai fi în juriu",
+    "date": "2023-06-13",
+    "kind": "Social post",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Nu voi mai putea continuă în rolul de antrenor la Vocea României.",
+      "english": "I will no longer be able to continue in the role of coach on Vocea României.",
+      "verified": false
+     },
+     {
+      "text": "Totodată, profit de ocazie pentru a-mi cere iertare față de orice viitor concurent",
+      "english": "At the same time, I take this opportunity to apologise to any future contestant",
+      "verified": true
+     },
+     {
+      "text": "inboxul meu e mereu deschis. Ne vedem în fața scenei",
+      "english": "my inbox is always open. See you in front of the stage",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "This Instagram story says outright that he usually writes long posts but wants to be direct this time, so he is aware of his own long-form caption habit.",
+     "It packages bad news (leaving the show) with forward-looking news (a new album and an autumn tour, the first in three years).",
+     "It thanks the production team and fellow coaches and apologises to hypothetical future contestants, which is a courteous, humble register.",
+     "It addresses fans directly with an informal, open-door sign-off ('inboxul meu e mereu deschis', 'Ne vedem')."
+    ],
+    "timestamp": null,
+    "checked": "2 of 3 quotes found on the page",
+    "thumb": "https://www.aquarelle.md/uploads/news/88908/755_img.jpg"
+   },
+   {
+    "url": "https://hotnews.ro/?p=90013",
+    "sourceTitle": "Interviu cu Denis Roabeș, The Motans, despre Vocea României, muzică și situația din Moldova: „Eu deja am făcut unirea”",
+    "date": "2022-12-24",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Îmi place muzica de când mă cunosc, cred că ne-am găsit reciproc.",
+      "english": "I've loved music for as long as I can remember; I think we found each other.",
+      "verified": true
+     },
+     {
+      "text": "Viața e frumoasă când păstrezi lucrurile simple.",
+      "english": "Life is beautiful when you keep things simple.",
+      "verified": true
+     },
+     {
+      "text": "Rolul unui artist este să fie vocea poporului.",
+      "english": "The role of an artist is to be the voice of the people.",
+      "verified": true
+     },
+     {
+      "text": "Eu deja am făcut unirea și mi-am redobândit cetățenia de câțiva ani.",
+      "english": "I've already made the union happen; I regained my citizenship a few years ago.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "He personifies music as a partner ('ne-am găsit reciproc'), an image he repeats elsewhere (cooltneamt.ro headline: 'Eu și muzica mea ne-am găsit reciproc!').",
+     "He uses aphorism-style one-liners ('Viața e frumoasă când păstrezi lucrurile simple') that already point toward the later 'La Vita e Bella' framing.",
+     "Advice to young artists is phrased as work ethic over talent ('muncă și perseverență').",
+     "On politics (Moldova–Romania union) he answers with a witty, personal sidestep instead of a policy statement ('Eu deja am făcut unirea'). The article describes his tone on these topics as careful and indirect."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://hotnews.ro/wp-content/uploads/2024/04/image-2022-12-24-25984734-41-the-motans-denis-roabes.jpg"
+   },
+   {
+    "url": "https://www.fanatik.ro/motan-in-lacrimi-la-vocea-romaniei-irina-rimes-sunt-o-nesimtita-20243019",
+    "sourceTitle": "„Motan”, în lacrimi, la Vocea României! Irina Rimes: „Sunt o nesimțită”",
+    "date": "2022-11-25",
+    "kind": "TV appearance",
+    "language": "Romanian",
+    "context": "performance",
+    "quotes": [
+     {
+      "text": "Sunt adorabile, sunt feerice, le iubesc. Sunt geniale.",
+      "english": "They're adorable, they're magical, I love them. They're brilliant.",
+      "verified": true
+     },
+     {
+      "text": "O să rupă tot. Există o chimie între ele.",
+      "english": "They're going to smash it. There's chemistry between them.",
+      "verified": true
+     },
+     {
+      "text": "Nu m-a văzut, în genere, cineva plângând aici în România.",
+      "english": "Nobody here in Romania has really ever seen me cry.",
+      "verified": true
+     },
+     {
+      "text": "Le-am ținut pumnii și nu e rușine să plângi. Sensibilitatea nu e vulnerabilitate",
+      "english": "I kept my fingers crossed for them, and there's no shame in crying. Sensitivity isn't vulnerability",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "As coach he praises contestants with stacked superlatives in short, rhythmic sentences ('Sunt adorabile, sunt feerice, le iubesc. Sunt geniale.').",
+     "He uses Romanian youth slang ('O să rupă tot').",
+     "On camera he left his chair in tears and hugged his two contestants. He then defined the moment in a maxim ('Sensibilitatea nu e vulnerabilitate'), which became a quotable line.",
+     "He calls the tears 'lacrimi de bucurie' (tears of joy) for the contestants, framing his emotion around them rather than himself."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.fanatik.ro/wp-content/uploads/2022/11/vocea-romaniei-denis-roabes-irina-rimes.jpg"
+   },
+   {
+    "url": "https://stirileprotv.ro/stiri/interviurile-lui-vitalie/interviu-cu-denis-de-la-the-motans-cand-scriam-unele-versuri-imi-dadeau-lacrimile.html",
+    "sourceTitle": "Interviu cu Denis - The Motans: ”Când scriam unele versuri..îmi dădeau lacrimile”",
+    "date": "2020-08-27",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Nu, acum s-ar putea să nu vorbesc atât de frumos ca în piesele mele.",
+      "english": "No, right now I might not speak as beautifully as in my songs.",
+      "verified": true
+     },
+     {
+      "text": "Habar nu am. Cred că trebuie întrebat publicul, mai bine.",
+      "english": "No idea. I think you'd better ask the audience.",
+      "verified": true
+     },
+     {
+      "text": "Cum s-a întâmplat, asta deja las-o în grija Domnului, el știe.",
+      "english": "How it happened, leave that to the Lord, He knows.",
+      "verified": false
+     },
+     {
+      "text": "Da, uite cu asta am avut foarte mare noroc, am dat de oamenii potriviți la momentul potrivit.",
+      "english": "Yes, with that I was very lucky: I met the right people at the right time.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "This older source shows a lasting pattern: he deflects praise and questions about his success with very short replies ('Nu îmi explic.', 'Habar nu am').",
+     "He credits faith, luck and the audience rather than strategy, which links to his faith story.",
+     "He openly separates his spoken self from his lyrical self ('s-ar putea să nu vorbesc atât de frumos ca în piesele mele').",
+     "He hesitates and repeats words when thinking ('Nu, nu, nu'), and he mixes in English when criticising the times ('o perioadă fast-food')."
+    ],
+    "timestamp": null,
+    "checked": "3 of 4 quotes found on the page",
+    "thumb": "https://stirileprotv.ro/img/2020/08/26/210000/62144556.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&watermark=og&w=1280"
+   }
+  ],
+  "method": "Web research of public communication the researcher read; quotes checked against the pages, videos against YouTube. Observable behaviour only.",
+  "madeAt": "2026-12-11T15:19:36.943Z"
+ },
+ "gaps": [
+  {
+   "section": "emotions",
+   "question": "Which emotions do August, Versus, Jackpot, Minunata lume nouă, Oare m-ai iubi, Starea mea de bine and Înainte Să Ne Fi Născut carry? No fact ties these songs to"
+  },
+  {
+   "section": "narratives",
+   "question": "Which catalogue songs are about sudden, destructive love or urban life? The only song linked to these themes, Întâmplător, is not in our catalogue."
+  },
+  {
+   "section": "visual",
+   "question": "What does he wear, where are his videos shot, and how are they filmed? The facts only confirm that official videos exist."
+  },
+  {
+   "section": "visual",
+   "question": "Has his look changed between eras, and has the tomcat motif ever been used visually?"
+  },
+  {
+   "section": "persona",
+   "question": "Does he use humor in public, and what kind? No fact describes it."
+  },
+  {
+   "section": "cultural",
+   "question": "What are his fans called, and what slang, rituals or aesthetics do they share?"
+  },
+  {
+   "section": "cultural",
+   "question": "Is he active on TikTok or Instagram, and in which creator communities? The facts cover only YouTube and podcasts."
+  }
+ ],
+ "madeAt": "2026-12-10T20:33:56.569Z"
+}

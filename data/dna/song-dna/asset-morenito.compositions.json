@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "comp_mxjyd8z9_g9xx",
+  "createdAt": "2026-12-12T05:06:49.653Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_be6b9b20",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjy74fo_r7jz",
+  "createdAt": "2026-12-12T05:02:03.828Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_4db4ea0b",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjxb3uz_ti3h",
+  "createdAt": "2026-12-12T04:37:10.091Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_b02443d9",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjvxhos_ju9t",
+  "createdAt": "2026-12-12T03:58:35.212Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_876cee4a",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjvtimu_rf9q",
+  "createdAt": "2026-12-12T03:55:29.814Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_03be8767",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjvsoi2_95a2",
+  "createdAt": "2026-12-12T03:54:50.762Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_7bc4f5a6",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjnrgxj_iyxl",
+  "createdAt": "2026-12-12T00:09:57.367Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_27538b13",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjl0jmo_5og2",
+  "createdAt": "2026-12-11T22:53:01.920Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_82fbbc71",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjksghb_96wt",
+  "createdAt": "2026-12-11T22:46:44.591Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_38081e1f",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjkq1t8_d9n6",
+  "createdAt": "2026-12-11T22:44:52.269Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_97d7b620",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjkpofh_3r78",
+  "createdAt": "2026-12-11T22:44:34.925Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_1e2265bd",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjkp44g_gq29",
+  "createdAt": "2026-12-11T22:44:08.608Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_906abe0e",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjkn8sx_6hqs",
+  "createdAt": "2026-12-11T22:42:41.361Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_741f6441",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjiwmut_vn6e",
+  "createdAt": "2026-12-11T21:54:00.245Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_c0b590e8",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjicp6l_oei3",
+  "createdAt": "2026-12-11T21:38:30.141Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_fa5f8a07",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjhq02l_mmk8",
+  "createdAt": "2026-12-11T21:20:51.165Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_48f71d43",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjhphgg_i9i8",
+  "createdAt": "2026-12-11T21:20:27.040Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_d8a7383d",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjhoi1s_ljlp",
+  "createdAt": "2026-12-11T21:19:41.152Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_e89c3f74",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxjat001_rgsc",
+  "createdAt": "2026-12-11T18:07:13.729Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_ef77ff28",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxja4b97_2b4n",
+  "createdAt": "2026-12-11T17:48:01.915Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_84c606f9",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxja3g0m_m27v",
+  "createdAt": "2026-12-11T17:47:21.430Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_e673cf42",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj99h83_8fsr",
+  "createdAt": "2026-12-11T17:24:03.315Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_2dae328b",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj95wh3_ykmq",
+  "createdAt": "2026-12-11T17:21:16.455Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_11a8f099",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj8mbuq_n5n9",
+  "createdAt": "2026-12-11T17:06:03.266Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_ee96aaf4",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj7p4jb_zwvw",
+  "createdAt": "2026-12-11T16:40:14.135Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_b5d70c9a",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj7jkoi_ekt5",
+  "createdAt": "2026-12-11T16:35:55.122Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_b5fca070",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj6km3k_l6wn",
+  "createdAt": "2026-12-11T16:08:44.000Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_25ba0aa7",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj6kat1_s9lb",
+  "createdAt": "2026-12-11T16:08:29.365Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_c4d4a9dd",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj6btpl_6j7x",
+  "createdAt": "2026-12-11T16:01:53.961Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_c33c446a",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj5vrrb_ss7j",
+  "createdAt": "2026-12-11T15:49:24.935Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_565e452b",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj5hp0v_5niu",
+  "createdAt": "2026-12-11T15:38:28.207Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_8d33d4bc",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj5dvx3_o19p",
+  "createdAt": "2026-12-11T15:35:30.519Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_1b7edefd",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj4u5fr_fl6s",
+  "createdAt": "2026-12-11T15:20:09.735Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_d886155a",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj4ttrd_5rcf",
+  "createdAt": "2026-12-11T15:19:54.601Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_2f2fb412",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj4tlr1_uep1",
+  "createdAt": "2026-12-11T15:19:44.221Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_0abd57a8",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj4n7ty_d6ue",
+  "createdAt": "2026-12-11T15:14:46.246Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_174ed218",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj3oh0v_qdk5",
+  "createdAt": "2026-12-11T14:47:45.199Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_d19d2bff",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj3nc2p_m81t",
+  "createdAt": "2026-12-11T14:46:52.129Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_b202826a",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj361io_n0zy",
+  "createdAt": "2026-12-11T14:33:25.296Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_351ee2b0",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj2uq2y_m2mj",
+  "createdAt": "2026-12-11T14:24:37.258Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_13882af3",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj2m9sd_w72o",
+  "createdAt": "2026-12-11T14:18:02.893Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_00c98c38",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj2kk91_w79q",
+  "createdAt": "2026-12-11T14:16:43.141Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_d41d9e62",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj2i8lc_5v4z",
+  "createdAt": "2026-12-11T14:14:54.720Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_856f8db9",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj23oma_pdi9",
+  "createdAt": "2026-12-11T14:03:35.650Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_474d96c1",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ },
+ {
+  "id": "comp_mxj22jru_a397",
+  "createdAt": "2026-12-11T14:02:42.714Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "asset-morenito",
+   "audioHash": "deadbeef",
+   "title": "Build & release",
+   "artist": "INNA",
+   "start": 38,
+   "end": 52,
+   "duration": 14,
+   "syncCues": [
+    {
+     "time": 45,
+     "type": "Visual reveal",
+     "description": "Cut on beat arrival"
+    }
+   ],
+   "affordances": [
+    "Transformation"
+   ],
+   "musicalCharacter": "",
+   "contour": ""
+  },
+  "target": {
+   "id": "note_c17f1899",
+   "type": "note",
+   "title": "Sunset pool transition"
+  }
+ }
+]

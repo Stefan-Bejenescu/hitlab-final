@@ -1,0 +1,841 @@
+{
+ "emotions": [
+  {
+   "word": "Solidarity",
+   "meaning": "The core message is 'you are not alone', so content should show people supporting each other rather than winning.",
+   "songs": [
+    "Amnesia"
+   ],
+   "evidence": [
+    {
+     "text": "The emotional core is solidarity with people who are struggling: the message is 'you are not alone' rather than triumph.",
+     "quote": "I just wanted to give a voice to people who struggle, because I know very well what it means.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Roxen \"Amnesia\" | Romania Eurovision 2021 Interview",
+      "url": "https://www.youtube.com/watch?v=HjJL_ip44rc"
+     }
+    },
+    {
+     "text": "Mental health and self-neglect are signature themes. \"Amnesia\" names the problem as \"self-love amnesia\".",
+     "quote": "A dark ballad, the song's lyrics discuss combatting self-neglection in modern society, referring to this phenomenon as \"self-love amnesia\".",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Amnesia (Roxen song)",
+      "url": "https://en.wikipedia.org/wiki/Amnesia_(Roxen_song)"
+     }
+    },
+    {
+     "text": "Her fan bond is built on shared struggle. Openness about mental health is what she says connected her to her community.",
+     "quote": "I really do care a lot about my community, and I tried to be present as much as I could.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    }
+   ],
+   "support": 3,
+   "status": "sourced"
+  },
+  {
+   "word": "Vulnerable",
+   "meaning": "She shares weakness openly, so content works best when it shows real, unpolished moments of struggle.",
+   "songs": [
+    "Amnesia"
+   ],
+   "evidence": [
+    {
+     "text": "Her most visible work leans dark, melancholic and vulnerable rather than euphoric, even when it is wrapped in a beat-driven production.",
+     "quote": "Musically, \"Amnesia\" has been described as a \"dark\" and \"melancholic\" ballad",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Amnesia (Roxen song)",
+      "url": "https://en.wikipedia.org/wiki/Amnesia_(Roxen_song)"
+     }
+    },
+    {
+     "text": "She presents herself unscripted and speaks openly about mental health. Authenticity is central to how she relates to fans.",
+     "quote": "Presenting herself without a script in front of everyone, opting for humanity, and speaking openly about mental health",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    },
+    {
+     "text": "Her health history (a Lyme disease diagnosis at 14) is publicly connected to her music. This is sensitive but authentic storytelling material.",
+     "quote": "Inspiration also came from the singer's emotional state after being diagnosed with lyme disease at the age of 14.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Amnesia (Roxen song)",
+      "url": "https://en.wikipedia.org/wiki/Amnesia_(Roxen_song)"
+     }
+    }
+   ],
+   "support": 3,
+   "status": "sourced"
+  },
+  {
+   "word": "Melancholic",
+   "meaning": "Her best-known work sits in dark, sad moods even over a beat, so content can hold a slow, heavy mood instead of forcing energy.",
+   "songs": [
+    "Amnesia"
+   ],
+   "evidence": [
+    {
+     "text": "Her most visible work leans dark, melancholic and vulnerable rather than euphoric, even when it is wrapped in a beat-driven production.",
+     "quote": "Musically, \"Amnesia\" has been described as a \"dark\" and \"melancholic\" ballad",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Amnesia (Roxen song)",
+      "url": "https://en.wikipedia.org/wiki/Amnesia_(Roxen_song)"
+     }
+    },
+    {
+     "text": "Mental health and self-neglect are signature themes. \"Amnesia\" names the problem as \"self-love amnesia\".",
+     "quote": "A dark ballad, the song's lyrics discuss combatting self-neglection in modern society, referring to this phenomenon as \"self-love amnesia\".",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Amnesia (Roxen song)",
+      "url": "https://en.wikipedia.org/wiki/Amnesia_(Roxen_song)"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Heartbroken",
+   "meaning": "Love that is not returned recurs in her titles, so content can carry the sting of loving someone who does not love back.",
+   "songs": [
+    "You Don't Love Me"
+   ],
+   "evidence": [
+    {
+     "text": "Her first EP frames her themes as love, loss and self-discovery, in both Romanian and English.",
+     "quote": "The seven-track record features songs in both Romanian and English and explores themes including love, loss and self-discovery.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Roxen (singer)",
+      "url": "https://en.wikipedia.org/wiki/Roxen_(singer)"
+     }
+    },
+    {
+     "text": "Heartbreak and unreciprocated love recur in her titles (\"You Don't Love Me\", \"How to Break a Heart\"), which points to romantic pain as a dependable thematic lane.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Roxen (singer)",
+      "url": "https://en.wikipedia.org/wiki/Roxen_(singer)"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Dreamy",
+   "meaning": "Her voice is described as ethereal and her sound as dreamy, which suits soft, atmospheric, close-up content.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "The press describes her vocals as ethereal, which suits atmospheric, intimate creative treatments.",
+     "quote": "known for her ethereal vocals and genre-blending sound",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    },
+    {
+     "text": "The official channel describes her as a complex artist built around a dreamy sound and a rich, distinctive voice. Voice-led storytelling fits the official brand language.",
+     "quote": "Roxen is a complex artist with a dreamy sound and a rich, profound, unique voice.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "ROXEN - YouTube",
+      "url": "https://www.youtube.com/@roxenofficial/about"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  }
+ ],
+ "narratives": [
+  {
+   "title": "Forgetting yourself",
+   "description": "Neglecting your own needs, then remembering to care for yourself again.",
+   "songs": [
+    "Amnesia"
+   ],
+   "photo": "woman alone mirror reflection",
+   "evidence": [
+    {
+     "text": "Mental health and self-neglect are signature themes. \"Amnesia\" names the problem as \"self-love amnesia\".",
+     "quote": "A dark ballad, the song's lyrics discuss combatting self-neglection in modern society, referring to this phenomenon as \"self-love amnesia\".",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Amnesia (Roxen song)",
+      "url": "https://en.wikipedia.org/wiki/Amnesia_(Roxen_song)"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "You're not alone",
+   "description": "Someone who struggles finds others who understand and stand with them.",
+   "songs": [
+    "Amnesia"
+   ],
+   "photo": "friends comforting each other",
+   "evidence": [
+    {
+     "text": "The emotional core is solidarity with people who are struggling: the message is 'you are not alone' rather than triumph.",
+     "quote": "I just wanted to give a voice to people who struggle, because I know very well what it means.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Roxen \"Amnesia\" | Romania Eurovision 2021 Interview",
+      "url": "https://www.youtube.com/watch?v=HjJL_ip44rc"
+     }
+    },
+    {
+     "text": "Mental health and self-neglect are signature themes. \"Amnesia\" names the problem as \"self-love amnesia\".",
+     "quote": "A dark ballad, the song's lyrics discuss combatting self-neglection in modern society, referring to this phenomenon as \"self-love amnesia\".",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Amnesia (Roxen song)",
+      "url": "https://en.wikipedia.org/wiki/Amnesia_(Roxen_song)"
+     }
+    },
+    {
+     "text": "Her fan bond is built on shared struggle. Openness about mental health is what she says connected her to her community.",
+     "quote": "I really do care a lot about my community, and I tried to be present as much as I could.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Unreturned love",
+   "description": "Loving someone who does not love you back.",
+   "songs": [
+    "You Don't Love Me"
+   ],
+   "photo": "sad woman phone alone",
+   "evidence": [
+    {
+     "text": "Heartbreak and unreciprocated love recur in her titles (\"You Don't Love Me\", \"How to Break a Heart\"), which points to romantic pain as a dependable thematic lane.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Roxen (singer)",
+      "url": "https://en.wikipedia.org/wiki/Roxen_(singer)"
+     }
+    }
+   ],
+   "status": "inferred"
+  },
+  {
+   "title": "Self-discovery",
+   "description": "Working out who you are through love and loss.",
+   "songs": [],
+   "photo": "young woman thinking window",
+   "evidence": [
+    {
+     "text": "Her first EP frames her themes as love, loss and self-discovery, in both Romanian and English.",
+     "quote": "The seven-track record features songs in both Romanian and English and explores themes including love, loss and self-discovery.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Roxen (singer)",
+      "url": "https://en.wikipedia.org/wiki/Roxen_(singer)"
+     }
+    }
+   ],
+   "status": "sourced"
+  }
+ ],
+ "cultural": [
+  {
+   "name": "Eurovision fan community",
+   "description": "Engaged, high-expectation fans who already follow and meet her.",
+   "status": "established",
+   "communities": [
+    "ROXEN community",
+    "Romanian ESC Community"
+   ],
+   "codes": [
+    "pre-party fan meetups",
+    "photos with fans"
+   ],
+   "references": [
+    "Eurovision",
+    "Eurovision pre-party in Madrid",
+    "representing Romania"
+   ],
+   "creators": [
+    "Eurovision fan accounts"
+   ],
+   "opportunity": "Seed releases first to Eurovision fan accounts and turn fan meetups into shareable photo and video moments.",
+   "evidence": [
+    {
+     "text": "Representing Romania at Eurovision made her a national figure. She describes it as carrying the country's expectations.",
+     "quote": "because it wasn’t about me. It was about our country, and everyone had huge expectations",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    },
+    {
+     "text": "She actively cultivates a named fan community and meets fans at events such as the Eurovision pre-party in Madrid.",
+     "quote": "it was amazing to meet some people who are part of the ROXEN community and take pics together",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    },
+    {
+     "text": "The Romanian Eurovision fan community is a high-expectation, highly engaged constituency around her.",
+     "quote": "especially people from the Romanian ESC Community",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Mental health openness",
+   "description": "Her fan bond rests on openly shared struggle.",
+   "status": "established",
+   "communities": [
+    "ROXEN community"
+   ],
+   "codes": [
+    "'you are not alone' messaging",
+    "unscripted honesty"
+   ],
+   "references": [
+    "self-love amnesia"
+   ],
+   "creators": [
+    "fan accounts",
+    "creators who speak openly about mental health"
+   ],
+   "opportunity": "Invite fans and creators to share how they remember to care for themselves, using 'Amnesia' as the sound.",
+   "evidence": [
+    {
+     "text": "The emotional core is solidarity with people who are struggling: the message is 'you are not alone' rather than triumph.",
+     "quote": "I just wanted to give a voice to people who struggle, because I know very well what it means.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Roxen \"Amnesia\" | Romania Eurovision 2021 Interview",
+      "url": "https://www.youtube.com/watch?v=HjJL_ip44rc"
+     }
+    },
+    {
+     "text": "Mental health and self-neglect are signature themes. \"Amnesia\" names the problem as \"self-love amnesia\".",
+     "quote": "A dark ballad, the song's lyrics discuss combatting self-neglection in modern society, referring to this phenomenon as \"self-love amnesia\".",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Amnesia (Roxen song)",
+      "url": "https://en.wikipedia.org/wiki/Amnesia_(Roxen_song)"
+     }
+    },
+    {
+     "text": "She presents herself unscripted and speaks openly about mental health. Authenticity is central to how she relates to fans.",
+     "quote": "Presenting herself without a script in front of everyone, opting for humanity, and speaking openly about mental health",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    },
+    {
+     "text": "Her fan bond is built on shared struggle. Openness about mental health is what she says connected her to her community.",
+     "quote": "I really do care a lot about my community, and I tried to be present as much as I could.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Romanian festival culture",
+   "description": "Home-market live culture she names as meaningful.",
+   "status": "established",
+   "communities": [
+    "Romanian festival-goers"
+   ],
+   "codes": [
+    "festival live moments"
+   ],
+   "references": [
+    "Electric Castle",
+    "Cluj-Napoca"
+   ],
+   "creators": [
+    "festival content creators"
+   ],
+   "opportunity": "Build home-market activations around Electric Castle and Cluj, filming live and fan moments on site.",
+   "evidence": [
+    {
+     "text": "She is a Cluj-Napoca-born Romanian artist who releases in both Romanian and English. This bilingual output lets her serve the home market and export at the same time.",
+     "quote": "features songs in both Romanian and English",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Roxen (singer)",
+      "url": "https://en.wikipedia.org/wiki/Roxen_(singer)"
+     }
+    },
+    {
+     "text": "She is rooted in Romanian festival culture and names Cluj's Electric Castle as a meaningful place, a natural fit for home-market live activations.",
+     "quote": "I love Electric Castle",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "ROXEN | Metal Magazine",
+      "url": "https://metalmagazine.eu/en/post/roxen"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Deep house and dance",
+   "description": "Critics place her sound here; remixes extend singles.",
+   "status": "opportunity",
+   "communities": [
+    "deep house listeners",
+    "dance-pop listeners"
+   ],
+   "codes": [
+    "remixes and alternative versions"
+   ],
+   "references": [
+    "deep house",
+    "electropop",
+    "dance-pop"
+   ],
+   "creators": [
+    "DJs",
+    "remixers",
+    "dance creators"
+   ],
+   "opportunity": "Commission remixes and seed them with DJs and dance creators to reach electronic audiences.",
+   "evidence": [
+    {
+     "text": "Remixes and alternative versions are a standard extension tactic for her singles.",
+     "quote": "\"Cenușă\" was subsequently issued in several alternative and remixed versions.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Roxen (singer)",
+      "url": "https://en.wikipedia.org/wiki/Roxen_(singer)"
+     }
+    },
+    {
+     "text": "Genres on Wikidata: deep house, pop music.",
+     "quote": null,
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Wikidata: Roxen",
+      "url": "https://www.wikidata.org/wiki/Q84850732"
+     }
+    },
+    {
+     "text": "A pop singer-songwriter whose catalogue spans electropop, dance-pop and deep house, with piano training behind her vocals.",
+     "quote": "Genres: Pop; Electropop; Dance-pop; Deep house",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Roxen (singer)",
+      "url": "https://en.wikipedia.org/wiki/Roxen_(singer)"
+     }
+    },
+    {
+     "text": "Critics have framed her core sound as deep house and drawn comparisons to Dua Lipa and Billie Eilish, which gives an easy shorthand for international pitching.",
+     "quote": "Her music style has been deemed as deep house by music critics, and her appearance compared to Billie Eilish and Dua Lipa.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Roxen | Own Eurovision Song Contest Wiki | Fandom",
+      "url": "https://ownesc.fandom.com/wiki/Roxen"
+     }
+    }
+   ],
+   "basis": "sourced"
+  }
+ ],
+ "visual": {
+  "traits": [
+   {
+    "aspect": "styling",
+    "label": "Eilish-meets-Lipa styling",
+    "text": "Style Roxen between Billie Eilish's alt-pop edge and Dua Lipa's polished mainstream pop look, since that is the shorthand critics consistently reach for when describing her appearance.",
+    "recurs": "Repeated press and critic comparisons of her appearance to Billie Eilish and Dua Lipa",
+    "years": null,
+    "evidence": [
+     {
+      "text": "Her look has been compared to Billie Eilish and Dua Lipa, which suggests a contemporary, alt-pop-meets-mainstream styling reference.",
+      "quote": "compared her music style and appearance to that of Dua Lipa and Billie Eilish",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.6,
+      "source": {
+       "title": "Roxen | Own Eurovision Song Contest Wiki | Fandom",
+       "url": "https://ownesc.fandom.com/wiki/Roxen"
+      }
+     },
+     {
+      "text": "Critics have framed her core sound as deep house and drawn comparisons to Dua Lipa and Billie Eilish, which gives an easy shorthand for international pitching.",
+      "quote": "Her music style has been deemed as deep house by music critics, and her appearance compared to Billie Eilish and Dua Lipa.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.65,
+      "source": {
+       "title": "Roxen | Own Eurovision Song Contest Wiki | Fandom",
+       "url": "https://ownesc.fandom.com/wiki/Roxen"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "attitude",
+    "label": "Unscripted, unguarded presence",
+    "text": "Let Roxen appear unscripted and emotionally open rather than posed, and keep unpolished, human moments in the cut, because openness is how she relates to her community.",
+    "recurs": "Her self-presentation 'without a script in front of everyone' and her repeated openness with the community about mental health",
+    "years": null,
+    "evidence": [
+     {
+      "text": "She presents herself unscripted and speaks openly about mental health. Authenticity is central to how she relates to fans.",
+      "quote": "Presenting herself without a script in front of everyone, opting for humanity, and speaking openly about mental health",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "ROXEN | Metal Magazine",
+       "url": "https://metalmagazine.eu/en/post/roxen"
+      }
+     },
+     {
+      "text": "Her fan bond is built on shared struggle. Openness about mental health is what she says connected her to her community.",
+      "quote": "I really do care a lot about my community, and I tried to be present as much as I could.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "ROXEN | Metal Magazine",
+       "url": "https://metalmagazine.eu/en/post/roxen"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ],
+  "eras": [],
+  "rejected": [
+   {
+    "observation": "Roxen in black outfits against contemporary dancers in white",
+    "why": "one-off: a single flagship video's wardrobe concept, not shown to recur"
+   },
+   {
+    "observation": "Empty National Theatre Bucharest as a setting",
+    "why": "one-off: the location of one video"
+   },
+   {
+    "observation": "Choreography-led, theatrical staging with contemporary dancers",
+    "why": "one-off: the concept of one video; no other releases described"
+   },
+   {
+    "observation": "Face of a hair-colour brand, suggesting a bankable hair and beauty image",
+    "why": "one-off: a single brand collaboration, inferred, with no specific hair look described"
+   },
+   {
+    "observation": "Electric Castle and Romanian festival culture",
+    "why": "wrong aspect: a place she loves, with no evidence she is shown there in visuals"
+   },
+   {
+    "observation": "Dark, melancholic, ethereal mood",
+    "why": "wrong aspect: describes her sound and vocals, not how images are lit, graded or framed"
+   },
+   {
+    "observation": "Stripped live sessions and covers circulating on TikTok",
+    "why": "wrong aspect: a content format and distribution route, with no visual treatment described"
+   },
+   {
+    "observation": "2025 move to Universal Music Romania and shift towards electronic dance music",
+    "why": "generic: a musical and label change, with no new look described, so no visual era can be defined"
+   }
+  ],
+  "madeAt": "2026-12-11T10:29:31.272Z"
+ },
+ "persona": {
+  "words": [
+   "Open",
+   "Earnest",
+   "Warm"
+  ],
+  "summary": "Roxen communicates unscripted and speaks openly about mental health, presenting herself as someone who has struggled too. Small personal details such as her seven cats keep the voice warm and relatable.",
+  "traits": [
+   {
+    "aspect": "tone",
+    "label": "Candid and plain",
+    "text": "She names struggle directly and links her songs to her own experience, including her Lyme disease diagnosis at 14.",
+    "write": [
+     "Name the feeling plainly; avoid motivational slogans",
+     "Lead with 'you are not alone', not triumph",
+     "Treat her health history with care and only use what she has shared"
+    ],
+    "evidence": [
+     {
+      "text": "The emotional core is solidarity with people who are struggling: the message is 'you are not alone' rather than triumph.",
+      "quote": "I just wanted to give a voice to people who struggle, because I know very well what it means.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "Roxen \"Amnesia\" | Romania Eurovision 2021 Interview",
+       "url": "https://www.youtube.com/watch?v=HjJL_ip44rc"
+      }
+     },
+     {
+      "text": "She presents herself unscripted and speaks openly about mental health. Authenticity is central to how she relates to fans.",
+      "quote": "Presenting herself without a script in front of everyone, opting for humanity, and speaking openly about mental health",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "ROXEN | Metal Magazine",
+       "url": "https://metalmagazine.eu/en/post/roxen"
+      }
+     },
+     {
+      "text": "Her health history (a Lyme disease diagnosis at 14) is publicly connected to her music. This is sensitive but authentic storytelling material.",
+      "quote": "Inspiration also came from the singer's emotional state after being diagnosed with lyme disease at the age of 14.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "Amnesia (Roxen song)",
+       "url": "https://en.wikipedia.org/wiki/Amnesia_(Roxen_song)"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "presence",
+    "label": "Unscripted, voice-first",
+    "text": "She appears without a script, and stripped live sessions and covers travel well on TikTok.",
+    "write": [
+     "Favour stripped live vocal takes over polished edits",
+     "Keep on-camera moments loose and unscripted",
+     "Let her voice carry the clip"
+    ],
+    "evidence": [
+     {
+      "text": "She presents herself unscripted and speaks openly about mental health. Authenticity is central to how she relates to fans.",
+      "quote": "Presenting herself without a script in front of everyone, opting for humanity, and speaking openly about mental health",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "ROXEN | Metal Magazine",
+       "url": "https://metalmagazine.eu/en/post/roxen"
+      }
+     },
+     {
+      "text": "Live sessions and covers, such as a \"Money Money\" live session and a \"Peaches\" cover, circulate on TikTok through fan accounts. Stripped vocal content travels well.",
+      "quote": "Roxen live-Peaches cover",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.65,
+      "source": {
+       "title": "Roxen Live TikTok",
+       "url": "https://www.tiktok.com/discover/roxen-live-tiktok"
+      }
+     },
+     {
+      "text": "The official channel describes her as a complex artist built around a dreamy sound and a rich, distinctive voice. Voice-led storytelling fits the official brand language.",
+      "quote": "Roxen is a complex artist with a dreamy sound and a rich, profound, unique voice.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "ROXEN - YouTube",
+       "url": "https://www.youtube.com/@roxenofficial/about"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "relationship",
+    "label": "Caring named community",
+    "text": "She cultivates the ROXEN community, meets fans in person, and is amplified by fan accounts and peers.",
+    "write": [
+     "Address the ROXEN community by name",
+     "Feature fan accounts and fan meetups",
+     "She uses all pronouns; she/her is used in reference sources, never misgender"
+    ],
+    "evidence": [
+     {
+      "text": "Roxen came out as non-binary and uses all pronouns. Communications should respect this; she/her is used in reference sources.",
+      "quote": "Roxen came out as non-binary and has stated that she uses all pronouns.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "https://en.wikipedia.org/w/index.php?title=Roxen_%28singer%29&action=raw",
+       "url": "https://en.wikipedia.org/w/index.php?title=Roxen_%28singer%29&action=raw"
+      }
+     },
+     {
+      "text": "Personal details she shares in interviews, such as not eating meat and having seven cats, give relatable, warm talking points.",
+      "quote": "her seven cats, why she doesn't eat meat",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "Roxen \"Amnesia\" | Romania Eurovision 2021 Interview",
+       "url": "https://www.youtube.com/watch?v=HjJL_ip44rc"
+      }
+     },
+     {
+      "text": "She actively cultivates a named fan community and meets fans at events such as the Eurovision pre-party in Madrid.",
+      "quote": "it was amazing to meet some people who are part of the ROXEN community and take pics together",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "ROXEN | Metal Magazine",
+       "url": "https://metalmagazine.eu/en/post/roxen"
+      }
+     },
+     {
+      "text": "Her fan bond is built on shared struggle. Openness about mental health is what she says connected her to her community.",
+      "quote": "I really do care a lot about my community, and I tried to be present as much as I could.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "ROXEN | Metal Magazine",
+       "url": "https://metalmagazine.eu/en/post/roxen"
+      }
+     },
+     {
+      "text": "Dedicated fan accounts, and support from peers such as INNA, amplify her on TikTok.",
+      "quote": "Susțineți Roxen",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "ROXEN - Amnesia | TikTok",
+       "url": "https://www.tiktok.com/music/Amnesia-6934740872940488705"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ]
+ },
+ "gaps": [
+  {
+   "section": "emotions",
+   "question": "What moods do Parte Din Tine, Ce-Ţi Cântă Dragostea, Spune-Mi, Dincolo de Marte, Wonderland, Cin Cin, Cauta-ma iubire and Nu pot să te repar carry?"
+  },
+  {
+   "section": "narratives",
+   "question": "What are the lyrics and stories of the Romanian-language catalogue songs?"
+  },
+  {
+   "section": "visual",
+   "question": "How has her look changed over time, including any new look with the 2025 move towards electronic dance music?"
+  },
+  {
+   "section": "visual",
+   "question": "Which song is the flagship black-and-white theatre visual for, and what do her other videos look like?"
+  },
+  {
+   "section": "persona",
+   "question": "Does she use humor in public communication, and in what style?"
+  },
+  {
+   "section": "cultural",
+   "question": "Is she actively part of electronic or club scenes, and which TikTok creator communities already use her songs?"
+  }
+ ],
+ "madeAt": "2026-12-10T20:34:37.330Z"
+}

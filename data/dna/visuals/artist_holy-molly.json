@@ -1,0 +1,64 @@
+{
+ "photos": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Holy_molly.jpg/960px-Holy_molly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Holy_molly.jpg",
+   "credit": "Im.not.mada",
+   "licence": "CC BY-SA 4.0",
+   "year": 2021,
+   "title": "Holy molly",
+   "solo": true,
+   "portrait": true
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Holy_Molly_at_The_Artist_Awards_2021.jpg/960px-Holy_Molly_at_The_Artist_Awards_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Holy_Molly_at_The_Artist_Awards_2021.jpg",
+   "credit": "Global Records, LLC",
+   "licence": "CC BY-SA 4.0",
+   "year": 2021,
+   "title": "Holy Molly at The Artist Awards 2021",
+   "solo": true,
+   "portrait": true
+  }
+ ],
+ "frames": [],
+ "releases": [
+  {
+   "title": "aproape:",
+   "year": 2026,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fb9c7959bc2530b2d6bf2e867793782/1000x1000-000000-80-0-0.jpg",
+   "type": "ep"
+  },
+  {
+   "title": "Talk To You Later",
+   "year": 2025,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0551d360452abce7d0891145d44f7df/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  },
+  {
+   "title": "Liliac",
+   "year": 2023,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b27870c15c578a4f4629dec5d6a88255/1000x1000-000000-80-0-0.jpg",
+   "type": "ep"
+  },
+  {
+   "title": "Boys oh Boys",
+   "year": 2022,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb240fa1d55e0ae047f03a234602a931/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  },
+  {
+   "title": "Back To Her",
+   "year": 2020,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc516b9ac7924dfe2850645854277693/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  },
+  {
+   "title": "Menage A Trois",
+   "year": 2019,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/59adafa2d8d30756a59696de9bf33a25/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  }
+ ],
+ "at": "2026-12-11T10:20:07.652Z"
+}

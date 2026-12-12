@@ -1,0 +1,43 @@
+{
+ "photos": [],
+ "frames": [],
+ "releases": [
+  {
+   "title": "Yesterday",
+   "year": 2026,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb96c541b4eb414bf5a9eb77708d1e54/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  },
+  {
+   "title": "I Did",
+   "year": 2025,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c31bf8d1fe2e7b78e68def3ae3abb46/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  },
+  {
+   "title": "Bad Girls",
+   "year": 2023,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1468068caab1a39921535749b2e7d99a/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  },
+  {
+   "title": "Too Deep",
+   "year": 2022,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/26bbf6b203a7772b43ff72d5ebbca5e3/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  },
+  {
+   "title": "Papa",
+   "year": 2021,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2fc3c70687b8e24e13c89f2394556433/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  },
+  {
+   "title": "VKTM",
+   "year": 2020,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f83cbdf41c99500a787a67eca1ac4268/1000x1000-000000-80-0-0.jpg",
+   "type": "single"
+  }
+ ],
+ "at": "2026-12-11T10:19:46.814Z"
+}

@@ -1,0 +1,176 @@
+// End to end: the real server on a copy of the data, with a stand-in for the Claude Code CLI that calls the Dots' tools
+// through the MCP endpoint exactly as the CLI would. No model, no paid calls.
+import { test, before, after } from "node:test";
+import assert from "node:assert/strict";
+import { spawn, execFileSync, type ChildProcess } from "node:child_process";
+import { cpSync, mkdtempSync, mkdirSync, readFileSync, writeFileSync, existsSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), ".."), DATA = mkdtempSync(join(tmpdir(), "hitlab-test-"));
+const SCRIPT = join(DATA, "script.json"), LOG = join(DATA, "log.json"), PORT = 4300 + Math.floor(Math.random() * 500), BASE = `http://localhost:${PORT}`;
+const BOARD = "a61a9ef3-3aa3", SONG = "3c97d4ae-2d31", SONG_CARD = "5a524c17-9c69";
+const FFMPEG = "D:/HackStage/audience-simulator/tools/ffmpeg/ffmpeg.exe";
+let server: ChildProcess;
+
+const api = async (path: string, body?: unknown) => { const r = await fetch(BASE + path, body === undefined ? {} : { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }); const j: any = await r.json(); if (!r.ok) throw new Error(j.error); return j; };
+async function turn(dot: string, script: unknown[], ask: Record<string, unknown>) {
+  writeFileSync(SCRIPT, JSON.stringify(script)); rmSync(LOG, { force: true });
+  const before = (await api(`/api/thread?board=${BOARD}&dot=${dot}`)).messages.length;
+  await api("/api/ask", { board: BOARD, dot, ...ask });
+  for (let k = 0; k < 600; k++) {
+    const t = await api(`/api/thread?board=${BOARD}&dot=${dot}`);
+    if (t.messages.length >= before + 2 && !t.running) return { reply: t.messages.at(-1), log: existsSync(LOG) ? JSON.parse(readFileSync(LOG, "utf8")) : null };
+    await new Promise((r) => setTimeout(r, 100));
+  }
+  throw new Error("The turn did not finish.");
+}
+const board = () => api(`/api/boards/${BOARD}`);
+
+before(async () => {
+  mkdirSync(join(DATA, "files"), { recursive: true });
+  cpSync(join(ROOT, "data", "db.json"), join(DATA, "db.json"));
+  cpSync(join(ROOT, "data", "knowledge.db"), join(DATA, "knowledge.db"));
+  cpSync(join(ROOT, "data", "files", SONG), join(DATA, "files", SONG));
+  // a 6-second test video with a tone, registered as an asset on the board
+  execFileSync(FFMPEG, ["-y", "-v", "error", "-f", "lavfi", "-i", "testsrc2=size=640x360:rate=30:duration=6", "-f", "lavfi", "-i", "sine=frequency=440:duration=6", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", "-f", "mp4", join(DATA, "files", "testclip-0001")]);
+  const db = JSON.parse(readFileSync(join(DATA, "db.json"), "utf8"));
+  db.assets["testclip-0001"] = { id: "testclip-0001", kind: "video", name: "Test clip", type: "video/mp4", made: Date.now(), dur: 6, w: 640, h: 360 };
+  const B = db.boards[BOARD]; delete B.ideaZone; // start from the project's own cards, whatever the live board holds now
+  B.items = B.items.filter((i: any) => ["label", "artist", "song", "audience"].includes(i.t) || i.t === "link");
+  const kept = new Set(B.items.filter((i: any) => i.t !== "link").map((i: any) => i.id)); B.items = B.items.filter((i: any) => i.t !== "link" || (kept.has(i.from) && kept.has(i.to)));
+  db.boards[BOARD].assets.push("testclip-0001");
+  db.boards[BOARD].items.push({ id: "clipcard-0001", t: "vid", a: "testclip-0001", x: 0, y: 600, w: 260, h: 146 });
+  writeFileSync(join(DATA, "db.json"), JSON.stringify(db));
+  server = spawn(process.execPath, [join(ROOT, "server", "main.ts")], { env: { ...process.env, HITLAB_DATA: DATA, PORT: String(PORT), HITLAB_CLAUDE: join(ROOT, "tests", "fake-claude.ts"), HITLAB_AGY: join(ROOT, "tests", "fake-agy.ts"), FAKE_CLAUDE_SCRIPT_FILE: SCRIPT, FAKE_CLAUDE_LOG: LOG, ANTHROPIC_BASE_URL: "http://should-not-leak" }, stdio: ["ignore", "pipe", "inherit"] });
+  await new Promise<void>((ok) => server.stdout!.on("data", (d) => String(d).includes("running") && ok()));
+});
+after(() => { server?.kill(); });
+
+test("the CLI gets only the Dot's tools, no secrets, and the job in its prompt", async () => {
+  const { reply, log } = await turn("byte", [{ name: "kb_pack" }, { name: "board_read" }], { recipe: "ideas" });
+  assert.equal(reply.from, "dot"); assert.ok(!reply.error, reply.text);
+  assert.equal(log.args.tools, ""); assert.equal(log.args.allowed, "mcp__hitlab"); assert.equal(log.args.effort, "high");
+  assert.deepEqual(log.env, [], "no API keys or Anthropic settings reach the CLI");
+  assert.ok(log.tools.includes("web_search") && log.tools.includes("kb_add_facts") && !log.tools.includes("snippet_cut") && !log.tools.includes("edit_build"));
+  assert.match(log.prompt, /<job>[\s\S]*Suggest content ideas/); assert.match(log.prompt, /Artist: INNA \{artist:inna\}/);
+  assert.match(log.calls[0].text, /INNA/); assert.ok(log.calls[0].text.length > 3000, "the artist pack is substantial");
+  assert.match(log.calls[1].text, /song "INNA - Morenito"/);
+});
+
+test("Echo measures the song and cuts snippets onto the board, linked to the song", async () => {
+  const { reply, log } = await turn("echo", [{ name: "song_analysis" }, { name: "snippet_cut", args: { start: 40, end: 52, name: "The hook", kind: "hook", why: "drop" } }, { name: "snippet_cut", args: { start: 40, end: 400, name: "Too long", kind: "loop" } }], { recipe: "moments" });
+  assert.ok(!log.calls[0].isError, log.calls[0].text);
+  const a = JSON.parse(log.calls[0].text); assert.ok(a.bpm > 60 && a.bpm < 200); assert.ok(a.sections.length >= 2); assert.ok(a.hooks.length >= 1);
+  assert.ok(!log.calls[1].isError); assert.ok(log.calls[2].isError, "a snippet past the end of the song is refused"); assert.match(log.calls[2].text, /136/);
+  assert.equal(reply.cards.length, 1);
+  const b = await board(), part = b.items.find((i: any) => i.id === reply.cards[0]);
+  assert.equal(part.t, "part"); assert.equal(part.by, "echo"); assert.equal(part.s, 40);
+  assert.ok(b.items.some((i: any) => i.t === "link" && i.from === SONG_CARD && i.to === part.id));
+  assert.ok(!log.tools.includes("web_search"));
+});
+
+test("Byte fills the board with grounded Idea cards in a grid; invented facts and moments are refused", async () => {
+  const inna = await api("/api/kb/get?id=artist:inna"), hit = "f" + (Object.values(inna.topics)[0] as any)[0].id;
+  const idea = (n: number, extra: Record<string, unknown> = {}) => ({ name: "idea_create", args: { title: `Idea ${n}`, summary: `A grounded idea number ${n}.`, hook: "Two dancers mirror each other.", mechanic: "Mirror the move on the drop.", why: "Her audience dances.", friction: "low", facts: [hit], song_start: 10, song_end: 22, moment_label: "Drop", tags: ["dance"], ...extra } });
+  const { reply, log } = await turn("byte", [
+    { name: "kb_search", args: { query: "dance challenge", type: "format" } },
+    idea(0, { facts: ["f99999999"] }),
+    idea(0, { song_end: 999 }),
+    ...[1, 2, 3, 4, 5, 6].map((n) => idea(n)),
+  ], { text: "", recipe: "ideate" });
+  assert.match(log.prompt, /about twelve Idea cards/);
+  assert.ok(log.calls[1].isError); assert.match(log.calls[1].text, /do not exist/);
+  assert.ok(log.calls[2].isError); assert.match(log.calls[2].text, /inside the song/);
+  assert.ok(log.calls.slice(3).every((c: any) => !c.isError), JSON.stringify(log.calls.slice(3)));
+  assert.equal(reply.cards.length, 6);
+  const b = await board(), ideas = reply.cards.map((id: string) => b.items.find((i: any) => i.id === id));
+  assert.ok(ideas.every((i: any) => i.t === "idea" && i.by === "byte" && i.facts[0] === hit));
+  assert.deepEqual(ideas[0].blocks.map((x: any) => x.type), ["text", "snippet", "pitch"]);
+  assert.equal(ideas[0].blocks[1].asset, SONG);
+  // four across, then a new row: no two ideas overlap
+  assert.equal(new Set(ideas.slice(0, 4).map((i: any) => i.y)).size, 1); assert.ok(ideas[4].y > ideas[0].y);
+  for (const a of ideas) for (const o of b.items) if (o !== a && o.t !== "link") assert.ok(a.x + a.w <= o.x || a.x >= o.x + o.w || a.y + a.h <= o.y || a.y >= o.y + o.h, `${a.title} overlaps ${o.id}`);
+
+  // develop one: Byte adds a format and a script inside the idea, and the board describes it in full
+  const id = ideas[0].id;
+  const dev = await turn("byte", [
+    { name: "board_read", args: { card: id } },
+    { name: "idea_update", args: { id, add: [
+      { type: "format", premise: "Mirror the drop", mechanic: "mirror", stages: [{ name: "Setup", desc: "Two people face each other" }], keep: ["the drop"], change: ["the place"], why: ["easy"], variations: [] },
+      { type: "script", objective: "Make people try it", duration: 12, songStart: 10, events: [{ start: 0, end: 4, title: "Hook", visual: "Faces close", sync: true }] },
+    ] } },
+    { name: "idea_update", args: { id: SONG_CARD, title: "x" } },
+  ], { text: "", recipe: "develop", cards: [id] });
+  assert.match(dev.log.calls[0].text, /Hook: Two dancers mirror/);
+  assert.ok(!dev.log.calls[1].isError, dev.log.calls[1].text); assert.ok(dev.log.calls[2].isError);
+  const after = (await board()).items.find((i: any) => i.id === id);
+  assert.deepEqual(after.blocks.map((x: any) => x.type), ["text", "snippet", "pitch", "format", "script"]);
+  assert.ok(after.blocks.every((x: any) => x.id));
+});
+
+test("Byte writes the Audience DNA segments, each citing real facts", async () => {
+  const inna = await api("/api/kb/get?id=artist:inna"), f = "f" + (Object.values(inna.topics)[0] as any)[0].id;
+  const seg = (name: string, type: string, facts = [f]) => ({ name, type, summary: `People in the ${name} segment.`, demographics: ["Mostly 18-24 on TikTok"], psychographics: ["Proud of a local star"], digitalBehaviour: ["Watch TikTok at night"], contentPreferences: ["Dance clips"], musicAdoptionDrivers: { consumers: ["A hook they can sing"], creators: ["An easy move"] }, facts });
+  const { reply, log } = await turn("byte", [
+    { name: "audience_write", args: { segments: [seg("Home crowd", "core", ["f99999999"]), seg("Nostalgists", "adjacent"), seg("Latin fans", "potential")] } },
+    { name: "audience_write", args: { segments: [seg("Home crowd", "core"), seg("Nostalgists", "adjacent"), seg("Latin fans", "potential")], gaps: ["No TikTok sound data"] } },
+  ], { text: "", recipe: "audience" });
+  assert.ok(!reply.error, reply.text);
+  assert.match(JSON.stringify(log), /These fact ids do not exist: f99999999/);
+  const d = await api("/api/dna/audience/artist%3Ainna");
+  assert.equal(d.profile.by, "byte"); assert.deepEqual(d.segments.map((s: any) => s.type), ["core", "adjacent", "potential"]);
+  assert.equal(d.segments[0].evidence[0].id, f); assert.deepEqual(d.profile.gaps, ["No TikTok sound data"]);
+});
+
+test("Cut looks at footage (with frames) and builds and renders an edit", async () => {
+  const { reply, log } = await turn("cut", [
+    { name: "footage_look", args: { asset: "clipcard-0001" } },
+    { name: "card_update", args: { id: "clipcard-0001", note: "Colour bars, static camera." } },
+    { name: "edit_build", args: { title: "Test edit", start: 40, clips: [{ asset: "clipcard-0001", in: 0, out: 2 }, { asset: "testclip-0001", in: 3, out: 9 }] } },
+    { name: "edit_build", args: { title: "Test edit", start: 40, clips: [{ asset: "clipcard-0001", in: 0, out: 2 }, { asset: "testclip-0001", in: 3, out: 5.5 }] } },
+  ], { recipe: "edit" });
+  assert.ok(!log.calls[0].isError, log.calls[0].text); assert.ok(log.calls[0].image, "Cut sees the frames");
+  assert.ok(JSON.parse(log.calls[0].text).measured.shots.length >= 1);
+  assert.ok(log.calls[2].isError); assert.match(log.calls[2].text, /only 6\.00 s long/);
+  assert.ok(!log.calls[3].isError, log.calls[3].text);
+  const editId = reply.cards.find((id: string) => id !== "clipcard-0001");
+  let b = await board(); assert.equal(b.items.find((i: any) => i.id === "clipcard-0001").note, "Colour bars, static camera.");
+  await api("/api/render", { board: BOARD, card: editId });
+  for (let k = 0; k < 300; k++) { b = await board(); const e = b.items.find((i: any) => i.id === editId); if (e.status === "done" || e.status === "failed") break; await new Promise((r) => setTimeout(r, 200)); }
+  const e = b.items.find((i: any) => i.id === editId); assert.equal(e.status, "done", e.error);
+  const r = await fetch(`${BASE}/files/${e.output}`, { headers: { range: "bytes=0-99" } }); assert.equal(r.status, 206);
+  assert.ok(b.assetData[e.output].dur > 4);
+});
+
+test("a person's save keeps a Dot's newer cards, and a failed CLI shows as an error", async () => {
+  const stale = await board(); stale.rev = stale.items.find((i: any) => i.by === "byte")._r - 1; stale.items = stale.items.filter((i: any) => i.by !== "byte"); delete stale.assetData;
+  const r = await fetch(`${BASE}/api/boards/${BOARD}`, { method: "PUT", body: JSON.stringify(stale) }).then((x) => x.json());
+  assert.equal(r.merged, true); assert.ok((await board()).items.some((i: any) => i.by === "byte"));
+  // even a page that claims the latest revision cannot erase cards it does not list as removed; a listed card does go
+  const now = await board(), dotCards = now.items.filter((i: any) => i.by === "byte").map((i: any) => i.id); delete now.assetData;
+  const put = (b: any) => fetch(`${BASE}/api/boards/${BOARD}`, { method: "PUT", body: JSON.stringify(b) }).then((x) => x.json());
+  await put({ ...now, items: now.items.filter((i: any) => i.by !== "byte"), removed: [] });
+  assert.deepEqual((await board()).items.filter((i: any) => i.by === "byte").map((i: any) => i.id), dotCards);
+  const again = await board(); delete again.assetData;
+  await put({ ...again, items: again.items.filter((i: any) => i.id !== dotCards[0]), removed: [dotCards[0]] });
+  const after = await board(); assert.ok(!after.items.some((i: any) => i.id === dotCards[0])); assert.equal(after.items.filter((i: any) => i.by === "byte").length, dotCards.length - 1);
+  assert.ok(!after.items.some((i: any) => i.t === "link" && (i.from === dotCards[0] || i.to === dotCards[0])));
+  // Claude at its plan limit: the turn moves to Antigravity, with the same tools and no secrets; if that fails too, the person sees why
+  const restart = async (extra: Record<string, string>) => {
+    server.kill();
+    server = spawn(process.execPath, [join(ROOT, "server", "main.ts")], { env: { ...process.env, HITLAB_DATA: DATA, PORT: String(PORT), HITLAB_CLAUDE: join(ROOT, "tests", "fake-claude.ts"), HITLAB_AGY: join(ROOT, "tests", "fake-agy.ts"), FAKE_CLAUDE_SCRIPT_FILE: SCRIPT, FAKE_CLAUDE_LOG: LOG, FAKE_CLAUDE_FAIL: "You've hit your weekly limit · resets Dec 15", ...extra }, stdio: ["ignore", "pipe", "inherit"] });
+    await new Promise<void>((ok) => server.stdout!.on("data", (d) => String(d).includes("running") && ok()));
+  };
+  await restart({});
+  const moved = await turn("byte", [{ name: "board_read", args: {} }], { text: "hello", recipe: "ideate" });
+  assert.ok(!moved.reply.error, moved.reply.text); assert.match(moved.reply.text, /Antigravity answered: board_read/); assert.equal(moved.reply.model, "antigravity");
+  assert.equal(moved.log.model, "claude-opus-5-5-high"); assert.equal(moved.log.effort, "high"); assert.ok(moved.log.sandbox);
+  assert.deepEqual(moved.log.settings.permissions.allow, ["mcp(hitlab/*)"]); assert.ok(moved.log.settings.permissions.deny.includes("command(*)"));
+  assert.deepEqual(moved.log.env, []); assert.match(moved.log.prompt, /^<system_instructions>\n[\s\S]*You are Byte/); assert.match(moved.log.prompt, /about twelve Idea cards/);
+  assert.ok(!moved.log.calls[0].isError);
+  await restart({ FAKE_AGY_FAIL: "Quota exhausted for this week" });
+  const { reply } = await turn("byte", [], { text: "hello" });
+  assert.equal(reply.error, true); assert.match(reply.text, /usage limit too/);
+});

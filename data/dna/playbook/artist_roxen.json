@@ -1,0 +1,233 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Keep Roxen's content unscripted and let her speak openly, including about mental health.",
+    "kind": "rule",
+    "basis": "A source reports that she presents herself authentically and that marketing should not over-polish or hide this."
+   },
+   {
+    "text": "Publish stripped vocal content such as live sessions and covers that fan accounts can repost.",
+    "kind": "suggested",
+    "basis": "Her 'Money Money' live session and 'Peaches' cover already circulate on TikTok through fan accounts."
+   },
+   {
+    "text": "Build visuals around contemporary dance and choreography.",
+    "kind": "suggested",
+    "basis": "Her flagship visual sets her in black against dancers in white, and the 'Amnesia' video and stage show used the same dance concept."
+   },
+   {
+    "text": "Plan remixes, club edits and alternative versions to extend each single.",
+    "kind": "suggested",
+    "basis": "Sources describe remixes and alternative versions as a standard extension tactic for her singles."
+   },
+   {
+    "text": "Use her own warm personal details, such as her seven cats, as light talking points.",
+    "kind": "suggested",
+    "basis": "She shares these details in interviews, and they give relatable material."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Respect that Roxen is non-binary and uses all pronouns.",
+    "kind": "rule",
+    "basis": "A source reports that she came out as non-binary and uses all pronouns."
+   },
+   {
+    "text": "Keep mental-health messages supportive and help-seeking, never sensational.",
+    "kind": "preference",
+    "basis": "This is our reading of how she frames mental health, not an approved rule."
+   },
+   {
+    "text": "Avoid meat-centred brand tie-ins.",
+    "kind": "preference",
+    "basis": "This is deduced from her being vegetarian, not a restriction she has stated."
+   },
+   {
+    "text": "Handle her Lyme disease history with care and only in her own words.",
+    "kind": "suggested",
+    "basis": "Sources call her health history, diagnosed at 14, sensitive but authentic material linked to her music."
+   },
+   {
+    "text": "Coordinate release timing with broadcast and premiere partners before anything goes public.",
+    "kind": "suggested",
+    "basis": "'Amnesia' went public before its planned TVR premiere."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Include dancers whenever 'Amnesia' is staged.",
+    "kind": "rule",
+    "basis": "She stated herself that dancers were a non-negotiable part of the 'Amnesia' staging."
+   },
+   {
+    "text": "Get Roxen's sign-off on visual and performance concepts.",
+    "kind": "preference",
+    "basis": "Sources say she has a strong say in visual and performance concepts and insisted on the 'Amnesia' staging."
+   },
+   {
+    "text": "Start creator briefs from the music, such as a hook or beat, before the lyrics.",
+    "kind": "suggested",
+    "basis": "Her writing process typically starts from the music rather than the lyrics."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "2021",
+   "title": "Amnesia",
+   "mechanism": "Message-led visual",
+   "summary": "Dance video, Eurovision stage show, mental-health press framing",
+   "strategy": "The music video came out with the song on Roxen's and Eurovision's YouTube channels. The stage show mirrored the video's contemporary-dance concept, and press interviews framed the song around mental-health openness.",
+   "content": "A music video, a live-on-tape performance and press interviews, including on Wiwibloggs.",
+   "performance": "The song finished 12th of 16 in the semi-final and did not qualify, later charting at #51 in Lithuania and #26 on the Dutch Single Tip.",
+   "ugc": "",
+   "reusable": "Pair one strong choreography concept across video and live performance with an honest message told in her own words.",
+   "evidence": "documented",
+   "song": "Amnesia",
+   "photo": ""
+  },
+  {
+   "period": "2019",
+   "title": "You Don't Love Me",
+   "mechanism": "Radio-led versions",
+   "summary": "Single, club video three weeks later, then edits and remix",
+   "strategy": "A digital single was followed three weeks later by a club-set music video, backed by radio and TV airplay, with a club edit and a remix added later.",
+   "content": "A single, a club-set music video, a club edit and a remix.",
+   "performance": "The song reached #3 on Romania Airplay 100 and #7 in Bulgaria, was playlisted abroad, and resurfaced on Moldovan airplay charts in 2025–2026.",
+   "ugc": "",
+   "reusable": "Stagger the single, video and alternate versions so each new version gives the song another moment.",
+   "evidence": "documented",
+   "song": "You Don't Love Me",
+   "photo": ""
+  },
+  {
+   "period": "Content series",
+   "title": "Fan-account live sessions",
+   "mechanism": "Fan-account amplification",
+   "summary": "Live sessions and covers reposted by fan accounts on TikTok",
+   "strategy": "Stripped performances, such as a 'Money Money' live session and a 'Peaches' cover, were picked up by dedicated fan accounts and spread on TikTok, with support from peers such as INNA.",
+   "content": "Live vocal sessions and cover performances.",
+   "performance": "",
+   "ugc": "Dedicated fan accounts reposted and circulated the clips on TikTok.",
+   "reusable": "Give fan accounts short, stripped vocal clips that are easy to repost.",
+   "evidence": "reconstructed",
+   "song": null,
+   "photo": "singer live acoustic session"
+  },
+  {
+   "period": "Brand partnership",
+   "title": "Loncolor HEMPstyle ambassador",
+   "mechanism": "Brand music integration",
+   "summary": "Hair-colour brand ambassador with her music in the advert",
+   "strategy": "Roxen became brand ambassador for Loncolor Expert HEMPstyle, and her music was built into the advert.",
+   "content": "A brand advert featuring her music.",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Place a new song inside a brand advert that fits her image.",
+   "evidence": "reconstructed",
+   "song": null,
+   "photo": "hair colour advert model"
+  },
+  {
+   "period": "Dance features",
+   "title": "Dance-producer features",
+   "mechanism": "Producer features",
+   "summary": "Features with dance producers opened new chart markets",
+   "strategy": "Features with dance producers such as DMNDS and Strange Fruits Music took her voice into dance releases.",
+   "content": "Dance tracks featuring her vocals.",
+   "performance": "These features were followed by chart success in CIS markets and Russia.",
+   "ugc": "",
+   "reusable": "Put her vocal on dance-producer tracks to reach markets her solo releases don't.",
+   "evidence": "reconstructed",
+   "song": null,
+   "photo": "DJ producer studio session"
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Alternate versions",
+   "why": "Club edits, remixes and dance features recur in 'You Don't Love Me' and the dance-producer releases."
+  },
+  {
+   "name": "Choreography-led visuals",
+   "why": "Contemporary dance drives the 'Amnesia' video and stage show and her flagship visual."
+  },
+  {
+   "name": "Authentic message",
+   "why": "Mental-health openness framed the 'Amnesia' press and is what she says built her community."
+  },
+  {
+   "name": "Fan-account amplification",
+   "why": "Fan accounts spread her live sessions and covers, and an engaged Eurovision fan community surrounds her."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Contemporary dance creators",
+   "focus": "Choreography & dance duets",
+   "why": "Her visuals are choreography-led, with dancers in white around her, which matches their expressive style.",
+   "formats": [
+    "Choreography to the hook",
+    "Black-and-white dance duet",
+    "Empty-space dance video",
+    "Dance tutorial"
+   ],
+   "ugc": "A clear, theatrical dance concept gives followers a set of moves to learn and film themselves.",
+   "photo": "contemporary dancer filming phone"
+  },
+  {
+   "name": "Vocal cover singers",
+   "focus": "Stripped covers & duets",
+   "why": "Stripped vocal content of hers already travels on TikTok, so singers can show off the melody.",
+   "formats": [
+    "Acoustic cover",
+    "Duet with original vocal",
+    "Harmony layering",
+    "Piano version"
+   ],
+   "ugc": "Singing along to a stripped hook is an easy way for audiences to join in with their own version.",
+   "photo": "singer recording cover bedroom"
+  },
+  {
+   "name": "Eurovision fan creators",
+   "focus": "Reactions & rankings",
+   "why": "The Eurovision fan community around her is highly engaged and part of her growing international audience.",
+   "formats": [
+    "Reaction video",
+    "Song ranking",
+    "Performance breakdown",
+    "Fan-event vlog"
+   ],
+   "ugc": "These fans already rank, react to and debate songs, so a new release fits their routine.",
+   "photo": "fan reacting to music video"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "SICKOTOY",
+   "relation": "Past collaborator",
+   "why": "Her breakthrough came as the featured voice on his song, which still resurfaces on airplay charts, so a joint post reaches a proven shared audience.",
+   "song": "You Don't Love Me"
+  },
+  {
+   "name": "Randi",
+   "relation": "Past duet partner",
+   "why": "Duets with Randi produced some of her biggest home-market results, so his channels reach Romanian fans who already know them together.",
+   "song": null
+  },
+  {
+   "name": "DJ Project",
+   "relation": "Repeat collaborator",
+   "why": "Listed more than once among her collaborators, which gives an existing link to ask for a share or a new version.",
+   "song": null
+  },
+  {
+   "name": "Alexander Rybak",
+   "relation": "Repeat collaborator",
+   "why": "Listed more than once among her collaborators, which offers an existing link for cross-posting a new song.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:29:04.225Z"
+}

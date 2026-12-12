@@ -1,0 +1,224 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Lead every clip with the Romanian-language lyric, not a translation or a remix drop.",
+    "kind": "preference",
+    "basis": "Inferred from his consistent Romanian-language writing; not a stated or approved rule."
+   },
+   {
+    "text": "Keep his Moldovan origin and the Chișinău-to-Bucharest move visible in captions and story content.",
+    "kind": "preference",
+    "basis": "Inferred from how he tells his own story; not a stated or approved rule."
+   },
+   {
+    "text": "Use the tomcat-dream origin of his stage name as a recurring storytelling and visual hook.",
+    "kind": "suggested",
+    "basis": "The dream story is sourced as his signature origin story, but the pages do not show it being used visually."
+   },
+   {
+    "text": "Cut short clips from alternate versions such as acoustic takes, remixes and first versions to extend a song's life.",
+    "kind": "suggested",
+    "basis": "Sources say alternate versions, including a 'First Version' of \"Versus\", extend the life of his songs."
+   },
+   {
+    "text": "Use live-show footage to drive ticket calls-to-action.",
+    "kind": "suggested",
+    "basis": "Sources say his fan relationship is strongest live and that he is positioned as a premium live act."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Do not use his father's death, his faith, or his wife and children as hooks in promotional copy.",
+    "kind": "preference",
+    "basis": "Inferred: he shares these subjects in long-form interviews, not in promotional settings."
+   },
+   {
+    "text": "Do not present him as an English-language or electronic-dance act, even if remixes are being promoted.",
+    "kind": "preference",
+    "basis": "Inferred from his Romanian-language catalogue, despite remix-led third-party descriptions."
+   },
+   {
+    "text": "Check any content that invites close personal contact with fans before it goes out.",
+    "kind": "suggested",
+    "basis": "He speaks openly about intense fandom, which suggests fan intimacy needs careful handling."
+   },
+   {
+    "text": "Do not state view counts, chart positions or awards beyond the documented figures.",
+    "kind": "suggested",
+    "basis": "Only specific figures, such as 46M+ views and #1 on Media Forest for \"Poem\", are documented."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Credit The Motans as the composer of the song in captions and creator briefs.",
+    "kind": "preference",
+    "basis": "Inferred: songwriting authorship appears central to his brand; not a stated or approved rule."
+   },
+   {
+    "text": "Treat experimental or atypical band-collaboration tracks as on-brand, not off-lane.",
+    "kind": "preference",
+    "basis": "Sources say he sometimes steps outside his pop lane with atypical band collaborations."
+   },
+   {
+    "text": "Get the artist's approval before publishing any content that touches his family, faith or father.",
+    "kind": "suggested",
+    "basis": "No approval process is documented; this follows from the inferred sensitivity of these subjects."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "2019",
+   "title": "Poem",
+   "mechanism": "Star female duet",
+   "summary": "Duet with Moldovan-Romanian star Irina Rimes, pushed to radio and awards",
+   "strategy": "He released a duet with fellow Moldovan-Romanian star Irina Rimes as a summer single, with an awards push.",
+   "content": "An official music video and a single, distributed on YouTube and radio.",
+   "performance": "The song passed 46M YouTube views, reached #1 on the Media Forest Summer Chart, and won Best Song and Best Collaboration at The Artist Awards 2019.",
+   "ugc": "",
+   "reusable": "Pair a new emotional song with an established female partner who shares his Moldovan-Romanian story.",
+   "evidence": "documented",
+   "song": "Poem",
+   "photo": ""
+  },
+  {
+   "period": "2017",
+   "title": "Weekend",
+   "mechanism": "Star female duet",
+   "summary": "Self-composed duet with Delia, produced by Alex Cotoi",
+   "strategy": "He released a self-composed single produced by Alex Cotoi as a duet with established star Delia.",
+   "content": "An official music video and a single on YouTube and radio.",
+   "performance": "The video drew almost half a million views within hours of release and more than 31M YouTube views over time.",
+   "ugc": "",
+   "reusable": "Use an established partner's audience to build day-one momentum, while keeping his songwriting credit up front.",
+   "evidence": "documented",
+   "song": "Weekend",
+   "photo": ""
+  },
+  {
+   "period": "2016",
+   "title": "Matei Dima launch",
+   "mechanism": "Creator endorsement",
+   "summary": "Vlogger Matei Dima found him and promoted him",
+   "strategy": "After \"Versus\" came out, vlogger Matei Dima (BRomania) contacted him and helped launch and promote him in Romania.",
+   "content": "The \"Versus\" music video on YouTube, backed by promotion from the vlogger.",
+   "performance": "\"Versus\" gave him his first appearance in Romanian charts and marked his move from Moldova to Romania.",
+   "ugc": "",
+   "reusable": "Seed a song with Romanian creators whose audiences trust their music picks.",
+   "evidence": "documented",
+   "song": "Versus",
+   "photo": ""
+  },
+  {
+   "period": "Repeat duets",
+   "title": "INNA duets",
+   "mechanism": "Repeat partnership",
+   "summary": "Two singles with INNA released on YouTube and radio",
+   "strategy": "INNA returned for a second single after \"Nota de plată\", which turned a single duet into a repeat partnership.",
+   "content": "Duet singles released on YouTube and radio.",
+   "performance": "\"Pentru că\" passed 21M views and topped Media Forest, and \"Nota de plată\" reached about 27M views.",
+   "ugc": "",
+   "reusable": "Bring back a proven duet partner for a follow-up, so the new song can draw on the audience of the earlier one.",
+   "evidence": "reconstructed",
+   "song": null,
+   "photo": "male female duet studio"
+  },
+  {
+   "period": "Content series",
+   "title": "Versus alternate versions",
+   "mechanism": "Version extension",
+   "summary": "Remixes, acoustic takes and a 'First Version' release",
+   "strategy": "Songs were given a longer life through alternate versions, including remixes, acoustic renditions and a 'First Version' of \"Versus\".",
+   "content": "Alternate versions of existing songs posted on his YouTube channel.",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Release acoustic or early versions of a new single to give creators fresh audio to use.",
+   "evidence": "reconstructed",
+   "song": "Versus",
+   "photo": ""
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Female star duets",
+   "why": "This approach recurs in \"Poem\", \"Weekend\" and the INNA duets, which are his biggest documented results."
+  },
+  {
+   "name": "Creator seeding",
+   "why": "His Romanian launch with \"Versus\" depended on vlogger Matei Dima's promotion."
+  },
+  {
+   "name": "Alternate versions",
+   "why": "Songs such as \"Versus\" were extended with remixes, acoustic renditions and a first version."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Cover singers",
+   "focus": "Acoustic covers & duets",
+   "why": "His duet-led catalogue and acoustic versions suit singers who cover songs in pairs or sing a duet against the original.",
+   "formats": [
+    "Duet-stitch with the original",
+    "Acoustic bedroom cover",
+    "Harmony split-screen",
+    "Lyric singalong"
+   ],
+   "ugc": "Duets invite viewers to sing the missing part, so fans can fill in the partner's verse.",
+   "photo": "singer guitar phone camera"
+  },
+  {
+   "name": "Couples creators",
+   "focus": "Relationship skits & storytelling",
+   "why": "His Romanian-language songs about love and introspection suit couples who act out romantic or bittersweet moments.",
+   "formats": [
+    "Lyric-synced couple skit",
+    "Then-and-now relationship montage",
+    "POV love story",
+    "Lip-sync duet"
+   ],
+   "ugc": "Couples can easily recreate a two-person lip-sync or skit on a duet song.",
+   "photo": "couple filming phone"
+  },
+  {
+   "name": "Romanian vloggers",
+   "focus": "Storytime & lifestyle vlogs",
+   "why": "A vlogger launched him in Romania, and his personal story, from Moscow marketer to musician and the tomcat dreams, suits storytime content.",
+   "formats": [
+    "Song as vlog soundtrack",
+    "Storytime about the stage name",
+    "Concert-day vlog",
+    "Reaction video"
+   ],
+   "ugc": "Viewers may reuse the song as a soundtrack for their own vlogs and stories.",
+   "photo": "vlogger talking camera"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "Irina Rimes",
+   "relation": "Past duet partner",
+   "why": "Their duet is his peak hit, and they share a Moldovan-Romanian story, so a cross-post or new duet would reach a proven audience.",
+   "song": "Poem"
+  },
+  {
+   "name": "Delia",
+   "relation": "Past duet partner",
+   "why": "Their duet built fast day-one momentum, which shows her audience responds to joint releases with him.",
+   "song": "Weekend"
+  },
+  {
+   "name": "INNA",
+   "relation": "Repeat duet partner",
+   "why": "She has already returned for a second single, so her channels are a tested outlet for new joint content.",
+   "song": null
+  },
+  {
+   "name": "Nane",
+   "relation": "Listed collaborator",
+   "why": "His network reaches into Romanian rap, so a rap-scene collaborator could carry a new song to listeners outside pop.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:28:13.935Z"
+}

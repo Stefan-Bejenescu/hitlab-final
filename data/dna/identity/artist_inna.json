@@ -1,0 +1,3724 @@
+{
+ "emotions": [
+  {
+   "word": "Longing",
+   "meaning": "Many lyrics miss or need a lover who is far away or gone, so content can carry the ache of distance under an upbeat surface.",
+   "songs": [
+    "Hot",
+    "Amazing"
+   ],
+   "evidence": [
+    {
+     "text": "INNA's debut single 'Hot' is a song of devotion and possessive romantic love that lasts through distance.",
+     "quote": "When you're far away, I'm in love with you",
+     "basis": "sourced",
+     "period": "2008",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Hot Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-hot-lyrics"
+     }
+    },
+    {
+     "text": "Loneliness and the need for a lover's presence recur. 'Amazing' opens on being alone, and 'Nirvana' pleads 'Don't leave me lonely'.",
+     "quote": null,
+     "basis": "inferred",
+     "period": "2009",
+     "confidence": 0.5,
+     "source": {
+      "title": "INNA – Amazing Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-amazing-lyrics"
+     }
+    },
+    {
+     "text": "Good Star Vibes quotes a lyric from \"Love Me\" on the Everything or Nothing EP that centres on a longing for security and true love. The reviewer says the lyrics are about being in love.",
+     "quote": "Right now, I need security, sincerity / That real true love, covered in transparency.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Everything or Nothing: INNA Proves She's the True Dance Queen With New EP Featuring Songs Created During Season 4 of Her YouTube Series | Good Star Vibes",
+      "url": "https://goodstarvibes.com/everything-or-nothing-inna-dance-queen-ep"
+     }
+    },
+    {
+     "text": "CelebMix's review of YO describes the opening track \"RA\" as a song about saying a final goodbye to a lover. This runs against the purely joyful self-description.",
+     "quote": "The song is about saying goodbye to your lover, for good.",
+     "basis": "sourced",
+     "period": "2019",
+     "confidence": 0.8,
+     "source": {
+      "title": "Album Review: INNA Drops Sixth Studio Album \"Yo\", Seven New Singles \"Te Vas\" \"Contigo\" \"Fuego\" \"Gitana\" \"La Vida\" \"Locura\" & \"Si, Mamá\" AND Three Music Videos For \"Te Vas\" \"Fuego\" & \"Gitana\" - CelebM…",
+      "url": "https://celebmix.com/album-review-inna-drops-sixth-studio-album-yo-seven-new-singles-te-vas-contigo-fuego-gitana-la-vida-locura-si-mama-and-three-music-videos-for-te-vas-fueg"
+     }
+    },
+    {
+     "text": "The CelebMix reviewer reads \"Iguana\" from YO as an emotional fighting song about missing someone who broke her heart. The reviewer notes this rests on their own lyric translation.",
+     "quote": "It’s a fighting song, one that is fuelled with so much emotion because she’s feeling so many different emotions, she’s missing the person who broke her heart",
+     "basis": "sourced",
+     "period": "2019",
+     "confidence": 0.8,
+     "source": {
+      "title": "Album Review: INNA Drops Sixth Studio Album \"Yo\", Seven New Singles \"Te Vas\" \"Contigo\" \"Fuego\" \"Gitana\" \"La Vida\" \"Locura\" & \"Si, Mamá\" AND Three Music Videos For \"Te Vas\" \"Fuego\" & \"Gitana\" - CelebM…",
+      "url": "https://celebmix.com/album-review-inna-drops-sixth-studio-album-yo-seven-new-singles-te-vas-contigo-fuego-gitana-la-vida-locura-si-mama-and-three-music-videos-for-te-vas-fueg"
+     }
+    },
+    {
+     "text": "'Body and the Sun' works against the purely carefree party image. A lyric-meaning site reads it as nostalgia and regret over a lost relationship.",
+     "quote": "INNA's song 'Body And The Sun' is a nostalgic reflection on a past relationship filled with passion, freedom, and joy.",
+     "basis": "sourced",
+     "period": "2014",
+     "confidence": 0.8,
+     "source": {
+      "title": "Meaning of BODY AND THE SUN (INNA)",
+      "url": "https://www.lyricslayers.com/inna/body-and-the-sun"
+     }
+    }
+   ],
+   "support": 6,
+   "status": "sourced"
+  },
+  {
+   "word": "Joyful",
+   "meaning": "She frames her music as joyful, optimistic energy shared between her and listeners, so content should show people lifting each other up together.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "She frames her music as shared energy between her and her listeners, so the emotional promise is uplift and collective release.",
+     "quote": "you can feel the energy inside me and inside you",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Global Questions: INNA (aprilie, 2013)",
+      "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+     }
+    },
+    {
+     "text": "In a LUCY'S Magazine interview, INNA described her own music as joyful, energetic and optimistic, and said it is about love, friendship and enjoying life.",
+     "quote": "My music is joyful, energetic, and optimistic, it speaks about love and friendship and enjoying life to the fullest.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA - Issuu",
+      "url": "https://issuu.com/lucysmagazine/docs/vol75/s/40980537"
+     }
+    },
+    {
+     "text": "INNA described her self-titled album as being about herself, her fans and the energy they share.",
+     "quote": "about me and my fans, it's about the energy that we have together.",
+     "basis": "sourced",
+     "period": "2015",
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna (album)",
+      "url": "https://en.wikipedia.org/wiki/Inna_(album)"
+     }
+    },
+    {
+     "text": "She says her lyrics are about her fans and club culture ('club rockers'). This makes fan-inclusive, nightlife-centred messaging on-brand.",
+     "quote": "I write about you I write about us I write about Club rockers",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Global Questions: INNA (aprilie, 2013)",
+      "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+     }
+    },
+    {
+     "text": "Album titles such as I Am the Club Rocker and Party Never Ends point to an emotional register of nonstop celebration and nightlife euphoria.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Inna",
+      "url": "https://en.wikipedia.org/wiki/Inna"
+     }
+    }
+   ],
+   "support": 5,
+   "status": "sourced"
+  },
+  {
+   "word": "Nostalgic",
+   "meaning": "Fans treat her early dance hits as electronic dance music nostalgia, so content can replay past moments and memories set to the classics.",
+   "songs": [
+    "Hot",
+    "Amazing"
+   ],
+   "evidence": [
+    {
+     "text": "An Instagram post about INNA's music says it makes listeners feel confident, free and slightly nostalgic at once.",
+     "quote": "Her music has that rare ability to make you feel confident, free, and a little bit nostalgic all at once.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Party Never Ends Album Romanian Singer",
+      "url": "https://www.instagram.com/popular/party-never-ends-album-romanian-singer"
+     }
+    },
+    {
+     "text": "A widely viewed Instagram reel (1.1M) frames footage of INNA performing \"Hot\" live in Russia in 2015 as dance-music nostalgia.",
+     "quote": "INNA performing Hot live in Russia in 2015 is pure electronic dance music nostalgia.",
+     "basis": "sourced",
+     "period": "2015",
+     "confidence": 0.8,
+     "source": {
+      "title": "Party Never Ends Album Romanian Singer",
+      "url": "https://www.instagram.com/popular/party-never-ends-album-romanian-singer"
+     }
+    },
+    {
+     "text": "Her 2009-era catalogue still leads her current YouTube viewing: 'Amazing' drew 2.08M views in 7 days, more than newer videos such as 'Yalla' (358.71K). This suggests an ongoing nostalgia or catalogue audience.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Inna's Popularity Analytics",
+      "url": "https://www.viberate.com/artist/inna"
+     }
+    },
+    {
+     "text": "Spotify places INNA in editorial dance playlists framed around past eras, such as Dance Classics and Dance Hits of 2013/2014. This suggests a nostalgic dance-hit position more than a current-trend one.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Listen to INNA Songs | Spotify",
+      "url": "https://open.spotify.com/artist/2w9zwq3AktTeYYMuhMjju8"
+     }
+    },
+    {
+     "text": "INNA's most-played Spotify track is 'Hot' (274.9M plays), and her 2010 album Hot appears among her popular releases. Her streaming pull seems to rest heavily on early-career hits rather than her latest single, 'Morenito', which does not appear in the top popular tracks.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Listen to INNA Songs | Spotify",
+      "url": "https://open.spotify.com/artist/2w9zwq3AktTeYYMuhMjju8"
+     }
+    }
+   ],
+   "support": 5,
+   "status": "sourced"
+  },
+  {
+   "word": "Passionate",
+   "meaning": "Her early hits describe desire as fire and burning, so content can show intense attraction, heat and closeness.",
+   "songs": [
+    "Hot",
+    "Amazing"
+   ],
+   "evidence": [
+    {
+     "text": "INNA's debut single 'Hot' is a song of devotion and possessive romantic love that lasts through distance.",
+     "quote": "When you're far away, I'm in love with you",
+     "basis": "sourced",
+     "period": "2008",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Hot Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-hot-lyrics"
+     }
+    },
+    {
+     "text": "'Amazing' centres on overwhelming attraction to someone's appearance, expressed through fire and elevation imagery.",
+     "quote": "I'm burning like fire\nI wanna be higher",
+     "basis": "sourced",
+     "period": "2009",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Amazing Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-amazing-lyrics"
+     }
+    },
+    {
+     "text": "'Hot', 'Amazing' and 'Nirvana' all describe desire as fire, which suggests the motif runs across the catalogue; 'Nirvana' adds alarm and emergency imagery.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "INNA – Nirvana Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-nirvana-lyrics"
+     }
+    }
+   ],
+   "support": 3,
+   "status": "sourced"
+  },
+  {
+   "word": "Free",
+   "meaning": "Listeners say her music makes them feel confident and free, and she describes limitless, childlike freedom, so content can show people letting go without holding back.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "An Instagram post about INNA's music says it makes listeners feel confident, free and slightly nostalgic at once.",
+     "quote": "Her music has that rare ability to make you feel confident, free, and a little bit nostalgic all at once.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Party Never Ends Album Romanian Singer",
+      "url": "https://www.instagram.com/popular/party-never-ends-album-romanian-singer"
+     }
+    },
+    {
+     "text": "'Tu Manera' is a Spanish-language song about falling for someone. INNA described the video shoot as limitless, childlike freedom.",
+     "quote": "I did everything that went through my head, without limits, like when I was little.",
+     "basis": "sourced",
+     "period": "2019",
+     "confidence": 0.8,
+     "source": {
+      "title": "Tu Manera",
+      "url": "https://en.wikipedia.org/wiki/Tu_Manera"
+     }
+    },
+    {
+     "text": "INNA explained on her blog that 'Nirvana' means a carefree good time: travelling with friends, seeing the world and dancing to reggaeton.",
+     "quote": "My Nirvana is when I travel with my friends, see the world, eat tacos, drink beer and dance on reggaeton.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Nirvana Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-nirvana-lyrics"
+     }
+    }
+   ],
+   "support": 3,
+   "status": "sourced"
+  },
+  {
+   "word": "Tender",
+   "meaning": "Some of her music is sensitive, soulful and honest, and her voice moves from vulnerable to anthemic, so content can include quiet, sincere moments.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "INNA described her 2019 Spanish-language album YO with five words to CelebMix: sensitive, YO, artsy, real and love. This is a more intimate framing than her party image.",
+     "quote": "she used these five words to describe the album: “Sensitive, YO, artsy, real, love.”",
+     "basis": "sourced",
+     "period": "2019",
+     "confidence": 0.8,
+     "source": {
+      "title": "Album Review: INNA Drops Sixth Studio Album \"Yo\", Seven New Singles \"Te Vas\" \"Contigo\" \"Fuego\" \"Gitana\" \"La Vida\" \"Locura\" & \"Si, Mamá\" AND Three Music Videos For \"Te Vas\" \"Fuego\" & \"Gitana\" - CelebM…",
+      "url": "https://celebmix.com/album-review-inna-drops-sixth-studio-album-yo-seven-new-singles-te-vas-contigo-fuego-gitana-la-vida-locura-si-mama-and-three-music-videos-for-te-vas-fueg"
+     }
+    },
+    {
+     "text": "The same Nirvana review describes the closing ballad \"Tu Si Eu\" (with Carla's Dreams) as soulful and honest, a slower and more earnest mood within the album.",
+     "quote": "It’s soulful, honest, and very real.",
+     "basis": "sourced",
+     "period": "2017",
+     "confidence": 0.8,
+     "source": {
+      "title": "Track-By-Track Album Review: INNA - Nirvana - CelebMix",
+      "url": "https://celebmix.com/track-by-track-album-review-inna-nirvana"
+     }
+    },
+    {
+     "text": "A blog analysis of INNA's voice says she moves between vulnerability and playfulness and powerful anthemic hooks.",
+     "quote": "She can convey vulnerability and playfulness in one moment and then deliver a powerful, anthemic hook the next.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna's Vocal Style: A Deep Dive",
+      "url": "https://nhspopulation.nhsconfed.org/blog/innas-vocal-style-a-deep-dive-1764802858"
+     }
+    }
+   ],
+   "support": 3,
+   "status": "sourced"
+  }
+ ],
+ "narratives": [
+  {
+   "title": "Shared energy",
+   "description": "The artist and her fans create one feeling together, as 'us'.",
+   "songs": [],
+   "photo": "crowd hands raised concert",
+   "evidence": [
+    {
+     "text": "She frames her music as shared energy between her and her listeners, so the emotional promise is uplift and collective release.",
+     "quote": "you can feel the energy inside me and inside you",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Global Questions: INNA (aprilie, 2013)",
+      "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+     }
+    },
+    {
+     "text": "She says her lyrics are about her fans and club culture ('club rockers'). This makes fan-inclusive, nightlife-centred messaging on-brand.",
+     "quote": "I write about you I write about us I write about Club rockers",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Global Questions: INNA (aprilie, 2013)",
+      "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+     }
+    },
+    {
+     "text": "INNA described her self-titled album as being about herself, her fans and the energy they share.",
+     "quote": "about me and my fans, it's about the energy that we have together.",
+     "basis": "sourced",
+     "period": "2015",
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna (album)",
+      "url": "https://en.wikipedia.org/wiki/Inna_(album)"
+     }
+    },
+    {
+     "text": "During her 2026 tour, INNA publicly described her fans as a community created by her music and called them her 'safe space'.",
+     "quote": "Realizing once again what an incredible community my music has created reminds me why I do what I do every single day. Thank you for being my safe space.",
+     "basis": "sourced",
+     "period": "2026",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA (@inna)",
+      "url": "https://www.instagram.com/inna"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Romantic attraction",
+   "description": "Burning, overwhelming attraction to someone, told through fire and heat imagery.",
+   "songs": [
+    "Hot",
+    "Amazing"
+   ],
+   "photo": "couple dancing close",
+   "evidence": [
+    {
+     "text": "INNA's debut single 'Hot' is a song of devotion and possessive romantic love that lasts through distance.",
+     "quote": "When you're far away, I'm in love with you",
+     "basis": "sourced",
+     "period": "2008",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Hot Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-hot-lyrics"
+     }
+    },
+    {
+     "text": "'Amazing' centres on overwhelming attraction to someone's appearance, expressed through fire and elevation imagery.",
+     "quote": "I'm burning like fire\nI wanna be higher",
+     "basis": "sourced",
+     "period": "2009",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Amazing Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-amazing-lyrics"
+     }
+    },
+    {
+     "text": "'Hot', 'Amazing' and 'Nirvana' all describe desire as fire, which suggests the motif runs across the catalogue; 'Nirvana' adds alarm and emergency imagery.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "INNA – Nirvana Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-nirvana-lyrics"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Missing someone",
+   "description": "Wanting a lover who is far away, gone, or who broke her heart.",
+   "songs": [
+    "Hot",
+    "Amazing"
+   ],
+   "photo": "woman alone looking window",
+   "evidence": [
+    {
+     "text": "INNA's debut single 'Hot' is a song of devotion and possessive romantic love that lasts through distance.",
+     "quote": "When you're far away, I'm in love with you",
+     "basis": "sourced",
+     "period": "2008",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Hot Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-hot-lyrics"
+     }
+    },
+    {
+     "text": "Loneliness and the need for a lover's presence recur. 'Amazing' opens on being alone, and 'Nirvana' pleads 'Don't leave me lonely'.",
+     "quote": null,
+     "basis": "inferred",
+     "period": "2009",
+     "confidence": 0.5,
+     "source": {
+      "title": "INNA – Amazing Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-amazing-lyrics"
+     }
+    },
+    {
+     "text": "CelebMix's review of YO describes the opening track \"RA\" as a song about saying a final goodbye to a lover. This runs against the purely joyful self-description.",
+     "quote": "The song is about saying goodbye to your lover, for good.",
+     "basis": "sourced",
+     "period": "2019",
+     "confidence": 0.8,
+     "source": {
+      "title": "Album Review: INNA Drops Sixth Studio Album \"Yo\", Seven New Singles \"Te Vas\" \"Contigo\" \"Fuego\" \"Gitana\" \"La Vida\" \"Locura\" & \"Si, Mamá\" AND Three Music Videos For \"Te Vas\" \"Fuego\" & \"Gitana\" - CelebM…",
+      "url": "https://celebmix.com/album-review-inna-drops-sixth-studio-album-yo-seven-new-singles-te-vas-contigo-fuego-gitana-la-vida-locura-si-mama-and-three-music-videos-for-te-vas-fueg"
+     }
+    },
+    {
+     "text": "The CelebMix reviewer reads \"Iguana\" from YO as an emotional fighting song about missing someone who broke her heart. The reviewer notes this rests on their own lyric translation.",
+     "quote": "It’s a fighting song, one that is fuelled with so much emotion because she’s feeling so many different emotions, she’s missing the person who broke her heart",
+     "basis": "sourced",
+     "period": "2019",
+     "confidence": 0.8,
+     "source": {
+      "title": "Album Review: INNA Drops Sixth Studio Album \"Yo\", Seven New Singles \"Te Vas\" \"Contigo\" \"Fuego\" \"Gitana\" \"La Vida\" \"Locura\" & \"Si, Mamá\" AND Three Music Videos For \"Te Vas\" \"Fuego\" & \"Gitana\" - CelebM…",
+      "url": "https://celebmix.com/album-review-inna-drops-sixth-studio-album-yo-seven-new-singles-te-vas-contigo-fuego-gitana-la-vida-locura-si-mama-and-three-music-videos-for-te-vas-fueg"
+     }
+    },
+    {
+     "text": "'Body and the Sun' works against the purely carefree party image. A lyric-meaning site reads it as nostalgia and regret over a lost relationship.",
+     "quote": "INNA's song 'Body And The Sun' is a nostalgic reflection on a past relationship filled with passion, freedom, and joy.",
+     "basis": "sourced",
+     "period": "2014",
+     "confidence": 0.8,
+     "source": {
+      "title": "Meaning of BODY AND THE SUN (INNA)",
+      "url": "https://www.lyricslayers.com/inna/body-and-the-sun"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Carefree travel",
+   "description": "Seeing the world with friends, eating, drinking and dancing without limits.",
+   "songs": [],
+   "photo": "friends travelling laughing together",
+   "evidence": [
+    {
+     "text": "INNA explained on her blog that 'Nirvana' means a carefree good time: travelling with friends, seeing the world and dancing to reggaeton.",
+     "quote": "My Nirvana is when I travel with my friends, see the world, eat tacos, drink beer and dance on reggaeton.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Nirvana Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-nirvana-lyrics"
+     }
+    },
+    {
+     "text": "'Tu Manera' is a Spanish-language song about falling for someone. INNA described the video shoot as limitless, childlike freedom.",
+     "quote": "I did everything that went through my head, without limits, like when I was little.",
+     "basis": "sourced",
+     "period": "2019",
+     "confidence": 0.8,
+     "source": {
+      "title": "Tu Manera",
+      "url": "https://en.wikipedia.org/wiki/Tu_Manera"
+     }
+    }
+   ],
+   "status": "sourced"
+  }
+ ],
+ "cultural": [
+  {
+   "name": "Romanian popcorn wave",
+   "description": "Her origin scene; late-2000s Romanian club sound that went international.",
+   "status": "established",
+   "communities": [
+    "Dance music nostalgia audiences"
+   ],
+   "codes": [
+    "Commercial minimal-infused house",
+    "Popcorn and house club sound",
+    "Mood and vibe over lyrics"
+   ],
+   "references": [
+    "'Hot' (2008)",
+    "Dance Classics playlists",
+    "Dance Hits of 2013/2014 playlists"
+   ],
+   "creators": [
+    "Electronic dance music nostalgia accounts reposting live foo"
+   ],
+   "opportunity": "Seed archive live clips and 'era' throwbacks with nostalgia-focused dance accounts to re-surface the early catalogue.",
+   "evidence": [
+    {
+     "text": "She was central to the late-2000s Romanian popcorn wave that broke internationally and pushed the genre into the mainstream.",
+     "quote": "It was part of a broader movement in which several Romanian popcorn songs would experience success internationally, promopting the genre to become mainstream.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Inna",
+      "url": "https://en.wikipedia.org/wiki/Inna"
+     }
+    },
+    {
+     "text": "Her core sound is commercial club music: EDM, house and Romanian 'popcorn', which she has released since taking the INNA name in 2008.",
+     "quote": "began releasing EDM, house and popcorn music.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.95,
+     "source": {
+      "title": "Inna",
+      "url": "https://en.wikipedia.org/wiki/Inna"
+     }
+    },
+    {
+     "text": "She started as a pop-rock act called Alessandra and pivoted to commercial minimal-infused house when she became INNA. The dance identity was a deliberate reinvention.",
+     "quote": "Early in her career, Inna released pop-rock songs, but switched to \"commercial\" minimal-infused house music after changing her stage name.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Inna",
+      "url": "https://en.wikipedia.org/wiki/Inna"
+     }
+    },
+    {
+     "text": "Genius says the writing of 'Hot' put mood and vibe ahead of lyrical content. This qualifies how much narrative weight the early lyrics carry.",
+     "quote": "The minimalistic approach used in the writing process allowed for putting emphasis on the mood and vibe of the track rather than on its content.",
+     "basis": "sourced",
+     "period": "2008",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Hot Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-hot-lyrics"
+     }
+    },
+    {
+     "text": "A widely viewed Instagram reel (1.1M) frames footage of INNA performing \"Hot\" live in Russia in 2015 as dance-music nostalgia.",
+     "quote": "INNA performing Hot live in Russia in 2015 is pure electronic dance music nostalgia.",
+     "basis": "sourced",
+     "period": "2015",
+     "confidence": 0.8,
+     "source": {
+      "title": "Party Never Ends Album Romanian Singer",
+      "url": "https://www.instagram.com/popular/party-never-ends-album-romanian-singer"
+     }
+    },
+    {
+     "text": "Spotify places INNA in editorial dance playlists framed around past eras, such as Dance Classics and Dance Hits of 2013/2014. This suggests a nostalgic dance-hit position more than a current-trend one.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Listen to INNA Songs | Spotify",
+      "url": "https://open.spotify.com/artist/2w9zwq3AktTeYYMuhMjju8"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Latin pop world",
+   "description": "Proven Spanish-speaking crossover; Mexico is a long-standing fan market.",
+   "status": "established",
+   "communities": [
+    "Mexican fans",
+    "Listeners of Spanish-titled playlists"
+   ],
+   "codes": [
+    "Spanish-language titles",
+    "Dancing to reggaeton",
+    "Dembow, salsa and flamenco mixed with club sounds"
+   ],
+   "references": [
+    "Original album title 'Latinna'",
+    "2014 FIFA World Cup promotion",
+    "'Caliente' as a thank-you to Mexican fans"
+   ],
+   "creators": [
+    "TikTok fan-video creators (the 2025 'Caliente' wave)"
+   ],
+   "opportunity": "Build Spanish-language creator seeding around 'Caliente', checking current Mexican demand first since one album underperformed there.",
+   "evidence": [
+    {
+     "text": "The album was first to be titled Latinna. Wikipedia says the name referred to her feeling Latina and to her success in Spanish-speaking markets, which reflects a Latin identity running through the material.",
+     "quote": "her notable success in Spanish-speaking, Latin-origin territories",
+     "basis": "sourced",
+     "period": "2014",
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna (album)",
+      "url": "https://en.wikipedia.org/wiki/Inna_(album)"
+     }
+    },
+    {
+     "text": "INNA collaborated with Latin artist J Balvin on 'Cola Song', which was used to promote the 2014 FIFA World Cup. This links her to Latin audiences and football culture.",
+     "quote": "released the commercially successful \"Cola Song\" with J Balvin, which was used to promote that year's FIFA World Cup.",
+     "basis": "sourced",
+     "period": "2014",
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inna_(singer)"
+     }
+    },
+    {
+     "text": "Several of INNA's popular tracks and music videos have Spanish-language titles (Caliente, Locura, Sin Ti, 7 Dias), she has a Daddy Yankee collaboration, and listeners found her through Spanish-titled playlists. Together this points to a strong Latin-market crossover alongside her Romanian origin.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Listen to INNA Songs | Spotify",
+      "url": "https://open.spotify.com/artist/2w9zwq3AktTeYYMuhMjju8"
+     }
+    },
+    {
+     "text": "INNA released the single 'Caliente' in May 2012 explicitly as a thank-you to her Mexican fans.",
+     "quote": "Inna's May 2012 single, \"Caliente,\" was a thank you to her fans in Mexico",
+     "basis": "sourced",
+     "period": "2012",
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna — Biography, Discography, Albums & Expert Reviews | AllMusic",
+      "url": "https://www.allmusic.com/artist/inna-mn0001097442"
+     }
+    },
+    {
+     "text": "Her second album 'I Am the Club Rocker' reached the top 10 only in Mexico, which points to Mexico as a key early market.",
+     "quote": "\"I Am the club rocker\" only top 10 in Mexico.",
+     "basis": "sourced",
+     "period": "2011",
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna",
+      "url": "https://simple.wikipedia.org/wiki/Inna"
+     }
+    },
+    {
+     "text": "This contradicts the strong-market reading: her 2015 self-titled album topped the Romanian charts but underperformed in Japan and Mexico, two markets cited elsewhere as strongholds.",
+     "quote": "failed to live up to expectations in many other markets, including Japan and Mexico",
+     "basis": "sourced",
+     "period": "2015",
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna — Biography, Discography, Albums & Expert Reviews | AllMusic",
+      "url": "https://www.allmusic.com/artist/inna-mn0001097442"
+     }
+    },
+    {
+     "text": "She describes her own style as dance, pop and EDM with Latin flavour on some songs. This gives a two-lane positioning: Euro club and Latin-tinged pop.",
+     "quote": "Dance, pop, EDM with some Latin vibes for some of my songs.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.95,
+     "source": {
+      "title": "Interview with Romanian Singer INNA",
+      "url": "https://www.arabianmoda.com/2020/11/interview-with-romanian-singer-inna.html"
+     }
+    },
+    {
+     "text": "After a trip to Latin America, INNA decided Yo would contain only Spanish-language material.",
+     "quote": "inspired by a recent trip to Latin America, she decided the album would feature only Spanish language material.",
+     "basis": "sourced",
+     "period": "2019",
+     "confidence": 0.8,
+     "source": {
+      "title": "Yo (Inna album)",
+      "url": "https://en.wikipedia.org/wiki/Yo_(Inna_album)"
+     }
+    },
+    {
+     "text": "Several Yo tracks mix traditional Spanish or Latin genres with mainstream ones: club with salsa, dembow, and flamenco with electronic music.",
+     "quote": "\"Iguana\" (club and salsa), \"Sin Ti\" (dembow), and \"Gitana\" (flamenco and electronic music)",
+     "basis": "sourced",
+     "period": "2019",
+     "confidence": 0.8,
+     "source": {
+      "title": "Yo (Inna album)",
+      "url": "https://en.wikipedia.org/wiki/Yo_(Inna_album)"
+     }
+    },
+    {
+     "text": "INNA explained on her blog that 'Nirvana' means a carefree good time: travelling with friends, seeing the world and dancing to reggaeton.",
+     "quote": "My Nirvana is when I travel with my friends, see the world, eat tacos, drink beer and dance on reggaeton.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA – Nirvana Lyrics | Genius Lyrics",
+      "url": "https://genius.com/Inna-nirvana-lyrics"
+     }
+    },
+    {
+     "text": "In a DJ Mag Germany interview, INNA said her 13-year-old song \"Caliente\" went viral on TikTok in 2025 with millions of views and thousands of fan videos. The figures are her own claim.",
+     "quote": "Ich habe den Song vor 13 Jahren veröffentlicht und 2025 ist er plötzlich mit Millionen Views und tausenden Fanvideos explodiert.",
+     "basis": "sourced",
+     "period": "2025",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA: „Social Media hat diese unglaubliche Kraft, Songs neues Leben einzuhauchen“",
+      "url": "https://djmag.de/einzelnews/inna-im-interview"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Club Rockers fandom",
+   "description": "Organised, travelling fan community she openly credits and calls her safe space.",
+   "status": "established",
+   "communities": [
+    "Club Rockers",
+    "'INNA friends' travelling team",
+    "French fan club in Nîmes"
+   ],
+   "codes": [
+    "The name 'Club Rockers'",
+    "Fan-made pages and websites",
+    "Travelling to see her abroad",
+    "Bracelets given to close fans on tour"
+   ],
+   "references": [
+    "'Safe space' (2026 tour)",
+    "Dance Queen's House daily vlog"
+   ],
+   "creators": [
+    "Fan page admins",
+    "Fans filming live moments on TikTok"
+   ],
+   "opportunity": "Give Club Rockers early access, tour meet-ups and fan-made content prompts, and repost the best fan videos from official accounts.",
+   "evidence": [
+    {
+     "text": "She says her lyrics are about her fans and club culture ('club rockers'). This makes fan-inclusive, nightlife-centred messaging on-brand.",
+     "quote": "I write about you I write about us I write about Club rockers",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Global Questions: INNA (aprilie, 2013)",
+      "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+     }
+    },
+    {
+     "text": "A French fan club based in Nîmes runs a Facebook page about INNA with 17K followers and posts in French. This shows an organized fan community in France.",
+     "quote": "Administrateurs Andréa et Michel Basé a Nîmes south of France",
+     "basis": "sourced",
+     "period": "2026",
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna International Fans Club",
+      "url": "https://www.facebook.com/InnaInternational"
+     }
+    },
+    {
+     "text": "During her 2026 tour, INNA publicly described her fans as a community created by her music and called them her 'safe space'.",
+     "quote": "Realizing once again what an incredible community my music has created reminds me why I do what I do every single day. Thank you for being my safe space.",
+     "basis": "sourced",
+     "period": "2026",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA (@inna)",
+      "url": "https://www.instagram.com/inna"
+     }
+    },
+    {
+     "text": "She presents herself as warmly devoted to her fans and openly thanks those who build fan pages and websites for her.",
+     "quote": "I appreciate every single fan who's making the step to just do a Facebook page or a website",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Global Questions: INNA (aprilie, 2013)",
+      "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+     }
+    },
+    {
+     "text": "INNA's fan community, called \"Club Rockers\", responded to the cancelled Mexico City show by urging fans on social media to file complaints with Mexico's consumer agency Profeco against the promoter.",
+     "quote": "“Club Rockers, let’s file massive lawsuits with Profeco to stop this type of act from happening,” one fan wrote",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Concert Chaos: INNA's Mexico City Show Cancelled Mid-Flight Amid Organiser Explosive Controversy | Good Star Vibes",
+      "url": "https://goodstarvibes.com/concert-chaos-inna-mexico-city-show-cancelled"
+     }
+    },
+    {
+     "text": "Fan-shot TikTok videos of the Paris street performance, posted by user Sarah, reportedly drew hundreds of thousands of views and comments.",
+     "quote": "her posts have since racked up hundreds of thousands of views and comments",
+     "basis": "sourced",
+     "period": "2025",
+     "confidence": 0.8,
+     "source": {
+      "title": "INNA Delights Paris With Surprise Street Performance Alongside Colombian-Born Musician Ahead of \"Echoes by INNA\" European 2025 Tour | Good Star Vibes",
+      "url": "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician"
+     }
+    },
+    {
+     "text": "She documents the creative process for fans: the Dance Queen's House writing camp was filmed and posted as a daily vlog.",
+     "quote": "I also shot the entire activity and posted it on a daily vlog so that my fans could be a part of the journey.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Interview with Romanian Singer INNA",
+      "url": "https://www.arabianmoda.com/2020/11/interview-with-romanian-singer-inna.html"
+     }
+    },
+    {
+     "text": "She has a dedicated travelling fanbase (the 'INNA friends' team) that follows her internationally.",
+     "quote": "I do want to see them all over the world because they do travel to see me",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Global Questions: INNA (aprilie, 2013)",
+      "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+     }
+    },
+    {
+     "text": "She openly invites fans to meet her when she tours their city, which supports meet-and-greet activations.",
+     "quote": "if you guys want to do that and you hear that I'm in your city you can also do the same thing so just come and meet me",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Global Questions: INNA (aprilie, 2013)",
+      "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+     }
+    },
+    {
+     "text": "Fan merchandise started organically as bracelets given to close fans met on tour, with plans to sell them.",
+     "quote": "there were some some bracelets for for for very close people for the fence I meet in in my in my travels around the world",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "Global Questions: INNA (aprilie, 2013)",
+      "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Romanian pride and diaspora",
+   "description": "Home-market leader; seen as a positive face of Romania abroad.",
+   "status": "opportunity",
+   "communities": [
+    "Romanian diaspora in the US",
+    "Young Romanians"
+   ],
+   "codes": [
+    "Romanian-language comments arranging show visits",
+    "Creativity-focused brand messaging"
+   ],
+   "references": [
+    "Romanian Embassy post on her 2024 US tour",
+    "Pepsi creativity campaign",
+    "Vocea României Junior"
+   ],
+   "creators": [
+    "Romanian family-TV audiences and youth creators"
+   ],
+   "opportunity": "Target diaspora communities around tour dates with Romanian-language content, while keeping her main positioning international rather than 'Romanian export'.",
+   "evidence": [
+    {
+     "text": "DoR reports that INNA is treated as an ambassador of Romania. Commenters on websites framed her as a better national image than negative stereotypes.",
+     "quote": "She is considered an ambassador of Romania – “better her than thieves and beggars,” say commentators on websites –",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "The Case of Inna - DoR",
+      "url": "https://www.dor.ro/the-case-of-inna"
+     }
+    },
+    {
+     "text": "DoR describes INNA as a role model for young Romanians, citing her role as the face of a Pepsi campaign that encourages creativity.",
+     "quote": "a role model for young Romanians – she is the image of a Pepsi campaign that encourages people to be creative.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "The Case of Inna - DoR",
+      "url": "https://www.dor.ro/the-case-of-inna"
+     }
+    },
+    {
+     "text": "Cutting against a Romanian-identity reading, DoR says INNA was positioned from the start as an international product rather than a Romanian one exported abroad.",
+     "quote": "She didn’t market herself as a Romanian product promoted abroad, but as an international product also promoted in Romania.",
+     "basis": "sourced",
+     "period": "2008",
+     "confidence": 0.8,
+     "source": {
+      "title": "The Case of Inna - DoR",
+      "url": "https://www.dor.ro/the-case-of-inna"
+     }
+    },
+    {
+     "text": "Commenters writing in Romanian on the Romanian Embassy's 2024 post about her US tour arranged to attend her shows. This suggests the Romanian diaspora in the US identifies with her. One commenter instead used the post to complain about visas for Romanians.",
+     "quote": null,
+     "basis": "inferred",
+     "period": "2024",
+     "confidence": 0.5,
+     "source": {
+      "title": "Ambasada României în Statele Unite ale Americii / Romanian Embassy to US on Facebook: \"#WeRecommend: INNA’s Spectacular North American Tour 2024 💥 Born in Mangalia, a harbor town on the c…\"",
+      "url": "https://www.facebook.com/romanian.embassy.us/posts/werecommend-innas-spectacular-north-american-tour-2024-born-in-mangalia-a-harbor/789392709881792"
+     }
+    },
+    {
+     "text": "She has a mainstream family-TV presence in Romania as a coach on Vocea României Junior since 2017, and appeared on Masked Singer România in 2021.",
+     "quote": "Beginning in 2017, Inna has been a coach on the talent show Vocea României Junior alongside Andra and Marius Moga.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Inna",
+      "url": "https://en.wikipedia.org/wiki/Inna"
+     }
+    },
+    {
+     "text": "Viberate ranks INNA first in Romania for Spotify followers in Pop, SoundCloud followers, YouTube pop video views and Instagram post likes, which points to a strong home-market fanbase.",
+     "quote": "1st Spotify Followers in Pop in Romania",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Inna's Popularity Analytics",
+      "url": "https://www.viberate.com/artist/inna"
+     }
+    }
+   ],
+   "basis": "sourced"
+  }
+ ],
+ "visual": {
+  "eras": [
+   {
+    "id": "e1",
+    "years": "2008–2016",
+    "label": "Euro-dance summer",
+    "look": "Long dark hair, swimwear and bare midriffs in sunlit beach settings and blue-lit club stages, shot bright and from low angles.",
+    "current": false
+   },
+   {
+    "id": "e2",
+    "years": "2017–2020",
+    "label": "Editorial reinvention",
+    "look": "A blunt fringe, long straight hair and clean white-studio portraits with composed editorial poses.",
+    "current": false
+   },
+   {
+    "id": "e3",
+    "years": "2021–2022",
+    "label": "Noir glamour",
+    "look": "Crystal and sequin glamour, sleek or wet-look hair and cool stares in warm, low-key luxury interiors.",
+    "current": false
+   },
+   {
+    "id": "e4",
+    "years": "2025–2026",
+    "label": "Golden-hour wanderer",
+    "look": "Big natural curls, denim and crop tops in golden backlight, with travel and on-the-road joy carried into her own phone content.",
+    "current": true
+   }
+  ],
+  "traits": [
+   {
+    "era": "all",
+    "aspect": "styling",
+    "label": "Long dark hair",
+    "descriptors": [
+     "Hair in motion",
+     "Wind-swept volume"
+    ],
+    "text": "Keep her long dark hair loose and let wind or movement lift it through the frame.",
+    "context": "both",
+    "use": "What hair treatment makes an image read as INNA in any era?",
+    "contradicts": "Slicked-back hair in 13, 26 and 27; blunt fringe in 16 and 17",
+    "basis": "observed",
+    "observed": "2008–2026-12-07",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/K15zuILXkP0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=K15zuILXkP0",
+      "title": "INNA - Hot (dance version) [Official video HD]",
+      "year": 2008,
+      "kind": "Music video",
+      "note": "Hot (2008) close-up: windblown long dark hair, heavy lashes, warm overexposed backdrop; DIY label logo covers the frame"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/yAEAnlVRM1Y/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yAEAnlVRM1Y",
+      "title": "INNA - Club Rocker | Official Music Video",
+      "year": 2011,
+      "kind": "Music video",
+      "note": "Club Rocker (2011): low-angle shot in a hazy sepia warehouse garage; fringed black bolero, bra top, denim cut-offs, studded boots"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/MHMwI1cK7mc/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=MHMwI1cK7mc",
+      "title": "INNA - No Help | Official Music Video",
+      "year": 2018,
+      "kind": "Music video",
+      "note": "No Help (2018): eyes closed, straight black hair whipped by wind, teal sky over a desert; INNA logo burned in"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/eyZOn6_TT0k/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eyZOn6_TT0k",
+      "title": "INNA - Morenito",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Morenito (2026): voluminous curls lifted by wind, red floral bustier, backlit by banks of stadium lights in warm haze, arched walls"
+     },
+     {
+      "src": "https://zilesinopti.ro/wp-content/uploads/2026/06/1-INNA-768x432.webp",
+      "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+      "title": "INNA lansează Wizz Away",
+      "year": 2026,
+      "kind": "Press photo",
+      "note": "Wizz Away press (2026): walking across a tarmac at golden hour with a stickered suitcase; curly hair, crop top, denim cut-offs, smiling"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Inna_at_Masked_Singer_Romania_2021.jpg/960px-Inna_at_Masked_Singer_Romania_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_at_Masked_Singer_Romania_2021.jpg",
+      "title": "Inna at Masked Singer Romania 2021",
+      "year": 2021,
+      "kind": "Photo",
+      "note": "Masked Singer Romania backstage (2021): long sleek wet-look hair, crystal-mesh two-piece, silver thigh boots, arm raised, flight cases and t"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Inna_FIG_2016_%283%29.jpg/960px-Inna_FIG_2016_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_FIG_2016_(3).jpg",
+      "title": "Inna FIG 2016 (3)",
+      "year": 2016,
+      "kind": "Photo",
+      "note": "Live, FIG 2016: saturated blue stage light, quilted leather jacket, ponytail whipping, singing into mic"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/xJSqs-QhmPU/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/xJSqs-QhmPU",
+      "title": "😍❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): singing backstage among flight cases, oversized black coat over light shirt, curly hair; caption overlay"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/XBNUoUiOFFE/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/XBNUoUiOFFE",
+      "title": "❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): selfie in a convertible on a mountain road with sun flare, curly windblown hair, black cami, silver chain"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Wikipedia on the two 2008 'Hot' videos by Florin Botea. The 'Dancing in the Dark Edit' 'emphasizes Inna's image': a butterfly necklace and beige short dress, then a long grey dress blown by wind at a ceiling microphone, with grey make-up an",
+      "quote": "shot by Florin Botea on 20 October 2008 at the Gossip Club, Romania",
+      "url": "https://en.wikipedia.org/wiki/Hot_(Inna_song)",
+      "title": "Hot (Inna song) – Wikipedia",
+      "date": "2008"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "styling",
+    "label": "Denim and bare midriff",
+    "descriptors": [
+     "Cut-off shorts",
+     "Crop and bra tops"
+    ],
+    "text": "Pair frayed denim cut-offs or jeans with a cropped or bra-style top that shows the midriff.",
+    "context": "official",
+    "use": "What casual outfit formula ties her early and current looks together?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2011–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/yAEAnlVRM1Y/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yAEAnlVRM1Y",
+      "title": "INNA - Club Rocker | Official Music Video",
+      "year": 2011,
+      "kind": "Music video",
+      "note": "Club Rocker (2011): low-angle shot in a hazy sepia warehouse garage; fringed black bolero, bra top, denim cut-offs, studded boots"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/oy_zp_TU-S4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oy_zp_TU-S4",
+      "title": "INNA - Wizz Away",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Wizz Away (2026): five women posing with suitcases in front of a Wizz Air plane at golden hour; INNA centre in tan crop top and denim cut-of"
+     },
+     {
+      "src": "https://www.mediafax.ro/wp-content/uploads/images/1/4728/13743408/3-inna-fhm.jpg",
+      "url": "https://www.mediafax.ro/life-inedit/inna-pe-coperta-editiei-din-ianuarie-a-revistei-fhm-din-spania-foto-13743408",
+      "title": "Inna, pe coperta ediţiei din ianuarie a revistei FHM din Spania - FOTO",
+      "year": 2015,
+      "kind": "Magazine cover",
+      "note": "FHM Spain cover (2015): glitter body paint, slicked hair, hand on hip, jeans; cover lines"
+     },
+     {
+      "src": "https://zilesinopti.ro/wp-content/uploads/2026/06/1-INNA-768x432.webp",
+      "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+      "title": "INNA lansează Wizz Away",
+      "year": 2026,
+      "kind": "Press photo",
+      "note": "Wizz Away press (2026): walking across a tarmac at golden hour with a stickered suitcase; curly hair, crop top, denim cut-offs, smiling"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Inna_en_Barbarella_2013%2C_Santo_Domingo%2C_Rep%C3%BAblica_Dominicana.jpg/960px-Inna_en_Barbarella_2013%2C_Santo_Domingo%2C_Rep%C3%BAblica_Dominicana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_en_Barbarella_2013,_Santo_Domingo,_Rep%C3%BAblica_Dominicana.jpg",
+      "title": "Inna en Barbarella 2013, Santo Domingo, República Dominicana",
+      "year": 2013,
+      "kind": "Photo",
+      "note": "Live, Barbarella 2013: white bra top, black shorts, hat, in front of a blue LED wall spelling INNA"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Club Rocker: shot over three days in Brașov and Bucharest by Alex Herron, with DoP Maz Makhani. Looks include a black leather bolero, blue jeans and lace high-heel boots, a grey leather jacket and a black dress. Melty called the outfits 'qu",
+      "quote": "quite free and crazy",
+      "url": "https://en.wikipedia.org/wiki/Club_Rocker",
+      "title": "Club Rocker – Wikipedia",
+      "date": "2011"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "environments",
+    "label": "Backstage behind-the-scenes",
+    "descriptors": [
+     "Flight cases and truss"
+    ],
+    "text": "Shoot her backstage among flight cases and rigging to show the working side of a touring artist.",
+    "context": "both",
+    "use": "Where can compatible behind-the-scenes content be filmed?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2021–2026-12-07",
+    "images": [
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Inna_at_Masked_Singer_Romania_2021.jpg/960px-Inna_at_Masked_Singer_Romania_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_at_Masked_Singer_Romania_2021.jpg",
+      "title": "Inna at Masked Singer Romania 2021",
+      "year": 2021,
+      "kind": "Photo",
+      "note": "Masked Singer Romania backstage (2021): long sleek wet-look hair, crystal-mesh two-piece, silver thigh boots, arm raised, flight cases and t"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/xJSqs-QhmPU/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/xJSqs-QhmPU",
+      "title": "😍❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): singing backstage among flight cases, oversized black coat over light shirt, curly hair; caption overlay"
+     }
+    ],
+    "sources": [],
+    "evidence": [
+     {
+      "text": "She documents the creative process for fans: the Dance Queen's House writing camp was filmed and posted as a daily vlog.",
+      "quote": "I also shot the entire activity and posted it on a daily vlog so that my fans could be a part of the journey.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Interview with Romanian Singer INNA",
+       "url": "https://www.arabianmoda.com/2020/11/interview-with-romanian-singer-inna.html"
+      }
+     }
+    ]
+   },
+   {
+    "era": "e1",
+    "aspect": "styling",
+    "label": "Beach swimwear",
+    "descriptors": [
+     "Swimsuits and bikinis"
+    ],
+    "text": "Style her in one-pieces or bikinis, from graphic stripes to bold colour, as the core summer look.",
+    "context": "official",
+    "use": "How was she dressed in her breakout summer-hit era?",
+    "contradicts": "Industrial bolero-and-denim look in 3",
+    "basis": "observed",
+    "observed": "2009–2015",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/8ShDEEGcV4k/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8ShDEEGcV4k",
+      "title": "INNA - Amazing | Official Music Video",
+      "year": 2009,
+      "kind": "Music video",
+      "note": "Amazing (2009): striped one-piece swimsuit, white surfboard, beach; INNA logo burned in"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/Yz2658gzOuM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Yz2658gzOuM",
+      "title": "INNA - Cola Song (feat. J Balvin) | Official Music Video",
+      "year": 2014,
+      "kind": "Music video",
+      "note": "Cola Song (2014): extreme low angle against blue sky and palm trees, black bikini, barefoot on a rock; INNA logo burned in"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/8e771098ea661cd0db94b19c73e94973/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Yalla",
+      "year": 2015,
+      "kind": "Release artwork",
+      "note": "Yalla artwork (2015): sand dunes, rainbow long-sleeve swimsuit, mirrored sunglasses, mint sky; large INNA logo"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Amazing was shot by Tom Boxer on an Atlantic beach near Lisbon in two days. Surf and beach story: black wetsuit, then a black and white swimsuit, rescued by a lifeguard.",
+      "quote": "It was shot by Tom Boxer in late August 2009 at a beach of the Atlantic Ocean and near Lisbon, Portugal in the span of two days.",
+      "url": "https://en.wikipedia.org/wiki/Amazing_(Inna_song)",
+      "title": "Amazing (Inna song) – Wikipedia",
+      "date": "2009"
+     },
+     {
+      "text": "Cola Song was shot in Barcelona and Costa Rica by John Perez. She opens in a bikini and does the choreography in a white bodysuit with two dancers. Scenes in sand and on a rock, plus a darkened swim and dance segment.",
+      "quote": "shines in trikini",
+      "url": "https://en.wikipedia.org/wiki/Cola_Song",
+      "title": "Cola Song – Wikipedia",
+      "date": "2014"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e1",
+    "aspect": "cinematography",
+    "label": "Low-angle hero shots",
+    "descriptors": [
+     "Sky or rafters behind"
+    ],
+    "text": "Shoot from below so she towers over the frame against sky or ceiling.",
+    "context": "official",
+    "use": "How should early-era homage or throwback content be framed?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2011–2014",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/yAEAnlVRM1Y/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yAEAnlVRM1Y",
+      "title": "INNA - Club Rocker | Official Music Video",
+      "year": 2011,
+      "kind": "Music video",
+      "note": "Club Rocker (2011): low-angle shot in a hazy sepia warehouse garage; fringed black bolero, bra top, denim cut-offs, studded boots"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/Yz2658gzOuM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Yz2658gzOuM",
+      "title": "INNA - Cola Song (feat. J Balvin) | Official Music Video",
+      "year": 2014,
+      "kind": "Music video",
+      "note": "Cola Song (2014): extreme low angle against blue sky and palm trees, black bikini, barefoot on a rock; INNA logo burned in"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e1",
+    "aspect": "cinematography",
+    "label": "Blue-lit live stage",
+    "descriptors": [
+     "Saturated LED backdrops"
+    ],
+    "text": "Capture live moments under saturated blue light with LED screens behind her.",
+    "context": "official",
+    "use": "How did her live performances look on camera?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2013–2016",
+    "images": [
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Inna_FIG_2016_%283%29.jpg/960px-Inna_FIG_2016_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_FIG_2016_(3).jpg",
+      "title": "Inna FIG 2016 (3)",
+      "year": 2016,
+      "kind": "Photo",
+      "note": "Live, FIG 2016: saturated blue stage light, quilted leather jacket, ponytail whipping, singing into mic"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Inna_en_Barbarella_2013%2C_Santo_Domingo%2C_Rep%C3%BAblica_Dominicana.jpg/960px-Inna_en_Barbarella_2013%2C_Santo_Domingo%2C_Rep%C3%BAblica_Dominicana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_en_Barbarella_2013,_Santo_Domingo,_Rep%C3%BAblica_Dominicana.jpg",
+      "title": "Inna en Barbarella 2013, Santo Domingo, República Dominicana",
+      "year": 2013,
+      "kind": "Photo",
+      "note": "Live, Barbarella 2013: white bra top, black shorts, hat, in front of a blue LED wall spelling INNA"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e1",
+    "aspect": "environments",
+    "label": "Sunlit coastal settings",
+    "descriptors": [
+     "Beaches and palm trees",
+     "High-key sunlight"
+    ],
+    "text": "Place her on beaches, dunes or palm-lined coasts in bright, bleached sunlight.",
+    "context": "official",
+    "use": "Which locations fit her classic dance-hit image?",
+    "contradicts": "Club Rocker warehouse in 3",
+    "basis": "observed",
+    "observed": "2009–2015",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/8ShDEEGcV4k/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8ShDEEGcV4k",
+      "title": "INNA - Amazing | Official Music Video",
+      "year": 2009,
+      "kind": "Music video",
+      "note": "Amazing (2009): striped one-piece swimsuit, white surfboard, beach; INNA logo burned in"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/Yz2658gzOuM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Yz2658gzOuM",
+      "title": "INNA - Cola Song (feat. J Balvin) | Official Music Video",
+      "year": 2014,
+      "kind": "Music video",
+      "note": "Cola Song (2014): extreme low angle against blue sky and palm trees, black bikini, barefoot on a rock; INNA logo burned in"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/8e771098ea661cd0db94b19c73e94973/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Yalla",
+      "year": 2015,
+      "kind": "Release artwork",
+      "note": "Yalla artwork (2015): sand dunes, rainbow long-sleeve swimsuit, mirrored sunglasses, mint sky; large INNA logo"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Amazing was shot by Tom Boxer on an Atlantic beach near Lisbon in two days. Surf and beach story: black wetsuit, then a black and white swimsuit, rescued by a lifeguard.",
+      "quote": "It was shot by Tom Boxer in late August 2009 at a beach of the Atlantic Ocean and near Lisbon, Portugal in the span of two days.",
+      "url": "https://en.wikipedia.org/wiki/Amazing_(Inna_song)",
+      "title": "Amazing (Inna song) – Wikipedia",
+      "date": "2009"
+     },
+     {
+      "text": "Sun Is Up was filmed by Alex Herron in Marbella. Scenes include a forest with a river, a photo shoot with Tore Frisholm Jr. prepared by make-up artists, a jacuzzi, a party, a mountain area and a sunset ending. She wears green at the start.",
+      "quote": "filmed by Alex Herron in Marbella, Spain on 24 August 2010",
+      "url": "https://en.wikipedia.org/wiki/Sun_Is_Up",
+      "title": "Sun Is Up – Wikipedia",
+      "date": "2010"
+     },
+     {
+      "text": "Cola Song was shot in Barcelona and Costa Rica by John Perez. She opens in a bikini and does the choreography in a white bodysuit with two dancers. Scenes in sand and on a rock, plus a darkened swim and dance segment.",
+      "quote": "shines in trikini",
+      "url": "https://en.wikipedia.org/wiki/Cola_Song",
+      "title": "Cola Song – Wikipedia",
+      "date": "2014"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e1",
+    "aspect": "attitude",
+    "label": "Bold and body-confident",
+    "descriptors": [
+     "Direct gaze",
+     "Exuberant energy"
+    ],
+    "text": "Let her play to the camera with direct looks, big expressions and an unselfconscious physical presence.",
+    "context": "official",
+    "use": "What energy did she project as a breakout dance star?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2010–2015",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/yAEAnlVRM1Y/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yAEAnlVRM1Y",
+      "title": "INNA - Club Rocker | Official Music Video",
+      "year": 2011,
+      "kind": "Music video",
+      "note": "Club Rocker (2011): low-angle shot in a hazy sepia warehouse garage; fringed black bolero, bra top, denim cut-offs, studded boots"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/Yz2658gzOuM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Yz2658gzOuM",
+      "title": "INNA - Cola Song (feat. J Balvin) | Official Music Video",
+      "year": 2014,
+      "kind": "Music video",
+      "note": "Cola Song (2014): extreme low angle against blue sky and palm trees, black bikini, barefoot on a rock; INNA logo burned in"
+     },
+     {
+      "src": "https://www.mediafax.ro/wp-content/uploads/images/1/4728/13743408/3-inna-fhm.jpg",
+      "url": "https://www.mediafax.ro/life-inedit/inna-pe-coperta-editiei-din-ianuarie-a-revistei-fhm-din-spania-foto-13743408",
+      "title": "Inna, pe coperta ediţiei din ianuarie a revistei FHM din Spania - FOTO",
+      "year": 2015,
+      "kind": "Magazine cover",
+      "note": "FHM Spain cover (2015): glitter body paint, slicked hair, hand on hip, jeans; cover lines"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/c108a55ba866c0b2ea17c07aba98d4bb/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Hot",
+      "year": 2010,
+      "kind": "Release artwork",
+      "note": "Hot artwork (2010): shouting and pointing at the camera, surrounded by flashing paparazzi; logo and title"
+     }
+    ],
+    "sources": [
+     {
+      "text": "INNA's first cover of FHM Spain (January issue) came with a shoot and an interview, under a cover line calling her the new superstar of dance music. Cover photo by Gabriel Hirit, inside photos by Tibi Clenci and Edward Aninaru.",
+      "quote": "noul superstar al muzicii dance",
+      "url": "https://www.mediafax.ro/life-inedit/inna-pe-coperta-editiei-din-ianuarie-a-revistei-fhm-din-spania-foto-13743408",
+      "title": "Inna, pe coperta ediţiei din ianuarie a revistei FHM din Spania - FOTO",
+      "date": "2014-12-30"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e2",
+    "aspect": "styling",
+    "label": "Blunt fringe",
+    "descriptors": [
+     "Long straight hair"
+    ],
+    "text": "Frame the face with a blunt fringe over long straight hair for this era's look.",
+    "context": "official",
+    "use": "What hair change signals her 2018–2020 reinvention?",
+    "contradicts": "No fringe in 7 or 26",
+    "basis": "observed",
+    "observed": "2018–2020",
+    "images": [
+     {
+      "src": "https://stirileprotv.ro/img/2018/03/05/220000/61945005.jpg?fm=jpg&q=80&fit=crop&crop=913%2C513%2C0%2C65&w=640",
+      "url": "https://stirileprotv.ro/show-buzz/entertainment/inna-si-antona-in-editia-de-print-alistamagazine-primavara-2018.html",
+      "title": "Inna si Antona in editia de print A LIST MAGAZINE, primavara 2018",
+      "year": 2018,
+      "kind": "Editorial",
+      "note": "A List Magazine shoot (2018): low-res behind-the-scenes frame; blunt fringe, black lace with white collar, beside Antonia, striped backdrop"
+     },
+     {
+      "src": "https://musicdaily.hu/wp-content/uploads/2020/05/Inna_interjú.png",
+      "url": "https://musicdaily.hu/2020/05/26/orulet-az-eletem-de-minden-percet-imadom-exkluziv-interju-inna-val/2/",
+      "title": "Őrület az életem, de minden percét imádom – exkluzív interjú INNA-val",
+      "year": 2020,
+      "kind": "Press photo",
+      "note": "Press photo (2020): white backdrop, long straight hair with blunt fringe, winged eyeliner, black sequin off-shoulder top, hand on head"
+     }
+    ],
+    "sources": [],
+    "evidence": [
+     {
+      "text": "The cover of the album Yo (2019), created by Robert Obert, shows INNA nude with a fringe bob in front of a floral collage and handwritten lyrics from the album's songs. She unveiled it on Instagram.",
+      "quote": "Created by Robert Obert, it shows the singer nude with a \"freshly chopped\" fringe bob in front of a floral collage and handwritten lyrics of some of the songs from Yo.",
+      "basis": "sourced",
+      "period": "2019",
+      "source": {
+       "title": "Yo (Inna album)",
+       "url": "https://en.wikipedia.org/wiki/Yo_(Inna_album)"
+      }
+     },
+     {
+      "text": "The bob haircut appears in two eras: in the Diggy Down video (2014) and on the Yo cover (2019). The Yo cover's bob is described as \"freshly chopped\", which suggests it was presented as a new look in 2019 rather than a continuous signature.",
+      "quote": null,
+      "basis": "inferred",
+      "period": null,
+      "source": {
+       "title": "Yo (Inna album)",
+       "url": "https://en.wikipedia.org/wiki/Yo_(Inna_album)"
+      }
+     }
+    ]
+   },
+   {
+    "era": "e2",
+    "aspect": "cinematography",
+    "label": "Clean white studio",
+    "descriptors": [
+     "Minimal backdrop"
+    ],
+    "text": "Photograph her against a plain white background so outfit and pose carry the image.",
+    "context": "official",
+    "use": "How should press or cover-style portraits from this era be lit and staged?",
+    "contradicts": "Outdoor desert in 7",
+    "basis": "observed",
+    "observed": "2020",
+    "images": [
+     {
+      "src": "https://musicdaily.hu/wp-content/uploads/2020/05/Inna_interjú.png",
+      "url": "https://musicdaily.hu/2020/05/26/orulet-az-eletem-de-minden-percet-imadom-exkluziv-interju-inna-val/2/",
+      "title": "Őrület az életem, de minden percét imádom – exkluzív interjú INNA-val",
+      "year": 2020,
+      "kind": "Press photo",
+      "note": "Press photo (2020): white backdrop, long straight hair with blunt fringe, winged eyeliner, black sequin off-shoulder top, hand on head"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/80b627ef0efbe71102710babd333a136/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Heartbreaker",
+      "year": 2020,
+      "kind": "Release artwork",
+      "note": "Heartbreaker artwork (2020): white studio, burgundy leather bra, black shorts with white piping, slicked hair, wide stance"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e2",
+    "aspect": "attitude",
+    "label": "Poised editorial posing",
+    "descriptors": [
+     "Composed expression"
+    ],
+    "text": "Direct deliberate, fashion-style poses with hands on head or hips and a neutral, composed face.",
+    "context": "official",
+    "use": "What posture and expression suit editorial content?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2018–2020",
+    "images": [
+     {
+      "src": "https://stirileprotv.ro/img/2018/03/05/220000/61945005.jpg?fm=jpg&q=80&fit=crop&crop=913%2C513%2C0%2C65&w=640",
+      "url": "https://stirileprotv.ro/show-buzz/entertainment/inna-si-antona-in-editia-de-print-alistamagazine-primavara-2018.html",
+      "title": "Inna si Antona in editia de print A LIST MAGAZINE, primavara 2018",
+      "year": 2018,
+      "kind": "Editorial",
+      "note": "A List Magazine shoot (2018): low-res behind-the-scenes frame; blunt fringe, black lace with white collar, beside Antonia, striped backdrop"
+     },
+     {
+      "src": "https://musicdaily.hu/wp-content/uploads/2020/05/Inna_interjú.png",
+      "url": "https://musicdaily.hu/2020/05/26/orulet-az-eletem-de-minden-percet-imadom-exkluziv-interju-inna-val/2/",
+      "title": "Őrület az életem, de minden percét imádom – exkluzív interjú INNA-val",
+      "year": 2020,
+      "kind": "Press photo",
+      "note": "Press photo (2020): white backdrop, long straight hair with blunt fringe, winged eyeliner, black sequin off-shoulder top, hand on head"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/80b627ef0efbe71102710babd333a136/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Heartbreaker",
+      "year": 2020,
+      "kind": "Release artwork",
+      "note": "Heartbreaker artwork (2020): white studio, burgundy leather bra, black shorts with white piping, slicked hair, wide stance"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "styling",
+    "label": "Crystal and sequin glamour",
+    "descriptors": [
+     "Sparkling metallics"
+    ],
+    "text": "Dress her in crystal mesh, sequins or silver that catches the light.",
+    "context": "official",
+    "use": "What wardrobe defines her 2021–2022 glamour?",
+    "contradicts": "Black bikini in 20",
+    "basis": "observed",
+    "observed": "2021–2022",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/QYeElOeWz6M/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QYeElOeWz6M",
+      "title": "INNA - Flashbacks | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Flashbacks (2021): sparkling silver backless dress, sleek high ponytail, over-the-shoulder stare in a warm-lit luxury dining room; INNA logo"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Inna_at_Masked_Singer_Romania_2021.jpg/960px-Inna_at_Masked_Singer_Romania_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_at_Masked_Singer_Romania_2021.jpg",
+      "title": "Inna at Masked Singer Romania 2021",
+      "year": 2021,
+      "kind": "Photo",
+      "note": "Masked Singer Romania backstage (2021): long sleek wet-look hair, crystal-mesh two-piece, silver thigh boots, arm raised, flight cases and t"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/f1a504eb82d068b3ec3ce4271ce67ee1/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Champagne Problems #DQH2",
+      "year": 2022,
+      "kind": "Release artwork",
+      "note": "Champagne Problems artwork (2022): reclining, slicked dark hair, red lip, sequin crystal gloves, warm beige tones"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Flashbacks (Bogdan Păun, DoP Alexandru Mureșan, Loops Production) was filmed in early 2021 at Palazzo Versace Dubai and Domeniul Manasia. It alternates colour and sepia footage. She wears a sparkling silver dress and boots across a couch, a",
+      "quote": "sparkling silver dress and boots",
+      "url": "https://en.wikipedia.org/wiki/Flashbacks_(Inna_song)",
+      "title": "Flashbacks (Inna song) – Wikipedia",
+      "date": "2021"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "styling",
+    "label": "Sleek or wet-look hair",
+    "descriptors": [
+     "Pulled-back styling"
+    ],
+    "text": "Wear the hair glossy and controlled: wet-look lengths, a high ponytail or slicked back.",
+    "context": "official",
+    "use": "How should hair be styled for glamour-era visuals?",
+    "contradicts": "Loose waves in 9 and 10",
+    "basis": "observed",
+    "observed": "2021–2022",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/QYeElOeWz6M/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QYeElOeWz6M",
+      "title": "INNA - Flashbacks | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Flashbacks (2021): sparkling silver backless dress, sleek high ponytail, over-the-shoulder stare in a warm-lit luxury dining room; INNA logo"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Inna_at_Masked_Singer_Romania_2021.jpg/960px-Inna_at_Masked_Singer_Romania_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_at_Masked_Singer_Romania_2021.jpg",
+      "title": "Inna at Masked Singer Romania 2021",
+      "year": 2021,
+      "kind": "Photo",
+      "note": "Masked Singer Romania backstage (2021): long sleek wet-look hair, crystal-mesh two-piece, silver thigh boots, arm raised, flight cases and t"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Inna_shooting_a_Music_Video.jpg/960px-Inna_shooting_a_Music_Video.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_shooting_a_Music_Video.jpg",
+      "title": "Inna shooting a Music Video",
+      "year": 2021,
+      "kind": "Photo",
+      "note": "Music video shoot (2021): black strappy bikini, wet-look hair, gold jewellery, gilded daybed at a seafront villa"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/f1a504eb82d068b3ec3ce4271ce67ee1/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Champagne Problems #DQH2",
+      "year": 2022,
+      "kind": "Release artwork",
+      "note": "Champagne Problems artwork (2022): reclining, slicked dark hair, red lip, sequin crystal gloves, warm beige tones"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "cinematography",
+    "label": "Warm low-key lighting",
+    "descriptors": [
+     "Amber tones",
+     "Practical lamps"
+    ],
+    "text": "Light interiors low and amber with visible lamps and deep shadow.",
+    "context": "official",
+    "use": "What lighting mood matches her glamour-era videos?",
+    "contradicts": "Bright daylight in 20",
+    "basis": "observed",
+    "observed": "2021–2022",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/QYeElOeWz6M/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QYeElOeWz6M",
+      "title": "INNA - Flashbacks | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Flashbacks (2021): sparkling silver backless dress, sleek high ponytail, over-the-shoulder stare in a warm-lit luxury dining room; INNA logo"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/8Fl6d_fSRNs/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8Fl6d_fSRNs",
+      "title": "INNA x Sean Paul - Up (Official Video)",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Up with Sean Paul (2021): split frame, INNA in amber light among plants beside Sean Paul in front of neon; UP title"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/eZlQeaTL-y4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eZlQeaTL-y4",
+      "title": "INNA - Up | Official Music Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Up (2022): warm amber low light in a brick-walled bar, INNA with long dark waves beside a blonde woman"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Flashbacks (Bogdan Păun, DoP Alexandru Mureșan, Loops Production) was filmed in early 2021 at Palazzo Versace Dubai and Domeniul Manasia. It alternates colour and sepia footage. She wears a sparkling silver dress and boots across a couch, a",
+      "quote": "sparkling silver dress and boots",
+      "url": "https://en.wikipedia.org/wiki/Flashbacks_(Inna_song)",
+      "title": "Flashbacks (Inna song) – Wikipedia",
+      "date": "2021"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "environments",
+    "label": "Opulent luxury settings",
+    "descriptors": [
+     "Villas and palazzo interiors"
+    ],
+    "text": "Set her in luxury hotel interiors or seafront villas with gilded furniture.",
+    "context": "official",
+    "use": "Which locations fit glamour-era content?",
+    "contradicts": "Brick-walled bar in 10, backstage in 19",
+    "basis": "observed",
+    "observed": "2021",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/QYeElOeWz6M/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QYeElOeWz6M",
+      "title": "INNA - Flashbacks | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Flashbacks (2021): sparkling silver backless dress, sleek high ponytail, over-the-shoulder stare in a warm-lit luxury dining room; INNA logo"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Inna_shooting_a_Music_Video.jpg/960px-Inna_shooting_a_Music_Video.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_shooting_a_Music_Video.jpg",
+      "title": "Inna shooting a Music Video",
+      "year": 2021,
+      "kind": "Photo",
+      "note": "Music video shoot (2021): black strappy bikini, wet-look hair, gold jewellery, gilded daybed at a seafront villa"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Flashbacks (Bogdan Păun, DoP Alexandru Mureșan, Loops Production) was filmed in early 2021 at Palazzo Versace Dubai and Domeniul Manasia. It alternates colour and sepia footage. She wears a sparkling silver dress and boots across a couch, a",
+      "quote": "sparkling silver dress and boots",
+      "url": "https://en.wikipedia.org/wiki/Flashbacks_(Inna_song)",
+      "title": "Flashbacks (Inna song) – Wikipedia",
+      "date": "2021"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "attitude",
+    "label": "Cool, self-assured glamour",
+    "descriptors": [
+     "Unsmiling direct gaze",
+     "Over-the-shoulder looks"
+    ],
+    "text": "Keep the expression cool and unsmiling, with a level stare or a look back over the shoulder.",
+    "context": "official",
+    "use": "What attitude should glamour-era images carry?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2021–2022",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/QYeElOeWz6M/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QYeElOeWz6M",
+      "title": "INNA - Flashbacks | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Flashbacks (2021): sparkling silver backless dress, sleek high ponytail, over-the-shoulder stare in a warm-lit luxury dining room; INNA logo"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/eZlQeaTL-y4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eZlQeaTL-y4",
+      "title": "INNA - Up | Official Music Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Up (2022): warm amber low light in a brick-walled bar, INNA with long dark waves beside a blonde woman"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Inna_at_Masked_Singer_Romania_2021.jpg/960px-Inna_at_Masked_Singer_Romania_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_at_Masked_Singer_Romania_2021.jpg",
+      "title": "Inna at Masked Singer Romania 2021",
+      "year": 2021,
+      "kind": "Photo",
+      "note": "Masked Singer Romania backstage (2021): long sleek wet-look hair, crystal-mesh two-piece, silver thigh boots, arm raised, flight cases and t"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Inna_shooting_a_Music_Video.jpg/960px-Inna_shooting_a_Music_Video.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Inna_shooting_a_Music_Video.jpg",
+      "title": "Inna shooting a Music Video",
+      "year": 2021,
+      "kind": "Photo",
+      "note": "Music video shoot (2021): black strappy bikini, wet-look hair, gold jewellery, gilded daybed at a seafront villa"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e4",
+    "aspect": "styling",
+    "label": "Voluminous natural curls",
+    "descriptors": [
+     "Hair in motion"
+    ],
+    "text": "Wear the hair in big, loose natural curls that move freely.",
+    "context": "both",
+    "use": "What is her current signature hair?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2026–2026-12-08",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/eyZOn6_TT0k/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eyZOn6_TT0k",
+      "title": "INNA - Morenito",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Morenito (2026): voluminous curls lifted by wind, red floral bustier, backlit by banks of stadium lights in warm haze, arched walls"
+     },
+     {
+      "src": "https://zilesinopti.ro/wp-content/uploads/2026/06/1-INNA-768x432.webp",
+      "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+      "title": "INNA lansează Wizz Away",
+      "year": 2026,
+      "kind": "Press photo",
+      "note": "Wizz Away press (2026): walking across a tarmac at golden hour with a stickered suitcase; curly hair, crop top, denim cut-offs, smiling"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/hzZT0x0H4R0/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/hzZT0x0H4R0",
+      "title": "💃🏻",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): dancing in a white hotel bathrobe in Brussels after a concert, curly hair; caption overlay"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/xJSqs-QhmPU/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/xJSqs-QhmPU",
+      "title": "😍❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): singing backstage among flight cases, oversized black coat over light shirt, curly hair; caption overlay"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/XBNUoUiOFFE/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/XBNUoUiOFFE",
+      "title": "❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): selfie in a convertible on a mountain road with sun flare, curly windblown hair, black cami, silver chain"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e4",
+    "aspect": "styling",
+    "label": "Loose off-duty layers",
+    "descriptors": [
+     "Oversized tailoring"
+    ],
+    "text": "For own-channel content, dress her in loose, slightly grungy pieces such as an oversized black coat.",
+    "context": "social",
+    "use": "How should she look in casual social content?",
+    "contradicts": "Bathrobe in 28, black cami in 30",
+    "basis": "inferred",
+    "observed": "2020-05-26–2026-12-07",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/xJSqs-QhmPU/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/xJSqs-QhmPU",
+      "title": "😍❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): singing backstage among flight cases, oversized black coat over light shirt, curly hair; caption overlay"
+     }
+    ],
+    "sources": [
+     {
+      "text": "In a 2020 interview, INNA says she builds her own outfits, alone or with stylists, and shops online. Her everyday style is grungy and rock-ish. The interviewer contrasts this with her stage persona.",
+      "quote": "I'm mostly very grungy, loose outfits, rockish, sexy, sometimes elegant. It depends on my mood.",
+      "url": "https://musicdaily.hu/2020/05/26/orulet-az-eletem-de-minden-percet-imadom-exkluziv-interju-inna-val/2/",
+      "title": "Őrület az életem, de minden percét imádom – exkluzív interjú INNA-val (musicdaily.hu)",
+      "date": "2020-05-26"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e4",
+    "aspect": "cinematography",
+    "label": "Golden backlit warmth",
+    "descriptors": [
+     "Sun flare",
+     "Golden hour"
+    ],
+    "text": "Backlight her with low sun or stage lights so warm glow and flare wrap the hair.",
+    "context": "official",
+    "use": "What light makes current official content consistent?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/eyZOn6_TT0k/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eyZOn6_TT0k",
+      "title": "INNA - Morenito",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Morenito (2026): voluminous curls lifted by wind, red floral bustier, backlit by banks of stadium lights in warm haze, arched walls"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/oy_zp_TU-S4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oy_zp_TU-S4",
+      "title": "INNA - Wizz Away",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Wizz Away (2026): five women posing with suitcases in front of a Wizz Air plane at golden hour; INNA centre in tan crop top and denim cut-of"
+     },
+     {
+      "src": "https://zilesinopti.ro/wp-content/uploads/2026/06/1-INNA-768x432.webp",
+      "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+      "title": "INNA lansează Wizz Away",
+      "year": 2026,
+      "kind": "Press photo",
+      "note": "Wizz Away press (2026): walking across a tarmac at golden hour with a stickered suitcase; curly hair, crop top, denim cut-offs, smiling"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e4",
+    "aspect": "cinematography",
+    "label": "Vertical handheld phone footage",
+    "descriptors": [
+     "Caption overlays"
+    ],
+    "text": "Film vertical, handheld clips with a one-line caption on top.",
+    "context": "social",
+    "use": "How should short-form content be shot to match her own feed?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2026-12-06–2026-12-08",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/hzZT0x0H4R0/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/hzZT0x0H4R0",
+      "title": "💃🏻",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): dancing in a white hotel bathrobe in Brussels after a concert, curly hair; caption overlay"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/xJSqs-QhmPU/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/xJSqs-QhmPU",
+      "title": "😍❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): singing backstage among flight cases, oversized black coat over light shirt, curly hair; caption overlay"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/XBNUoUiOFFE/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/XBNUoUiOFFE",
+      "title": "❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): selfie in a convertible on a mountain road with sun flare, curly windblown hair, black cami, silver chain"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e4",
+    "aspect": "environments",
+    "label": "On-the-road travel settings",
+    "descriptors": [
+     "Airports and road trips",
+     "Hotel and tour stops"
+    ],
+    "text": "Place her in transit: tarmacs, open roads, hotel rooms on tour.",
+    "context": "both",
+    "use": "What settings fit current releases and travel-themed content?",
+    "contradicts": "Arched stage set in 11",
+    "basis": "observed",
+    "observed": "2026–2026-12-08",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/oy_zp_TU-S4/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oy_zp_TU-S4",
+      "title": "INNA - Wizz Away",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Wizz Away (2026): five women posing with suitcases in front of a Wizz Air plane at golden hour; INNA centre in tan crop top and denim cut-of"
+     },
+     {
+      "src": "https://zilesinopti.ro/wp-content/uploads/2026/06/1-INNA-768x432.webp",
+      "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+      "title": "INNA lansează Wizz Away",
+      "year": 2026,
+      "kind": "Press photo",
+      "note": "Wizz Away press (2026): walking across a tarmac at golden hour with a stickered suitcase; curly hair, crop top, denim cut-offs, smiling"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/hzZT0x0H4R0/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/hzZT0x0H4R0",
+      "title": "💃🏻",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): dancing in a white hotel bathrobe in Brussels after a concert, curly hair; caption overlay"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/XBNUoUiOFFE/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/XBNUoUiOFFE",
+      "title": "❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): selfie in a convertible on a mountain road with sun flare, curly windblown hair, black cami, silver chain"
+     }
+    ],
+    "sources": [
+     {
+      "text": "'Wizz Away' (Bogdan Păun, cinematography by Gosh, Loops Production) is described as a high-energy, feel-good summer-travel video meant to inspire city breaks and girl trips.",
+      "quote": "libertatea, entuziasmul și emoția fiecărei aventuri",
+      "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+      "title": "INNA lansează Wizz Away (Zile și Nopți)",
+      "date": "2026-06-15"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e4",
+    "aspect": "attitude",
+    "label": "Carefree and joyful",
+    "descriptors": [
+     "Spontaneous dancing",
+     "Open smiles"
+    ],
+    "text": "Capture her laughing, singing and dancing loosely rather than holding a pose.",
+    "context": "both",
+    "use": "What emotional tone should current content carry?",
+    "contradicts": "Cool posed stare in group shot 12; eyes-closed intensity in 11",
+    "basis": "observed",
+    "observed": "2026–2026-12-08",
+    "images": [
+     {
+      "src": "https://zilesinopti.ro/wp-content/uploads/2026/06/1-INNA-768x432.webp",
+      "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+      "title": "INNA lansează Wizz Away",
+      "year": 2026,
+      "kind": "Press photo",
+      "note": "Wizz Away press (2026): walking across a tarmac at golden hour with a stickered suitcase; curly hair, crop top, denim cut-offs, smiling"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/hzZT0x0H4R0/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/hzZT0x0H4R0",
+      "title": "💃🏻",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): dancing in a white hotel bathrobe in Brussels after a concert, curly hair; caption overlay"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/xJSqs-QhmPU/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/xJSqs-QhmPU",
+      "title": "😍❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): singing backstage among flight cases, oversized black coat over light shirt, curly hair; caption overlay"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/XBNUoUiOFFE/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/XBNUoUiOFFE",
+      "title": "❤️",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Short (2026): selfie in a convertible on a mountain road with sun flare, curly windblown hair, black cami, silver chain"
+     }
+    ],
+    "sources": [
+     {
+      "text": "'Wizz Away' (Bogdan Păun, cinematography by Gosh, Loops Production) is described as a high-energy, feel-good summer-travel video meant to inspire city breaks and girl trips.",
+      "quote": "libertatea, entuziasmul și emoția fiecărei aventuri",
+      "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+      "title": "INNA lansează Wizz Away (Zile și Nopți)",
+      "date": "2026-06-15"
+     }
+    ],
+    "evidence": []
+   }
+  ],
+  "mosaic": {
+   "e1": [
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/yAEAnlVRM1Y/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=yAEAnlVRM1Y",
+     "title": "INNA - Club Rocker | Official Music Video",
+     "year": 2011,
+     "source": "official",
+     "credit": "INNA",
+     "era": "e1",
+     "note": "Club Rocker (2011): low-angle shot in a hazy sepia warehouse garage; fringed black bolero, bra top, denim cut-offs, studded boots",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Photo",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Inna_en_Barbarella_2013%2C_Santo_Domingo%2C_Rep%C3%BAblica_Dominicana.jpg/960px-Inna_en_Barbarella_2013%2C_Santo_Domingo%2C_Rep%C3%BAblica_Dominicana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Inna_en_Barbarella_2013,_Santo_Domingo,_Rep%C3%BAblica_Dominicana.jpg",
+     "title": "Inna en Barbarella 2013, Santo Domingo, República Dominicana",
+     "year": 2013,
+     "source": "official",
+     "credit": "Alex Santiago · CC BY-SA 3.0",
+     "era": "e1",
+     "note": "Live, Barbarella 2013: white bra top, black shorts, hat, in front of a blue LED wall spelling INNA",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Photo",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Inna_FIG_2016_%283%29.jpg/960px-Inna_FIG_2016_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Inna_FIG_2016_(3).jpg",
+     "title": "Inna FIG 2016 (3)",
+     "year": 2016,
+     "source": "official",
+     "credit": "Notimex TV · CC BY 3.0",
+     "era": "e1",
+     "note": "Live, FIG 2016: saturated blue stage light, quilted leather jacket, ponytail whipping, singing into mic",
+     "issues": [],
+     "usable": true
+    }
+   ],
+   "e2": [
+    {
+     "kind": "Press photo",
+     "src": "https://musicdaily.hu/wp-content/uploads/2020/05/Inna_interjú.png",
+     "url": "https://musicdaily.hu/2020/05/26/orulet-az-eletem-de-minden-percet-imadom-exkluziv-interju-inna-val/2/",
+     "title": "Őrület az életem, de minden percét imádom – exkluzív interjú INNA-val",
+     "year": 2020,
+     "source": "official",
+     "credit": "© Global Records",
+     "era": "e2",
+     "note": "Press photo (2020): white backdrop, long straight hair with blunt fringe, winged eyeliner, black sequin off-shoulder top, hand on head",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Editorial",
+     "src": "https://stirileprotv.ro/img/2018/03/05/220000/61945005.jpg?fm=jpg&q=80&fit=crop&crop=913%2C513%2C0%2C65&w=640",
+     "url": "https://stirileprotv.ro/show-buzz/entertainment/inna-si-antona-in-editia-de-print-alistamagazine-primavara-2018.html",
+     "title": "Inna si Antona in editia de print A LIST MAGAZINE, primavara 2018",
+     "year": 2018,
+     "source": "official",
+     "credit": "A List Magazine, spring 2018 print issue. No photographer credited, and the page doesn't confirm she is on the cover.",
+     "era": "e2",
+     "note": "A List Magazine shoot (2018): low-res behind-the-scenes frame; blunt fringe, black lace with white collar, beside Antonia, striped backdrop",
+     "issues": [],
+     "usable": true
+    }
+   ],
+   "e3": [
+    {
+     "kind": "Photo",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Inna_at_Masked_Singer_Romania_2021.jpg/960px-Inna_at_Masked_Singer_Romania_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Inna_at_Masked_Singer_Romania_2021.jpg",
+     "title": "Inna at Masked Singer Romania 2021",
+     "year": 2021,
+     "source": "official",
+     "credit": "Global Records · CC BY-SA 4.0",
+     "era": "e3",
+     "note": "Masked Singer Romania backstage (2021): long sleek wet-look hair, crystal-mesh two-piece, silver thigh boots, arm raised, flight cases and t",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Photo",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Inna_shooting_a_Music_Video.jpg/960px-Inna_shooting_a_Music_Video.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "url": "https://commons.wikimedia.org/wiki/File:Inna_shooting_a_Music_Video.jpg",
+     "title": "Inna shooting a Music Video",
+     "year": 2021,
+     "source": "official",
+     "credit": "Global Records · CC BY-SA 4.0",
+     "era": "e3",
+     "note": "Music video shoot (2021): black strappy bikini, wet-look hair, gold jewellery, gilded daybed at a seafront villa",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/eZlQeaTL-y4/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=eZlQeaTL-y4",
+     "title": "INNA - Up | Official Music Video",
+     "year": 2022,
+     "source": "official",
+     "credit": "INNA",
+     "era": "e3",
+     "note": "Up (2022): warm amber low light in a brick-walled bar, INNA with long dark waves beside a blonde woman",
+     "issues": [],
+     "usable": true
+    }
+   ],
+   "e4": [
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/eyZOn6_TT0k/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=eyZOn6_TT0k",
+     "title": "INNA - Morenito",
+     "year": 2026,
+     "source": "official",
+     "credit": "INNA",
+     "era": "e4",
+     "note": "Morenito (2026): voluminous curls lifted by wind, red floral bustier, backlit by banks of stadium lights in warm haze, arched walls",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Press photo",
+     "src": "https://zilesinopti.ro/wp-content/uploads/2026/06/1-INNA-768x432.webp",
+     "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+     "title": "INNA lansează Wizz Away",
+     "year": 2026,
+     "source": "official",
+     "credit": "Not stated (release article by Patricia Stoian, Zile și Nopți)",
+     "era": "e4",
+     "note": "Wizz Away press (2026): walking across a tarmac at golden hour with a stickered suitcase; curly hair, crop top, denim cut-offs, smiling",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/oy_zp_TU-S4/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=oy_zp_TU-S4",
+     "title": "INNA - Wizz Away",
+     "year": 2026,
+     "source": "official",
+     "credit": "INNA",
+     "era": "e4",
+     "note": "Wizz Away (2026): five women posing with suitcases in front of a Wizz Air plane at golden hour; INNA centre in tan crop top and denim cut-of",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Short",
+     "src": "https://i.ytimg.com/vi/XBNUoUiOFFE/oardefault.jpg",
+     "url": "https://www.youtube.com/shorts/XBNUoUiOFFE",
+     "title": "❤️",
+     "year": 2026,
+     "date": "2026-12-06",
+     "source": "social",
+     "credit": "INNA's YouTube channel",
+     "era": "e4",
+     "note": "Short (2026): selfie in a convertible on a mountain road with sun flare, curly windblown hair, black cami, silver chain",
+     "issues": [],
+     "usable": true
+    }
+   ]
+  },
+  "assets": [
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/K15zuILXkP0/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=K15zuILXkP0",
+    "title": "INNA - Hot (dance version) [Official video HD]",
+    "year": 2008,
+    "source": "official",
+    "credit": "DO IT YOURSELF",
+    "era": "e1",
+    "note": "Hot (2008) close-up: windblown long dark hair, heavy lashes, warm overexposed backdrop; DIY label logo covers the frame",
+    "issues": [
+     "watermark",
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/8ShDEEGcV4k/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=8ShDEEGcV4k",
+    "title": "INNA - Amazing | Official Music Video",
+    "year": 2009,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e1",
+    "note": "Amazing (2009): striped one-piece swimsuit, white surfboard, beach; INNA logo burned in",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/yAEAnlVRM1Y/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=yAEAnlVRM1Y",
+    "title": "INNA - Club Rocker | Official Music Video",
+    "year": 2011,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e1",
+    "note": "Club Rocker (2011): low-angle shot in a hazy sepia warehouse garage; fringed black bolero, bra top, denim cut-offs, studded boots",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/0n8s2ezHkjw/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=0n8s2ezHkjw",
+    "title": "Inna - More Than Friends (Music Video)",
+    "year": 2013,
+    "source": "official",
+    "credit": "Spinnin' Records",
+    "era": "e1",
+    "note": "More Than Friends (2013): tiny low-res frame of a group walking a garden path; Spinnin' logos",
+    "issues": [
+     "watermark",
+     "blurry",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/Yz2658gzOuM/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Yz2658gzOuM",
+    "title": "INNA - Cola Song (feat. J Balvin) | Official Music Video",
+    "year": 2014,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e1",
+    "note": "Cola Song (2014): extreme low angle against blue sky and palm trees, black bikini, barefoot on a rock; INNA logo burned in",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/ax9ge-ymWIQ/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ax9ge-ymWIQ",
+    "title": "INNA - Ruleta (feat. Erik) | Official Music Video",
+    "year": 2017,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e2",
+    "note": "Ruleta (2017): face hidden under a lilac mesh hood, pink-swimsuit dancer behind; title and artist text",
+    "issues": [
+     "burned-in text or ti",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/MHMwI1cK7mc/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=MHMwI1cK7mc",
+    "title": "INNA - No Help | Official Music Video",
+    "year": 2018,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e2",
+    "note": "No Help (2018): eyes closed, straight black hair whipped by wind, teal sky over a desert; INNA logo burned in",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/QYeElOeWz6M/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=QYeElOeWz6M",
+    "title": "INNA - Flashbacks | Official Video",
+    "year": 2021,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e3",
+    "note": "Flashbacks (2021): sparkling silver backless dress, sleek high ponytail, over-the-shoulder stare in a warm-lit luxury dining room; INNA logo",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/8Fl6d_fSRNs/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=8Fl6d_fSRNs",
+    "title": "INNA x Sean Paul - Up (Official Video)",
+    "year": 2021,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e3",
+    "note": "Up with Sean Paul (2021): split frame, INNA in amber light among plants beside Sean Paul in front of neon; UP title",
+    "issues": [
+     "collage of frames",
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/eZlQeaTL-y4/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=eZlQeaTL-y4",
+    "title": "INNA - Up | Official Music Video",
+    "year": 2022,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e3",
+    "note": "Up (2022): warm amber low light in a brick-walled bar, INNA with long dark waves beside a blonde woman",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/eyZOn6_TT0k/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=eyZOn6_TT0k",
+    "title": "INNA - Morenito",
+    "year": 2026,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e4",
+    "note": "Morenito (2026): voluminous curls lifted by wind, red floral bustier, backlit by banks of stadium lights in warm haze, arched walls",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/oy_zp_TU-S4/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=oy_zp_TU-S4",
+    "title": "INNA - Wizz Away",
+    "year": 2026,
+    "source": "official",
+    "credit": "INNA",
+    "era": "e4",
+    "note": "Wizz Away (2026): five women posing with suitcases in front of a Wizz Air plane at golden hour; INNA centre in tan crop top and denim cut-of",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Magazine cover",
+    "src": "https://www.mediafax.ro/wp-content/uploads/images/1/4728/13743408/3-inna-fhm.jpg",
+    "url": "https://www.mediafax.ro/life-inedit/inna-pe-coperta-editiei-din-ianuarie-a-revistei-fhm-din-spania-foto-13743408",
+    "title": "Inna, pe coperta ediţiei din ianuarie a revistei FHM din Spania - FOTO",
+    "year": 2015,
+    "source": "official",
+    "credit": "FHM Spain, January issue. The article credits the cover photo to Gabriel Hirit (no credit on the image itself).",
+    "era": "e1",
+    "note": "FHM Spain cover (2015): glitter body paint, slicked hair, hand on hip, jeans; cover lines",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Editorial",
+    "src": "https://stirileprotv.ro/img/2015/01/04/220000/61617865.jpg?fm=jpg&q=80&fit=crop&crop=600%2C600%2C0%2C0&w=1280",
+    "url": "https://stirileprotv.ro/femei/inna-topless-intr-o-revista-din-spania-foto.html",
+    "title": "Inna, topless intr-o revista din Spania! FOTO",
+    "year": 2015,
+    "source": "official",
+    "credit": "FHM Spain shoot. The article credits Gabriel Hirit (cover) and Tibi Clenci and Edward Aninaru (inside photos); which pho",
+    "era": "e1",
+    "note": "Same FHM Spain cover as image 13, higher resolution",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://www.mediafax.ro/wp-content/uploads/images/1/4728/10360710/1-inna-mihai-marginean.jpg",
+    "url": "https://www.mediafax.ro/life-inedit/inna-pe-coperta-editiei-din-ianuarie-a-revistei-fhm-din-spania-foto-13743408",
+    "title": "Inna, pe coperta ediţiei din ianuarie a revistei FHM din Spania - FOTO",
+    "year": 2014,
+    "source": "official",
+    "credit": "Not stated on the page (the file name mentions Mihai Marginean).",
+    "era": "e1",
+    "note": "Press photo (2014): big dark curls, red lipstick, broad smile at an event; Mediafax watermark",
+    "issues": [
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Editorial",
+    "src": "https://stirileprotv.ro/img/2018/03/05/220000/61945005.jpg?fm=jpg&q=80&fit=crop&crop=913%2C513%2C0%2C65&w=640",
+    "url": "https://stirileprotv.ro/show-buzz/entertainment/inna-si-antona-in-editia-de-print-alistamagazine-primavara-2018.html",
+    "title": "Inna si Antona in editia de print A LIST MAGAZINE, primavara 2018",
+    "year": 2018,
+    "source": "official",
+    "credit": "A List Magazine, spring 2018 print issue. No photographer credited, and the page doesn't confirm she is on the cover.",
+    "era": "e2",
+    "note": "A List Magazine shoot (2018): low-res behind-the-scenes frame; blunt fringe, black lace with white collar, beside Antonia, striped backdrop",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://musicdaily.hu/wp-content/uploads/2020/05/Inna_interjú.png",
+    "url": "https://musicdaily.hu/2020/05/26/orulet-az-eletem-de-minden-percet-imadom-exkluziv-interju-inna-val/2/",
+    "title": "Őrület az életem, de minden percét imádom – exkluzív interjú INNA-val",
+    "year": 2020,
+    "source": "official",
+    "credit": "© Global Records",
+    "era": "e2",
+    "note": "Press photo (2020): white backdrop, long straight hair with blunt fringe, winged eyeliner, black sequin off-shoulder top, hand on head",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://zilesinopti.ro/wp-content/uploads/2026/06/1-INNA-768x432.webp",
+    "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+    "title": "INNA lansează Wizz Away",
+    "year": 2026,
+    "source": "official",
+    "credit": "Not stated (release article by Patricia Stoian, Zile și Nopți)",
+    "era": "e4",
+    "note": "Wizz Away press (2026): walking across a tarmac at golden hour with a stickered suitcase; curly hair, crop top, denim cut-offs, smiling",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Photo",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Inna_at_Masked_Singer_Romania_2021.jpg/960px-Inna_at_Masked_Singer_Romania_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://commons.wikimedia.org/wiki/File:Inna_at_Masked_Singer_Romania_2021.jpg",
+    "title": "Inna at Masked Singer Romania 2021",
+    "year": 2021,
+    "source": "official",
+    "credit": "Global Records · CC BY-SA 4.0",
+    "era": "e3",
+    "note": "Masked Singer Romania backstage (2021): long sleek wet-look hair, crystal-mesh two-piece, silver thigh boots, arm raised, flight cases and t",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Photo",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Inna_shooting_a_Music_Video.jpg/960px-Inna_shooting_a_Music_Video.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://commons.wikimedia.org/wiki/File:Inna_shooting_a_Music_Video.jpg",
+    "title": "Inna shooting a Music Video",
+    "year": 2021,
+    "source": "official",
+    "credit": "Global Records · CC BY-SA 4.0",
+    "era": "e3",
+    "note": "Music video shoot (2021): black strappy bikini, wet-look hair, gold jewellery, gilded daybed at a seafront villa",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Photo",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Inna_FIG_2016_%283%29.jpg/960px-Inna_FIG_2016_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://commons.wikimedia.org/wiki/File:Inna_FIG_2016_(3).jpg",
+    "title": "Inna FIG 2016 (3)",
+    "year": 2016,
+    "source": "official",
+    "credit": "Notimex TV · CC BY 3.0",
+    "era": "e1",
+    "note": "Live, FIG 2016: saturated blue stage light, quilted leather jacket, ponytail whipping, singing into mic",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Photo",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Inna_en_Barbarella_2013%2C_Santo_Domingo%2C_Rep%C3%BAblica_Dominicana.jpg/960px-Inna_en_Barbarella_2013%2C_Santo_Domingo%2C_Rep%C3%BAblica_Dominicana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://commons.wikimedia.org/wiki/File:Inna_en_Barbarella_2013,_Santo_Domingo,_Rep%C3%BAblica_Dominicana.jpg",
+    "title": "Inna en Barbarella 2013, Santo Domingo, República Dominicana",
+    "year": 2013,
+    "source": "official",
+    "credit": "Alex Santiago · CC BY-SA 3.0",
+    "era": "e1",
+    "note": "Live, Barbarella 2013: white bra top, black shorts, hat, in front of a blue LED wall spelling INNA",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/c108a55ba866c0b2ea17c07aba98d4bb/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Hot",
+    "year": 2010,
+    "source": "official",
+    "credit": "",
+    "era": "e1",
+    "note": "Hot artwork (2010): shouting and pointing at the camera, surrounded by flashing paparazzi; logo and title",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/8e771098ea661cd0db94b19c73e94973/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Yalla",
+    "year": 2015,
+    "source": "official",
+    "credit": "",
+    "era": "e1",
+    "note": "Yalla artwork (2015): sand dunes, rainbow long-sleeve swimsuit, mirrored sunglasses, mint sky; large INNA logo",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/29e85bc6a5b5dc8a4c82a7ed0d7d138f/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Inna",
+    "year": 2016,
+    "source": "official",
+    "credit": "",
+    "era": "e1",
+    "note": "Duplicate of image 24, listed as the 2016 album Inna",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/80b627ef0efbe71102710babd333a136/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Heartbreaker",
+    "year": 2020,
+    "source": "official",
+    "credit": "",
+    "era": "e2",
+    "note": "Heartbreaker artwork (2020): white studio, burgundy leather bra, black shorts with white piping, slicked hair, wide stance",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/f1a504eb82d068b3ec3ce4271ce67ee1/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Champagne Problems #DQH2",
+    "year": 2022,
+    "source": "official",
+    "credit": "",
+    "era": "e3",
+    "note": "Champagne Problems artwork (2022): reclining, slicked dark hair, red lip, sequin crystal gloves, warm beige tones",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Short",
+    "src": "https://i.ytimg.com/vi/hzZT0x0H4R0/oardefault.jpg",
+    "url": "https://www.youtube.com/shorts/hzZT0x0H4R0",
+    "title": "💃🏻",
+    "year": 2026,
+    "date": "2026-12-08",
+    "source": "social",
+    "credit": "INNA's YouTube channel",
+    "era": "e4",
+    "note": "Short (2026): dancing in a white hotel bathrobe in Brussels after a concert, curly hair; caption overlay",
+    "issues": [
+     "subtitles",
+     "awkward mid-motion f"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Short",
+    "src": "https://i.ytimg.com/vi/xJSqs-QhmPU/oardefault.jpg",
+    "url": "https://www.youtube.com/shorts/xJSqs-QhmPU",
+    "title": "😍❤️",
+    "year": 2026,
+    "date": "2026-12-07",
+    "source": "social",
+    "credit": "INNA's YouTube channel",
+    "era": "e4",
+    "note": "Short (2026): singing backstage among flight cases, oversized black coat over light shirt, curly hair; caption overlay",
+    "issues": [
+     "subtitles"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Short",
+    "src": "https://i.ytimg.com/vi/XBNUoUiOFFE/oardefault.jpg",
+    "url": "https://www.youtube.com/shorts/XBNUoUiOFFE",
+    "title": "❤️",
+    "year": 2026,
+    "date": "2026-12-06",
+    "source": "social",
+    "credit": "INNA's YouTube channel",
+    "era": "e4",
+    "note": "Short (2026): selfie in a convertible on a mountain road with sun flare, curly windblown hair, black cami, silver chain",
+    "issues": [],
+    "usable": true
+   }
+  ],
+  "rejected": [
+   {
+    "observation": "Mesh hood hiding the face (Ruleta)",
+    "why": "isolated: one video's concept (image 6)"
+   },
+   {
+    "observation": "Desert and blue-toned forest settings (No Help)",
+    "why": "isolated: one video's locations (image 7, N8)"
+   },
+   {
+    "observation": "Glitter body paint",
+    "why": "isolated: one FHM shoot, shown twice (13, 14)"
+   },
+   {
+    "observation": "Paparazzi-flash staging",
+    "why": "isolated: one release artwork (23)"
+   },
+   {
+    "observation": "Group of women posing with suitcases in front of a plane",
+    "why": "isolated: one campaign (12, 18, N15)"
+   },
+   {
+    "observation": "Red lipstick",
+    "why": "only in 15 (2014) and 27 (2022), eight years apart; too sparse to direct an era"
+   },
+   {
+    "observation": "Arab-culture styling in Yalla and Spanish character roles in Yo",
+    "why": "isolated: per-project concepts described only in notes (N7, N9), not visible in the images"
+   },
+   {
+    "observation": "Neon backdrop and all-black styling in Up",
+    "why": "wrong subject: applies to collaborator Sean Paul (image 9, N12)"
+   },
+   {
+    "observation": "Surfboard and lifeguard beach story",
+    "why": "isolated: one video (image 2, N2)"
+   }
+  ],
+  "method": "Web research of the catalogue's visual material, then a look at the images themselves; a characteristic needs two images, or an image and a source.",
+  "madeAt": "2026-12-11T10:53:19.295Z"
+ },
+ "persona": {
+  "words": [
+   "Exclamatory",
+   "Inviting",
+   "Self-teasing"
+  ],
+  "summary": "INNA speaks in short, exclaimed first-person lines that thank fans by place, group feelings in threes and turn a moment into an invitation (\"I want to invite you to come with me\"). In conversation she jokes at her own expense and admits nerves with concrete detail, but she deliberately keeps her public feed upbeat (R6, R2, R8, R11).",
+  "traits": [
+   {
+    "aspect": "tone",
+    "label": "Exclaimed lines, lists of three",
+    "text": "Her public lines end on exclamation marks and pack feelings or values into strings of three or more nouns ('surprises, raw emotion, and a lot of fun'; 'inspirație, energie și povești'), and she says she rarely posts abou",
+    "write": [
+     "Land the key line on '!' and address the thing itself: 'Bring it on, 2024! I'm ready for you!'",
+     "Group feelings or promises in threes: 'X, Y and Z'",
+     "Keep captions upbeat; leave low moments to her own long-form telling"
+    ],
+    "basis": "observed",
+    "contradicts": "In conversation she openly admits nerves ('I'm nervous — still, after 16 years', R2), describes a panic attack (R8) and names less successful periods (R4). The relentless positivity is a choice for he",
+    "refs": [
+     "https://www.ireport.cz/clanky/rozhovory/interview-inna-i-never-dared-to-imagine-an-international-career-dream-collab-with-pnk",
+     "https://newsroom.spotify.com/2023-11-29/top-equal-artist-inna-dance-music/",
+     "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician/",
+     "https://www.gandul.ro/?p=20547810",
+     "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+     "https://www.vice.com/ro/article/inna-anxietate-romania-album-youtube/"
+    ],
+    "evidence": [
+     {
+      "text": "In a 2018 Hollywire studio interview, INNA said she does not track or check her YouTube view counts and framed her success in terms of enjoyment and making people happy.",
+      "quote": "I've never count them and I never look on YouTube how many millions and billions I have I just enjoy everything I do",
+      "basis": "sourced",
+      "period": "2018",
+      "source": {
+       "title": "INNA Reveals Difficulties Of Being A Judge On The Voice & When She Kissed A Fan! | Hollywire",
+       "url": "https://www.youtube.com/watch?v=gxHHJxFMuVM"
+      }
+     }
+    ]
+   },
+   {
+    "aspect": "humor",
+    "label": "Jokes at her own expense",
+    "text": "She gets laughs from deadpan, compressed one-liners ('They fell in love and I was born'), from playful exaggeration she then softens ('the craziest, in the best way') and from teasing herself about her viral 2009 intervi",
+    "write": [
+     "Use a one-line deadpan setup in place of a long backstory",
+     "Follow a joking exaggeration with a warm correction",
+     "Aim the tease at herself, never at fans"
+    ],
+    "basis": "observed",
+    "contradicts": "Humour is absent from her polished promotional statements (R1, R10), which stay earnest and generic.",
+    "refs": [
+     "https://www.khaleejtimes.com/entertainment/romanian-singer-inna-talks-uae-fans-arabic-afro-house-and-collaborating-on-a-nancy-ajram-remake?amp=1",
+     "https://gulfnews.com/entertainment/meet-inna-the-romanian-pop-star-who-went-from-real-estate-to-headlining-gcc-stages-and-beyond-1.500327432",
+     "https://theblast.com/761077/romanian-singer-inna-turns-up-heat-new-post/",
+     "https://www.vice.com/ro/article/inna-anxietate-romania-album-youtube/",
+     "https://hotnews.ro/?p=109136"
+    ],
+    "evidence": [
+     {
+      "text": "In the same 2018 interview, INNA described inviting an excited fan backstage in Poland and accidentally kissing her on the lips during a cheek-kiss greeting, telling the story self-deprecatingly.",
+      "quote": "two months ago in Poland I invited one of my fence in the backstage because she was like super excited",
+      "basis": "sourced",
+      "period": "2018",
+      "source": {
+       "title": "INNA Reveals Difficulties Of Being A Judge On The Voice & When She Kissed A Fan! | Hollywire",
+       "url": "https://www.youtube.com/watch?v=gxHHJxFMuVM"
+      }
+     }
+    ]
+   },
+   {
+    "aspect": "presence",
+    "label": "Narrates moments as they happen",
+    "text": "She appears in real time with little production: an unannounced street set with one guitar at Sacré-Cœur, holiday captions posted like diary entries (arriving, not wanting to leave, moving islands), and a writing camp fi",
+    "write": [
+     "Caption recap order: time stamp ('24 hours in Paris!') → feeling ('enjoyed every second!') → date and venue",
+     "Serialise a trip or project across posts like a diary",
+     "Brief creators for unannounced, low-production moments with a real crowd"
+    ],
+    "basis": "observed",
+    "contradicts": "Release statements are pre-written and polished, with no in-the-moment feel (R10), and she chooses which moments to share (R11).",
+    "refs": [
+     "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician/",
+     "https://theblast.com/761077/romanian-singer-inna-turns-up-heat-new-post/"
+    ],
+    "evidence": [
+     {
+      "text": "On 15 April 2025, INNA joined street musician Sergio Muñoz at Sacré-Cœur in Paris for an impromptu set and publicly invited him onto the stage at her 8 May Zénith concert.",
+      "quote": "You welcomed me to your stage and I want to welcome you to my stage.",
+      "basis": "sourced",
+      "period": "2025",
+      "source": {
+       "title": "INNA Delights Paris With Surprise Street Performance Alongside Colombian-Born Musician Ahead of \"Echoes by INNA\" European 2025 Tour | Good Star Vibes",
+       "url": "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician"
+      }
+     },
+     {
+      "text": "INNA followed up the Paris street performance with her own TikTok post thanking the street musician in French and tagging him.",
+      "quote": "Paris, you have my heart! Merci @wasa.musicien 😍 #paris #INNA",
+      "basis": "sourced",
+      "period": "2025",
+      "source": {
+       "title": "INNA Delights Paris With Surprise Street Performance Alongside Colombian-Born Musician Ahead of \"Echoes by INNA\" European 2025 Tour | Good Star Vibes",
+       "url": "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician"
+      }
+     },
+     {
+      "text": "She documents the creative process for fans: the Dance Queen's House writing camp was filmed and posted as a daily vlog.",
+      "quote": "I also shot the entire activity and posted it on a daily vlog so that my fans could be a part of the journey.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Interview with Romanian Singer INNA",
+       "url": "https://www.arabianmoda.com/2020/11/interview-with-romanian-singer-inna.html"
+      }
+     },
+     {
+      "text": "Her official YouTube channel runs fan-question interview formats (Global Questions) in which she answers fans directly.",
+      "quote": "hello everyone this is Ena and I'm ready for your questions",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Global Questions: INNA (aprilie, 2013)",
+       "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+      }
+     }
+    ]
+   },
+   {
+    "aspect": "relationship",
+    "label": "Names fanbases by place",
+    "text": "She speaks to fans by city or region ('Paris, you have my heart!', 'my Arabic fans') and presents the bond as an exchange: they give her energy and a stage, and she gives back a song, a stage slot or a meet-up.",
+    "write": [
+     "Address the city or region by name, adding a local word where it fits ('Merci')",
+     "Frame thanks as give-and-take: 'You welcomed me to your stage and I want to welcome you to my stage'",
+     "Use 'my fans' / 'you all' in English, 'mis fans' in Spanish, 'voi' in Romanian"
+    ],
+    "basis": "observed",
+    "contradicts": "In a 2022 Romanian interview she says 'oameni', 'publicul' and 'ascultători' rather than 'fani' (R12). Her Maldives captions quoted in R7 do not address fans at all. After the Mexico City cancellation",
+    "refs": [
+     "https://www.ireport.cz/clanky/rozhovory/interview-inna-i-never-dared-to-imagine-an-international-career-dream-collab-with-pnk",
+     "https://www.khaleejtimes.com/entertainment/romanian-singer-inna-talks-uae-fans-arabic-afro-house-and-collaborating-on-a-nancy-ajram-remake?amp=1",
+     "https://gulfnews.com/entertainment/meet-inna-the-romanian-pop-star-who-went-from-real-estate-to-headlining-gcc-stages-and-beyond-1.500327432",
+     "https://www.publimetro.com.mx/entretenimiento/2024/04/07/inna-presenta-su-segundo-album-en-espanol-dedicado-al-amor/",
+     "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician/"
+    ],
+    "evidence": [
+     {
+      "text": "On 15 April 2025, INNA joined street musician Sergio Muñoz at Sacré-Cœur in Paris for an impromptu set and publicly invited him onto the stage at her 8 May Zénith concert.",
+      "quote": "You welcomed me to your stage and I want to welcome you to my stage.",
+      "basis": "sourced",
+      "period": "2025",
+      "source": {
+       "title": "INNA Delights Paris With Surprise Street Performance Alongside Colombian-Born Musician Ahead of \"Echoes by INNA\" European 2025 Tour | Good Star Vibes",
+       "url": "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician"
+      }
+     },
+     {
+      "text": "In the DJ Mag Germany interview, INNA described herself as feeling loved and supported by her fans and the public, presenting her audience relationship in warm, grateful terms.",
+      "quote": "Ich fühle mich so geliebt und unterstützt von meinen Fans und der Öffentlichkeit, das ist ein echtes Geschenk.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "INNA: „Social Media hat diese unglaubliche Kraft, Songs neues Leben einzuhauchen“",
+       "url": "https://djmag.de/einzelnews/inna-im-interview"
+      }
+     },
+     {
+      "text": "She has a dedicated travelling fanbase (the 'INNA friends' team) that follows her internationally.",
+      "quote": "I do want to see them all over the world because they do travel to see me",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Global Questions: INNA (aprilie, 2013)",
+       "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+      }
+     },
+     {
+      "text": "She openly invites fans to meet her when she tours their city, which supports meet-and-greet activations.",
+      "quote": "if you guys want to do that and you hear that I'm in your city you can also do the same thing so just come and meet me",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Global Questions: INNA (aprilie, 2013)",
+       "url": "https://www.youtube.com/watch?v=X6iv2bNXI_o"
+      }
+     },
+     {
+      "text": "INNA released the single 'Caliente' in May 2012 explicitly as a thank-you to her Mexican fans.",
+      "quote": "Inna's May 2012 single, \"Caliente,\" was a thank you to her fans in Mexico",
+      "basis": "sourced",
+      "period": "2012",
+      "source": {
+       "title": "Inna — Biography, Discography, Albums & Expert Reviews | AllMusic",
+       "url": "https://www.allmusic.com/artist/inna-mn0001097442"
+      }
+     }
+    ]
+   }
+  ],
+  "languages": [
+   {
+    "language": "English",
+    "contexts": "International press (Czech, UAE and Spotify outlets), Instagram captions, and speaking to street crowds abroad in simple English",
+    "refs": [
+     "https://www.ireport.cz/clanky/rozhovory/interview-inna-i-never-dared-to-imagine-an-international-career-dream-collab-with-pnk",
+     "https://www.khaleejtimes.com/entertainment/romanian-singer-inna-talks-uae-fans-arabic-afro-house-and-collaborating-on-a-nancy-ajram-remake?amp=1",
+     "https://gulfnews.com/entertainment/meet-inna-the-romanian-pop-star-who-went-from-real-estate-to-headlining-gcc-stages-and-beyond-1.500327432",
+     "https://newsroom.spotify.com/2023-11-29/top-equal-artist-inna-dance-music/",
+     "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician/",
+     "https://theblast.com/761077/romanian-singer-inna-turns-up-heat-new-post/"
+    ]
+   },
+   {
+    "language": "Romanian",
+    "contexts": "Home-market TV, magazine and online interviews and release statements, in plain spoken style with English slang mixed in ('momente mai low')",
+    "refs": [
+     "https://evz.ro/cine-a-salvat-o-pe-inna-de-la-un-atac-de-panica-o-singura-persoana-a-reusit.html",
+     "https://www.gandul.ro/?p=20547810",
+     "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+     "https://www.vice.com/ro/article/inna-anxietate-romania-album-youtube/",
+     "https://hotnews.ro/?p=109136"
+    ]
+   },
+   {
+    "language": "Spanish",
+    "contexts": "Latin American press for her Spanish-language album, with conversational openers ('la verdad es que', '¿saben qué?'); also a Spanish apology video to Mexican fa",
+    "refs": [
+     "https://www.publimetro.com.mx/entretenimiento/2024/04/07/inna-presenta-su-segundo-album-en-espanol-dedicado-al-amor/"
+    ]
+   },
+   {
+    "language": "French",
+    "contexts": "Single local words in posts addressed to Paris ('Merci')",
+    "refs": [
+     "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician/"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "text": "my fans",
+    "meaning": "Possessive, affectionate way of naming her audience, often tied to a region or a superlative ('my fans are the best', 'my Arabic fans')",
+    "refs": [
+     "https://www.khaleejtimes.com/entertainment/romanian-singer-inna-talks-uae-fans-arabic-afro-house-and-collaborating-on-a-nancy-ajram-remake?amp=1",
+     "https://gulfnews.com/entertainment/meet-inna-the-romanian-pop-star-who-went-from-real-estate-to-headlining-gcc-stages-and-beyond-1.500327432"
+    ]
+   },
+   {
+    "text": "dream",
+    "meaning": "Frames her career and advice as a dream she lives in and urges others to keep faith in",
+    "refs": [
+     "https://www.ireport.cz/clanky/rozhovory/interview-inna-i-never-dared-to-imagine-an-international-career-dream-collab-with-pnk"
+    ]
+   }
+  ],
+  "modes": {
+   "promotional": "Polished, uniformly positive and light on specifics. She uses gratitude and excitement words ('so excited', 'grateful', 'amazing'), triplet noun lists and work-hard advice ('Work hard, stay focused, and always have faith in your dreams.'). She links a release to a personal passion, then widens it into an invitation to listeners, closing o",
+   "conversational": "Short, spoken sentences with casual markers ('I think', 'okay', '¿saben qué?', 'Voi știți'). She laughs before answering, opens playfully ('You ask me the questions, I'll answer') and tells personal stories with concrete detail (the hour, the flight). She admits nerves, anxiety and setbacks, then lands on a light joke. She frames private ",
+   "performance": "She turns up unannounced and sings catalogue hits ('Hot', 'Sun is Up') plus a familiar cover with minimal backing. She speaks to the crowd in simple English and converts the moment into a concrete invitation with date and venue, and she returns the favour by inviting the street musician onto her own stage (R6; fact 10)."
+  },
+  "references": [
+   {
+    "url": "https://evz.ro/cine-a-salvat-o-pe-inna-de-la-un-atac-de-panica-o-singura-persoana-a-reusit.html",
+    "sourceTitle": "Cine a salvat-o pe Inna de la un atac de panică. O singură persoană a reușit",
+    "date": "2025-12-04",
+    "kind": "TV appearance",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Voi știți că am avut momente în viața mea când eram extrem de debusolată.",
+      "english": "You know I've had moments in my life when I was extremely lost.",
+      "verified": true
+     },
+     {
+      "text": "Era 1-2 noaptea, nu puteam să adorm, eram într-un atac de panică.",
+      "english": "It was 1-2 at night, I couldn't fall asleep, I was having a panic attack.",
+      "verified": true
+     },
+     {
+      "text": "Le-am spus că eu nu plec fără mama.",
+      "english": "I told them I'm not leaving without my mother.",
+      "verified": true
+     },
+     {
+      "text": "Mama e drăguță și știe să se distreze",
+      "english": "Mum is sweet and knows how to have fun",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "On a TV show the article doesn't name, she speaks to the audience directly in the second-person plural ('Voi știți', 'You know'), as if among friends.",
+     "She tells personal stories with concrete detail (the hour, the flight to Chile) in plain, everyday Romanian.",
+     "She is emotionally open about anxiety but ends on a light, affectionate joke about her mother.",
+     "Sentences are short and spoken in style, without polished promotional wording."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://evz.ro/wp-content/uploads/2024/12/Concert-Inna.v1.cropped-scaled.jpg",
+    "title": "Candid personal storytelling",
+    "demonstrates": "Admits panic attack, closes on affectionate joke"
+   },
+   {
+    "url": "https://www.khaleejtimes.com/entertainment/romanian-singer-inna-talks-uae-fans-arabic-afro-house-and-collaborating-on-a-nancy-ajram-remake?amp=1",
+    "sourceTitle": "Romanian singer INNA talks UAE fans, Arabic-Afro House, and collaborating on a Nancy Ajram remake",
+    "date": "2025-07-02",
+    "kind": "Interview",
+    "language": "English",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "I think I was just born like that,",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I'm nervous — still, after 16 years.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I always say my Arabic fans are the craziest, in the best way,",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "music runs through my veins. I'm not stopping.",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "Answers are short and punchy, usually a few sentences. The writer notes that she laughs before answering ('she laughs').",
+     "Her humour works by a joking hyperbole followed by a sincere correction ('the craziest, in the best way'). She admits nerves openly ('still, after 16 years').",
+     "She uses casual spoken markers ('I think', 'okay', 'oh my God') and short 'It's...' definitions ('It's my ritual', 'It's joy, not just a concert').",
+     "She calls fans 'my fans' and names regional fanbases ('my Arabic fans'). She describes the relationship as reciprocal ('My fans give me so much back')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-07-02/eyoestgw/DSC08628-Enhanced-RD-Edit.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,43,3986,2657",
+    "title": "Exaggerate-then-soften humour",
+    "demonstrates": "Teases regional fans, then warmly corrects herself"
+   },
+   {
+    "url": "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician/",
+    "sourceTitle": "INNA Delights Paris With Surprise Street Performance Alongside Colombian-Born Musician Ahead of \"Echoes by INNA\" European 2025 Tour",
+    "date": "2025-04-20",
+    "kind": "Street performance",
+    "language": "English, French",
+    "context": "performance",
+    "quotes": [
+     {
+      "text": "For everybody who doesn't know, I'm going to have a concert on 8th May at Zénith, and I want to invite you to come with me",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "Paris, you have my heart! Merci",
+      "english": "Paris, you have my heart! Thank you",
+      "verified": true
+     },
+     {
+      "text": "24 hours in Paris! I made new friends and enjoyed every second! See you on May 8 at the concert – Zénith Paris!",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "On 15 April 2025 she joined a street guitarist at the foot of the Sacré-Cœur steps without warning. With only a guitar behind her, she sang 'Hot', 'Sun is Up' and Avicii's 'Wake Me Up'.",
+     "She speaks to the crowd in simple English and turns the moment into a direct concert invitation. She returns the favour, inviting them onto her stage as they welcomed her onto theirs.",
+     "Her follow-up posts are short exclaimed lines that address the city by name and mix in a local word ('Merci'). She tags the musician.",
+     "The Instagram caption follows a pattern: time-stamped recap ('24 hours in Paris!'), then a feeling ('enjoyed every second!'), then a call to action with the date and venue."
+    ],
+    "timestamp": null,
+    "checked": "3 of 3 quotes found on the page",
+    "thumb": "https://e7pt3wr25uw.exactdn.com/wp-content/uploads/2025/04/inna-delights-paris-with-surprise-street-performance-alongside-colombian-born-musician-ahead-of-echoes-by-inna-european-2025-tour.jpg",
+    "title": "Spontaneous street performance",
+    "demonstrates": "Turns surprise set into concert invitation"
+   },
+   {
+    "url": "https://www.vice.com/ro/article/inna-anxietate-romania-album-youtube/",
+    "sourceTitle": "Am vorbit cu Inna despre anxietate, momente penibile și ce nu vezi de la ea pe net",
+    "date": "2021-12-23",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Nu sunt o persoană care să genereze controverse de dragul atenției",
+      "english": "I'm not a person who generates controversy for the sake of attention",
+      "verified": true
+     },
+     {
+      "text": "Prefer să vorbesc și să intervin când cred și simt că am real un cuvânt de spus.",
+      "english": "I prefer to speak and step in when I believe and feel I really have something to say.",
+      "verified": true
+     },
+     {
+      "text": "mult prea rar postez pe social media când am zile proaste sau momente mai low",
+      "english": "I very rarely post on social media when I have bad days or lower moments",
+      "verified": true
+     },
+     {
+      "text": "Sunt destul de exigentă cu mine, dar și cu cei din jurul meu.",
+      "english": "I'm quite demanding of myself, but also of those around me.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "An older source, kept for a lasting pattern: she says she rarely posts about bad days because her audience is used to seeing her full of energy. This matches the consistently upbeat tone of her captions.",
+     "Her answers are measured, full sentences. She mixes Romanian with English slang ('momente mai low', 'lower moments').",
+     "She says she steers clear of controversy and speaks only when she has something meaningful to say.",
+     "She jokes about herself over her viral 2009 English interview, explaining she was stressed after an accident."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.vice.com/wp-content/uploads/sites/2/2021/12/1640265372784-inna-4.jpeg?w=1900",
+    "title": "Curated upbeat feed",
+    "demonstrates": "Explains why she rarely posts bad days"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ireport.cz/clanky/rozhovory/interview-inna-i-never-dared-to-imagine-an-international-career-dream-collab-with-pnk",
+    "sourceTitle": "INTERVIEW | INNA: I never dared to imagine an international career. Dream collab? With P!nk",
+    "date": "2025-03-27",
+    "kind": "Interview",
+    "language": "English",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "I never dared to imagine an international career.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "this is a dream I never want to wake up from.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "Work hard, stay focused, and always have faith in your dreams.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "Expect surprises, raw emotion, and a lot of fun.",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "Answers are mostly several sentences long, with a few short, direct replies. The tone is polished and uniformly positive, with few specifics or criticisms.",
+     "Words of excitement and gratitude recur: 'I can't wait', 'so excited', 'amazing', 'grateful', 'meaningful'.",
+     "She talks about the tour in emotional, personal terms, calling it 'a piece of my soul'.",
+     "She speaks to fans as 'you' or 'you all' and closes with an invitation to share the moment ('I can't wait to share these moments with you!'). She uses three-part promise lines ('surprises, raw emotion, and a lot of fun')"
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.ireport.cz/files/52_1014595_338277.jpg"
+   },
+   {
+    "url": "https://www.khaleejtimes.com/entertainment/romanian-singer-inna-talks-uae-fans-arabic-afro-house-and-collaborating-on-a-nancy-ajram-remake?amp=1",
+    "sourceTitle": "Romanian singer INNA talks UAE fans, Arabic-Afro House, and collaborating on a Nancy Ajram remake",
+    "date": "2025-07-02",
+    "kind": "Interview",
+    "language": "English",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "I think I was just born like that,",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I'm nervous — still, after 16 years.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I always say my Arabic fans are the craziest, in the best way,",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "music runs through my veins. I'm not stopping.",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "Answers are short and punchy, usually a few sentences. The writer notes that she laughs before answering ('she laughs').",
+     "Her humour works by a joking hyperbole followed by a sincere correction ('the craziest, in the best way'). She admits nerves openly ('still, after 16 years').",
+     "She uses casual spoken markers ('I think', 'okay', 'oh my God') and short 'It's...' definitions ('It's my ritual', 'It's joy, not just a concert').",
+     "She calls fans 'my fans' and names regional fanbases ('my Arabic fans'). She describes the relationship as reciprocal ('My fans give me so much back')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2025-07-02/eyoestgw/DSC08628-Enhanced-RD-Edit.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,43,3986,2657"
+   },
+   {
+    "url": "https://gulfnews.com/entertainment/meet-inna-the-romanian-pop-star-who-went-from-real-estate-to-headlining-gcc-stages-and-beyond-1.500327432",
+    "sourceTitle": "Meet Inna: Romanian pop star who went from real estate to headlining GCC stages and beyond",
+    "date": "2025-10-30",
+    "kind": "Interview",
+    "language": "English",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "You ask me the questions, I'll answer. I've worked for the past 15 years so I don't know where to really begin,",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "They fell in love and I was born,",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I always follow my heart when it comes to music.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "And, my fans are the best.",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She opens playfully by handing control back to the interviewer ('You ask me the questions, I'll answer').",
+     "She uses deadpan, compressed storytelling for comic effect ('They fell in love and I was born').",
+     "Answers are story-style and run several sentences. She sets up context before reaching the point.",
+     "She praises her team and fans directly in short superlatives ('my fans are the best'). The page shows 'Last updated' 30 October 2025 and no separate publication date."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://media.assettype.com/gulfnews%2F2025-10-30%2Fp2oetb80%2Fnewsml_afp_com_20181115T000000Z_PH_GTY_1062085334.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+   },
+   {
+    "url": "https://www.publimetro.com.mx/entretenimiento/2024/04/07/inna-presenta-su-segundo-album-en-espanol-dedicado-al-amor/",
+    "sourceTitle": "Inna: “Espero que algún día la música esté dominada por mujeres”",
+    "date": "2024-04-07",
+    "kind": "Interview",
+    "language": "Spanish",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "me encanta cantar en español",
+      "english": "I love singing in Spanish",
+      "verified": true
+     },
+     {
+      "text": "el idioma del amor",
+      "english": "the language of love",
+      "verified": true
+     },
+     {
+      "text": "¡Solo quiero igualdad!",
+      "english": "I just want equality!",
+      "verified": true
+     },
+     {
+      "text": "Hay momentos en los que no he tenido tanto éxito",
+      "english": "There are moments when I haven't had as much success",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She gives the interview in Spanish, with long, multi-sentence answers that often tell a story before making the point.",
+     "She uses conversational Spanish openers such as 'la verdad es que' ('the truth is that') and '¿saben qué?' ('you know what?') for emphasis.",
+     "She is candid about setbacks and makes a short exclaimed statement on women in music ('¡Solo quiero igualdad!').",
+     "She talks about how 'mis fans' ('my fans') and 'la gente' ('people') will feel about the album."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.publimetro.com.mx/resizer/v2/DXE2UVFNPFGF3GQYKKWZKOYIYM.jpg?smart=true&auth=01b0e656575aa851afa5cf812370392815153f195fd0e4500208ca184df552ab&width=1200&height=630"
+   },
+   {
+    "url": "https://newsroom.spotify.com/2023-11-29/top-equal-artist-inna-dance-music/",
+    "sourceTitle": "Top EQUAL Artist INNA Reflects On a Standout Year",
+    "date": "2023-11-29",
+    "kind": "Interview",
+    "language": "English",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "It was a huge surprise!",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "As an artist, this is the love I need to feel!",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "Bring it on, 2024! I'm ready for you!",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "Surround yourself with people who share the same vibe as you.",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "Short-to-medium answers with frequent exclamation marks.",
+     "She addresses abstract things directly in rallying lines ('Bring it on, 2024! I'm ready for you!').",
+     "Her advice comes as lists of single nouns ('Consistency, focus, creativity, inspiration, and a lot of work are important.') and slangy words like 'vibe'.",
+     "She thanks listeners generally and praises a peer artist with superlatives ('I always have P!nk on repeat, she is fabulous')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://storage.googleapis.com/pr-newsroom-wp/1/2023/11/FTRHeader_INNA.png"
+   },
+   {
+    "url": "https://goodstarvibes.com/inna-paris-street-performance-colombian-musician/",
+    "sourceTitle": "INNA Delights Paris With Surprise Street Performance Alongside Colombian-Born Musician Ahead of \"Echoes by INNA\" European 2025 Tour",
+    "date": "2025-04-20",
+    "kind": "Street performance",
+    "language": "English, French",
+    "context": "performance",
+    "quotes": [
+     {
+      "text": "For everybody who doesn't know, I'm going to have a concert on 8th May at Zénith, and I want to invite you to come with me",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "Paris, you have my heart! Merci",
+      "english": "Paris, you have my heart! Thank you",
+      "verified": true
+     },
+     {
+      "text": "24 hours in Paris! I made new friends and enjoyed every second! See you on May 8 at the concert – Zénith Paris!",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "On 15 April 2025 she joined a street guitarist at the foot of the Sacré-Cœur steps without warning. With only a guitar behind her, she sang 'Hot', 'Sun is Up' and Avicii's 'Wake Me Up'.",
+     "She speaks to the crowd in simple English and turns the moment into a direct concert invitation. She returns the favour, inviting them onto her stage as they welcomed her onto theirs.",
+     "Her follow-up posts are short exclaimed lines that address the city by name and mix in a local word ('Merci'). She tags the musician.",
+     "The Instagram caption follows a pattern: time-stamped recap ('24 hours in Paris!'), then a feeling ('enjoyed every second!'), then a call to action with the date and venue."
+    ],
+    "timestamp": null,
+    "checked": "3 of 3 quotes found on the page",
+    "thumb": "https://e7pt3wr25uw.exactdn.com/wp-content/uploads/2025/04/inna-delights-paris-with-surprise-street-performance-alongside-colombian-born-musician-ahead-of-echoes-by-inna-european-2025-tour.jpg"
+   },
+   {
+    "url": "https://theblast.com/761077/romanian-singer-inna-turns-up-heat-new-post/",
+    "sourceTitle": "Romanian Singer INNA Turns Up The Heat In New Bikini Post",
+    "date": "2026-01-12",
+    "kind": "Social post",
+    "language": "English",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "to disappear for a few weeks",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I don't want to go.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "moved to a different island!",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "The article quotes only fragments of her Instagram captions from a Maldives holiday after the 2025 tour. The captions are short, first-person and conversational.",
+     "She narrates the holiday like a diary across posts (arriving, not wanting to leave, moving islands), with exclamation marks.",
+     "Her humour is playful self-teasing: she jokingly asks fans not to judge a rear-facing photo.",
+     "The article shows no emojis, and no caption quoted in it addresses fans by name."
+    ],
+    "timestamp": null,
+    "checked": "3 of 3 quotes found on the page",
+    "thumb": "https://media.theblast.com/wp-content/uploads/2026/01/INNA.jpg"
+   },
+   {
+    "url": "https://evz.ro/cine-a-salvat-o-pe-inna-de-la-un-atac-de-panica-o-singura-persoana-a-reusit.html",
+    "sourceTitle": "Cine a salvat-o pe Inna de la un atac de panică. O singură persoană a reușit",
+    "date": "2025-12-04",
+    "kind": "TV appearance",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Voi știți că am avut momente în viața mea când eram extrem de debusolată.",
+      "english": "You know I've had moments in my life when I was extremely lost.",
+      "verified": true
+     },
+     {
+      "text": "Era 1-2 noaptea, nu puteam să adorm, eram într-un atac de panică.",
+      "english": "It was 1-2 at night, I couldn't fall asleep, I was having a panic attack.",
+      "verified": true
+     },
+     {
+      "text": "Le-am spus că eu nu plec fără mama.",
+      "english": "I told them I'm not leaving without my mother.",
+      "verified": true
+     },
+     {
+      "text": "Mama e drăguță și știe să se distreze",
+      "english": "Mum is sweet and knows how to have fun",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "On a TV show the article doesn't name, she speaks to the audience directly in the second-person plural ('Voi știți', 'You know'), as if among friends.",
+     "She tells personal stories with concrete detail (the hour, the flight to Chile) in plain, everyday Romanian.",
+     "She is emotionally open about anxiety but ends on a light, affectionate joke about her mother.",
+     "Sentences are short and spoken in style, without polished promotional wording."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://evz.ro/wp-content/uploads/2024/12/Concert-Inna.v1.cropped-scaled.jpg"
+   },
+   {
+    "url": "https://www.gandul.ro/?p=20547810",
+    "sourceTitle": "FOTO / Ce spune Inna despre NUNTĂ. ”Cererea în căsătorie a avut loc de aproape trei ani”",
+    "date": "2025-06-26",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Cererea în căsătorie a avut loc de aproape trei ani. Dar nu a fost și nu este o prioritate nunta pentru noi.",
+      "english": "The proposal happened almost three years ago. But the wedding wasn't and isn't a priority for us.",
+      "verified": true
+     },
+     {
+      "text": "Ne bucurăm de iubire și de relație în fiecare zi, suntem amândoi prinși cu studio, concerte, muzică",
+      "english": "We enjoy love and the relationship every day, we're both caught up with studio, concerts, music",
+      "verified": true
+     },
+     {
+      "text": "Îmi doresc să fiu mamă și sunt pregătită pentru când va fi să fie",
+      "english": "I want to be a mother and I'm ready for when it's meant to be",
+      "verified": true
+     },
+     {
+      "text": "M-a cucerit prin felul lui de a fi, e amuzant, carismatic, vesel, ne distrăm împreună",
+      "english": "He won me over with the way he is, he's funny, charismatic, cheerful, we have fun together",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "This is a Viva magazine interview reported by Gândul. Her sentences are short and direct, and she states positions plainly ('nu este o prioritate', 'isn't a priority').",
+     "She strings adjectives and nouns into lists ('amuzant, carismatic, vesel'; 'studio, concerte, muzică'), the same listing habit seen in her English interviews.",
+     "She frames private topics through work and shared fun rather than revealing details.",
+     "Her tone is relaxed and warm, with no formal register."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.gandul.ro/wp-content/uploads/2025/06/inna1.jpg"
+   },
+   {
+    "url": "https://zilesinopti.ro/2026/06/15/inna-lanseaza-wizz-away/",
+    "sourceTitle": "INNA lansează „Wizz Away”, coloana sonoră a unei veri pline de călătorii, aventuri și amintiri de neuitat",
+    "date": "2026-06-15",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "‘Wizz Away’ surprinde una dintre pasiunile mele preferate: călătoriile.",
+      "english": "'Wizz Away' captures one of my favourite passions: travel.",
+      "verified": true
+     },
+     {
+      "text": "Fiecare loc nou îmi oferă inspirație, energie și povești pe care le port cu mine mai departe.",
+      "english": "Every new place gives me inspiration, energy and stories that I carry with me onward.",
+      "verified": true
+     },
+     {
+      "text": "Mi-am dorit ca această piesă să transmită libertatea, entuziasmul și emoția fiecărei aventuri",
+      "english": "I wanted this song to convey the freedom, enthusiasm and emotion of every adventure",
+      "verified": false
+     }
+    ],
+    "observed": [
+     "This is a single release statement quoted by the outlet, not a live interview. It is written in polished Romanian.",
+     "She builds sentences from triplets of abstract nouns ('inspirație, energie și povești'; 'libertatea, entuziasmul și emoția').",
+     "She links the song to a personal passion in the first person, then widens it to an invitation to listeners ('pentru toți cei care sunt gata să descopere lumea', 'for everyone ready to discover the world').",
+     "Words about summer soundtracks and memories ('coloana sonoră a verii', 'amintiri de neuitat') follow standard release-statement phrasing."
+    ],
+    "timestamp": null,
+    "checked": "2 of 3 quotes found on the page",
+    "thumb": "https://zilesinopti.ro/wp-content/uploads/2026/06/1-INNA.webp"
+   },
+   {
+    "url": "https://www.vice.com/ro/article/inna-anxietate-romania-album-youtube/",
+    "sourceTitle": "Am vorbit cu Inna despre anxietate, momente penibile și ce nu vezi de la ea pe net",
+    "date": "2021-12-23",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Nu sunt o persoană care să genereze controverse de dragul atenției",
+      "english": "I'm not a person who generates controversy for the sake of attention",
+      "verified": true
+     },
+     {
+      "text": "Prefer să vorbesc și să intervin când cred și simt că am real un cuvânt de spus.",
+      "english": "I prefer to speak and step in when I believe and feel I really have something to say.",
+      "verified": true
+     },
+     {
+      "text": "mult prea rar postez pe social media când am zile proaste sau momente mai low",
+      "english": "I very rarely post on social media when I have bad days or lower moments",
+      "verified": true
+     },
+     {
+      "text": "Sunt destul de exigentă cu mine, dar și cu cei din jurul meu.",
+      "english": "I'm quite demanding of myself, but also of those around me.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "An older source, kept for a lasting pattern: she says she rarely posts about bad days because her audience is used to seeing her full of energy. This matches the consistently upbeat tone of her captions.",
+     "Her answers are measured, full sentences. She mixes Romanian with English slang ('momente mai low', 'lower moments').",
+     "She says she steers clear of controversy and speaks only when she has something meaningful to say.",
+     "She jokes about herself over her viral 2009 English interview, explaining she was stressed after an accident."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.vice.com/wp-content/uploads/sites/2/2021/12/1640265372784-inna-4.jpeg?w=1900"
+   },
+   {
+    "url": "https://hotnews.ro/?p=109136",
+    "sourceTitle": "Interviu Inna: „Nu cunosc rețeta succesului, dar vă spun ce m-a ajutat pe mine…” / Cel mai scump lucru din dulap",
+    "date": "2022-09-08",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Nu cunosc rețeta succesului, dar vă spun ce m-a ajutat pe mine",
+      "english": "I don't know the recipe for success, but I'll tell you what helped me",
+      "verified": true
+     },
+     {
+      "text": "Aș renunța oricând la celebritate, dacă aș fi plăcută pentru muzica pe care o fac.",
+      "english": "I'd give up fame any time, if I were liked for the music I make.",
+      "verified": true
+     },
+     {
+      "text": "Fie că eu cânt pentru 100.000 de oameni sau pentru 100 de oameni, pentru mine este egal",
+      "english": "Whether I sing for 100,000 people or for 100 people, for me it's the same",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "An older source, kept for a lasting pattern: modest framing of success plus practical advice, the same work-hard message as her 2023 and 2025 English interviews.",
+     "Answers are long and detailed, in the first person, and structured (for example, 'three conditions' for an international hit).",
+     "She uses an emphatic 'Da,' ('Yes,') and frequent 'foarte' ('very') to stress points. She occasionally mocks herself gently.",
+     "She refers to the audience as 'oameni' ('people'), 'publicul' ('the audience') and 'ascultători' ('listeners') rather than 'fani' ('fans')."
+    ],
+    "timestamp": null,
+    "checked": "3 of 3 quotes found on the page",
+    "thumb": "https://hotnews.ro/wp-content/uploads/2024/04/image-2022-09-7-25777815-41-inna.jpg"
+   }
+  ],
+  "method": "Web research of public communication the researcher read; quotes checked against the pages, videos against YouTube. Observable behaviour only.",
+  "madeAt": "2026-12-11T10:50:42.743Z"
+ },
+ "gaps": [
+  {
+   "section": "emotions",
+   "question": "What mood do Sun Is Up, Love, Rock My Body, Deja Vu, Caliente, Morenito, Wizz Away and Ya Tabtab carry? No fact describes their lyrics or feel."
+  },
+  {
+   "section": "narratives",
+   "question": "What is 'Caliente' about lyrically, and which catalogue songs carry the freedom and travel stories?"
+  },
+  {
+   "section": "cultural",
+   "question": "What sound, dance or format drove the 2025 'Caliente' TikTok wave, and which creator types made those fan videos? The figures are her own claim."
+  },
+  {
+   "section": "cultural",
+   "question": "Is Mexico still a strong market today, given her early top-10 there but the 2015 underperformance?"
+  },
+  {
+   "section": "cultural",
+   "question": "Does the Portuguese gym playlist reflect a real audience in Brazil or Portugal?"
+  },
+  {
+   "section": "visual",
+   "question": "What did her look and videos show in 2008–2012 and 2020–2026, and how does her stated Paris fashion inspiration show up in her styling?"
+  },
+  {
+   "section": "persona",
+   "question": "What is the current tone of her own Instagram and TikTok captions, and how does she handle public problems beyond the removed Mexico City apology video?"
+  }
+ ],
+ "madeAt": "2026-12-10T20:32:45.791Z"
+}

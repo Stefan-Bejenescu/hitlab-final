@@ -1,0 +1,2618 @@
+{
+ "emotions": [
+  {
+   "word": "Sensual",
+   "meaning": "A warm, seductive vocal pull over club rhythms; content can carry it with close-up vocal moments set against a dance beat.",
+   "songs": [
+    "Morena"
+   ],
+   "evidence": [
+    {
+     "text": "Her emotional register is sensual, flirtatious and playful. Critics credited Morena's appeal to the mix of a club rhythm with her sensual voice.",
+     "quote": "combination of a club dance rhythm and Antonia's sensual voice",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Antonia | SlavicVision Song Contest Wiki | Fandom",
+      "url": "https://slavicvision.fandom.com/wiki/Antonia"
+     }
+    },
+    {
+     "text": "Her persona is framed as a mix of innocence and sensuality, a dual tone that can be used in creative briefs.",
+     "quote": "Both ingenuous and sensual",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Antonia music, videos, stats, and photos | Last.fm",
+      "url": "https://www.last.fm/music/Antonia"
+     }
+    },
+    {
+     "text": "Her voice is a key selling point, described both as powerful and as sensual over dance rhythms.",
+     "quote": "she has taken both fans and critics by surprise with her powerful voice, crazy rhythms and incredible beauty",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Antonia music, videos, stats, and photos | Last.fm",
+      "url": "https://www.last.fm/music/Antonia"
+     }
+    }
+   ],
+   "support": 3,
+   "status": "sourced"
+  },
+  {
+   "word": "Passionate",
+   "meaning": "An intense, physical feel for rhythm drawn from R'n'B and soul; content can carry it through expressive dance and movement clips.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Her label-facing bio credits R'n'B and soul exposure in the US for her attitude and feel for rhythm.",
+     "quote": "has had a very strong influence on her musical style, her attitude and the very passionate way in which she feels and transmits the rhythm",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "Antonia music, videos, stats, and photos | Last.fm",
+      "url": "https://www.last.fm/music/Antonia"
+     }
+    },
+    {
+     "text": "Her voice is a key selling point, described both as powerful and as sensual over dance rhythms.",
+     "quote": "she has taken both fans and critics by surprise with her powerful voice, crazy rhythms and incredible beauty",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Antonia music, videos, stats, and photos | Last.fm",
+      "url": "https://www.last.fm/music/Antonia"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Romantic",
+   "meaning": "Love and longing as the main lyric theme; content can carry it with love-focused captions and couple or yearning scenarios.",
+   "songs": [
+    "Iubirea Mea"
+   ],
+   "evidence": [
+    {
+     "text": "Romance and longing recur in her single titles, such as 'Iubirea mea' (my love), 'Dor de tine' (missing you), 'I Think I Love Him' and 'Amor'. This suggests love-centred lyrics are her core theme.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Antonia Iacobescu",
+      "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "inferred"
+  },
+  {
+   "word": "Playful",
+   "meaning": "A light, flirtatious tone that keeps the sensuality fun; content can carry it with teasing, cheeky edits and flirt-style trends.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Her emotional register is sensual, flirtatious and playful. Critics credited Morena's appeal to the mix of a club rhythm with her sensual voice.",
+     "quote": "combination of a club dance rhythm and Antonia's sensual voice",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Antonia | SlavicVision Song Contest Wiki | Fandom",
+      "url": "https://slavicvision.fandom.com/wiki/Antonia"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "sourced"
+  },
+  {
+   "word": "Innocent",
+   "meaning": "A sweet, open side set against the sensual one; content can play the two together as a contrast.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Her persona is framed as a mix of innocence and sensuality, a dual tone that can be used in creative briefs.",
+     "quote": "Both ingenuous and sensual",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Antonia music, videos, stats, and photos | Last.fm",
+      "url": "https://www.last.fm/music/Antonia"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "sourced"
+  }
+ ],
+ "narratives": [
+  {
+   "title": "Romantic longing",
+   "description": "Loving and missing someone, told through love-centred lyrics and titles.",
+   "songs": [
+    "Iubirea Mea"
+   ],
+   "photo": "woman missing lover",
+   "evidence": [
+    {
+     "text": "Romance and longing recur in her single titles, such as 'Iubirea mea' (my love), 'Dor de tine' (missing you), 'I Think I Love Him' and 'Amor'. This suggests love-centred lyrics are her core theme.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Antonia Iacobescu",
+      "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu"
+     }
+    }
+   ],
+   "status": "inferred"
+  },
+  {
+   "title": "Seduction",
+   "description": "Flirtatious attraction mixing innocence and sensuality.",
+   "songs": [
+    "Morena"
+   ],
+   "photo": "woman flirting dance floor",
+   "evidence": [
+    {
+     "text": "Her emotional register is sensual, flirtatious and playful. Critics credited Morena's appeal to the mix of a club rhythm with her sensual voice.",
+     "quote": "combination of a club dance rhythm and Antonia's sensual voice",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Antonia | SlavicVision Song Contest Wiki | Fandom",
+      "url": "https://slavicvision.fandom.com/wiki/Antonia"
+     }
+    },
+    {
+     "text": "Her persona is framed as a mix of innocence and sensuality, a dual tone that can be used in creative briefs.",
+     "quote": "Both ingenuous and sensual",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Antonia music, videos, stats, and photos | Last.fm",
+      "url": "https://www.last.fm/music/Antonia"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Latin romance",
+   "description": "Love story wrapped in Latin imagery and Spanish-titled songs.",
+   "songs": [
+    "Una Favela"
+   ],
+   "photo": "latin couple dancing",
+   "evidence": [
+    {
+     "text": "Her Spanish-titled and Latin-flavoured singles ('Chica Loca', 'Mátame', 'Dinero', 'Tranquilo Papi', 'Una Favela') point to recurring Latin and holiday-romance imagery.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Antonia Iacobescu",
+      "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu"
+     }
+    }
+   ],
+   "status": "inferred"
+  }
+ ],
+ "cultural": [
+  {
+   "name": "Romanian popcorn dance-pop",
+   "description": "Her home scene; shared fanbase with other Romanian dance acts.",
+   "status": "established",
+   "communities": [
+    "Romanian dance-pop fans",
+    "club and dance music listeners"
+   ],
+   "codes": [
+    "club dance rhythm",
+    "house and EDM production",
+    "radio-friendly singles"
+   ],
+   "references": [
+    "Romanian popcorn dance scene"
+   ],
+   "creators": [
+    "dance creators",
+    "club and DJ content creators",
+    "Romanian music creators"
+   ],
+   "opportunity": "Seed songs with creators followed by fans of other Romanian dance acts to reach the shared fanbase.",
+   "evidence": [
+    {
+     "text": "Listeners of her music also listen to other Romanian dance acts, which points to a shared Romanian dance-pop fanbase.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Antonia music, videos, stats, and photos | Last.fm",
+      "url": "https://www.last.fm/music/Antonia"
+     }
+    },
+    {
+     "text": "Antonia works in club-oriented dance-pop with house, EDM and Latin-pop elements, rooted in the Romanian 'popcorn' dance scene.",
+     "quote": "Genres: Popcorn; Dance-pop; EDM; house; Latin pop",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Antonia Iacobescu",
+      "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu"
+     }
+    },
+    {
+     "text": "Her catalogue is built on radio-friendly singles with club-influenced production rather than album statements. Her only studio album, This Is Antonia (2015), is described as a collection of hit singles.",
+     "quote": "Radio-friendly, club-influenced production",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Antonia Iacobescu - From Baby to 36 Year Old and her story",
+      "url": "https://www.youtube.com/watch?v=T1xbQu3Vbmo"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Latin pop",
+   "description": "Spanish titles and Latin sound support Latin-styled content.",
+   "status": "established",
+   "communities": [
+    "Latin pop fans",
+    "Latin dance communities"
+   ],
+   "codes": [
+    "Spanish-language titles",
+    "Latin rhythms",
+    "telenovela-style storytelling"
+   ],
+   "references": [
+    "telenovelas"
+   ],
+   "creators": [
+    "Latin dance creators",
+    "dance challenge creators"
+   ],
+   "opportunity": "Brief dance creators on Latin-flavoured choreography and telenovela-style mini dramas.",
+   "evidence": [
+    {
+     "text": "Her Spanish-titled and Latin-flavoured singles ('Chica Loca', 'Mátame', 'Dinero', 'Tranquilo Papi', 'Una Favela') point to recurring Latin and holiday-romance imagery.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Antonia Iacobescu",
+      "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu"
+     }
+    },
+    {
+     "text": "Her breakthrough video was made as a narrative short film inspired by telenovelas, with outfits created specifically for it.",
+     "quote": "was shot as a short film not as a regular video",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Morena (Tom Boxer song)",
+      "url": "https://en.wikipedia.org/wiki/Morena_(Tom_Boxer_song)"
+     }
+    },
+    {
+     "text": "She records in English, Romanian and Spanish-titled material across her singles, which supports multilingual content for different markets.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Antonia Iacobescu Facts for Kids",
+      "url": "https://kids.kiddle.co/Antonia_Iacobescu"
+     }
+    },
+    {
+     "text": "Antonia works in club-oriented dance-pop with house, EDM and Latin-pop elements, rooted in the Romanian 'popcorn' dance scene.",
+     "quote": "Genres: Popcorn; Dance-pop; EDM; house; Latin pop",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Antonia Iacobescu",
+      "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Romanian TV entertainment",
+   "description": "Judge and contestant roles give mainstream TV recognition.",
+   "status": "established",
+   "communities": [
+    "Romanian TV talent show viewers",
+    "family TV audiences"
+   ],
+   "codes": [
+    "talent show judging",
+    "dance competition"
+   ],
+   "references": [
+    "Kids Sing",
+    "The Four",
+    "Look Who's Dancing",
+    "Alvin and the Chipmunks: The Road Chip"
+   ],
+   "creators": [
+    "TV recap creators",
+    "entertainment news creators"
+   ],
+   "opportunity": "Use her familiar TV presence to frame reaction and judging-style content around new songs.",
+   "evidence": [
+    {
+     "text": "She is a multi-platform TV personality. She judged Kids Sing (Kanal D, 2014) and The Four (Antena 1, 2017–2018) and competed with Alex Velea on Look Who's Dancing (Pro TV, 2017).",
+     "quote": "in 2017 and 2018, she was on the jury of the television show The Four, broadcast by Antena 1",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Antonia Iacobescu",
+      "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu"
+     }
+    },
+    {
+     "text": "She is well enough known to be cast as the Romanian voice of Janette in Alvin and the Chipmunks: The Road Chip.",
+     "quote": "The artist was also chosen, because of her notoriety, to dub Janette's Romanian voice in Alvin and the Chipmunks: The Road Chip.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Antonia Iacobescu",
+      "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Christmas music tradition",
+   "description": "Recurring Christmas recordings form a seasonal catalogue asset.",
+   "status": "established",
+   "communities": [
+    "Christmas music listeners",
+    "family audiences"
+   ],
+   "codes": [
+    "Christmas classics",
+    "Romanian Christmas songs"
+   ],
+   "references": [
+    "Santa Baby",
+    "The Christmas Song"
+   ],
+   "creators": [
+    "family creators",
+    "seasonal content creators"
+   ],
+   "opportunity": "Build a yearly Christmas content slot around her seasonal recordings.",
+   "evidence": [
+    {
+     "text": "She regularly releases Christmas recordings ('Santa Baby', 'The Christmas Song', 'Iarăși e Crăciunul', 'Poveste de Crăciun', 'A venit Crăciunul'). This makes seasonal holiday content a recurring catalogue asset.",
+     "quote": "| \"Poveste de Crăciun\" | 2017 | |",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Antonia Iacobescu Facts for Kids",
+      "url": "https://kids.kiddle.co/Antonia_Iacobescu"
+     }
+    }
+   ],
+   "basis": "sourced"
+  }
+ ],
+ "visual": {
+  "eras": [
+   {
+    "id": "e1",
+    "years": "2010–2014",
+    "label": "Cinematic early glamour",
+    "look": "Long dark hair, smoky eyes and dark glamour, shot as moody, intimate, narrative short-film imagery.",
+    "current": false
+   },
+   {
+    "id": "e2",
+    "years": "2017–2023",
+    "label": "Glossy colour-pop",
+    "look": "Polished, saturated productions with statement fashion (satin, animal print), dewy glam close-ups and a branded ANTONIA wordmark.",
+    "current": false
+   },
+   {
+    "id": "e3",
+    "years": "2024–2026",
+    "label": "Nightlife ensemble gloss",
+    "look": "High-gloss scenes lit by dramatic night colour or golden-hour sun, with Antonia at the centre of a group.",
+    "current": true
+   }
+  ],
+  "traits": [
+   {
+    "era": "all",
+    "aspect": "styling",
+    "label": "Long dark hair",
+    "descriptors": [
+     "Loose waves or slicked back"
+    ],
+    "text": "Style her with long dark hair, either worn loose and voluminous or pulled sleekly back from a centre or side parting.",
+    "context": "official",
+    "use": "How should the artist's hair read in any visual?",
+    "contradicts": "N13 reports a switch to blonde in May 2025; image 18 (social) shows lighter highlighted hair and image 15 shows lighter ends.",
+    "basis": "observed",
+    "observed": "2011–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/bbSS8-Qje7U/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bbSS8-Qje7U",
+      "title": "Antonia - Marionette (official video) HD",
+      "year": 2011,
+      "kind": "Music video",
+      "note": "Marionette: soft desaturated close-up, long dark hair, white shirt, hand at throat, emotional expression"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/m1vdp0j-LzM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=m1vdp0j-LzM",
+      "title": "ANTONIA - Hurricane (feat. Puya) | Official Video",
+      "year": 2013,
+      "kind": "Music video",
+      "note": "Hurricane: slicked-back low bun, black glossy dress, jewelled hoops, gold cuff, candlelit dinner table, abstract artwork behind"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/8ze4YbetMiw/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8ze4YbetMiw",
+      "title": "ANTONIA - Iubirea Mea | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Iubirea Mea thumbnail: long wavy dark hair, nude satin two-piece, white tulle against blue sky, direct gaze"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/iHiwABfJBJQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iHiwABfJBJQ",
+      "title": "ANTONIA - Taifun | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Taifun thumbnail: extreme beauty close-up, glitter eyeshadow, sleek straight black hair, neutral backdrop; ANTONIA wordmark"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/BgC6aWjTftk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BgC6aWjTftk",
+      "title": "ANTONIA - Ibiza | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Ibiza: lime satin crop top, pink satin shorts, wet hair, leaning on an orange retro fridge on a lawn, golden sunlight"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0JTDKcyPh94/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0JTDKcyPh94",
+      "title": "ANTONIA x florianrus - Dududum | Official Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Dududum: slicked hair, green eyeshadow, red beaded earrings, red zebra-print top with black bows, stage with spotlight beams, direct gaze"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/HRDkE-1y8YA/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HRDkE-1y8YA",
+      "title": "ANTONIA - S.O.S. | Official Music Video",
+      "year": 2025,
+      "kind": "Music video",
+      "note": "S.O.S.: night car park in blue/purple light, white strappy halter top, distressed jeans, looking over shoulder beside a Porsche, women behin"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/X60I9C0zTK0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X60I9C0zTK0",
+      "title": "Gran Error x ANTONIA - Levitate | Official Music Video",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Levitate: golden-hour party, gold hoops, stacked gold bangles, gold beaded top, singing centred between Gran Error members"
+     }
+    ],
+    "sources": [
+     {
+      "text": "In May 2025 Antonia dyed her hair blonde, a clear break from the dark shades she usually wore.",
+      "quote": "Antonia și-a vopsit părul blond, un contrast evident față de nuanțele închise cu care era obișnuită.",
+      "url": "https://www.bzi.ro/schimbare-radicala-de-look-pentru-antonia-fanii-au-crezut-ca-nu-vad-bine-5257366",
+      "title": "Schimbare radicală de look pentru Antonia! Fanii au crezut că nu văd bine!",
+      "date": "2025-05-16"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "styling",
+    "label": "Polished glam finish",
+    "descriptors": [
+     "Statement eyes",
+     "Statement earrings"
+    ],
+    "text": "Finish looks with defined smoky, glitter or coloured eye makeup, a glossy nude lip, and statement earrings or stacked gold bangles.",
+    "context": "official",
+    "use": "What makeup and accessories make content feel on-brand?",
+    "contradicts": "Image 18 (social) shows a near bare-faced look.",
+    "basis": "observed",
+    "observed": "2010–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/g4jLJ-_oazU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=g4jLJ-_oazU",
+      "title": "Tom Boxer feat. Antonia - Morena (Official Music Video)",
+      "year": 2010,
+      "kind": "Music video",
+      "note": "Morena: low-res frame, mid-wink, smoky eyes, holding a vintage microphone; ROTON logo top right"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/m1vdp0j-LzM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=m1vdp0j-LzM",
+      "title": "ANTONIA - Hurricane (feat. Puya) | Official Video",
+      "year": 2013,
+      "kind": "Music video",
+      "note": "Hurricane: slicked-back low bun, black glossy dress, jewelled hoops, gold cuff, candlelit dinner table, abstract artwork behind"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/IwiN0Ctrrkk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IwiN0Ctrrkk",
+      "title": "ANTONIA - Hotel Lounge | Official Video",
+      "year": 2018,
+      "kind": "Music video",
+      "note": "Hotel Lounge thumbnail: white shirt, dewy bronzed makeup, warm muted interior, direct gaze; large ANTONIA wordmark"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/iHiwABfJBJQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iHiwABfJBJQ",
+      "title": "ANTONIA - Taifun | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Taifun thumbnail: extreme beauty close-up, glitter eyeshadow, sleek straight black hair, neutral backdrop; ANTONIA wordmark"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0JTDKcyPh94/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0JTDKcyPh94",
+      "title": "ANTONIA x florianrus - Dududum | Official Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Dududum: slicked hair, green eyeshadow, red beaded earrings, red zebra-print top with black bows, stage with spotlight beams, direct gaze"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/X60I9C0zTK0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X60I9C0zTK0",
+      "title": "Gran Error x ANTONIA - Levitate | Official Music Video",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Levitate: golden-hour party, gold hoops, stacked gold bangles, gold beaded top, singing centred between Gran Error members"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "environments",
+    "label": "Upscale intimate interiors",
+    "descriptors": [
+     "Hotel and dining settings"
+    ],
+    "text": "Place her in refined, private interiors such as candlelit dining rooms, hotel lounges, bedrooms and showers.",
+    "context": "official",
+    "use": "Which locations suit official shoots?",
+    "contradicts": "Images 9, 11 and 12 and N15 move to outdoor, night or urban locations, especially in the current era.",
+    "basis": "observed",
+    "observed": "2010–2018-12-01",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/m1vdp0j-LzM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=m1vdp0j-LzM",
+      "title": "ANTONIA - Hurricane (feat. Puya) | Official Video",
+      "year": 2013,
+      "kind": "Music video",
+      "note": "Hurricane: slicked-back low bun, black glossy dress, jewelled hoops, gold cuff, candlelit dinner table, abstract artwork behind"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/SzgFVZ9lLy8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=SzgFVZ9lLy8",
+      "title": "ANTONIA feat. Jay Sean - Wild Horses | Official Video",
+      "year": 2014,
+      "kind": "Music video",
+      "note": "Wild Horses: intimate close-up lying on a bed, eyes closed, warm tones"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/IwiN0Ctrrkk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IwiN0Ctrrkk",
+      "title": "ANTONIA - Hotel Lounge | Official Video",
+      "year": 2018,
+      "kind": "Music video",
+      "note": "Hotel Lounge thumbnail: white shirt, dewy bronzed makeup, warm muted interior, direct gaze; large ANTONIA wordmark"
+     },
+     {
+      "src": "https://romaniatv.net/wp-content/uploads/2018/05/antonia6_45169100.jpg",
+      "url": "https://www.romaniatv.net/antonia-goala-si-provocatoare-in-noul-videoclip-iubita-lui-velea-s-a-dezbracat-sub-dus-video_421490.html",
+      "title": "Lead image for the 'Hotel Lounge' video release",
+      "year": 2018,
+      "kind": "Press photo",
+      "note": "Hotel Lounge press still: face and bare shoulders behind droplet-covered glass, dark backdrop, intense gaze"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Tom Boxer filmed the Morena video in early 2010 as a short film. Antonia sings in a bar, and the opening is a close shot of her licking honey from a microphone. She wears a black suit with a white ribbon made for the video, against telenove",
+      "quote": "shot as a short film not as a regular video",
+      "url": "https://en.wikipedia.org/wiki/Morena_(Tom_Boxer_song)",
+      "title": "Morena (Tom Boxer song) - Wikipedia",
+      "date": "2010"
+     },
+     {
+      "text": "Hotel Lounge was directed and shot by NGM Creative (Bogdan Păun and Alexandru Mureșan), produced by Loops Production and filmed at One Herăstrău Park in Bucharest, with a shower scene and Alex Velea as a guest. Antonia described the song as",
+      "quote": "Este un fel de alter ego, partea mea sexy, de femeie împlinită, matură.",
+      "url": "https://www.romaniatv.net/antonia-goala-si-provocatoare-in-noul-videoclip-iubita-lui-velea-s-a-dezbracat-sub-dus-video_421490.html",
+      "title": "Antonia, goală şi provocatoare în noul videoclip. Iubita lui Velea s-a dezbrăcat sub duş VIDEO",
+      "date": "2018-05-24"
+     },
+     {
+      "text": "The Mátame video, made by NGM Creative and Loops Production, was filmed at Suter Palace and set in a hotel. Antonia goes through a wardrobe trying on clothes, and Erik Frank raps from atop a fireplace.",
+      "quote": "sexy, fashionable, and on point throughout",
+      "url": "https://celebmix.com/antonia-releases-music-video-for-matame-featuring-erik-frank",
+      "title": "Antonia Releases Music Video For “Matame” Featuring Erik Frank",
+      "date": "2018-12-01"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "attitude",
+    "label": "Sensual and provocative",
+    "descriptors": [
+     "Bold exposure"
+    ],
+    "text": "Present her in a confidently sensual way: skin-forward poses, lingering looks and suggestive scenarios are part of her established image.",
+    "context": "official",
+    "use": "What tone should official imagery carry?",
+    "contradicts": "The social images (18 and the selfie in 17) show a relaxed, non-provocative register.",
+    "basis": "observed",
+    "observed": "2010–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/g4jLJ-_oazU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=g4jLJ-_oazU",
+      "title": "Tom Boxer feat. Antonia - Morena (Official Music Video)",
+      "year": 2010,
+      "kind": "Music video",
+      "note": "Morena: low-res frame, mid-wink, smoky eyes, holding a vintage microphone; ROTON logo top right"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/BgC6aWjTftk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BgC6aWjTftk",
+      "title": "ANTONIA - Ibiza | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Ibiza: lime satin crop top, pink satin shorts, wet hair, leaning on an orange retro fridge on a lawn, golden sunlight"
+     },
+     {
+      "src": "https://assets.sport.ro/assets/protv/2014/03/03/image_galleries/37099/antonia-topless-pe-coperta-unei-reviste-pentru-barbati.jpg",
+      "url": "https://www.protv.ro/articol/29065-antonia-topless-pe-coperta-unei-reviste-pentru-barbati",
+      "title": "Antonia on the cover of FHM (March 2014 issue)",
+      "year": 2014,
+      "kind": "Magazine cover",
+      "note": "FHM cover: topless pose, long dark hair with lighter ends, bow wrist tattoo, smiling to camera"
+     },
+     {
+      "src": "https://romaniatv.net/wp-content/uploads/2018/05/antonia6_45169100.jpg",
+      "url": "https://www.romaniatv.net/antonia-goala-si-provocatoare-in-noul-videoclip-iubita-lui-velea-s-a-dezbracat-sub-dus-video_421490.html",
+      "title": "Lead image for the 'Hotel Lounge' video release",
+      "year": 2018,
+      "kind": "Press photo",
+      "note": "Hotel Lounge press still: face and bare shoulders behind droplet-covered glass, dark backdrop, intense gaze"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Tom Boxer filmed the Morena video in early 2010 as a short film. Antonia sings in a bar, and the opening is a close shot of her licking honey from a microphone. She wears a black suit with a white ribbon made for the video, against telenove",
+      "quote": "shot as a short film not as a regular video",
+      "url": "https://en.wikipedia.org/wiki/Morena_(Tom_Boxer_song)",
+      "title": "Morena (Tom Boxer song) - Wikipedia",
+      "date": "2010"
+     },
+     {
+      "text": "For the Cockaigne cover shoot, photographed by Cristian Niculae and Dan Nichitiu and styled by Manuela Pungan, Antonia posed in lingerie. The look was built on 'explosions of colour' to match her cheerful personality.",
+      "quote": "Cantareata scapa de inhibitii si pozeaza in chilotei pe coperta noului numar al revistei Cockaigne.",
+      "url": "https://www.kudika.ro/articol/celebritati~stiri-despre-vedete/27360/foto-antonia-in-chiloti-pe-coperta-unei-reviste.html",
+      "title": "Foto: Antonia, in chiloti pe coperta unei reviste",
+      "date": "2013-04-30"
+     },
+     {
+      "text": "On the FHM March 2014 cover, Antonia posed more undressed than ever before on a men's magazine cover.",
+      "quote": "s-a lasat convinsa sa-si dea hainele jos si a pozat mai dezbracata ca oricand pe coperta unei reviste pentru barbati.",
+      "url": "https://www.protv.ro/articol/29065-antonia-topless-pe-coperta-unei-reviste-pentru-barbati",
+      "title": "Antonia, topless pe coperta unei reviste pentru barbati",
+      "date": "2014-03-03"
+     },
+     {
+      "text": "Hotel Lounge was directed and shot by NGM Creative (Bogdan Păun and Alexandru Mureșan), produced by Loops Production and filmed at One Herăstrău Park in Bucharest, with a shower scene and Alex Velea as a guest. Antonia described the song as",
+      "quote": "Este un fel de alter ego, partea mea sexy, de femeie împlinită, matură.",
+      "url": "https://www.romaniatv.net/antonia-goala-si-provocatoare-in-noul-videoclip-iubita-lui-velea-s-a-dezbracat-sub-dus-video_421490.html",
+      "title": "Antonia, goală şi provocatoare în noul videoclip. Iubita lui Velea s-a dezbrăcat sub duş VIDEO",
+      "date": "2018-05-24"
+     },
+     {
+      "text": "Antonia posed nude for the July–August Marie Claire Romania cover, celebrating turning 30. Her mother called the images 'angelic beauty'.",
+      "quote": "30 and lovin it",
+      "url": "https://www.romaniatv.net/antonia-complet-goala-la-30-de-ani-cum-arata-vedeta-si-ce-mesaj-i-a-trmis-mama-sa-cand-a-vazut-pozele-foto_480576.html",
+      "title": "Antonia, complet goală la 30 de ani. Cum arată vedeta şi ce mesaj i-a trmis mama sa când a văzut pozele FOTO",
+      "date": "2019-06-29"
+     },
+     {
+      "text": "Wikipedia notes the strong American influence on her early style, and that her erotic image in modelling and music videos drew criticism from the Mormon Church she grew up in. Wikipedia has no page date, so the year given is when it was rea",
+      "quote": "The Church also found her risqué approach to modesty and her often erotic presentation in modelling and music videos problematic.",
+      "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu",
+      "title": "Antonia Iacobescu - Wikipedia",
+      "date": "2026"
+     }
+    ],
+    "evidence": [
+     {
+      "text": "Her videos and shoots have often been provocative and erotic. This drew criticism from her former church and has been part of her visibility.",
+      "quote": "her risqué approach to modesty and her often erotic presentation in modelling and music videos",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Antonia Iacobescu",
+       "url": "https://en.wikipedia.org/wiki/Antonia_Iacobescu"
+      }
+     }
+    ]
+   },
+   {
+    "era": "all",
+    "aspect": "attitude",
+    "label": "Relaxed and personal",
+    "descriptors": [
+     "Selfie intimacy",
+     "Family moments"
+    ],
+    "text": "On social, use relaxed close selfies, minimal makeup and moments with family rather than glam staging.",
+    "context": "social",
+    "use": "How can creators make social content compatible with her personal presence?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2019–2020",
+    "images": [
+     {
+      "src": "https://romaniatv.net/wp-content/uploads/2019/06/antonia-mama_00378400.jpg",
+      "url": "https://www.romaniatv.net/antonia-complet-goala-la-30-de-ani-cum-arata-vedeta-si-ce-mesaj-i-a-trmis-mama-sa-cand-a-vazut-pozele-foto_480576.html",
+      "title": "Lead image of an article on Antonia's nude Marie Claire Romania cover (July–August 2019 issue); this may be a composite rather than the cove",
+      "year": 2019,
+      "kind": "Magazine cover",
+      "note": "Composite: left, black vinyl trench coat and choker on white studio background; right, casual selfie with her mother"
+     },
+     {
+      "src": "https://tacataca.prosport.ro/wp-content/uploads/2020/09/antonia1.jpg",
+      "url": "https://tacataca.prosport.ro/foto-antonia-ireal-de-sexy-pe-coperta-unei-reviste-aproape-ca-a-lasat-totul-la-vedere-75448/",
+      "title": "Antonia on the cover of Touch Magazine",
+      "year": 2020,
+      "kind": "Magazine cover",
+      "note": "Labelled as a magazine cover, but it shows a selfie-style shot: lighter highlighted hair, minimal makeup, tie-dye top, sparkle filter overla"
+     }
+    ],
+    "sources": [],
+    "evidence": [
+     {
+      "text": "Family and motherhood are central to her public image. She has three children and is engaged to singer Alex Velea, and she shares personal moments with fans.",
+      "quote": "Family and motherhood are important parts of Antonia’s public identity, and she often shares moments from her personal life with her fans.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Antonia Iacobescu - From Baby to 36 Year Old and her story",
+       "url": "https://www.youtube.com/watch?v=T1xbQu3Vbmo"
+      }
+     }
+    ]
+   },
+   {
+    "era": "e1",
+    "aspect": "cinematography",
+    "label": "Cinematic narrative intimacy",
+    "descriptors": [
+     "Moody close-ups",
+     "Warm or desaturated grade"
+    ],
+    "text": "Shoot as a short film, with shallow-focus close-ups in soft desaturated or warm candlelit tones.",
+    "context": "official",
+    "use": "How should early-era or throwback content be filmed?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2010–2020-05-28",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/bbSS8-Qje7U/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bbSS8-Qje7U",
+      "title": "Antonia - Marionette (official video) HD",
+      "year": 2011,
+      "kind": "Music video",
+      "note": "Marionette: soft desaturated close-up, long dark hair, white shirt, hand at throat, emotional expression"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/m1vdp0j-LzM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=m1vdp0j-LzM",
+      "title": "ANTONIA - Hurricane (feat. Puya) | Official Video",
+      "year": 2013,
+      "kind": "Music video",
+      "note": "Hurricane: slicked-back low bun, black glossy dress, jewelled hoops, gold cuff, candlelit dinner table, abstract artwork behind"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/SzgFVZ9lLy8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=SzgFVZ9lLy8",
+      "title": "ANTONIA feat. Jay Sean - Wild Horses | Official Video",
+      "year": 2014,
+      "kind": "Music video",
+      "note": "Wild Horses: intimate close-up lying on a bed, eyes closed, warm tones"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Tom Boxer filmed the Morena video in early 2010 as a short film. Antonia sings in a bar, and the opening is a close shot of her licking honey from a microphone. She wears a black suit with a white ribbon made for the video, against telenove",
+      "quote": "shot as a short film not as a regular video",
+      "url": "https://en.wikipedia.org/wiki/Morena_(Tom_Boxer_song)",
+      "title": "Morena (Tom Boxer song) - Wikipedia",
+      "date": "2010"
+     },
+     {
+      "text": "CelebMix describes Wild Horses (2014) as intimate and emotional, with Antonia reminiscing alone on a bed while Jay Sean is in an abandoned building.",
+      "quote": "Antonia is passionate throughout, as we watch her reminiscing alone on a bed.",
+      "url": "https://celebmix.com/five-of-our-favourite-antonia-music-videos",
+      "title": "Five of our favourite Antonia music videos",
+      "date": "2020-05-28"
+     }
+    ],
+    "evidence": [
+     {
+      "text": "Her breakthrough video was made as a narrative short film inspired by telenovelas, with outfits created specifically for it.",
+      "quote": "was shot as a short film not as a regular video",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Morena (Tom Boxer song)",
+       "url": "https://en.wikipedia.org/wiki/Morena_(Tom_Boxer_song)"
+      }
+     }
+    ]
+   },
+   {
+    "era": "e1",
+    "aspect": "attitude",
+    "label": "Emotional and introspective",
+    "descriptors": [
+     "Reflective solitude"
+    ],
+    "text": "Show her alone and absorbed in feeling, with eyes closed, a pained or reminiscing expression, and hands drawn to her face or neck.",
+    "context": "official",
+    "use": "How should ballad or emotional releases be represented?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2011–2020-05-28",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/bbSS8-Qje7U/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bbSS8-Qje7U",
+      "title": "Antonia - Marionette (official video) HD",
+      "year": 2011,
+      "kind": "Music video",
+      "note": "Marionette: soft desaturated close-up, long dark hair, white shirt, hand at throat, emotional expression"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/SzgFVZ9lLy8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=SzgFVZ9lLy8",
+      "title": "ANTONIA feat. Jay Sean - Wild Horses | Official Video",
+      "year": 2014,
+      "kind": "Music video",
+      "note": "Wild Horses: intimate close-up lying on a bed, eyes closed, warm tones"
+     }
+    ],
+    "sources": [
+     {
+      "text": "CelebMix describes Wild Horses (2014) as intimate and emotional, with Antonia reminiscing alone on a bed while Jay Sean is in an abandoned building.",
+      "quote": "Antonia is passionate throughout, as we watch her reminiscing alone on a bed.",
+      "url": "https://celebmix.com/five-of-our-favourite-antonia-music-videos",
+      "title": "Five of our favourite Antonia music videos",
+      "date": "2020-05-28"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e2",
+    "aspect": "styling",
+    "label": "Statement fashion pieces",
+    "descriptors": [
+     "Animal prints",
+     "Glossy satin"
+    ],
+    "text": "Build looks around a bold piece, such as leopard or zebra print or glossy satin in nude, lime or pink.",
+    "context": "official",
+    "use": "What wardrobe defines this era's content?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2017–2023",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/PLxd6cISEKc/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PLxd6cISEKc",
+      "title": "ANTONIA - Dor de Tine | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Dor de Tine thumbnail: leopard faux-fur coat, lace top, studded pink jeans, teal and magenta light, projected face behind"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/8ze4YbetMiw/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8ze4YbetMiw",
+      "title": "ANTONIA - Iubirea Mea | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Iubirea Mea thumbnail: long wavy dark hair, nude satin two-piece, white tulle against blue sky, direct gaze"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/BgC6aWjTftk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BgC6aWjTftk",
+      "title": "ANTONIA - Ibiza | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Ibiza: lime satin crop top, pink satin shorts, wet hair, leaning on an orange retro fridge on a lawn, golden sunlight"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0JTDKcyPh94/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0JTDKcyPh94",
+      "title": "ANTONIA x florianrus - Dududum | Official Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Dududum: slicked hair, green eyeshadow, red beaded earrings, red zebra-print top with black bows, stage with spotlight beams, direct gaze"
+     }
+    ],
+    "sources": [
+     {
+      "text": "The Mátame video, made by NGM Creative and Loops Production, was filmed at Suter Palace and set in a hotel. Antonia goes through a wardrobe trying on clothes, and Erik Frank raps from atop a fireplace.",
+      "quote": "sexy, fashionable, and on point throughout",
+      "url": "https://celebmix.com/antonia-releases-music-video-for-matame-featuring-erik-frank",
+      "title": "Antonia Releases Music Video For “Matame” Featuring Erik Frank",
+      "date": "2018-12-01"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e2",
+    "aspect": "cinematography",
+    "label": "Saturated colour palettes",
+    "descriptors": [
+     "Teal, magenta and warm sun"
+    ],
+    "text": "Grade and light scenes in bold, saturated colour, such as teal and magenta gels, vivid props or strong golden sunlight.",
+    "context": "official",
+    "use": "What colour treatment makes content match this era?",
+    "contradicts": "Images 7 and 16 use muted warm or dark tones.",
+    "basis": "observed",
+    "observed": "2017–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/PLxd6cISEKc/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PLxd6cISEKc",
+      "title": "ANTONIA - Dor de Tine | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Dor de Tine thumbnail: leopard faux-fur coat, lace top, studded pink jeans, teal and magenta light, projected face behind"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/BgC6aWjTftk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=BgC6aWjTftk",
+      "title": "ANTONIA - Ibiza | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Ibiza: lime satin crop top, pink satin shorts, wet hair, leaning on an orange retro fridge on a lawn, golden sunlight"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0JTDKcyPh94/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0JTDKcyPh94",
+      "title": "ANTONIA x florianrus - Dududum | Official Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Dududum: slicked hair, green eyeshadow, red beaded earrings, red zebra-print top with black bows, stage with spotlight beams, direct gaze"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/22e55509fc6201bb697e406060f9a402/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Trika Trika",
+      "year": 2019,
+      "kind": "Release artwork",
+      "note": "Trika Trika artwork: magenta-lit portraits with Faydee, motion-blur layers"
+     }
+    ],
+    "sources": [
+     {
+      "text": "CelebMix says the Tango (2018) video uses a bold yellow-and-blue palette in every scene.",
+      "quote": "Popping with colours of yellow and blue in every scene.",
+      "url": "https://celebmix.com/five-of-our-favourite-antonia-music-videos",
+      "title": "Five of our favourite Antonia music videos",
+      "date": "2020-05-28"
+     },
+     {
+      "text": "IMVDb lists Bogdan Paun as director of most of her videos from 2018 to 2023, including Hotel Lounge, Touch Me, Lie I Tell Myself, Como ¡Ay!, Rebound, Taifun, Dinero, Una Favela, Late Night Feelings and Dududum. The 2024–2026 videos moved to",
+      "quote": null,
+      "url": "https://imvdb.com/n/antonia",
+      "title": "Antonia - IMVDb",
+      "date": "2026"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e2",
+    "aspect": "cinematography",
+    "label": "Polished beauty close-ups",
+    "descriptors": [
+     "Dewy skin",
+     "Lens-facing framing"
+    ],
+    "text": "Frame tight on the face with dewy, highlighted skin and the eyes locked on the lens.",
+    "context": "official",
+    "use": "How should hero portraits and thumbnails be framed?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2018–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/IwiN0Ctrrkk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IwiN0Ctrrkk",
+      "title": "ANTONIA - Hotel Lounge | Official Video",
+      "year": 2018,
+      "kind": "Music video",
+      "note": "Hotel Lounge thumbnail: white shirt, dewy bronzed makeup, warm muted interior, direct gaze; large ANTONIA wordmark"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/iHiwABfJBJQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iHiwABfJBJQ",
+      "title": "ANTONIA - Taifun | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Taifun thumbnail: extreme beauty close-up, glitter eyeshadow, sleek straight black hair, neutral backdrop; ANTONIA wordmark"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0JTDKcyPh94/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0JTDKcyPh94",
+      "title": "ANTONIA x florianrus - Dududum | Official Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Dududum: slicked hair, green eyeshadow, red beaded earrings, red zebra-print top with black bows, stage with spotlight beams, direct gaze"
+     },
+     {
+      "src": "https://romaniatv.net/wp-content/uploads/2018/05/antonia6_45169100.jpg",
+      "url": "https://www.romaniatv.net/antonia-goala-si-provocatoare-in-noul-videoclip-iubita-lui-velea-s-a-dezbracat-sub-dus-video_421490.html",
+      "title": "Lead image for the 'Hotel Lounge' video release",
+      "year": 2018,
+      "kind": "Press photo",
+      "note": "Hotel Lounge press still: face and bare shoulders behind droplet-covered glass, dark backdrop, intense gaze"
+     }
+    ],
+    "sources": [
+     {
+      "text": "IMVDb lists Bogdan Paun as director of most of her videos from 2018 to 2023, including Hotel Lounge, Touch Me, Lie I Tell Myself, Como ¡Ay!, Rebound, Taifun, Dinero, Una Favela, Late Night Feelings and Dududum. The 2024–2026 videos moved to",
+      "quote": null,
+      "url": "https://imvdb.com/n/antonia",
+      "title": "Antonia - IMVDb",
+      "date": "2026"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e2",
+    "aspect": "attitude",
+    "label": "Self-assured and direct",
+    "descriptors": [
+     "Steady eye contact"
+    ],
+    "text": "Have her hold a calm, steady, direct gaze that signals a mature, confident woman.",
+    "context": "official",
+    "use": "What expression should portraits carry?",
+    "contradicts": "Image 9 shows eyes closed in a languid pose.",
+    "basis": "observed",
+    "observed": "2017–2023",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/8ze4YbetMiw/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8ze4YbetMiw",
+      "title": "ANTONIA - Iubirea Mea | Videoclip Oficial",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Iubirea Mea thumbnail: long wavy dark hair, nude satin two-piece, white tulle against blue sky, direct gaze"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/IwiN0Ctrrkk/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IwiN0Ctrrkk",
+      "title": "ANTONIA - Hotel Lounge | Official Video",
+      "year": 2018,
+      "kind": "Music video",
+      "note": "Hotel Lounge thumbnail: white shirt, dewy bronzed makeup, warm muted interior, direct gaze; large ANTONIA wordmark"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/iHiwABfJBJQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iHiwABfJBJQ",
+      "title": "ANTONIA - Taifun | Official Video",
+      "year": 2021,
+      "kind": "Music video",
+      "note": "Taifun thumbnail: extreme beauty close-up, glitter eyeshadow, sleek straight black hair, neutral backdrop; ANTONIA wordmark"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0JTDKcyPh94/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0JTDKcyPh94",
+      "title": "ANTONIA x florianrus - Dududum | Official Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Dududum: slicked hair, green eyeshadow, red beaded earrings, red zebra-print top with black bows, stage with spotlight beams, direct gaze"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Hotel Lounge was directed and shot by NGM Creative (Bogdan Păun and Alexandru Mureșan), produced by Loops Production and filmed at One Herăstrău Park in Bucharest, with a shower scene and Alex Velea as a guest. Antonia described the song as",
+      "quote": "Este un fel de alter ego, partea mea sexy, de femeie împlinită, matură.",
+      "url": "https://www.romaniatv.net/antonia-goala-si-provocatoare-in-noul-videoclip-iubita-lui-velea-s-a-dezbracat-sub-dus-video_421490.html",
+      "title": "Antonia, goală şi provocatoare în noul videoclip. Iubita lui Velea s-a dezbrăcat sub duş VIDEO",
+      "date": "2018-05-24"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "cinematography",
+    "label": "High-gloss dramatic light",
+    "descriptors": [
+     "Night neon or golden hour"
+    ],
+    "text": "Use intense, directional light, either cool blue and purple night light or hard golden-hour sun across the face, with a glossy finish.",
+    "context": "official",
+    "use": "How should current-era content be lit?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2025–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/HRDkE-1y8YA/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HRDkE-1y8YA",
+      "title": "ANTONIA - S.O.S. | Official Music Video",
+      "year": 2025,
+      "kind": "Music video",
+      "note": "S.O.S.: night car park in blue/purple light, white strappy halter top, distressed jeans, looking over shoulder beside a Porsche, women behin"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/X60I9C0zTK0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X60I9C0zTK0",
+      "title": "Gran Error x ANTONIA - Levitate | Official Music Video",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Levitate: golden-hour party, gold hoops, stacked gold bangles, gold beaded top, singing centred between Gran Error members"
+     }
+    ],
+    "sources": [
+     {
+      "text": "The S.O.S. video was directed by Moza and produced by Loops, with DOP Quba and styling, makeup and hair by Lucy Faur, Claudiu Burca and Sebastian Sarghie. The article describes polished, high-gloss production with bold colours, intense ligh",
+      "quote": "through its use of bold colors and intense lighting to generate an alluring mood",
+      "url": "https://musicnonstop.today/2025/10/17/antonia-sos-video",
+      "title": "Exploring the Seductive Aesthetic of Antonia's Latest \"S.O.S.\" Video",
+      "date": "2025-10-17"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "environments",
+    "label": "Social urban scenes",
+    "descriptors": [
+     "Group settings"
+    ],
+    "text": "Set scenes in lived-in social spaces such as car parks at night, parties or urban lots, with other people in frame.",
+    "context": "official",
+    "use": "Which settings fit the current era?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2025–2026-06-05",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/HRDkE-1y8YA/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HRDkE-1y8YA",
+      "title": "ANTONIA - S.O.S. | Official Music Video",
+      "year": 2025,
+      "kind": "Music video",
+      "note": "S.O.S.: night car park in blue/purple light, white strappy halter top, distressed jeans, looking over shoulder beside a Porsche, women behin"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/X60I9C0zTK0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X60I9C0zTK0",
+      "title": "Gran Error x ANTONIA - Levitate | Official Music Video",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Levitate: golden-hour party, gold hoops, stacked gold bangles, gold beaded top, singing centred between Gran Error members"
+     }
+    ],
+    "sources": [
+     {
+      "text": "The No Hate video, directed by Ciolpan for her Romanian-English rap single, moves to an urban, relaxed look. Antonia performs straight to camera with friends doing TikTok-inspired dances on a derelict construction site.",
+      "quote": "a derelict construction site, where unfinished structures and graffiti-covered walls set the tone for the visual backdrop.",
+      "url": "https://goodstarvibes.com/?p=15645",
+      "title": "Antonia Switches Up Her Sound with a New Direction in Romanian-English Rap Single \"No Hate\"",
+      "date": "2026-06-05"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "attitude",
+    "label": "Centre of the crew",
+    "descriptors": [
+     "Ensemble performance"
+    ],
+    "text": "Position her as the focal performer in front of friends, dancers or collaborators, addressing the camera directly.",
+    "context": "official",
+    "use": "How should collaborative or group content present her?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2025–2026-06-05",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/HRDkE-1y8YA/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HRDkE-1y8YA",
+      "title": "ANTONIA - S.O.S. | Official Music Video",
+      "year": 2025,
+      "kind": "Music video",
+      "note": "S.O.S.: night car park in blue/purple light, white strappy halter top, distressed jeans, looking over shoulder beside a Porsche, women behin"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/X60I9C0zTK0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=X60I9C0zTK0",
+      "title": "Gran Error x ANTONIA - Levitate | Official Music Video",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Levitate: golden-hour party, gold hoops, stacked gold bangles, gold beaded top, singing centred between Gran Error members"
+     }
+    ],
+    "sources": [
+     {
+      "text": "The No Hate video, directed by Ciolpan for her Romanian-English rap single, moves to an urban, relaxed look. Antonia performs straight to camera with friends doing TikTok-inspired dances on a derelict construction site.",
+      "quote": "a derelict construction site, where unfinished structures and graffiti-covered walls set the tone for the visual backdrop.",
+      "url": "https://goodstarvibes.com/?p=15645",
+      "title": "Antonia Switches Up Her Sound with a New Direction in Romanian-English Rap Single \"No Hate\"",
+      "date": "2026-06-05"
+     }
+    ],
+    "evidence": []
+   }
+  ],
+  "mosaic": {
+   "e1": [
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/m1vdp0j-LzM/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=m1vdp0j-LzM",
+     "title": "ANTONIA - Hurricane (feat. Puya) | Official Video",
+     "year": 2013,
+     "source": "official",
+     "credit": "ANTONIA",
+     "era": "e1",
+     "note": "Hurricane: slicked-back low bun, black glossy dress, jewelled hoops, gold cuff, candlelit dinner table, abstract artwork behind",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/bbSS8-Qje7U/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=bbSS8-Qje7U",
+     "title": "Antonia - Marionette (official video) HD",
+     "year": 2011,
+     "source": "official",
+     "credit": "antonianewmedia",
+     "era": "e1",
+     "note": "Marionette: soft desaturated close-up, long dark hair, white shirt, hand at throat, emotional expression",
+     "issues": [],
+     "usable": true
+    }
+   ],
+   "e2": [
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/0JTDKcyPh94/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=0JTDKcyPh94",
+     "title": "ANTONIA x florianrus - Dududum | Official Video",
+     "year": 2023,
+     "source": "official",
+     "credit": "ANTONIA",
+     "era": "e2",
+     "note": "Dududum: slicked hair, green eyeshadow, red beaded earrings, red zebra-print top with black bows, stage with spotlight beams, direct gaze",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/BgC6aWjTftk/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=BgC6aWjTftk",
+     "title": "ANTONIA - Ibiza | Official Video",
+     "year": 2022,
+     "source": "official",
+     "credit": "ANTONIA",
+     "era": "e2",
+     "note": "Ibiza: lime satin crop top, pink satin shorts, wet hair, leaning on an orange retro fridge on a lawn, golden sunlight",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Press photo",
+     "src": "https://romaniatv.net/wp-content/uploads/2018/05/antonia6_45169100.jpg",
+     "url": "https://www.romaniatv.net/antonia-goala-si-provocatoare-in-noul-videoclip-iubita-lui-velea-s-a-dezbracat-sub-dus-video_421490.html",
+     "title": "Lead image for the 'Hotel Lounge' video release",
+     "year": 2018,
+     "source": "official",
+     "credit": "Romania TV; video by NGM Creative / Loops Production",
+     "era": "e2",
+     "note": "Hotel Lounge press still: face and bare shoulders behind droplet-covered glass, dark backdrop, intense gaze",
+     "issues": [],
+     "usable": true
+    }
+   ],
+   "e3": [
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/HRDkE-1y8YA/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=HRDkE-1y8YA",
+     "title": "ANTONIA - S.O.S. | Official Music Video",
+     "year": 2025,
+     "source": "official",
+     "credit": "ANTONIA",
+     "era": "e3",
+     "note": "S.O.S.: night car park in blue/purple light, white strappy halter top, distressed jeans, looking over shoulder beside a Porsche, women behin",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/X60I9C0zTK0/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=X60I9C0zTK0",
+     "title": "Gran Error x ANTONIA - Levitate | Official Music Video",
+     "year": 2026,
+     "source": "official",
+     "credit": "ANTONIA",
+     "era": "e3",
+     "note": "Levitate: golden-hour party, gold hoops, stacked gold bangles, gold beaded top, singing centred between Gran Error members",
+     "issues": [],
+     "usable": true
+    }
+   ]
+  },
+  "assets": [
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/g4jLJ-_oazU/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=g4jLJ-_oazU",
+    "title": "Tom Boxer feat. Antonia - Morena (Official Music Video)",
+    "year": 2010,
+    "source": "official",
+    "credit": "RotonMusic TV",
+    "era": "e1",
+    "note": "Morena: low-res frame, mid-wink, smoky eyes, holding a vintage microphone; ROTON logo top right",
+    "issues": [
+     "watermark",
+     "low resolution",
+     "awkward mid-motion f"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/bbSS8-Qje7U/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=bbSS8-Qje7U",
+    "title": "Antonia - Marionette (official video) HD",
+    "year": 2011,
+    "source": "official",
+    "credit": "antonianewmedia",
+    "era": "e1",
+    "note": "Marionette: soft desaturated close-up, long dark hair, white shirt, hand at throat, emotional expression",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/m1vdp0j-LzM/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=m1vdp0j-LzM",
+    "title": "ANTONIA - Hurricane (feat. Puya) | Official Video",
+    "year": 2013,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e1",
+    "note": "Hurricane: slicked-back low bun, black glossy dress, jewelled hoops, gold cuff, candlelit dinner table, abstract artwork behind",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/SzgFVZ9lLy8/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=SzgFVZ9lLy8",
+    "title": "ANTONIA feat. Jay Sean - Wild Horses | Official Video",
+    "year": 2014,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e1",
+    "note": "Wild Horses: intimate close-up lying on a bed, eyes closed, warm tones",
+    "issues": [
+     "low resolution"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/PLxd6cISEKc/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=PLxd6cISEKc",
+    "title": "ANTONIA - Dor de Tine | Videoclip Oficial",
+    "year": 2017,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e2",
+    "note": "Dor de Tine thumbnail: leopard faux-fur coat, lace top, studded pink jeans, teal and magenta light, projected face behind",
+    "issues": [
+     "burned-in text or ti",
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/8ze4YbetMiw/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=8ze4YbetMiw",
+    "title": "ANTONIA - Iubirea Mea | Videoclip Oficial",
+    "year": 2017,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e2",
+    "note": "Iubirea Mea thumbnail: long wavy dark hair, nude satin two-piece, white tulle against blue sky, direct gaze",
+    "issues": [
+     "burned-in text or ti",
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/IwiN0Ctrrkk/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=IwiN0Ctrrkk",
+    "title": "ANTONIA - Hotel Lounge | Official Video",
+    "year": 2018,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e2",
+    "note": "Hotel Lounge thumbnail: white shirt, dewy bronzed makeup, warm muted interior, direct gaze; large ANTONIA wordmark",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/iHiwABfJBJQ/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=iHiwABfJBJQ",
+    "title": "ANTONIA - Taifun | Official Video",
+    "year": 2021,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e2",
+    "note": "Taifun thumbnail: extreme beauty close-up, glitter eyeshadow, sleek straight black hair, neutral backdrop; ANTONIA wordmark",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/BgC6aWjTftk/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=BgC6aWjTftk",
+    "title": "ANTONIA - Ibiza | Official Video",
+    "year": 2022,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e2",
+    "note": "Ibiza: lime satin crop top, pink satin shorts, wet hair, leaning on an orange retro fridge on a lawn, golden sunlight",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/0JTDKcyPh94/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=0JTDKcyPh94",
+    "title": "ANTONIA x florianrus - Dududum | Official Video",
+    "year": 2023,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e2",
+    "note": "Dududum: slicked hair, green eyeshadow, red beaded earrings, red zebra-print top with black bows, stage with spotlight beams, direct gaze",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/HRDkE-1y8YA/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=HRDkE-1y8YA",
+    "title": "ANTONIA - S.O.S. | Official Music Video",
+    "year": 2025,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e3",
+    "note": "S.O.S.: night car park in blue/purple light, white strappy halter top, distressed jeans, looking over shoulder beside a Porsche, women behin",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/X60I9C0zTK0/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=X60I9C0zTK0",
+    "title": "Gran Error x ANTONIA - Levitate | Official Music Video",
+    "year": 2026,
+    "source": "official",
+    "credit": "ANTONIA",
+    "era": "e3",
+    "note": "Levitate: golden-hour party, gold hoops, stacked gold bangles, gold beaded top, singing centred between Gran Error members",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://stirileprotv.ro/img/2012/09/18/210000/60613701.jpg?fm=jpg&q=80&fit=crop&crop=2554%2C1436%2C0%2C131&w=640",
+    "url": "https://stirileprotv.ro/divertisment/ne-place-fata-asta-foarte-tare-making-of-antonia-jameia-video.html",
+    "title": "Image from the Jameia video launch article (Stirile ProTV)",
+    "year": 2012,
+    "source": "official",
+    "credit": "Stirile ProTV",
+    "era": "e1",
+    "note": "Press photo of a live radio-studio session; artist small in frame, black dress, hair in a top bun",
+    "issues": [
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Magazine cover",
+    "src": "https://www.kudika.ro/images/image_thumbs/thumbs/a45a56442458b7ba1eac83b62696c463/641x334-00-90.jpg",
+    "url": "https://www.kudika.ro/articol/celebritati~stiri-despre-vedete/27360/foto-antonia-in-chiloti-pe-coperta-unei-reviste.html",
+    "title": "Antonia on the cover of Cockaigne magazine (article thumbnail; low resolution)",
+    "year": 2013,
+    "source": "official",
+    "credit": "Cockaigne; photographers Cristian Niculae and Dan Nichitiu; styling Manuela Pungan",
+    "era": "e1",
+    "note": "Placeholder 'No image available' graphic; the Cockaigne cover is not shown",
+    "issues": [
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Magazine cover",
+    "src": "https://assets.sport.ro/assets/protv/2014/03/03/image_galleries/37099/antonia-topless-pe-coperta-unei-reviste-pentru-barbati.jpg",
+    "url": "https://www.protv.ro/articol/29065-antonia-topless-pe-coperta-unei-reviste-pentru-barbati",
+    "title": "Antonia on the cover of FHM (March 2014 issue)",
+    "year": 2014,
+    "source": "official",
+    "credit": "FHM (no photographer named)",
+    "era": "e1",
+    "note": "FHM cover: topless pose, long dark hair with lighter ends, bow wrist tattoo, smiling to camera",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://romaniatv.net/wp-content/uploads/2018/05/antonia6_45169100.jpg",
+    "url": "https://www.romaniatv.net/antonia-goala-si-provocatoare-in-noul-videoclip-iubita-lui-velea-s-a-dezbracat-sub-dus-video_421490.html",
+    "title": "Lead image for the 'Hotel Lounge' video release",
+    "year": 2018,
+    "source": "official",
+    "credit": "Romania TV; video by NGM Creative / Loops Production",
+    "era": "e2",
+    "note": "Hotel Lounge press still: face and bare shoulders behind droplet-covered glass, dark backdrop, intense gaze",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Magazine cover",
+    "src": "https://romaniatv.net/wp-content/uploads/2019/06/antonia-mama_00378400.jpg",
+    "url": "https://www.romaniatv.net/antonia-complet-goala-la-30-de-ani-cum-arata-vedeta-si-ce-mesaj-i-a-trmis-mama-sa-cand-a-vazut-pozele-foto_480576.html",
+    "title": "Lead image of an article on Antonia's nude Marie Claire Romania cover (July–August 2019 issue); this may be a composite rather than the cove",
+    "year": 2019,
+    "source": "official",
+    "credit": "Marie Claire Romania (no photographer named)",
+    "era": "e2",
+    "note": "Composite: left, black vinyl trench coat and choker on white studio background; right, casual selfie with her mother",
+    "issues": [
+     "collage of frames"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Magazine cover",
+    "src": "https://tacataca.prosport.ro/wp-content/uploads/2020/09/antonia1.jpg",
+    "url": "https://tacataca.prosport.ro/foto-antonia-ireal-de-sexy-pe-coperta-unei-reviste-aproape-ca-a-lasat-totul-la-vedere-75448/",
+    "title": "Antonia on the cover of Touch Magazine",
+    "year": 2020,
+    "source": "official",
+    "credit": "Touch Magazine; shoot @tibivintur, styling @mirunammiu, makeup @emauta, hair @cozmageorge",
+    "era": "e2",
+    "note": "Labelled as a magazine cover, but it shows a selfie-style shot: lighter highlighted hair, minimal makeup, tie-dye top, sparkle filter overla",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/d743f095477b0703d1b70c87005789bf/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Jameia",
+    "year": 2012,
+    "source": "official",
+    "credit": "",
+    "era": "e1",
+    "note": "Jameia artwork: high ponytail, white graphic tee, hands on hips, striped white studio backdrop",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/c20f51ab161f76af4522fd95230104e8/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Fie Ce-o Fi",
+    "year": 2014,
+    "source": "official",
+    "credit": "",
+    "era": "e1",
+    "note": "Fie Ce-o Fi artwork: vintage parchment typography only, no artist",
+    "issues": [
+     "burned-in text or ti",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/112d505f77de66a60bc135d10345ad9f/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Iubirea Mea",
+    "year": 2017,
+    "source": "official",
+    "credit": "",
+    "era": "e2",
+    "note": "Iubirea Mea square artwork, same shoot as image 6",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/22e55509fc6201bb697e406060f9a402/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Trika Trika",
+    "year": 2019,
+    "source": "official",
+    "credit": "",
+    "era": "e2",
+    "note": "Trika Trika artwork: magenta-lit portraits with Faydee, motion-blur layers",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/3fe870c2eb4ef6831b3aa3ccecc8af4c/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Clap Clap",
+    "year": 2022,
+    "source": "official",
+    "credit": "",
+    "era": "e2",
+    "note": "Clap Clap artwork: pink-tinted collage with doodles and crowns",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Post",
+    "src": "https://i.ytimg.com/vi/ccwLGWIld5c/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ccwLGWIld5c",
+    "title": "Antonia, La Fabi - Nada es Eterno",
+    "year": 2024,
+    "date": "2024-11-14",
+    "source": "social",
+    "credit": "Antonia's YouTube channel",
+    "era": "e3",
+    "note": "Letterboxed Vevo frame: two women greeting outdoors by a vintage van; unclear which is the artist; verify attribution",
+    "issues": [
+     "watermark",
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Post",
+    "src": "https://i.ytimg.com/vi/-yzJgXbxXnA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=-yzJgXbxXnA",
+    "title": "Antonia - Pájaros Libres",
+    "year": 2020,
+    "date": "2020-09-17",
+    "source": "social",
+    "credit": "Antonia's YouTube channel",
+    "era": "e2",
+    "note": "Letterboxed Vevo frame: slicked hair, heavy eye makeup, gold heart hoops; appearance does not clearly match other images, so verify attribut",
+    "issues": [
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Post",
+    "src": "https://i.ytimg.com/vi/HZHXHtPU9KA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=HZHXHtPU9KA",
+    "title": "Antonia - Me Da Coraje",
+    "year": 2019,
+    "date": "2019-07-04",
+    "source": "social",
+    "credit": "Antonia's YouTube channel",
+    "era": "e2",
+    "note": "Dim letterboxed Vevo frame: woman leaning on red velvet; verify attribution",
+    "issues": [
+     "watermark",
+     "mostly black"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Post",
+    "src": "https://i.ytimg.com/vi/yv9-8Cf2WC4/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=yv9-8Cf2WC4",
+    "title": "Antonia - Pájaros Libres (Audio)",
+    "year": 2019,
+    "date": "2019-04-05",
+    "source": "social",
+    "credit": "Antonia's YouTube channel",
+    "era": "e2",
+    "note": "Pájaros Libres title frame: hand with jewelled ring over one eye; verify attribution",
+    "issues": [
+     "burned-in text or ti",
+     "watermark"
+    ],
+    "usable": false
+   }
+  ],
+  "rejected": [
+   {
+    "observation": "Licking honey from a vintage microphone (image 1, N1)",
+    "why": "isolated: one video concept"
+   },
+   {
+    "observation": "Orange retro fridge on a lawn (image 9)",
+    "why": "isolated: one video's prop"
+   },
+   {
+    "observation": "White tulle veil against open sky (images 6, 21)",
+    "why": "isolated: a single release, as both images come from the same shoot"
+   },
+   {
+    "observation": "Shower scene behind wet glass (image 16, N8)",
+    "why": "isolated: one video concept; covered under interiors and sensual tone"
+   },
+   {
+    "observation": "Porsche sports car at night (image 11)",
+    "why": "isolated: one video's prop"
+   },
+   {
+    "observation": "Blonde hair from May 2025 (N13)",
+    "why": "isolated: one note, and not visible in the 2025–2026 official images (11, 12), which show dark hair"
+   },
+   {
+    "observation": "White shirt in intimate scenes (images 2, 7)",
+    "why": "weak: only two frames in different eras, and outranked by stronger styling traits"
+   },
+   {
+    "observation": "Bow tattoo on the wrist (images 3, 15)",
+    "why": "wrong aspect: a physical identifier, not a reproducible styling choice"
+   },
+   {
+    "observation": "ANTONIA wordmark with reversed N on thumbnails and artwork (images 5, 6, 7, 8, 19, 21)",
+    "why": "wrong aspect: graphic identity rather than styling or cinematography; still a consistent brand asset"
+   },
+   {
+    "observation": "Black vinyl trench coat and choker (image 17)",
+    "why": "isolated: one shoot, shown inside a collage"
+   },
+   {
+    "observation": "American-style street dancing for Jameia (N2)",
+    "why": "isolated: one note with no supporting image"
+   },
+   {
+    "observation": "Spanish-language Vevo frames (images 24–27)",
+    "why": "Excluded: the subjects' appearance does not clearly match the artist in other images, so attribution"
+   }
+  ],
+  "method": "Web research of the catalogue's visual material, then a look at the images themselves; a characteristic needs two images, or an image and a source.",
+  "madeAt": "2026-12-11T15:19:11.781Z"
+ },
+ "persona": {
+  "words": [
+   "Exclamatory",
+   "Code-switching",
+   "Self-effacing"
+  ],
+  "summary": "Antonia talks in short, exclamation-heavy Romanian lines that switch into English for headers, slang and punchlines. She softens personal news with love sign-offs and promises of a return, and she downplays her own way with words, letting her partner or her fans take the spotlight.",
+  "traits": [
+   {
+    "aspect": "tone",
+    "label": "Stacks exclamation-mark lines",
+    "text": "In social posts she keeps sentences short and ends almost every one with '!', sometimes stacking five ('I just freakin' Love this vibe!!!!!'). She stays upbeat even when the news is surgery or a hospital stay, and uses e",
+    "write": [
+     "End short caption lines with '!' and stack marks only on launch hype",
+     "Use '…' for pauses in personal or reflective posts",
+     "Keep bad news framed around a positive next step ('mă voi întoarce curând!')"
+    ],
+    "basis": "observed",
+    "contradicts": "R8 and R9 use a polished register with long, descriptive or list-like sentences, so the exclamatory style belongs to her own social voice, not to press releases or magazine answers.",
+    "refs": [
+     "https://radioimpuls.ro/no-hate-loveste-fulgerator-topurile-muzicale-intrand-in-atentia-fanilor-inca-de-la-primul-play-antonia-a-lansat-piesa-care-transmite-un-mesaj-puternic-sper-sa-va-placa-20531862",
+     "https://adevarul.ro/showbiz/vedete/antonia-despre-lectia-pe-care-a-primit-o-dupa-11-2494016.html",
+     "https://playtech.ro/2025/antonia-a-fost-supusa-unei-interventii-chirurgicale-ce-a-declarat-artista-imediat-dupa-operatie/"
+    ],
+    "evidence": []
+   },
+   {
+    "aspect": "humor",
+    "label": "Mocks her own choices",
+    "text": "She undercuts herself with a quick line: an English punchline after a serious post ('Stupid girl, stupid decisions!'), an on-air 'Gata, am vorbit mult' after an emotional turn, and ':)))' after refusing the 'bad girl' la",
+    "write": [
+     "Put the self-mocking beat in English, at the end of the caption",
+     "Close a long or emotional moment with a brisk 'that's enough' beat",
+     "Use her ':)))' emoticon run, not emoji, for playful notes"
+    ],
+    "basis": "observed",
+    "contradicts": "R11: she objects strongly when others mock her intelligence ('frumoasă, dar proastă'). The joke works only when she makes it about her own decisions, never when it questions her intelligence or her Ro",
+    "refs": [
+     "https://adevarul.ro/showbiz/vedete/antonia-despre-lectia-pe-care-a-primit-o-dupa-11-2494016.html",
+     "https://actualitate.net/a/antonia-a-izbucnit-in-lacrimi-in-direct-la-radio-ce-i-a-spus-alex-velea-a-emotionat-pe-toata-lumea-pana-si-oana-zamfir-a-inceput-sa-planga-video",
+     "https://galoremag.com/one-to-watch-antonia/"
+    ],
+    "evidence": []
+   },
+   {
+    "aspect": "presence",
+    "label": "Brief, guarded live answers",
+    "text": "On podcasts and radio she gives clipped answers with contractions and fillers ('n-am', 'Adică', 'Gata'). She repeats questions aloud, answers 'Nu știu' followed by a practical next step, and lets Alex Velea do the verbal",
+    "write": [
+     "Script spoken lines as one or two short sentences, not monologues",
+     "Give the long speeches in joint content to Alex; let her answer him directly by name",
+     "Don't invent detail she withholds; use a light 'we'll see / first we make the list' beat"
+    ],
+    "basis": "observed",
+    "contradicts": "R4 and R9 show long, stacked written sentences, so the brevity applies to live speech, not to her own long-form posts or print interviews.",
+    "refs": [
+     "https://www.kfetele.ro/antonia-si-alex-velea-se-pregatesc-de-nunta-artista-a-vorbit-despre-primele-detalii-facem-lista-20527900",
+     "https://actualitate.net/a/antonia-a-izbucnit-in-lacrimi-in-direct-la-radio-ce-i-a-spus-alex-velea-a-emotionat-pe-toata-lumea-pana-si-oana-zamfir-a-inceput-sa-planga-video",
+     "https://www.bzi.ro/antonia-anunt-trist-dupa-13-ani-de-relatie-cu-alex-velea-nu-mai-pot-5207117",
+     "https://evz.ro/antonia-a-vorbit-despre-boala-de-care-sufera-de-ce-nu-si-doreste-sa-apara-la-emisiuni-m-am-saturat-oamenii-se-grabesc-sa-judece.html"
+    ],
+    "evidence": []
+   },
+   {
+    "aspect": "relationship",
+    "label": "Closes with love and promises",
+    "text": "She speaks to followers directly in the plural 'vă' or second person, and ends on love ('nu vă trimit decât iubire!'), a hope ('Sper să vă placă!') or a promise of what comes next ('Promit!'). She has also credited a fan",
+    "write": [
+     "Address fans in the plural 'vă' ('Sper să vă placă!')",
+     "End with love or a concrete promise of new music or a return",
+     "Credit fan messages when they inspired the work"
+    ],
+    "basis": "observed",
+    "contradicts": "She shares on her own timeline: R4 calls herself 'o persoană destul de privată', and R5 holds back details until she is ready, so openness is limited by her own boundaries.",
+    "refs": [
+     "https://radioimpuls.ro/no-hate-loveste-fulgerator-topurile-muzicale-intrand-in-atentia-fanilor-inca-de-la-primul-play-antonia-a-lansat-piesa-care-transmite-un-mesaj-puternic-sper-sa-va-placa-20531862",
+     "https://adevarul.ro/showbiz/vedete/antonia-despre-lectia-pe-care-a-primit-o-dupa-11-2494016.html",
+     "https://playtech.ro/2025/antonia-a-fost-supusa-unei-interventii-chirurgicale-ce-a-declarat-artista-imediat-dupa-operatie/",
+     "https://virginradio.ro/antonia-lanseaza-videoclipul-oficial-de-la-ploi-de-tequila-antidot-al-iubirilor-dezamagitoarentidot-al-iubirilor-dezamagitoare/"
+    ],
+    "evidence": [
+     {
+      "text": "Family and motherhood are central to her public image. She has three children and is engaged to singer Alex Velea, and she shares personal moments with fans.",
+      "quote": "Family and motherhood are important parts of Antonia’s public identity, and she often shares moments from her personal life with her fans.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Antonia Iacobescu - From Baby to 36 Year Old and her story",
+       "url": "https://www.youtube.com/watch?v=T1xbQu3Vbmo"
+      }
+     }
+    ]
+   }
+  ],
+  "languages": [
+   {
+    "language": "Romanian",
+    "contexts": "Her default language for podcasts, radio, print interviews and the bodies of social posts aimed at Romanian fans. Live, it is colloquial and full of contraction",
+    "refs": [
+     "https://www.kfetele.ro/antonia-si-alex-velea-se-pregatesc-de-nunta-artista-a-vorbit-despre-primele-detalii-facem-lista-20527900",
+     "https://actualitate.net/a/antonia-a-izbucnit-in-lacrimi-in-direct-la-radio-ce-i-a-spus-alex-velea-a-emotionat-pe-toata-lumea-pana-si-oana-zamfir-a-inceput-sa-planga-video",
+     "https://adevarul.ro/showbiz/vedete/antonia-despre-lectia-pe-care-a-primit-o-dupa-11-2494016.html",
+     "https://playtech.ro/2025/antonia-a-fost-supusa-unei-interventii-chirurgicale-ce-a-declarat-artista-imediat-dupa-operatie/",
+     "https://www.bzi.ro/antonia-anunt-trist-dupa-13-ani-de-relatie-cu-alex-velea-nu-mai-pot-5207117",
+     "https://www.fanatik.ro/unde-va-avea-loc-nunta-antoniei-cu-alex-velea-artista-o-zi-in-care-sa-celebram-iubirea-ce-spune-despre-relatia-cu-fostul-sot-exclusiv-20853167",
+     "https://www.gandul.ro/diverse/showbiz/antonia-da-detalii-despre-cei-doi-baieti-ai-ei-ne-dorim-pentru-ei-sa-aiba-o-viata-cat-mai-normala-posibil-20285888/amp"
+    ]
+   },
+   {
+    "language": "English",
+    "contexts": "Used inside Romanian posts for headers, slang and punchlines ('LIFE UPDATE', 'freakin' Love', 'Stupid girl, stupid decisions!') and as loanwords ('OK', 'sexy', ",
+    "refs": [
+     "https://radioimpuls.ro/no-hate-loveste-fulgerator-topurile-muzicale-intrand-in-atentia-fanilor-inca-de-la-primul-play-antonia-a-lansat-piesa-care-transmite-un-mesaj-puternic-sper-sa-va-placa-20531862",
+     "https://adevarul.ro/showbiz/vedete/antonia-despre-lectia-pe-care-a-primit-o-dupa-11-2494016.html",
+     "https://www.gandul.ro/diverse/showbiz/antonia-da-detalii-despre-cei-doi-baieti-ai-ei-ne-dorim-pentru-ei-sa-aiba-o-viata-cat-mai-normala-posibil-20285888/amp",
+     "https://galoremag.com/one-to-watch-antonia/",
+     "https://evz.ro/antonia-a-vorbit-despre-boala-de-care-sufera-de-ce-nu-si-doreste-sa-apara-la-emisiuni-m-am-saturat-oamenii-se-grabesc-sa-judece.html",
+     "https://virginradio.ro/antonia-lanseaza-piesa-hotel-lounge-video/"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "text": "alter ego",
+    "meaning": "How she frames a release as a persona separate from her everyday self, used for 'Hotel Lounge' (2018) and again for 'No Hate' (2026)",
+    "refs": [
+     "https://virginradio.ro/antonia-lanseaza-piesa-hotel-lounge-video/",
+     "https://radioimpuls.ro/no-hate-loveste-fulgerator-topurile-muzicale-intrand-in-atentia-fanilor-inca-de-la-primul-play-antonia-a-lansat-piesa-care-transmite-un-mesaj-puternic-sper-sa-va-placa-20531862"
+    ]
+   },
+   {
+    "text": "te iubesc",
+    "meaning": "A direct declaration to Alex Velea that breaks the interview or broadcast frame, on air and in print",
+    "refs": [
+     "https://actualitate.net/a/antonia-a-izbucnit-in-lacrimi-in-direct-la-radio-ce-i-a-spus-alex-velea-a-emotionat-pe-toata-lumea-pana-si-oana-zamfir-a-inceput-sa-planga-video",
+     "https://www.fanatik.ro/unde-va-avea-loc-nunta-antoniei-cu-alex-velea-artista-o-zi-in-care-sa-celebram-iubirea-ce-spune-despre-relatia-cu-fostul-sot-exclusiv-20853167"
+    ]
+   }
+  ],
+  "modes": {
+   "promotional": "On social media, a single excited launch line that switches from Romanian to English and frames the release as an 'alter ego' ('Alter Ego Sh…. Sper să vă placă!'). In press releases and exclusives she writes longer, descriptive sentences, names sensuality as a creative lens, credits fan inspiration and ends on a plug for the single ('urme",
+   "conversational": "Short sentences built on 'Dar' that trail into ellipses, fillers ('Adică', 'Gata'), questions repeated aloud and frank admissions of personal limits followed by a positive reframe ('Sunt fericită așa'). She sets boundaries on details and sometimes speaks directly to Alex mid-interview. Print interviews run longer and list her values (R2, ",
+   "performance": ""
+  },
+  "references": [
+   {
+    "url": "https://radioimpuls.ro/no-hate-loveste-fulgerator-topurile-muzicale-intrand-in-atentia-fanilor-inca-de-la-primul-play-antonia-a-lansat-piesa-care-transmite-un-mesaj-puternic-sper-sa-va-placa-20531862",
+    "sourceTitle": "\"No Hate\" lovește fulgerător TOPURILE MUZICALE, intrând în atenția fanilor ÎNCĂ DE LA PRIMUL PLAY! Antonia a lansat piesa care transmite un MESAJ PUTERNIC: \"Sper să vă placă!\"",
+    "date": "2026-06-02",
+    "kind": "Social post",
+    "language": "Romanian / English",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Alter Ego Sh…. Sper să vă placă! I just freakin' Love this vibe!!!!!",
+      "english": "Alter Ego Sh…. I hope you like it! I just freakin' Love this vibe!!!!!",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A single launch line that switches from Romanian to English partway through.",
+     "A self-censored expletive ('Sh….') and the slang intensifier 'freakin''. The register is casual and excited.",
+     "Five stacked exclamation marks and a capitalised 'Love' show emphasis through typography.",
+     "She frames the release as an 'Alter Ego', the same persona framing she used for 'Hotel Lounge' in 2018. The article does not say which platform the line came from."
+    ],
+    "timestamp": null,
+    "checked": "1 of 1 quotes found on the page",
+    "thumb": "https://cdn.knd.ro/media/521/2942/1785/20531862/1/antonia-no-hate--crop-1780390215.jpg?width=1200&height=630",
+    "title": "Bilingual release hype",
+    "demonstrates": "Romanian launch line ending in English slang"
+   },
+   {
+    "url": "https://actualitate.net/a/antonia-a-izbucnit-in-lacrimi-in-direct-la-radio-ce-i-a-spus-alex-velea-a-emotionat-pe-toata-lumea-pana-si-oana-zamfir-a-inceput-sa-planga-video",
+    "sourceTitle": "Antonia a izbucnit în lacrimi în direct la radio. Ce i-a spus Alex Velea a emoționat pe toată lumea. Până și Oana Zamfir a început să plângă (VIDEO)",
+    "date": "2026-04-27",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Nu, că el are talentul ăsta să vorbească foarte frumos și eu mă emoționez.",
+      "english": "No, it's that he has this talent for speaking very beautifully and I get emotional.",
+      "verified": true
+     },
+     {
+      "text": "Îmi doresc să pot să mă exprim și eu cum te exprimi tu, dar n-am talentul ăsta.",
+      "english": "I wish I could express myself the way you do, but I don't have that talent.",
+      "verified": true
+     },
+     {
+      "text": "Adică toată viața asta n-am știut că cineva poate să mă iubească atât de mult.",
+      "english": "I mean, my whole life I didn't know someone could love me this much.",
+      "verified": true
+     },
+     {
+      "text": "Te iubesc. Gata, am vorbit mult.",
+      "english": "I love you. That's it, I've talked a lot.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A live joint radio appearance with Alex Velea on Digi FM's morning show. The article says she cried on air when caught off guard by his declarations.",
+     "Short, emotional replies with spoken fillers ('Adică', 'chestie', 'Gata').",
+     "She downplays her own way with words ('n-am talentul ăsta') and lets Velea lead the verbal show.",
+     "She speaks to him directly in the second person on air, then ends her own turn with humour ('Gata, am vorbit mult')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://actualitate.net/_image/712a3bf81c65a1948232d162cfb97c4b/r%3A1200x675%3Bfit%3Acover/%2F2026%2F04%2Fantonia-iacobescu--1-.jpg.jpeg",
+    "title": "Clipped on-air emotion",
+    "demonstrates": "Short emotional replies, turn ended with humour"
+   },
+   {
+    "url": "https://adevarul.ro/showbiz/vedete/antonia-despre-lectia-pe-care-a-primit-o-dupa-11-2494016.html",
+    "sourceTitle": "Antonia, despre lecția pe care a primit-o după 11 zile în spital: „Ar fi putut să aibă un final tragic”",
+    "date": "2025-12-12",
+    "kind": "Social post",
+    "language": "Romanian / English",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "LIFE UPDATE: M-am gândit mult înainte să scriu mesajul ăsta…",
+      "english": "LIFE UPDATE: I thought a lot before writing this message…",
+      "verified": true
+     },
+     {
+      "text": "Dar sănătatea chiar este totul! Fără ea… nimic nu mai contează!",
+      "english": "But health really is everything! Without it… nothing else matters!",
+      "verified": true
+     },
+     {
+      "text": "și mai multă fericire. Promit!",
+      "english": "and more happiness. I promise!",
+      "verified": true
+     },
+     {
+      "text": "Stupid girl, stupid decisions!",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A long post with an English all-caps header ('LIFE UPDATE') and an English punchline that mocks herself. The body is in Romanian.",
+     "Heavy use of ellipses and exclamation marks, with words like «perfectă» and «neimportantă» set in guillemets for ironic distance.",
+     "She calls herself 'o persoană destul de privată', then moves from her own story to second-person advice for followers ('sănătății tale').",
+     "It closes with a forward promise about new music in 2026 ('Promit!')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://cdn.adh.reperio.news/image-2/2248ee12-11a0-4a5a-bd84-cfc3d9863de5/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.29%252C1%252C0.488",
+    "title": "Self-mocking life update",
+    "demonstrates": "English header and punchline framing personal news"
+   },
+   {
+    "url": "https://evz.ro/antonia-a-vorbit-despre-boala-de-care-sufera-de-ce-nu-si-doreste-sa-apara-la-emisiuni-m-am-saturat-oamenii-se-grabesc-sa-judece.html",
+    "sourceTitle": "Drama teribilă a Antoniei! Boala cruntă de care vedeta nu mai scapă. \"M-am săturat. Oamenii se grăbesc să judece!\"",
+    "date": "2022-04-03",
+    "kind": "Social post",
+    "language": "Romanian / English",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Am mari emoții atunci când apar la televizor sau pe internet, fie că este vorba despre un interviu sau un podcast.",
+      "english": "I get very nervous when I appear on TV or online, whether it's an interview or a podcast.",
+      "verified": true
+     },
+     {
+      "text": "fac greșeli atunci când vorbesc limba română.",
+      "english": "I make mistakes when I speak Romanian.",
+      "verified": true
+     },
+     {
+      "text": "M-am săturat de oameni care mă judecă și să fiu bullied.",
+      "english": "I'm fed up with people judging me and with being bullied.",
+      "verified": true
+     },
+     {
+      "text": "Cine mă cunoaște cu adevărat știe că am o mulțime de lucruri de spus",
+      "english": "Those who really know me know I have a lot to say",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "Older Instagram post, kept because it explains a lasting pattern. She describes anxiety on TV and podcasts and mistakes in Romanian as reasons she appears in public less.",
+     "English words ('bullied', 'Oh') appear inside Romanian sentences.",
+     "She voices critics in imagined direct speech ('Oh, este doar frumoasă, dar proastă ca naiba'), a defensive mechanism set against her usual warm tone.",
+     "Says she prefers to speak around people who don't judge her, which matches her short, guarded answers on air."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://evz.ro/wp-content/uploads/2022/03/antonia.jpg",
+    "title": "Stated on-camera nerves",
+    "demonstrates": "Explains why her spoken answers stay brief"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://radioimpuls.ro/no-hate-loveste-fulgerator-topurile-muzicale-intrand-in-atentia-fanilor-inca-de-la-primul-play-antonia-a-lansat-piesa-care-transmite-un-mesaj-puternic-sper-sa-va-placa-20531862",
+    "sourceTitle": "\"No Hate\" lovește fulgerător TOPURILE MUZICALE, intrând în atenția fanilor ÎNCĂ DE LA PRIMUL PLAY! Antonia a lansat piesa care transmite un MESAJ PUTERNIC: \"Sper să vă placă!\"",
+    "date": "2026-06-02",
+    "kind": "Social post",
+    "language": "Romanian / English",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Alter Ego Sh…. Sper să vă placă! I just freakin' Love this vibe!!!!!",
+      "english": "Alter Ego Sh…. I hope you like it! I just freakin' Love this vibe!!!!!",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A single launch line that switches from Romanian to English partway through.",
+     "A self-censored expletive ('Sh….') and the slang intensifier 'freakin''. The register is casual and excited.",
+     "Five stacked exclamation marks and a capitalised 'Love' show emphasis through typography.",
+     "She frames the release as an 'Alter Ego', the same persona framing she used for 'Hotel Lounge' in 2018. The article does not say which platform the line came from."
+    ],
+    "timestamp": null,
+    "checked": "1 of 1 quotes found on the page",
+    "thumb": "https://cdn.knd.ro/media/521/2942/1785/20531862/1/antonia-no-hate--crop-1780390215.jpg?width=1200&height=630"
+   },
+   {
+    "url": "https://www.kfetele.ro/antonia-si-alex-velea-se-pregatesc-de-nunta-artista-a-vorbit-despre-primele-detalii-facem-lista-20527900",
+    "sourceTitle": "Antonia și Alex Velea se pregătesc de nuntă. Artista a vorbit despre primele detalii: “Facem lista.”",
+    "date": "2026-04-30",
+    "kind": "Podcast",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Da, încă n-am făcut nunta și toată lumea mă întreabă. Se discută acum, mai pe scurt.",
+      "english": "Yes, we haven't had the wedding yet and everyone asks me. It's being discussed now, briefly.",
+      "verified": true
+     },
+     {
+      "text": "Nu știu. Trebuie să facem lista, în primul rând.",
+      "english": "I don't know. We have to make the list, first of all.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "Spoken answers on Horia Brenciu's podcast are short and clipped, with colloquial contractions ('n-am').",
+     "She openly acknowledges that the public keeps asking ('toată lumea mă întreabă') and treats the question lightly.",
+     "She doesn't commit: 'Nu știu' followed by a practical next step rather than any detail.",
+     "The headline uses the line 'Facem lista' as a sound bite."
+    ],
+    "timestamp": null,
+    "checked": "2 of 2 quotes found on the page",
+    "thumb": "https://cdn.knd.ro/media/521/2864/1784/20527900/1/fotojet-2026-04-30t165207-229.jpg?width=1200&height=630"
+   },
+   {
+    "url": "https://actualitate.net/a/antonia-a-izbucnit-in-lacrimi-in-direct-la-radio-ce-i-a-spus-alex-velea-a-emotionat-pe-toata-lumea-pana-si-oana-zamfir-a-inceput-sa-planga-video",
+    "sourceTitle": "Antonia a izbucnit în lacrimi în direct la radio. Ce i-a spus Alex Velea a emoționat pe toată lumea. Până și Oana Zamfir a început să plângă (VIDEO)",
+    "date": "2026-04-27",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Nu, că el are talentul ăsta să vorbească foarte frumos și eu mă emoționez.",
+      "english": "No, it's that he has this talent for speaking very beautifully and I get emotional.",
+      "verified": true
+     },
+     {
+      "text": "Îmi doresc să pot să mă exprim și eu cum te exprimi tu, dar n-am talentul ăsta.",
+      "english": "I wish I could express myself the way you do, but I don't have that talent.",
+      "verified": true
+     },
+     {
+      "text": "Adică toată viața asta n-am știut că cineva poate să mă iubească atât de mult.",
+      "english": "I mean, my whole life I didn't know someone could love me this much.",
+      "verified": true
+     },
+     {
+      "text": "Te iubesc. Gata, am vorbit mult.",
+      "english": "I love you. That's it, I've talked a lot.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A live joint radio appearance with Alex Velea on Digi FM's morning show. The article says she cried on air when caught off guard by his declarations.",
+     "Short, emotional replies with spoken fillers ('Adică', 'chestie', 'Gata').",
+     "She downplays her own way with words ('n-am talentul ăsta') and lets Velea lead the verbal show.",
+     "She speaks to him directly in the second person on air, then ends her own turn with humour ('Gata, am vorbit mult')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://actualitate.net/_image/712a3bf81c65a1948232d162cfb97c4b/r%3A1200x675%3Bfit%3Acover/%2F2026%2F04%2Fantonia-iacobescu--1-.jpg.jpeg"
+   },
+   {
+    "url": "https://adevarul.ro/showbiz/vedete/antonia-despre-lectia-pe-care-a-primit-o-dupa-11-2494016.html",
+    "sourceTitle": "Antonia, despre lecția pe care a primit-o după 11 zile în spital: „Ar fi putut să aibă un final tragic”",
+    "date": "2025-12-12",
+    "kind": "Social post",
+    "language": "Romanian / English",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "LIFE UPDATE: M-am gândit mult înainte să scriu mesajul ăsta…",
+      "english": "LIFE UPDATE: I thought a lot before writing this message…",
+      "verified": true
+     },
+     {
+      "text": "Dar sănătatea chiar este totul! Fără ea… nimic nu mai contează!",
+      "english": "But health really is everything! Without it… nothing else matters!",
+      "verified": true
+     },
+     {
+      "text": "și mai multă fericire. Promit!",
+      "english": "and more happiness. I promise!",
+      "verified": true
+     },
+     {
+      "text": "Stupid girl, stupid decisions!",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A long post with an English all-caps header ('LIFE UPDATE') and an English punchline that mocks herself. The body is in Romanian.",
+     "Heavy use of ellipses and exclamation marks, with words like «perfectă» and «neimportantă» set in guillemets for ironic distance.",
+     "She calls herself 'o persoană destul de privată', then moves from her own story to second-person advice for followers ('sănătății tale').",
+     "It closes with a forward promise about new music in 2026 ('Promit!')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://cdn.adh.reperio.news/image-2/2248ee12-11a0-4a5a-bd84-cfc3d9863de5/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.29%252C1%252C0.488"
+   },
+   {
+    "url": "https://playtech.ro/2025/antonia-a-fost-supusa-unei-interventii-chirurgicale-ce-a-declarat-artista-imediat-dupa-operatie/",
+    "sourceTitle": "Antonia a fost supusă unei intervenții chirurgicale. Ce a declarat artista imediat după operație",
+    "date": "2025-06-25",
+    "kind": "Social post",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Îmi este atât de dor de scenă! A trebuit să fiu operată, dar mă voi întoarce curând!",
+      "english": "I miss the stage so much! I had to have surgery, but I'll be back soon!",
+      "verified": true
+     },
+     {
+      "text": "Vă voi povesti când voi fi gata. Până atunci, nu vă trimit decât iubire!",
+      "english": "I'll tell you about it when I'm ready. Until then, I'm sending you nothing but love!",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A short post that addresses fans with the plural 'vă' and signs off with love.",
+     "Every sentence ends in an exclamation mark, keeping an upbeat tone despite the news.",
+     "She sets a boundary by saying she'll share details only when ready.",
+     "She frames the news around missing the stage and her return."
+    ],
+    "timestamp": null,
+    "checked": "2 of 2 quotes found on the page",
+    "thumb": "https://playtech.ro/wp-content/uploads/2025/06/Antonia-a-fost-supusa-unei-interventii-chirurgicale.-Ce-a-declarat-artista-imediat-dupa-operatie.jpg"
+   },
+   {
+    "url": "https://www.bzi.ro/antonia-anunt-trist-dupa-13-ani-de-relatie-cu-alex-velea-nu-mai-pot-5207117",
+    "sourceTitle": "Antonia, anunț trist după 13 ani de relație cu Alex Velea: „Nu mai pot!”",
+    "date": "2025-03-18",
+    "kind": "Podcast",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Dacă îmi doresc să am și o fată? Dar eu nu mai pot să fac copii. Nu mai am voie.",
+      "english": "Whether I want to have a girl too? But I can't have children anymore. I'm not allowed.",
+      "verified": true
+     },
+     {
+      "text": "Dar, dacă puteam… Există Maya, nu mi-a trecut prin minte că îmi lipsește vreo fetiță.",
+      "english": "But, if I could… There's Maya, it never crossed my mind that I'm missing a little girl.",
+      "verified": true
+     },
+     {
+      "text": "Sunt fericită așa, în formula asta. Dar am mai vorbit de copii.",
+      "english": "I'm happy like this, in this setup. But we have talked about children again.",
+      "verified": true
+     },
+     {
+      "text": "Eu mi-aș dori să mai fac copii, aș mai face unul",
+      "english": "I'd like to have more children, I'd have one more",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "On Selly's show, alongside Alex Velea, she repeats the question aloud before answering, which is a spoken thinking-out-loud habit.",
+     "Short sentences that keep turning on 'Dar' (but) and trail off with an ellipsis.",
+     "She is candid about a personal limit, then quickly moves to a positive framing ('Sunt fericită așa').",
+     "Plain everyday vocabulary with no rehearsed press phrasing."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://media.bzi.ro/unsafe/1200x630/smart/filters:contrast(5):format(80)/https://bzi.ro/wp-content/uploads/2025/03/Antonia-anunt-trist-13-ani-relatie-Alex-Velea.jpg"
+   },
+   {
+    "url": "https://www.fanatik.ro/unde-va-avea-loc-nunta-antoniei-cu-alex-velea-artista-o-zi-in-care-sa-celebram-iubirea-ce-spune-despre-relatia-cu-fostul-sot-exclusiv-20853167",
+    "sourceTitle": "Unde va avea loc nunta Antoniei cu Alex Velea. Artista: „O zi în care să ne celebrăm iubirea”. Ce spune despre relația cu fostul soț | EXCLUSIV",
+    "date": "2024-10-10",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Sunt extrem de fericită și recunoscătoare pentru relația mea cu Alexandru",
+      "english": "I'm extremely happy and grateful for my relationship with Alexandru",
+      "verified": true
+     },
+     {
+      "text": "Alex, te iubesc și îți mulțumesc pentru tot.",
+      "english": "Alex, I love you and thank you for everything.",
+      "verified": true
+     },
+     {
+      "text": "Minciuna, trădarea. Sunt aspecte care distrug relația, încrederea, care omoară iubirea.",
+      "english": "Lies, betrayal. These are things that destroy a relationship, trust, that kill love.",
+      "verified": true
+     },
+     {
+      "text": "Toamna a început cu noul meu single",
+      "english": "The autumn started with my new single",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A written exclusive interview full of intensifiers ('extrem de', 'foarte') and gratitude ('recunoscătoare'), aimed at both Alex and her mother.",
+     "She breaks the interview frame to speak to her partner directly by name.",
+     "Punchy, verb-free openers ('Minciuna, trădarea.') followed by a list-like explanation.",
+     "She ends on a plug for her single 'Ploi de tequila' and 'urmează și alte piese curând', and uses the loanword 'setat' ('nu avem totul setat')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.fanatik.ro/wp-content/uploads/2024/10/antonia-mesaj-pentru-alex-velea.jpg"
+   },
+   {
+    "url": "https://virginradio.ro/antonia-lanseaza-videoclipul-oficial-de-la-ploi-de-tequila-antidot-al-iubirilor-dezamagitoarentidot-al-iubirilor-dezamagitoare/",
+    "sourceTitle": "ANTONIA lansează videoclipul oficial de la “Ploi de tequila”, antidot al iubirilor dezamăgitoare",
+    "date": "2024-09-09",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Ploi de tequila” surprinde acel moment în care o persoana dezamăgită în iubire se pierde într-un univers ambiguu şi euforic.",
+      "english": "'Ploi de tequila' captures that moment when a person disappointed in love loses themselves in an ambiguous, euphoric universe.",
+      "verified": true
+     },
+     {
+      "text": "Din punct de vedere al senzualității, inspirația acestui videoclip este o persoană care mi-a scris pe Instagram",
+      "english": "In terms of sensuality, the inspiration for this video is a person who wrote to me on Instagram",
+      "verified": true
+     },
+     {
+      "text": "Ulterior, am ajuns să cunosc această persoană și m-am pus în pielea ei în acest videoclip.",
+      "english": "Later, I got to know this person and put myself in her shoes in this video.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A polished press-release register with longer, descriptive sentences ('univers ambiguu şi euforic').",
+     "She names sensuality explicitly as a creative lens.",
+     "She credits a fan's Instagram message as the video's inspiration, tying the release to her community.",
+     "Empathy framing: she plays someone else's story ('m-am pus în pielea ei')."
+    ],
+    "timestamp": null,
+    "checked": "3 of 3 quotes found on the page",
+    "thumb": "https://virginradio.ro/wp-content/uploads/2024/09/Ploi-de-tequila2.jpeg"
+   },
+   {
+    "url": "https://www.gandul.ro/diverse/showbiz/antonia-da-detalii-despre-cei-doi-baieti-ai-ei-ne-dorim-pentru-ei-sa-aiba-o-viata-cat-mai-normala-posibil-20285888/amp",
+    "sourceTitle": "Antonia dă detalii despre cei doi băieți ai ei. ”Ne dorim pentru ei să aibă o viață CÂT MAI NORMALĂ posibil”",
+    "date": "2024-08-27",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Eu sunt mai strictă și Alex este cel mai tolerant.",
+      "english": "I'm the stricter one and Alex is the most tolerant.",
+      "verified": true
+     },
+     {
+      "text": "Niciodată nu am considerat că este OK ca, în creșterea copiilor, cei doi părinți să se contrazică",
+      "english": "I never thought it was OK for the two parents to contradict each other when raising children",
+      "verified": true
+     },
+     {
+      "text": "Ce a fost mereu important pentru mine e să îi las să își exprime sentimentele,",
+      "english": "What has always mattered to me is letting them express their feelings,",
+      "verified": true
+     },
+     {
+      "text": "Deși noi suntem foarte expuși, încercăm să le păstrăm o copilărie cât mai normală și mai simplă,",
+      "english": "Although we're very exposed, we try to keep their childhood as normal and simple as possible,",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A magazine interview (Viva, reported by Gândul). Long, stacked sentences that list values (school, free time, balance, responsibilities).",
+     "She speaks of parenting as a team, with Alex, using 'noi'. A short self-description opens the answer.",
+     "The English loanword 'OK' sits naturally inside Romanian.",
+     "She acknowledges her fame plainly ('Deși noi suntem foarte expuși') while protecting the children's normal life."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": null
+   },
+   {
+    "url": "https://galoremag.com/one-to-watch-antonia/",
+    "sourceTitle": "ONE TO WATCH: ANTONIA",
+    "date": "2023-10-15",
+    "kind": "Interview",
+    "language": "English",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "I can't say I am one of those bad girls :)))",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I've always been involved in long-term relationships.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "It's a beautiful ride!",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I focus on the beauty in people.",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "A written Q&A in English with short-to-medium sentences and plain everyday vocabulary.",
+     "Modest and self-deprecating: she turns down labels ('I've never described myself as a rebellious creator') and keeps beauty tips simple.",
+     "Her playful note comes from a Romanian-style ':)))' emoticon run rather than emoji.",
+     "Small non-native slips in the written English ('More music to be released shows, and an album.'). Her career story is told as a simple timeline (USA from 6 to 18, Tom Boxer, Global Records)."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": null
+   },
+   {
+    "url": "https://evz.ro/antonia-a-vorbit-despre-boala-de-care-sufera-de-ce-nu-si-doreste-sa-apara-la-emisiuni-m-am-saturat-oamenii-se-grabesc-sa-judece.html",
+    "sourceTitle": "Drama teribilă a Antoniei! Boala cruntă de care vedeta nu mai scapă. \"M-am săturat. Oamenii se grăbesc să judece!\"",
+    "date": "2022-04-03",
+    "kind": "Social post",
+    "language": "Romanian / English",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Am mari emoții atunci când apar la televizor sau pe internet, fie că este vorba despre un interviu sau un podcast.",
+      "english": "I get very nervous when I appear on TV or online, whether it's an interview or a podcast.",
+      "verified": true
+     },
+     {
+      "text": "fac greșeli atunci când vorbesc limba română.",
+      "english": "I make mistakes when I speak Romanian.",
+      "verified": true
+     },
+     {
+      "text": "M-am săturat de oameni care mă judecă și să fiu bullied.",
+      "english": "I'm fed up with people judging me and with being bullied.",
+      "verified": true
+     },
+     {
+      "text": "Cine mă cunoaște cu adevărat știe că am o mulțime de lucruri de spus",
+      "english": "Those who really know me know I have a lot to say",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "Older Instagram post, kept because it explains a lasting pattern. She describes anxiety on TV and podcasts and mistakes in Romanian as reasons she appears in public less.",
+     "English words ('bullied', 'Oh') appear inside Romanian sentences.",
+     "She voices critics in imagined direct speech ('Oh, este doar frumoasă, dar proastă ca naiba'), a defensive mechanism set against her usual warm tone.",
+     "Says she prefers to speak around people who don't judge her, which matches her short, guarded answers on air."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://evz.ro/wp-content/uploads/2022/03/antonia.jpg"
+   },
+   {
+    "url": "https://virginradio.ro/antonia-lanseaza-piesa-hotel-lounge-video/",
+    "sourceTitle": "Antonia lansează piesa „Hotel Lounge” -VIDEO",
+    "date": "2018-05-24",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "este un fel de alter ego, partea mea sexy, de femeie împlinită, matură",
+      "english": "it's a kind of alter ego, my sexy side, of a fulfilled, mature woman",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "Older source, kept to show a lasting pattern. She presents a release as an 'alter ego' persona, a framing she repeats for 'No Hate' in 2026.",
+     "She uses the English loanword 'sexy' openly and describes her own sensuality, in line with her glamour-led image.",
+     "A compact one-line promotional description built from stacked adjectives ('împlinită, matură')."
+    ],
+    "timestamp": null,
+    "checked": "1 of 1 quotes found on the page",
+    "thumb": "https://virginradio.ro/wp-content/uploads/2018/05/antonia-hotel-lounge-artwork.jpg"
+   }
+  ],
+  "method": "Web research of public communication the researcher read; quotes checked against the pages, videos against YouTube. Observable behaviour only.",
+  "madeAt": "2026-12-11T15:17:08.360Z"
+ },
+ "gaps": [
+  {
+   "section": "emotions",
+   "question": "Which emotions do Trika Trika, Clap Clap, Jameia, Hurricane, Si te-as suna iubirea mea, Prettiest Lies and Ne certăm să ne împăcăm carry?"
+  },
+  {
+   "section": "narratives",
+   "question": "What are the lyric themes of the catalogue songs not named in the facts?"
+  },
+  {
+   "section": "visual",
+   "question": "Which settings and locations recur in her videos and shoots?"
+  },
+  {
+   "section": "visual",
+   "question": "How has her look changed across eras, and in which years?"
+  },
+  {
+   "section": "persona",
+   "question": "Does she use humour in public communication, and in what style?"
+  },
+  {
+   "section": "persona",
+   "question": "How does she communicate on social platforms (format, language, frequency of fan interaction)?"
+  },
+  {
+   "section": "cultural",
+   "question": "Which markets and fan communities outside Romania (e.g. Poland) engage with her music today?"
+  }
+ ],
+ "madeAt": "2026-12-10T20:33:23.825Z"
+}

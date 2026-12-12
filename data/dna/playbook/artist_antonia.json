@@ -1,0 +1,226 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Build content around collaborations, pairing Antonia with a Romanian or international guest artist.",
+    "kind": "suggested",
+    "basis": "Her strongest chart results came from collaborations such as 'Morena', 'Pleacă' and 'Mátame', and 'Clap Clap' reached #1 in Albania."
+   },
+   {
+    "text": "Lead with glamour, fashion and Mediterranean styling in visuals.",
+    "kind": "suggested",
+    "basis": "Her image is sourced as combining glamour, street style and Mediterranean/European aesthetics, backed by modelling credits and her MOJA clothing line."
+   },
+   {
+    "text": "Give older hits like 'Morena' their own content alongside new releases.",
+    "kind": "suggested",
+    "basis": "Her 2015 album has about 13.1K Last.fm listeners against roughly 2–4K for recent singles, so older hits hold the larger audience."
+   },
+   {
+    "text": "Make English, Romanian and Spanish-language versions of content for different markets.",
+    "kind": "suggested",
+    "basis": "She records in English, Romanian and Spanish-titled material, and her hits have charted in Romania, Poland, Albania and Lithuania."
+   },
+   {
+    "text": "Plan holiday content each winter around her Christmas recordings.",
+    "kind": "suggested",
+    "basis": "She regularly releases Christmas songs such as 'Santa Baby' and 'Iarăși e Crăciunul'."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Present provocative or sensual visuals as playful, telenovela-style fiction, never as a message.",
+    "kind": "preference",
+    "basis": "She described the provocative Morena video as made 'for fun' with no real message and said its kiss was fake."
+   },
+   {
+    "text": "Do not use religious themes or imagery without checking with the artist first.",
+    "kind": "preference",
+    "basis": "She is reported as a devout Christian, and past provocative imagery caused conflict with her former church."
+   },
+   {
+    "text": "Do not show her children in content without the artist's explicit agreement.",
+    "kind": "preference",
+    "basis": "Family is central to her public image, but how much to share is not confirmed and should be checked with her."
+   },
+   {
+    "text": "Do not mix provocative visuals with faith or family themes in the same piece.",
+    "kind": "suggested",
+    "basis": "Her sensual image and her religious and family identity have clashed publicly before, so keeping them apart lowers that risk."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Get the artist's sign-off on any campaign that references religion.",
+    "kind": "preference",
+    "basis": "Inferred from her reported Christian faith and past church criticism; not an approved rule."
+   },
+   {
+    "text": "Confirm with the artist how much family content, including with Alex Velea or her children, may be used.",
+    "kind": "preference",
+    "basis": "Inferred from her public family life; the limits have not been stated."
+   },
+   {
+    "text": "Agree with the artist on the playful framing of sensual concepts before production.",
+    "kind": "preference",
+    "basis": "Inferred from how she framed the Morena video as fun rather than a statement."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "2010",
+   "title": "Morena",
+   "mechanism": "Exclusive TV premiere",
+   "summary": "Story-driven video, TV exclusive, then YouTube, radio, live",
+   "strategy": "A telenovela-style short-film video premiered exclusively on Kiss TV on 19 February 2010 and went to Roton's YouTube the same day. Heavy TV and radio airplay, live shows including X Factor Bulgaria in 2011, and a 2011 digital release in the US, UK and Europe followed.",
+   "content": "A narrative music video shot as a short film by Tom Boxer, with outfits made for it.",
+   "performance": "The song reached number 2 in Romania, topped Media Forest airplay and the Polish chart, and won Best Dance at the 2010 Romanian Music Awards, while the video's kiss drew controversy.",
+   "ugc": "",
+   "reusable": "Release a story-driven video as a timed exclusive on one channel, then spread it the same day across open platforms.",
+   "evidence": "documented",
+   "song": "Morena",
+   "photo": ""
+  },
+  {
+   "period": "2022",
+   "title": "Clap Clap",
+   "mechanism": "Cross-border collaboration",
+   "summary": "Romanian–Albanian star duet premiered on guest's YouTube",
+   "strategy": "Released on 8 July 2022 with Gran Error and Albanian star Elvana Gjata, the video premiered on Gjata's YouTube channel the same day and the song was worked to radio across Europe and CIS.",
+   "content": "A music video filmed at a Bucharest karting/gaming arena.",
+   "performance": "It reached #1 in Albania, #3 on Romania airplay, #3 in Lithuania and #32 in Poland, and placed #5 on the Top Albania Radio year-end chart.",
+   "ugc": "",
+   "reusable": "Pair Antonia with a star from another market and premiere on the guest's channel to reach both home audiences.",
+   "evidence": "documented",
+   "song": "Clap Clap",
+   "photo": ""
+  },
+  {
+   "period": "Recurring",
+   "title": "Christmas recordings",
+   "mechanism": "Seasonal catalogue",
+   "summary": "Regular holiday songs in English and Romanian",
+   "strategy": "She has repeatedly released Christmas recordings, including 'Santa Baby', 'The Christmas Song', 'Iarăși e Crăciunul', 'Poveste de Crăciun' and 'A venit Crăciunul'.",
+   "content": "",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Bring back holiday songs each year as a recurring seasonal content series.",
+   "evidence": "reconstructed",
+   "song": null,
+   "photo": "christmas singer festive lights"
+  },
+  {
+   "period": "Duets",
+   "title": "Alex Velea duets",
+   "mechanism": "Couple narrative",
+   "summary": "Duets with partner tied to public couple story",
+   "strategy": "She released duets such as 'Sahara' and 'Tranquilo Papi' with her partner Alex Velea, and the couple also competed together on Look Who's Dancing (Pro TV, 2017).",
+   "content": "",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Link a song to the public couple story through joint appearances, subject to the artist confirming how much to share.",
+   "evidence": "reconstructed",
+   "song": null,
+   "photo": "couple singing duet studio"
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Cross-border collaborations",
+   "why": "Morena (Tom Boxer, charting in Romania and Poland) and Clap Clap (Elvana Gjata, charting in Albania, Romania and Lithuania) both paired her with others and reached several markets."
+  },
+  {
+   "name": "Timed video premieres",
+   "why": "Morena premiered exclusively on Kiss TV and Clap Clap on Gjata's YouTube channel, each the same day the video went wider."
+  },
+  {
+   "name": "Radio and broadcast",
+   "why": "Both Morena and Clap Clap were pushed through radio airplay, with Morena also using TV and live TV shows."
+  },
+  {
+   "name": "Partner-linked releases",
+   "why": "The Alex Velea duets and their joint TV appearance tie her music to her public couple story."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Dance creators",
+   "focus": "Choreography & challenges",
+   "why": "Her dance-pop and Latin-pop songs like 'Morena' and 'Clap Clap' have clear rhythms that suit simple routines.",
+   "formats": [
+    "Hook choreography",
+    "Dance challenge",
+    "Duet dance stitch",
+    "Throwback dance trend"
+   ],
+   "ugc": "A short, repeatable move on a familiar hook is easy for followers to copy and post.",
+   "photo": "woman dancing phone camera"
+  },
+  {
+   "name": "Fashion & beauty creators",
+   "focus": "Glam looks & transitions",
+   "why": "Her modelling background, MOJA fashion line and glamour-driven image match their style-led audiences.",
+   "formats": [
+    "Get ready with me",
+    "Outfit transition",
+    "Video look recreation",
+    "Glam makeup tutorial"
+   ],
+   "ugc": "Followers often recreate a striking look or transition with their own outfits.",
+   "photo": "fashion influencer filming outfit"
+  },
+  {
+   "name": "Throwback music creators",
+   "focus": "Nostalgia & 2010s hits",
+   "why": "Her largest listening audience sits on older hits, and her fans also follow other Romanian dance acts.",
+   "formats": [
+    "Then vs now",
+    "2010s party playlist",
+    "Lip-sync throwback",
+    "Guess the song"
+   ],
+   "ugc": "Nostalgia prompts viewers to share their own memories of the songs from that era.",
+   "photo": "young woman lip sync phone"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "Elvana Gjata",
+   "relation": "Past collaborator",
+   "why": "The 'Clap Clap' video premiered on her YouTube channel and the song topped the chart in Albania, so she can reach the Albanian audience.",
+   "song": "Clap Clap"
+  },
+  {
+   "name": "Tom Boxer",
+   "relation": "Discovering producer",
+   "why": "He discovered her and made her breakthrough hit, so he links any new song to her best-known era.",
+   "song": "Morena"
+  },
+  {
+   "name": "Alex Velea",
+   "relation": "Partner and duet partner",
+   "why": "Their duets and shared TV appearances connect her music to their public couple story, within limits she confirms.",
+   "song": null
+  },
+  {
+   "name": "Gran Error",
+   "relation": "Past collaborator",
+   "why": "He led the 'Clap Clap' release that was worked to radio across Europe and CIS.",
+   "song": "Clap Clap"
+  },
+  {
+   "name": "Faydee",
+   "relation": "International collaborator",
+   "why": "He is listed among her international collaborators and could help carry a song beyond Romania.",
+   "song": null
+  },
+  {
+   "name": "Puya",
+   "relation": "Romanian collaborator",
+   "why": "He is part of her Romanian collaboration network and could share content with the local dance-pop audience.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:27:36.259Z"
+}

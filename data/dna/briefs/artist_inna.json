@@ -1,0 +1,233 @@
+{
+ "positioning": "Romania's best-selling dance export, built on border-crossing collaborations",
+ "stage": "Established",
+ "genres": [
+  "Dance",
+  "House",
+  "EDM",
+  "Romanian popcorn",
+  "Latin-tinged pop"
+ ],
+ "soundsLike": [
+  "Swedish House Mafia",
+  "Alexandra Stan",
+  "Carla's Dreams",
+  "J Balvin"
+ ],
+ "moods": [
+  {
+   "word": "Uplifting",
+   "weight": 3
+  },
+  {
+   "word": "Collective",
+   "weight": 3
+  },
+  {
+   "word": "Celebratory",
+   "weight": 2
+  },
+  {
+   "word": "Euphoric",
+   "weight": 2
+  },
+  {
+   "word": "Warm",
+   "weight": 2
+  },
+  {
+   "word": "Romantic",
+   "weight": 1
+  }
+ ],
+ "themes": [
+  "Club culture",
+  "Fans",
+  "Nightlife",
+  "Partying",
+  "Romance",
+  "Relationships"
+ ],
+ "visual": [
+  "Themed music videos",
+  "High video output",
+  "Paris-inspired style",
+  "Fashion-led styling"
+ ],
+ "cultural": [
+  "Romanian popcorn wave",
+  "Black Sea seaside (Neptun)",
+  "Romanian and Balkan pop scene",
+  "Latin urban collaborations",
+  "Euro club scene",
+  "Family of nightlife singers"
+ ],
+ "sensitivities": [
+  "Domestic violence (activism cause)",
+  "Children's rights (activism cause)",
+  "Environmental causes",
+  "Re-uploading official videos",
+  "Name styled as INNA, all caps"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 15
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 30
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 30
+  }
+ ],
+ "map": {
+  "x": [
+   "Euro club / EDM",
+   "Latin / urban pop"
+  ],
+  "y": [
+   "Regional reach",
+   "Global reach"
+  ],
+  "points": [
+   {
+    "name": "INNA",
+    "x": 40,
+    "y": 60
+   },
+   {
+    "name": "J Balvin",
+    "x": 95,
+    "y": 90
+   },
+   {
+    "name": "Alexandra Stan",
+    "x": 20,
+    "y": 45
+   },
+   {
+    "name": "Carla's Dreams",
+    "x": 30,
+    "y": 25
+   },
+   {
+    "name": "Swedish House Mafia",
+    "x": 5,
+    "y": 85
+   },
+   {
+    "name": "The Black Eyed Peas",
+    "x": 55,
+    "y": 95
+   }
+  ]
+ },
+ "milestones": [
+  {
+   "year": "2008",
+   "label": "'Hot' tops Romanian chart"
+  },
+  {
+   "year": "2009",
+   "label": "First MTV EMA win"
+  },
+  {
+   "year": "2011",
+   "label": "Highest-paid in Eastern Europe"
+  },
+  {
+   "year": "2014",
+   "label": "World Cup 'Cola Song'"
+  },
+  {
+   "year": "2019",
+   "label": "Spanish-language album Yo"
+  },
+  {
+   "year": "2020",
+   "label": "'Bebe' Romanian number one"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "'Hot' breakout",
+   "what": "Domestic radio plus organic YouTube and ringtone spread",
+   "outcome": "worked",
+   "lesson": "Domestic radio success combined with organic online spread can launch an international dance hit."
+  },
+  {
+   "name": "'Déjà Vu' pseudonym release",
+   "what": "Released under pseudonyms, identities revealed later",
+   "outcome": "worked",
+   "lesson": "Mystery and reveal mechanics can build speculation and buzz for a dance single."
+  },
+  {
+   "name": "'Cola Song' World Cup",
+   "what": "J Balvin feature tied to 2014 FIFA World Cup",
+   "outcome": "worked",
+   "lesson": "Latin features combined with global event tie-ins extend her reach beyond Europe."
+  },
+  {
+   "name": "Dance Queen's House vlog",
+   "what": "Writing camp filmed as daily vlog",
+   "outcome": "no data",
+   "lesson": "Showing the creative process gives fans a sense of participation before release."
+  },
+  {
+   "name": "Yo repositioning",
+   "what": "Artist-led Spanish-language album",
+   "outcome": "no data",
+   "lesson": "Artist-led concept albums can mark an era change, but results are not documented."
+  }
+ ],
+ "hits": [
+  {
+   "title": "Hot",
+   "year": "2009"
+  },
+  {
+   "title": "Deja Vu",
+   "year": "2009"
+  },
+  {
+   "title": "Amazing",
+   "year": "2010"
+  },
+  {
+   "title": "Sun Is Up",
+   "year": "2010"
+  }
+ ],
+ "formats": [
+  "Music videos",
+  "Collaboration singles",
+  "Daily vlogs",
+  "Fan Q&A interviews",
+  "Two-part album rollouts"
+ ],
+ "resources": [
+  "Official YouTube channel",
+  "Global Questions series",
+  "'INNA friends' fan team",
+  "Fan bracelet merchandise",
+  "Dance Queen's House writing camp",
+  "Global Records"
+ ],
+ "markets": [
+  "Romania",
+  "Eastern Europe",
+  "France",
+  "UK",
+  "Mexico"
+ ],
+ "ambition": "Global fame",
+ "madeAt": "2026-12-10T15:20:50.850Z",
+ "statement": "Romanian club and Latin-tinged dance-pop built on nightlife euphoria and border-crossing collaborations.",
+ "scope": "International"
+}

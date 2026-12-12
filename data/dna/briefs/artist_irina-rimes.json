@@ -1,0 +1,171 @@
+{
+ "positioning": "Poet of pop bringing Moldovan folk roots into mainstream",
+ "stage": "Established",
+ "genres": [
+  "Pop",
+  "Folk",
+  "Electronic",
+  "Rock"
+ ],
+ "soundsLike": [
+  "Theo Rose",
+  "The Motans",
+  "INNA",
+  "Antonia"
+ ],
+ "moods": [
+  {
+   "word": "Melancholic",
+   "weight": 3
+  },
+  {
+   "word": "Hopeful",
+   "weight": 3
+  },
+  {
+   "word": "Nostalgic",
+   "weight": 3
+  },
+  {
+   "word": "Intimate",
+   "weight": 2
+  },
+  {
+   "word": "Vulnerable",
+   "weight": 2
+  },
+  {
+   "word": "Longing",
+   "weight": 2
+  }
+ ],
+ "themes": [
+  "Love",
+  "Heartbreak",
+  "Self-reflection",
+  "Dor",
+  "Roots",
+  "Nature"
+ ],
+ "visual": [
+  "Crafted music videos",
+  "Staged concerts",
+  "Visual storytelling",
+  "Folk heritage"
+ ],
+ "cultural": [
+  "Romanian pop",
+  "Moldovan pop and folk",
+  "Vocea României",
+  "French market",
+  "Street busking",
+  "Russian-language audience"
+ ],
+ "sensitivities": [
+  "Protect her private time before concerts; no meet-and-greets right before shows",
+  "Treat folk heritage as identity, not novelty",
+  "Keep melancholy hopeful, never bleak",
+  "Credit her as a songwriter, not only a singer",
+  "Keep messaging lyric-led rather than spectacle alone"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 25
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 70
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 45
+  }
+ ],
+ "map": null,
+ "milestones": [
+  {
+   "year": "2012",
+   "label": "Fabrica de staruri finalist"
+  },
+  {
+   "year": "2016",
+   "label": "#1 debut single 'Visele'"
+  },
+  {
+   "year": "2017",
+   "label": "Debut album Despre el"
+  },
+  {
+   "year": "2022",
+   "label": "French market entry"
+  },
+  {
+   "year": "2024",
+   "label": "Origini album and concert"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "Laisse tomber les filles",
+   "what": "Fast French classic cover with local DJ",
+   "outcome": "no data",
+   "lesson": "A known French cover with a local DJ is a low-friction market entry."
+  },
+  {
+   "name": "Changer",
+   "what": "French-language single debuted live in France",
+   "outcome": "no data",
+   "lesson": "French releases were paired with live debuts in France."
+  },
+  {
+   "name": "Dudădu remixes",
+   "what": "Folk single remixed by Steve Aoki and Tiësto",
+   "outcome": "worked",
+   "lesson": "Folk-rooted songs can travel when paired with high-profile EDM remixes."
+  },
+  {
+   "name": "Descântatele",
+   "what": "Themed arena concert around folk incantations",
+   "outcome": "worked",
+   "lesson": "A strong concept tied to the album made the show an event."
+  },
+  {
+   "name": "Chișinău street duet",
+   "what": "Spontaneous duet with young busker, fan-filmed",
+   "outcome": "worked",
+   "lesson": "Unscripted fan moments spread organically and earn TV coverage."
+  }
+ ],
+ "hits": [
+  {
+   "title": "Pentru totdeauna",
+   "year": "2021"
+  }
+ ],
+ "formats": [
+  "Singles",
+  "Music videos",
+  "Remixes",
+  "Concept concerts",
+  "Fan-filmed TikTok clips"
+ ],
+ "resources": [
+  "In-house video team in Romania",
+  "Global Records",
+  "YouTube"
+ ],
+ "markets": [
+  "Romania",
+  "Moldova",
+  "France",
+  "CIS/Russia"
+ ],
+ "ambition": "Build a French-language career from zero",
+ "madeAt": "2026-12-10T15:19:52.137Z",
+ "statement": "Poetic pop about love and longing, rooted in Moldovan folk, reaching Romania to France.",
+ "scope": "Regional"
+}

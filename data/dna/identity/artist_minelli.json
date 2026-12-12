@@ -1,0 +1,609 @@
+{
+ "emotions": [
+  {
+   "word": "Energetic",
+   "meaning": "Her core sound is club-leaning dance-pop and house, so content can carry it through movement and high-tempo edits.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Her debut EP is described as introspective, dealing with emotion and memory. This offers a reflective counterweight to her upbeat dance singles.",
+     "quote": "featuring introspective original tracks that explored themes of emotion and memory",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Minelli (Romanian singer)",
+      "url": "https://grokipedia.com/page/Minelli_(Romanian_singer)"
+     }
+    },
+    {
+     "text": "Genres on Wikidata: dance-pop.",
+     "quote": null,
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Wikidata: Minelli",
+      "url": "https://www.wikidata.org/wiki/Q26834254"
+     }
+    },
+    {
+     "text": "Minelli is positioned as a dance-pop and house vocalist, so club-leaning electronic production is the core of her sound.",
+     "quote": "Genres: Dance-pop, house",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Minelli (singer)",
+      "url": "https://en.wikipedia.org/wiki/Minelli_(singer)"
+     }
+    }
+   ],
+   "support": 3,
+   "status": "sourced"
+  },
+  {
+   "word": "Introspective",
+   "meaning": "Her debut EP turns inward to emotion and memory, so content can use quiet, reflective moments that sit against her upbeat dance singles.",
+   "songs": [
+    "Illusion"
+   ],
+   "evidence": [
+    {
+     "text": "Her debut EP is described as introspective, dealing with emotion and memory. This offers a reflective counterweight to her upbeat dance singles.",
+     "quote": "featuring introspective original tracks that explored themes of emotion and memory",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Minelli (Romanian singer)",
+      "url": "https://grokipedia.com/page/Minelli_(Romanian_singer)"
+     }
+    },
+    {
+     "text": "Nostalgia and illusion are recurring framing ideas in her solo project. The EP title and track names make this clear.",
+     "quote": "The EP includes two songs: \"Illusion\" and \"Nostalgia,\"",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Minelli (Romanian singer)",
+      "url": "https://grokipedia.com/page/Minelli_(Romanian_singer)"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Nostalgic",
+   "meaning": "Nostalgia is a named theme of her solo project, so content can carry it through looking back at past moments and memories.",
+   "songs": [
+    "Illusion"
+   ],
+   "evidence": [
+    {
+     "text": "Her debut EP is described as introspective, dealing with emotion and memory. This offers a reflective counterweight to her upbeat dance singles.",
+     "quote": "featuring introspective original tracks that explored themes of emotion and memory",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Minelli (Romanian singer)",
+      "url": "https://grokipedia.com/page/Minelli_(Romanian_singer)"
+     }
+    },
+    {
+     "text": "Nostalgia and illusion are recurring framing ideas in her solo project. The EP title and track names make this clear.",
+     "quote": "The EP includes two songs: \"Illusion\" and \"Nostalgia,\"",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Minelli (Romanian singer)",
+      "url": "https://grokipedia.com/page/Minelli_(Romanian_singer)"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  }
+ ],
+ "narratives": [
+  {
+   "title": "Memory",
+   "description": "Looking back on feelings and moments that stay with you.",
+   "songs": [
+    "Illusion"
+   ],
+   "photo": "woman looking old photos",
+   "evidence": [
+    {
+     "text": "Her debut EP is described as introspective, dealing with emotion and memory. This offers a reflective counterweight to her upbeat dance singles.",
+     "quote": "featuring introspective original tracks that explored themes of emotion and memory",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Minelli (Romanian singer)",
+      "url": "https://grokipedia.com/page/Minelli_(Romanian_singer)"
+     }
+    },
+    {
+     "text": "Nostalgia and illusion are recurring framing ideas in her solo project. The EP title and track names make this clear.",
+     "quote": "The EP includes two songs: \"Illusion\" and \"Nostalgia,\"",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Minelli (Romanian singer)",
+      "url": "https://grokipedia.com/page/Minelli_(Romanian_singer)"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Illusion",
+   "description": "Things that seemed real turning out to be something else.",
+   "songs": [
+    "Illusion"
+   ],
+   "photo": "woman reflection blurred mirror",
+   "evidence": [
+    {
+     "text": "Nostalgia and illusion are recurring framing ideas in her solo project. The EP title and track names make this clear.",
+     "quote": "The EP includes two songs: \"Illusion\" and \"Nostalgia,\"",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Minelli (Romanian singer)",
+      "url": "https://grokipedia.com/page/Minelli_(Romanian_singer)"
+     }
+    }
+   ],
+   "status": "sourced"
+  }
+ ],
+ "cultural": [
+  {
+   "name": "Bucharest dance-pop scene",
+   "description": "Her home scene, where her voice and songwriting are already known.",
+   "status": "established",
+   "communities": [
+    "Romanian dance-pop fans",
+    "Romanian club audiences"
+   ],
+   "codes": [
+    "dance-pop and house production",
+    "featured vocals on producers' records"
+   ],
+   "references": [
+    "Inimi de ceară (written for Andra)"
+   ],
+   "creators": [
+    "Romanian dance producers",
+    "Romanian pop singers"
+   ],
+   "opportunity": "Frame her as the voice and pen behind familiar Romanian dance hits to build home-market credibility.",
+   "evidence": [
+    {
+     "text": "She is a Romanian artist from Slobozia who moved to Bucharest as a teenager. She is rooted in the Bucharest pop/dance scene.",
+     "quote": "In 2004, she moved to Bucharest, and between 2006 and 2009, she was a member of the band Wassabi.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Minelli (singer)",
+      "url": "https://en.wikipedia.org/wiki/Minelli_(singer)"
+     }
+    },
+    {
+     "text": "Minelli is positioned as a dance-pop and house vocalist, so club-leaning electronic production is the core of her sound.",
+     "quote": "Genres: Dance-pop, house",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Minelli (singer)",
+      "url": "https://en.wikipedia.org/wiki/Minelli_(singer)"
+     }
+    },
+    {
+     "text": "She is a writer as well as a voice. She has written hits for other Romanian pop acts, which gives her credibility as an author of her own material.",
+     "quote": "As a songwriter, Minelli's repertoire includes songs such as \"Inimi de ceară\" (2017) performed by Andra",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Minelli (singer)",
+      "url": "https://en.wikipedia.org/wiki/Minelli_(singer)"
+     }
+    },
+    {
+     "text": "Much of her output is vocal work on producers' records: featured credits and even uncredited vocals on charting singles. Her voice is a recognisable asset in the Romanian dance ecosystem.",
+     "quote": "List of singles with uncredited vocals, with selected chart positions",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Minelli (singer)",
+      "url": "https://en.wikipedia.org/wiki/Minelli_(singer)"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "CEE and CIS dance-pop",
+   "description": "Her strongest reach outside Romania, proven by Rampampam.",
+   "status": "established",
+   "communities": [
+    "dance-pop fans in Bulgaria, Czech Republic, Hungary, Lithuan",
+    "CIS pop audiences"
+   ],
+   "codes": [
+    "Romanian dance-pop export sound"
+   ],
+   "references": [
+    "Rampampam"
+   ],
+   "creators": [
+    "regional dance and pop TikTok creators"
+   ],
+   "opportunity": "Seed new releases with creators in the markets where Rampampam already hit.",
+   "evidence": [
+    {
+     "text": "Her strongest cultural resonance outside Romania is in Central/Eastern Europe and the CIS. This mirrors the regional reach of Romanian dance-pop exports.",
+     "quote": "2021's \"Rampampam\" became a hit multiple regions such as Bulgaria, the Czech Republic, Hungary, the Commonwealth of Independent States (CIS), Lithuania and Poland.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Minelli (singer)",
+      "url": "https://en.wikipedia.org/wiki/Minelli_(singer)"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Romanian TikTok leapșa",
+   "description": "Participatory tag challenges built around her own songs.",
+   "status": "established",
+   "communities": [
+    "Romanian TikTok users",
+    "her fan base"
+   ],
+   "codes": [
+    "leapșa (tag/challenge) format",
+    "song-origin Q&A"
+   ],
+   "references": [
+    "Leapșa cu piesele lui Minelli",
+    "Bug a Boo"
+   ],
+   "creators": [
+    "Romanian challenge and trend creators"
+   ],
+   "opportunity": "Run a leapșa across her catalogue that invites fans to tag friends and reply with clips.",
+   "evidence": [
+    {
+     "text": "She uses TikTok for direct fan Q&A about song origins, and she cross-posts podcast clips there. Story-behind-the-song content is a working format for her.",
+     "quote": "Answering some questions for you guys 🤗 question no 1: How did BUG A BOO come about?",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Minelli on TikTok",
+      "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+     }
+    },
+    {
+     "text": "Her TikTok includes 'leapșa' (tag/challenge) content built around her songs. This points to participatory catalogue-based formats.",
+     "quote": "Leapșa cu piesele lui Minelli",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "Minelli on TikTok",
+      "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Romanian podcast talk",
+   "description": "Long-form talk where she shares real-life and relationship topics.",
+   "status": "established",
+   "communities": [
+    "Romanian podcast listeners",
+    "#relatii TikTok audience"
+   ],
+   "codes": [
+    "#relatii",
+    "candid real-life storytelling",
+    "podcast clips cut for TikTok"
+   ],
+   "references": [
+    "Jorge's show"
+   ],
+   "creators": [
+    "Romanian podcast hosts",
+    "relationship and parenting talk creators"
+   ],
+   "opportunity": "Cut short podcast clips on real-life topics and pair them with her songs for TikTok.",
+   "evidence": [
+    {
+     "text": "Her TikTok and podcast content leans into relationships and real-life topics (tagged #relatii). Personal-life storytelling is part of her thematic world beyond the songs.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "Minelli on TikTok",
+      "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+     }
+    },
+    {
+     "text": "She speaks candidly about real parenting and the truth behind her success in podcast appearances, including Jorge's show. This gives her an open, relatable persona.",
+     "quote": "Minelli: parenting real și adevărul din spatele succesului",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Minelli on TikTok",
+      "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+     }
+    },
+    {
+     "text": "She uses TikTok for direct fan Q&A about song origins, and she cross-posts podcast clips there. Story-behind-the-song content is a working format for her.",
+     "quote": "Answering some questions for you guys 🤗 question no 1: How did BUG A BOO come about?",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Minelli on TikTok",
+      "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+     }
+    }
+   ],
+   "basis": "sourced"
+  }
+ ],
+ "visual": {
+  "traits": [
+   {
+    "aspect": "attitude",
+    "label": "Direct-to-fan Q&A",
+    "text": "Have Minelli address the viewer directly as if answering a fan's question, warm and chatty, explaining how a specific song came about rather than performing it.",
+    "recurs": "TikTok fan Q&A posts on song origins (e.g. \"How did BUG A BOO come about?\"); repeated 'answering some questions for you guys' format",
+    "years": null,
+    "evidence": [
+     {
+      "text": "She uses TikTok for direct fan Q&A about song origins, and she cross-posts podcast clips there. Story-behind-the-song content is a working format for her.",
+      "quote": "Answering some questions for you guys 🤗 question no 1: How did BUG A BOO come about?",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     },
+     {
+      "text": "She engages fans directly by answering their questions on TikTok, a conversational, accessible relationship.",
+      "quote": "Answering some questions for you guys 🤗",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.65,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "attitude",
+    "label": "Candid mum-next-door",
+    "text": "Position her as open and unguarded, talking honestly about real parenting, relationships and what success actually cost, with no pop-star distance from the viewer.",
+    "recurs": "Podcast appearances including Jorge's show; podcast clips cross-posted to TikTok; #relatii relationship content",
+    "years": null,
+    "evidence": [
+     {
+      "text": "Her TikTok and podcast content leans into relationships and real-life topics (tagged #relatii). Personal-life storytelling is part of her thematic world beyond the songs.",
+      "quote": null,
+      "basis": "inferred",
+      "period": null,
+      "confidence": 0.5,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     },
+     {
+      "text": "She speaks candidly about real parenting and the truth behind her success in podcast appearances, including Jorge's show. This gives her an open, relatable persona.",
+      "quote": "Minelli: parenting real și adevărul din spatele succesului",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     },
+     {
+      "text": "She uses TikTok for direct fan Q&A about song origins, and she cross-posts podcast clips there. Story-behind-the-song content is a working format for her.",
+      "quote": "Answering some questions for you guys 🤗 question no 1: How did BUG A BOO come about?",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ],
+  "eras": [],
+  "rejected": [
+   {
+    "observation": "No fact describes wardrobe, hair, make-up, props, framing, light, colour grade, ",
+    "why": "No styling, cinematography or environment trait can be stated without inventing looks"
+   },
+   {
+    "observation": "Dance-pop/house sound and club-leaning electronic production",
+    "why": "Wrong aspect: describes her music, not how she is shown"
+   },
+   {
+    "observation": "Introspective EP themes of nostalgia, illusion, emotion and memory",
+    "why": "Wrong aspect: thematic content of one EP, with no stated visual treatment"
+   },
+   {
+    "observation": "'Leapșa' tag/challenge content built around her songs",
+    "why": "Wrong aspect: a content format with no stated visual or on-camera pattern"
+   },
+   {
+    "observation": "Mother of two, married to Lucian Luca, whom she met in a recording studio",
+    "why": "Wrong aspect: biography, not a recurring on-camera setting or look"
+   },
+   {
+    "observation": "Roots in Slobozia and the Bucharest pop/dance scene; reach across Central/Easter",
+    "why": "Wrong aspect: cultural and market context, not a shown environment"
+   },
+   {
+    "observation": "Songwriter for other acts; featured and uncredited vocals on producers' records",
+    "why": "Wrong aspect: career role, not a visual pattern"
+   },
+   {
+    "observation": "Rampampam as cross-border breakthrough",
+    "why": "One-off: chart success, with no video or artwork described"
+   }
+  ],
+  "madeAt": "2026-12-11T10:29:06.374Z"
+ },
+ "persona": {
+  "words": [
+   "Candid",
+   "Approachable",
+   "Conversational"
+  ],
+  "summary": "She talks openly about real life and the truth behind her success, and answers fans directly on TikTok. Her public voice is plain, friendly and story-led.",
+  "traits": [
+   {
+    "aspect": "tone",
+    "label": "Open and honest",
+    "text": "She speaks candidly about real parenting and what is behind her success.",
+    "write": [
+     "Use plain, first-person language",
+     "Lead with a real-life detail, not a slogan",
+     "Avoid polished, glossy claims"
+    ],
+    "evidence": [
+     {
+      "text": "Her TikTok and podcast content leans into relationships and real-life topics (tagged #relatii). Personal-life storytelling is part of her thematic world beyond the songs.",
+      "quote": null,
+      "basis": "inferred",
+      "period": null,
+      "confidence": 0.5,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     },
+     {
+      "text": "She speaks candidly about real parenting and the truth behind her success in podcast appearances, including Jorge's show. This gives her an open, relatable persona.",
+      "quote": "Minelli: parenting real și adevărul din spatele succesului",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "relationship",
+    "label": "Direct fan Q&A",
+    "text": "She answers fans' questions on TikTok, including how her songs came about.",
+    "write": [
+     "Frame posts as answers to fan questions",
+     "Share the story behind a song",
+     "Invite fans to ask or join a leapșa"
+    ],
+    "evidence": [
+     {
+      "text": "She uses TikTok for direct fan Q&A about song origins, and she cross-posts podcast clips there. Story-behind-the-song content is a working format for her.",
+      "quote": "Answering some questions for you guys 🤗 question no 1: How did BUG A BOO come about?",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     },
+     {
+      "text": "Her TikTok includes 'leapșa' (tag/challenge) content built around her songs. This points to participatory catalogue-based formats.",
+      "quote": "Leapșa cu piesele lui Minelli",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.55,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     },
+     {
+      "text": "She engages fans directly by answering their questions on TikTok, a conversational, accessible relationship.",
+      "quote": "Answering some questions for you guys 🤗",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.65,
+      "source": {
+       "title": "Minelli on TikTok",
+       "url": "https://www.tiktok.com/@minelli_music/video/7354390719433379104"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ]
+ },
+ "gaps": [
+  {
+   "section": "emotions",
+   "question": "What emotions do Rampampam, Deep Sea, MMM, Nothing Hurts, Addicted, Bug a Boo, Full Option, Sun Goes Down and Yesterday carry?"
+  },
+  {
+   "section": "narratives",
+   "question": "Do her song lyrics deal with relationships, as her TikTok and podcast content does?"
+  },
+  {
+   "section": "narratives",
+   "question": "What stories do her dance singles tell beyond memory and illusion?"
+  },
+  {
+   "section": "visual",
+   "question": "What are her styling, video look, settings and on-screen attitude, and how have they changed over time?"
+  },
+  {
+   "section": "persona",
+   "question": "How does she come across on camera, and does she use humor publicly?"
+  },
+  {
+   "section": "cultural",
+   "question": "How is she received in France, where Rampampam went Gold, and which creator communities there use her music?"
+  }
+ ],
+ "madeAt": "2026-12-10T20:33:52.749Z"
+}

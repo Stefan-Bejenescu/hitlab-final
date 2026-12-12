@@ -1,0 +1,144 @@
+{
+ "positioning": "Romanian dance-pop voice and hit writer, built for export",
+ "stage": "Established",
+ "genres": [
+  "dance-pop",
+  "house",
+  "electronic dance"
+ ],
+ "soundsLike": [
+  "INNA",
+  "R3HAB",
+  "SICKOTOY",
+  "Andra"
+ ],
+ "moods": [
+  {
+   "word": "Upbeat",
+   "weight": 3
+  },
+  {
+   "word": "Danceable",
+   "weight": 3
+  },
+  {
+   "word": "Introspective",
+   "weight": 2
+  },
+  {
+   "word": "Nostalgic",
+   "weight": 2
+  },
+  {
+   "word": "Reflective",
+   "weight": 1
+  }
+ ],
+ "themes": [
+  "nostalgia",
+  "illusion",
+  "emotion",
+  "memory",
+  "relationships",
+  "real life"
+ ],
+ "visual": [],
+ "cultural": [
+  "Bucharest pop/dance scene",
+  "Romanian dance-pop exports",
+  "Global Records roster",
+  "Central/Eastern Europe",
+  "CIS",
+  "global EDM network"
+ ],
+ "sensitivities": [
+  "Name shared with other acts, incl. a darkwave 'Minelli' project; disambiguate in metadata, ads and search",
+  "Family and parenting topics: use only in her own framing, not as campaign hooks without approval"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 25
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 40
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 35
+  }
+ ],
+ "map": null,
+ "milestones": [
+  {
+   "year": "2006",
+   "label": "Joins girl group Wassabi"
+  },
+  {
+   "year": "2007",
+   "label": "Wassabi Eurovision entry attempt"
+  },
+  {
+   "year": "2009",
+   "label": "Wassabi era ends"
+  },
+  {
+   "year": "2019",
+   "label": "\"Mariola\" Romanian #1"
+  },
+  {
+   "year": "2021",
+   "label": "\"Rampampam\" cross-border breakthrough"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "Rampampam international breakout",
+   "what": "Radio and streaming spread across CEE and CIS",
+   "outcome": "worked",
+   "lesson": "CEE and CIS markets, especially Poland, respond strongly to her up-tempo dance-pop, and follow-ups kept going Gold there"
+  }
+ ],
+ "hits": [
+  {
+   "title": "Rampampam",
+   "year": "2021"
+  },
+  {
+   "title": "Nothing Hurts",
+   "year": "2021"
+  },
+  {
+   "title": "MMM",
+   "year": "2022"
+  }
+ ],
+ "formats": [
+  "TikTok fan Q&A",
+  "Story-behind-the-song clips",
+  "Podcast clip cross-posts",
+  "Leapșa song challenges",
+  "Podcast guest appearances"
+ ],
+ "resources": [
+  "TikTok account",
+  "Global Records",
+  "Own songwriting",
+  "Sickotoy production partnership"
+ ],
+ "markets": [
+  "Romania",
+  "Poland",
+  "Bulgaria",
+  "Czech Republic",
+  "Hungary"
+ ],
+ "ambition": null,
+ "madeAt": "2026-12-10T15:21:09.022Z",
+ "statement": "Romanian dance-pop and house with nostalgic, emotional songwriting and proven Central European export appeal.",
+ "scope": "Regional"
+}

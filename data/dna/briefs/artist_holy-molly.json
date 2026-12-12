@@ -1,0 +1,177 @@
+{
+ "positioning": "Powerhouse voice and intense feeling over hypnotic dance beats",
+ "stage": "Established",
+ "genres": [
+  "dance-pop",
+  "electro-dance"
+ ],
+ "soundsLike": [
+  "LIZOT",
+  "Tata Vlad",
+  "Irina Rimes",
+  "Olivia Addams"
+ ],
+ "moods": [
+  {
+   "word": "intense",
+   "weight": 3
+  },
+  {
+   "word": "longing",
+   "weight": 3
+  },
+  {
+   "word": "sensual",
+   "weight": 2
+  },
+  {
+   "word": "bittersweet",
+   "weight": 2
+  },
+  {
+   "word": "empowering",
+   "weight": 2
+  },
+  {
+   "word": "playful",
+   "weight": 1
+  }
+ ],
+ "themes": [
+  "femininity",
+  "sexuality",
+  "love apart",
+  "longing",
+  "introspection",
+  "personal storytelling"
+ ],
+ "visual": [
+  "feminine",
+  "sensual",
+  "bold lipstick",
+  "narrative video"
+ ],
+ "cultural": [
+  "Bucharest",
+  "Global Records export scene",
+  "Romanian dance-pop",
+  "Polish radio",
+  "European dance (LIZOT)",
+  "French-language crossover (Shanguy)"
+ ],
+ "sensitivities": [
+  "Mental health: handle with care and authenticity",
+  "Miss Mary era: avoid leading with it",
+  "No re-uploads of official Global Records videos; link or share originals",
+  "Sexuality framing: keep within the label's femininity positioning"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 25
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 45
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 35
+  }
+ ],
+ "map": null,
+ "milestones": [
+  {
+   "year": "2010",
+   "label": "Debut as Miss Mary"
+  },
+  {
+   "year": "2019",
+   "label": "Relaunch as Holy Molly"
+  },
+  {
+   "year": "2019",
+   "label": "'Ménage à trois' international notice"
+  },
+  {
+   "year": "2021",
+   "label": "'Shot a Friend' gold, Poland"
+  },
+  {
+   "year": "2022",
+   "label": "'Plouă' Romanian #1"
+  },
+  {
+   "year": "2025",
+   "label": "Debut album PULS"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "'Plouă' duet interview",
+   "what": "Playful Q&A with Tata Vlad, listen CTA",
+   "outcome": "worked",
+   "lesson": "A personality-led duet interview that explains the song's emotion fit a domestic #1, though the causal link is not docum"
+  },
+  {
+   "name": "'Shot a Friend' radio push",
+   "what": "Radio-led push in Poland and CIS",
+   "outcome": "worked",
+   "lesson": "Poland/CIS radio is her most proven international channel."
+  },
+  {
+   "name": "PULS launch live",
+   "what": "Launch event with live videos on YouTube",
+   "outcome": "no data",
+   "lesson": "Live launch footage is part of her album rollout toolkit."
+  },
+  {
+   "name": "'aproape:' Expirat show",
+   "what": "Ticketed launch concert, TikTok bio ticket link",
+   "outcome": "no data",
+   "lesson": "Her TikTok bio works as a direct ticketing funnel."
+  }
+ ],
+ "hits": [
+  {
+   "title": "Shot a friend",
+   "year": "2021"
+  },
+  {
+   "title": "Plouă",
+   "year": "2022"
+  },
+  {
+   "title": "Menage A Trois",
+   "year": "2019"
+  }
+ ],
+ "formats": [
+  "duet interviews",
+  "long-form mental-health talks",
+  "live performance videos",
+  "launch concerts"
+ ],
+ "resources": [
+  "YouTube channel",
+  "TikTok account",
+  "Instagram",
+  "Spotify artist profile",
+  "Global Records",
+  "producer LIZOT"
+ ],
+ "markets": [
+  "Romania",
+  "Poland",
+  "CIS",
+  "European dance market",
+  "French-speaking Europe"
+ ],
+ "ambition": "Transmit intense feelings",
+ "madeAt": "2026-12-10T15:21:34.708Z",
+ "statement": "Voice-led Romanian dance-pop of longing, sensuality and intensity, proven in Poland and the CIS.",
+ "scope": "International"
+}

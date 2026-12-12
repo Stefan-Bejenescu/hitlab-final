@@ -1,0 +1,255 @@
+{
+ "signature": {
+  "label": "Melancholic deep-pop",
+  "tagline": "Ethereal, dark and beat-driven.",
+  "description": "Deep-house and electropop beats under ethereal, piano-trained vocals; dark, vulnerable energy, with Dua Lipa and Billie Eilish as reference points."
+ },
+ "genres": [
+  {
+   "name": "Deep house",
+   "why": "Critics frame her core sound as deep house, from her breakout as a featured vocalist on a house track onwards."
+  },
+  {
+   "name": "Electropop",
+   "why": "Her singles set dreamy, voice-led songwriting over electronic production."
+  },
+  {
+   "name": "Dance-pop",
+   "why": "Her chart singles and the 2025 move towards electronic dance music put the beat at the front."
+  }
+ ],
+ "contexts": [
+  {
+   "name": "Late night",
+   "why": "Dark, melancholic songs on a steady beat suit after-hours listening and moody night-time visuals.",
+   "evidence": "suggested",
+   "basis": "Rests on her dark, vulnerable emotional signature and ethereal vocals as described by the press.",
+   "songs": [
+    "You Don't Love Me",
+    "Amnesia",
+    "Nu pot să te repar"
+   ],
+   "photo": "woman city night lights"
+  },
+  {
+   "name": "Festival",
+   "why": "Her dance-led sound and Romanian festival roots fit live activations and crowd footage.",
+   "evidence": "suggested",
+   "basis": "Rests on her naming Cluj's Electric Castle as a meaningful place and her 2025 shift towards electronic dance music.",
+   "songs": [
+    "Cin Cin",
+    "You Don't Love Me",
+    "Cauta-ma iubire"
+   ],
+   "photo": "festival crowd stage lights"
+  },
+  {
+   "name": "Film scenes",
+   "why": "Atmospheric, emotional tracks fit soundtrack moments, so sync pitching is a natural content route.",
+   "evidence": "observed",
+   "basis": "Her songs have been placed in film soundtracks.",
+   "songs": [
+    "Amnesia",
+    "Parte Din Tine",
+    "Dincolo de Marte"
+   ],
+   "photo": "couple watching movie cinema"
+  },
+  {
+   "name": "Alone time",
+   "why": "The 'you are not alone' message suits quiet, personal listening and stripped vocal content.",
+   "evidence": "suggested",
+   "basis": "Rests on her openness about mental health and on stripped live sessions that travel on TikTok through fan accounts.",
+   "songs": [
+    "Nu pot să te repar",
+    "Spune-Mi",
+    "Parte Din Tine"
+   ],
+   "photo": "young woman headphones bedroom"
+  }
+ ],
+ "sound": [
+  {
+   "name": "Dua Lipa",
+   "tag": "Dance-pop shorthand",
+   "why": "Critics compare Roxen to Dua Lipa, and the knowledge base lists her as sounding alike.",
+   "similar": "Both put a strong female vocal over club-ready pop production.",
+   "different": "Roxen's mood is darker and more melancholic than euphoric.",
+   "use": "Use the comparison as quick shorthand when pitching her to international playlists and radio.",
+   "song": null,
+   "ours": "Cin Cin"
+  },
+  {
+   "name": "Billie Eilish",
+   "tag": "Dark, intimate pop",
+   "why": "Critics draw the comparison, and the knowledge base marks her as culturally close.",
+   "similar": "Both lean into vulnerable, moody songs and intimate vocal delivery.",
+   "different": "Roxen wraps the darkness in deep-house and dance beats.",
+   "use": "Borrow the intimate, atmospheric visual language for stripped and acoustic content.",
+   "song": null,
+   "ours": "Nu pot să te repar"
+  },
+  {
+   "name": "Pam Rabbit",
+   "tag": "Similar sound",
+   "why": "The knowledge base lists Pam Rabbit as sounding like Roxen.",
+   "similar": "Both sit in a comparable pop sound space with a vocal-led approach.",
+   "different": "Roxen adds the deep-house layer and a bilingual Romanian-English catalogue.",
+   "use": "Target shared playlists and listeners of this act when seeding new singles.",
+   "song": null,
+   "ours": "Amnesia"
+  },
+  {
+   "name": "SICKOTOY",
+   "tag": "Deep-house origin",
+   "why": "Her breakout came as the featured voice on Sickotoy's track.",
+   "similar": "Both work in Romanian deep-house and dance production.",
+   "different": "Sickotoy is a producer project, while Roxen is a voice-led singer-songwriter.",
+   "use": "Use the producer-plus-vocalist format for remixes and dance versions of her singles.",
+   "song": "You Don't Love Me",
+   "ours": "You Don't Love Me"
+  }
+ ],
+ "audience": [
+  {
+   "name": "Holy Molly",
+   "tag": "Romanian dance-pop",
+   "why": "Deezer shows Holy Molly listeners also play Roxen, pointing to a shared Romanian pop and dance audience.",
+   "similar": "Both reach the same home-market pop listeners.",
+   "different": "Roxen's appeal rests on a vulnerable, mental-health-led story.",
+   "use": "Target the same Romanian pop playlists and radio slots.",
+   "song": null,
+   "ours": "You Don't Love Me"
+  },
+  {
+   "name": "Alina Eremia",
+   "tag": "Shared pop fans",
+   "why": "She appears both in Deezer's overlap and as an artist sharing Roxen's audience in the knowledge base.",
+   "similar": "Both are female voices in Romanian mainstream pop.",
+   "different": "Roxen also has a Eurovision-adjacent international following.",
+   "use": "Use overlapping fan bases for cross-promotion and joint playlist pitches.",
+   "song": null,
+   "ours": "Spune-Mi"
+  },
+  {
+   "name": "Olivia Addams",
+   "tag": "Romanian pop listeners",
+   "why": "Deezer shows her listeners also play Roxen.",
+   "similar": "Both draw from the same Romanian pop listener pool.",
+   "different": "Roxen's catalogue leans more towards deep house and dance.",
+   "use": "Run ads at listeners of this artist when launching new singles.",
+   "song": null,
+   "ours": "Parte Din Tine"
+  },
+  {
+   "name": "Iraida",
+   "tag": "Shared listeners",
+   "why": "Deezer shows Iraida listeners also play Roxen.",
+   "similar": "Both reach the same streaming audience in Romania.",
+   "different": "Roxen has Eurovision exposure that extends her reach abroad.",
+   "use": "Include this artist's audience in streaming ad targeting for Romanian-language releases.",
+   "song": null,
+   "ours": "Cauta-ma iubire"
+  }
+ ],
+ "positioning": [
+  {
+   "name": "Dotter",
+   "tag": "Eurovision-adjacent pop",
+   "why": "The knowledge base lists Dotter as sharing Roxen's audience, which sits around the Eurovision fan world.",
+   "similar": "Both draw an engaged, Eurovision-adjacent pop audience.",
+   "different": "Roxen carries a national role as Romania's twice-selected artist.",
+   "use": "Reach Eurovision fan media and playlists where this audience gathers.",
+   "song": null,
+   "ours": "Amnesia"
+  },
+  {
+   "name": "Ulrikke",
+   "tag": "Eurovision fan overlap",
+   "why": "The knowledge base lists Ulrikke as sharing Roxen's audience.",
+   "similar": "Both rely on the loyal international Eurovision fan community.",
+   "different": "Roxen pairs that with number-one radio success at home.",
+   "use": "Keep Eurovision-season activity, such as pre-parties, in the yearly plan.",
+   "song": null,
+   "ours": "Wonderland"
+  },
+  {
+   "name": "Athena Manoukian",
+   "tag": "Eurovision fan overlap",
+   "why": "The knowledge base lists her as sharing Roxen's audience.",
+   "similar": "Both are female pop artists followed by Eurovision fans.",
+   "different": "Roxen has a bilingual home-market career and a mental-health-led fan bond.",
+   "use": "Pitch to the same international fan accounts and blogs.",
+   "song": null,
+   "ours": "Amnesia"
+  },
+  {
+   "name": "Alexander Rybak",
+   "tag": "Eurovision collaborator",
+   "why": "He is a listed collaborator, linking Roxen to a wider Eurovision network.",
+   "similar": "Both are known to audiences through Eurovision.",
+   "different": "Roxen is moving towards electronic dance music rather than staying in a contest frame.",
+   "use": "Use collaborations with Eurovision names to keep the international audience engaged between releases.",
+   "song": null,
+   "ours": null
+  }
+ ],
+ "eras": [
+  {
+   "years": "2019",
+   "title": "Featured breakout",
+   "sound": "Deep-house vocal pop",
+   "description": "She broke through as the featured voice on Sickotoy's track and turned it into back-to-back number-one solo singles in Romania.",
+   "track": "You Don't Love Me"
+  },
+  {
+   "years": "2020–2021",
+   "title": "Eurovision years",
+   "sound": "Dark electropop",
+   "description": "Romania selected her twice for Eurovision; 2020 was cancelled and 2021 ended in the semi-final, but her international profile grew.",
+   "track": "Amnesia"
+  },
+  {
+   "years": "2024",
+   "title": "First EP",
+   "sound": "Dreamy, voice-led pop",
+   "description": "Alternative Dreams was her first body of work after a singles-only career, with her songwriting more to the front.",
+   "track": null
+  },
+  {
+   "years": "2025–2026",
+   "title": "Dance pivot",
+   "sound": "Electronic dance music",
+   "description": "She moved to Universal Music Romania in 2025 with a deliberate shift towards electronic dance music.",
+   "track": "Cin Cin"
+  }
+ ],
+ "continuity": [
+  "Ethereal vocals",
+  "Melancholic mood",
+  "Bilingual releases"
+ ],
+ "tracks": [
+  {
+   "title": "You Don't Love Me",
+   "year": "2019",
+   "role": "Featured-vocal breakout"
+  },
+  {
+   "title": "Amnesia",
+   "year": "2021",
+   "role": "English-language international single"
+  },
+  {
+   "title": "Parte Din Tine",
+   "year": "2021",
+   "role": "Romanian-language home-market single"
+  },
+  {
+   "title": "Cin Cin",
+   "year": "2026",
+   "role": "Electronic dance pivot"
+  }
+ ],
+ "madeAt": "2026-12-10T19:47:54.541Z"
+}

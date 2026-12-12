@@ -1,0 +1,222 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Build content around her lyrics and the stories they tell.",
+    "kind": "preference",
+    "basis": "Inferred from her poetic, lyric-led catalogue and from fans treating her heartbreak songs as personal anthems; not an approved rule."
+   },
+   {
+    "text": "Invite fans to make their own audio edits, like sped-up lyric clips, from her songs.",
+    "kind": "suggested",
+    "basis": "Sources say fans already build TikTok content from her songs, such as sped-up lyric audios of 'Visele'."
+   },
+   {
+    "text": "Share real, fan-filmed live and street moments rather than polished clips alone.",
+    "kind": "suggested",
+    "basis": "Sources say spontaneous fan-filmed live moments perform well on TikTok, as the Cosmos street duet showed."
+   },
+   {
+    "text": "Repost and engage with young fans who busk or cover her songs.",
+    "kind": "suggested",
+    "basis": "Sources say young fans busk and cover her songs and that joining them produced goodwill and viral reach."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Do not schedule meet-and-greets, creator shoots or fan visits right before her concerts.",
+    "kind": "rule",
+    "basis": "A source reports she protects her pre-concert private time and prefers to be alone or with her team."
+   },
+   {
+    "text": "Do not present folk and heritage material as a novelty costume or gimmick.",
+    "kind": "preference",
+    "basis": "Inferred from her deliberate turn to Romanian/Moldovan roots as identity; not an approved rule."
+   },
+   {
+    "text": "Do not push her sad songs into bleak or hopeless content.",
+    "kind": "preference",
+    "basis": "Inferred from the tone of her melancholic songs; not an approved rule."
+   },
+   {
+    "text": "Do not stage fake 'spontaneous' moments and pass them off as real.",
+    "kind": "suggested",
+    "basis": "Her proven TikTok format rests on authenticity, so staged spontaneity risks that trust."
+   },
+   {
+    "text": "Check her Vocea României dates before mentioning the show, as sources disagree.",
+    "kind": "suggested",
+    "basis": "Sources give her coaching end date as 2025 (Wikiwand) or 2026 (Wikipedia)."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Credit her as a songwriter, not only a singer, in captions and bios.",
+    "kind": "preference",
+    "basis": "Inferred from industry framing of her as a powerhouse songwriter; not an approved rule."
+   },
+   {
+    "text": "Get artist and label sign-off before publishing content that uses folk or heritage elements.",
+    "kind": "suggested",
+    "basis": "Folk material is tied to her identity, and the authenticity standard is only inferred, so it needs confirmation."
+   },
+   {
+    "text": "Have her in-house video team review creator briefs that borrow her visual style.",
+    "kind": "suggested",
+    "basis": "Sources say her long-standing in-house team makes her videos and visual storytelling is part of each release."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "Content moment",
+   "title": "Cosmos street duet",
+   "mechanism": "Organic breakout",
+   "summary": "Unplanned duet with busker, filmed by passers-by",
+   "strategy": "She joined a young street guitarist performing her songs in central Chișinău for a spontaneous duet, with no planned campaign.",
+   "content": "Fan-filmed video of the street duet, shared on TikTok.",
+   "performance": "The video went viral on TikTok and was covered by PRO TV.",
+   "ugc": "Passers-by filmed and posted the duet themselves.",
+   "reusable": "Show up for real fan performances of her songs and let the audience do the filming.",
+   "evidence": "documented",
+   "song": "Cosmos",
+   "photo": ""
+  },
+  {
+   "period": "Fan TikTok audios",
+   "title": "Visele sped-up audios",
+   "mechanism": "Fan-made audio",
+   "summary": "Fans turned the song into sped-up lyric audios",
+   "strategy": "Fans built TikTok content from her debut hit by making sped-up lyric versions of the song.",
+   "content": "",
+   "performance": "",
+   "ugc": "Fans made and shared sped-up lyric audios of 'Visele' on TikTok.",
+   "reusable": "Seed or welcome sped-up and lyric versions of a new song so creators can reuse it as sound.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "phone lyric video edit"
+  },
+  {
+   "period": "Folk-roots era",
+   "title": "Dudădu remixes",
+   "mechanism": "Big-name remixes",
+   "summary": "Folk-rooted track remixed by Steve Aoki and Tiësto",
+   "strategy": "A song from her turn to folk roots was remixed by Steve Aoki and Tiësto, carrying heritage material into dance music.",
+   "content": "",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Pair a heritage-rooted song with dance remixes to reach club and international audiences.",
+   "evidence": "reconstructed",
+   "song": null,
+   "photo": "DJ remix festival crowd"
+  },
+  {
+   "period": "Collaboration series",
+   "title": "The Motans duets",
+   "mechanism": "Repeat duet partnership",
+   "summary": "Recurring duets with The Motans, including a #1",
+   "strategy": "She released several songs with The Motans ('Cel mai bun DJ', 'POEM', 'Gata de zbor'), building a repeat partnership.",
+   "content": "",
+   "performance": "'POEM' reached #1 in Romania.",
+   "ugc": "",
+   "reusable": "Lean on a proven duet partner so both fan bases share and push the release.",
+   "evidence": "reconstructed",
+   "song": null,
+   "photo": "two singers studio duet"
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Authentic live moments",
+   "why": "It recurs in the Cosmos street duet and in sources describing young fans busking her songs."
+  },
+  {
+   "name": "Fan-made audio",
+   "why": "Fans made the Cosmos duet video and the sped-up 'Visele' audios themselves."
+  },
+  {
+   "name": "Collaborations and remixes",
+   "why": "It recurs in her repeat duets with The Motans and the Steve Aoki and Tiësto remixes of 'Dudădu'."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Busker and cover musicians",
+   "focus": "Street covers & duets",
+   "why": "Young fans already busk and cover her songs, and her Cosmos street duet showed this format spreads.",
+   "formats": [
+    "Street cover clip",
+    "Acoustic duet stitch",
+    "Guitar chord tutorial",
+    "Busking reaction video"
+   ],
+   "ugc": "Covers are easy to copy with a guitar and a phone, and fans already make them.",
+   "photo": "street guitarist filming phone"
+  },
+  {
+   "name": "Lyric and POV storytellers",
+   "focus": "Heartbreak POV edits",
+   "why": "Listeners treat her heartbreak songs as personal anthems, which fits creators who tell relationship stories over lyrics.",
+   "formats": [
+    "Lyric overlay edit",
+    "POV storytime",
+    "Sped-up audio edit",
+    "Text-on-screen confession"
+   ],
+   "ugc": "People already see their own stories in her lyrics and can add their own captions.",
+   "photo": "woman phone selfie emotional"
+  },
+  {
+   "name": "Folk and heritage creators",
+   "focus": "Traditions & folk dress",
+   "why": "Her turn to Romanian/Moldovan roots fits creators who show traditional dress, songs and customs with respect.",
+   "formats": [
+    "Traditional outfit reveal",
+    "Folk vocal duet",
+    "Village tradition explainer",
+    "Family heritage story"
+   ],
+   "ugc": "Heritage content invites people to share their own family and regional traditions.",
+   "photo": "woman traditional embroidered blouse"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "The Motans",
+   "relation": "Repeat collaborator",
+   "why": "They are her most commercially proven partner, with a #1 together in 'POEM', and their audience overlaps with hers.",
+   "song": null
+  },
+  {
+   "name": "Steve Aoki",
+   "relation": "Past remixer",
+   "why": "His remix of 'Dudădu' links her folk-rooted work to an international dance audience.",
+   "song": null
+  },
+  {
+   "name": "Tiësto",
+   "relation": "Past remixer",
+   "why": "His remix of 'Dudădu' gives a new song a route into global dance and DJ channels.",
+   "song": null
+  },
+  {
+   "name": "Goldcher",
+   "relation": "Past collaborator",
+   "why": "As a French DJ she has worked with, he can help carry a song into her French expansion.",
+   "song": null
+  },
+  {
+   "name": "Killa Fonic",
+   "relation": "Past collaborator",
+   "why": "Her rap collaborations with him can reach hip-hop listeners beyond her pop base.",
+   "song": null
+  },
+  {
+   "name": "Satoshi",
+   "relation": "Past live guest",
+   "why": "He has appeared at her live events, so he could join live or street-style content around a new song.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:28:11.872Z"
+}

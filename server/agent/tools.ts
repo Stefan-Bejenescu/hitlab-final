@@ -1,0 +1,362 @@
+// The Dots' tools. Each Dot gets the shared tools plus its own: Byte researches, Echo listens, Cut sees and edits.
+// Tools never write creative content themselves: they read, measure, check and file. The ideas come from the Dot.
+import { z } from "zod";
+import { db, board as getBoard, addItem, updateItem, linkItems, type Item, type Board } from "../store.ts";
+import { pack, search as kbSearch, get as kbGet, resolve, type Purpose } from "../knowledge/retrieve.ts";
+import { kb, addFact, upsertEntity, upsertSource, addRelation, now } from "../knowledge/db.ts";
+import { embedFacts } from "../knowledge/embed.ts";
+import { search as webSearch, read as webRead, quoteOnPage } from "../providers/web.ts";
+import { reach, songNow, searchSong, soundchartsOn } from "../providers/soundcharts.ts";
+import { analyzeSong, analyzeFootage, frameSheet, syncOffset, planEdit, render } from "../media.ts";
+import { emit } from "../events.ts";
+import { Block, withIds, describeIdea, IDEA_SIZE } from "./ideas.ts";
+import { Profile, writeProfile } from "../knowledge/audience.ts";
+import { audience as liveAudience } from "../knowledge/cards.ts";
+
+export type Dot = "echo" | "byte" | "cut";
+export interface Turn { board: string; dot: Dot; signal: AbortSignal; made: Set<string>; step: (text: string, ok?: boolean) => void }
+type Out = string | { text: string; image?: { data: string; mimeType: string } };
+interface Tool<S extends z.ZodObject<any> = z.ZodObject<any>> { name: string; description: string; input: S; dots: Dot[] | "all"; say: (a: z.infer<S>) => string; run: (t: Turn, a: z.infer<S>) => Promise<Out> }
+const tool = <S extends z.ZodObject<any>>(t: Tool<S>) => t as unknown as Tool;
+
+// ---- what is on a board, in words
+const fmtT = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+export function projectOf(b: Board) {
+  const song = (b.assets || []).map((k) => db.assets[k]).find((a) => a?.kind === "audio");
+  const artist = b.artist ? (kb().prepare("SELECT id, name FROM entity WHERE id=?").get(b.artist) as any) : null;
+  let songEntity: any = null;
+  if (song) { const title = song.name.replace(/^.*?\s[-–]\s/, "").trim(); songEntity = resolve(title, "song"); if (songEntity && artist && !kb().prepare("SELECT 1 FROM relation WHERE subject=? AND object=?").get(songEntity.id, artist.id)) songEntity = null; }
+  return { artist, song, songEntity };
+}
+export function describeCard(i: Item, full = false): string {
+  const a = i.a ? db.assets[i.a] : undefined, by = i.by ? ` (by ${i.by})` : "";
+  switch (i.t) {
+    case "artist": case "label": case "audience": return `${i.t} card${i.k ? ` for ${i.k}` : ""}`;
+    case "song": { const x = a?.analysis; return `song "${a?.name}" asset=${a?.id} ${a?.dur ? fmtT(a.dur) : ""}${x ? `, ${Math.round(x.bpm)} BPM, ${x.sections?.length} sections, best hook ${fmtT(x.hooks?.[0]?.start ?? 0)}` : ", not analysed yet"}`; }
+    case "part": return `snippet "${i.n}" of asset=${i.a} ${i.s?.toFixed(2)}–${i.e?.toFixed(2)} s${i.lp ? " (loops)" : ""}${i.kind ? `, ${i.kind}` : ""}${by}`;
+    case "idea": return `idea${by}${i.kind && i.kind !== "idea" ? ` [${i.kind}]` : ""} "${i.title || "Untitled"}": ${describeIdea(i, full)}${full && i.facts?.length ? `\nRests on: ${i.facts.join(", ")}` : ""}`;
+    case "note": { const t = (i.title ? `${i.title}\n` : "") + (i.text || ""); return `idea${by}${i.kind ? ` [${i.kind}]` : ""}: ${full ? t : t.slice(0, 220).replace(/\n/g, " / ")}${!full && t.length > 220 ? "…" : ""}`; }
+    case "vid": return `video "${a?.name}" asset=${a?.id} ${a?.dur ? a.dur.toFixed(1) + " s" : ""} ${a?.w ? `${a.w}x${a.h}` : ""}${i.note ? ` — ${full ? i.note : i.note.slice(0, 160)}` : ""}`;
+    case "img": return `image "${a?.name}" asset=${a?.id}${i.note ? ` — ${i.note.slice(0, 160)}` : ""}`;
+    case "edit": return `edit "${i.title}"${i.plan ? `: ${i.plan.clips.length} clips, ${i.plan.duration.toFixed(1)} s from ${i.plan.start.toFixed(1)} s of the song` : ""}${i.output ? `, rendered as asset=${i.output}` : ", not rendered"}`;
+    default: return i.t;
+  }
+}
+export function describeBoard(b: Board) {
+  const items = b.items.filter((i) => i.t !== "link"), name = (id: string) => b.items.find((i) => i.id === id);
+  const lines = items.map((i) => `[${i.id}] ${describeCard(i)}`);
+  const links = b.items.filter((i) => i.t === "link" && name(i.from) && name(i.to)).map((l) => `${l.from} —${l.n || "links"}→ ${l.to}`);
+  return `${lines.join("\n")}${links.length ? `\nLinks:\n${links.join("\n")}` : ""}`;
+}
+const cardSize = (title: string, text: string) => ({ w: 280, h: Math.min(460, Math.max(130, 64 + Math.ceil(((title ? title.length + 40 : 0) + text.length) / 34) * 20)) });
+const asset = (id: string, kinds: string[]) => { const a = db.assets[id]; if (!a) throw new Error(`There is no asset ${id}. Use board_read to see asset ids.`); if (!kinds.includes(a.kind)) throw new Error(`${a.name} is ${a.kind}, not ${kinds.join(" or ")}.`); return a; };
+const cardOrAsset = (b: Board, id: string) => b.items.find((i) => i.id === id)?.a ?? id;
+
+export const TOOLS: Tool[] = [
+  // ---- shared: the knowledge base
+  tool({
+    name: "kb_pack", dots: "all", say: (a) => `Reading what we know${a.entity ? ` about ${a.entity}` : ""}`,
+    description: "Everything the knowledge base knows about one entity for one job: overview, brand rules (always respect them), audiences, songs, and facts by topic with their basis. Without entity it packs this project's artist (and the song, if known). Read it before proposing anything.",
+    input: z.object({ entity: z.string().optional().describe("Entity id such as artist:inna or song:inna/morenito. Default: this project's artist."), purpose: z.enum(["ideation", "research", "overview"]).optional() }),
+    async run(t, a) {
+      const p = projectOf(getBoard(t.board)), id = a.entity || p.artist?.id; if (!id) return "This board has no artist. Use kb_search to find entities.";
+      const main = pack(id, (a.purpose ?? "ideation") as Purpose, a.entity ? 5000 : 6000);
+      return !a.entity && p.songEntity ? `${main}\n\n${pack(p.songEntity.id, "ideation", 1500)}` : main;
+    },
+  }),
+  tool({
+    name: "kb_search", dots: "all", say: (a) => `Searching the knowledge base: ${a.query}`,
+    description: "Ranked search over everything researched: facts, artists, songs, campaigns, creators, posts and content formats. Search with the words a source would use. Filter by type (artist, song, campaign, creator, post, format, audience) or by entity (its facts and what links to it).",
+    input: z.object({ query: z.string().min(2), type: z.string().optional(), entity: z.string().optional(), limit: z.number().int().min(1).max(30).optional() }),
+    async run(_t, a) {
+      const hits = await kbSearch(a.query, a);
+      if (!hits.length) return `Nothing found for "${a.query}". Try other words, or research it (Byte).`;
+      return hits.map((x) => `${x.kind === "fact" ? `{${x.id}}` : `{${x.id}}`} ${x.name} (${x.type})${x.topic ? ` · ${x.topic}` : ""}${x.basis && x.basis !== "sourced" ? ` [${x.basis}]` : ""}: ${x.text.slice(0, 300)}${x.source ? ` <${x.source}>` : ""}`).join("\n");
+    },
+  }),
+  tool({
+    name: "kb_get", dots: "all", say: (a) => `Opening ${a.id}`,
+    description: "One entity in full (its facts by topic, relations, ids, open questions), or one fact (f123) with the facts that support it.",
+    input: z.object({ id: z.string() }),
+    async run(_t, a) {
+      const g: any = kbGet(a.id); if (!g) return `There is no ${a.id}.`;
+      if (g.fact) return JSON.stringify(g);
+      const topics = Object.entries(g.topics as Record<string, any[]>).map(([k, l]) => `## ${k}\n${l.slice(0, 12).map((f) => `- ${f.text}${f.basis !== "sourced" ? ` [${f.basis}]` : ""} {f${f.id}}`).join("\n")}${l.length > 12 ? `\n(+${l.length - 12} more)` : ""}`).join("\n");
+      return `# ${g.name} (${g.type}) {${g.id}}\n${g.summary ?? ""}\n${topics}\n## Relations\n${g.relations.slice(0, 40).map((r: any) => `${r.dir === "out" ? "→" : "←"} ${r.predicate} ${r.name} {${r.id}}`).join("\n")}${g.questions.length ? `\n## Not known yet\n${g.questions.map((q: string) => "- " + q).join("\n")}` : ""}`;
+    },
+  }),
+  // ---- shared: the board
+  tool({
+    name: "board_read", dots: "all", say: () => "Looking at the board",
+    description: "Every card on this board with its id, kind and content, and the links between cards. Card ids are in [brackets]; asset ids are asset=…",
+    input: z.object({ card: z.string().optional().describe("One card id to read in full.") }),
+    async run(t, a) {
+      const b = getBoard(t.board);
+      if (a.card) { const i = b.items.find((x) => x.id === a.card); return i ? `[${i.id}] ${describeCard(i, true)}${i.facts?.length ? `\nRests on: ${i.facts.join(", ")}` : ""}` : `There is no card ${a.card}.`; }
+      return describeBoard(b) || "The board is empty.";
+    },
+  }),
+  tool({
+    name: "card_create", dots: "all", say: (a) => `Writing a card: ${a.title}`,
+    description: "Puts a plain note card on the board (an insight, an opportunity summary, a research finding). For content ideas use idea_create instead. Title: a short name. Text: the content, plain lines (use '- ' for lists). facts: the knowledge-base fact ids it rests on (f123). near / link_to: a card id to place it beside and connect it to.",
+    input: z.object({
+      title: z.string().min(2).max(90), text: z.string().min(10).max(4000),
+      kind: z.enum(["insight", "opportunity", "note"]).optional(),
+      facts: z.array(z.string().regex(/^f\d+$/)).max(20).optional(),
+      near: z.string().optional(), link_to: z.string().optional(), link_label: z.string().max(30).optional(),
+    }),
+    async run(t, a) {
+      const b = getBoard(t.board), target = a.link_to || a.near;
+      if (target && !b.items.some((i) => i.id === target)) throw new Error(`There is no card ${target} on this board.`);
+      const unknown = (a.facts ?? []).filter((f) => !kb().prepare("SELECT 1 FROM fact WHERE id=?").get(Number(f.slice(1))));
+      if (unknown.length) throw new Error(`These fact ids do not exist: ${unknown.join(", ")}. Cite only ids you read.`);
+      const it = addItem(t.board, { t: "note", title: a.title, text: a.text, kind: a.kind ?? "note", facts: a.facts, ...cardSize(a.title, a.text) }, t.dot, target);
+      if (a.link_to) linkItems(t.board, a.link_to, it.id, a.link_label || ({ opportunity: "opportunity", script: "becomes", shots: "shoot", idea: "inspires" } as any)[a.kind ?? "idea"] || "inspires", t.dot);
+      t.made.add(it.id); return `Card ${it.id} is on the board.`;
+    },
+  }),
+
+  tool({
+    name: "idea_create", dots: "all", say: (a) => `Writing an idea: ${a.title}`,
+    description: "Puts one content idea on the board as an Idea card (a notebook the team can open, edit and develop). Fill the pitch fully: hook, mechanic, the song moment with times, why it fits this artist's audience (with facts), who seeds it, friction. song_start/song_end (seconds) attach the song stretch so it can be played on the card. facts: the fact ids it rests on (f123). Add extra blocks (format, script, shots, checklist, reference) only when you have them. Ideas are laid out in a grid automatically; link_to connects it to a card (a snippet, an opportunity).",
+    input: z.object({
+      title: z.string().min(2).max(80), summary: z.string().min(10).max(600).describe("One or two sentences a person reads first."),
+      hook: z.string().min(5).max(400), mechanic: z.string().min(5).max(400), why: z.string().max(600), seeding: z.string().max(400).optional(),
+      friction: z.enum(["low", "medium", "high"]), friction_note: z.string().max(300).optional(),
+      song_start: z.number().min(0).optional(), song_end: z.number().optional(), moment_label: z.string().max(60).optional(),
+      kind: z.enum(["idea", "opportunity"]).optional(), tags: z.array(z.string().max(30)).max(6).optional(),
+      facts: z.array(z.string().regex(/^f\d+$/)).max(20).optional(), blocks: z.array(Block).max(8).optional(),
+      link_to: z.string().optional(), link_label: z.string().max(30).optional(),
+    }),
+    async run(t, a) {
+      const b = getBoard(t.board);
+      if (a.link_to && !b.items.some((i) => i.id === a.link_to)) throw new Error(`There is no card ${a.link_to} on this board.`);
+      const unknown = (a.facts ?? []).filter((f) => !kb().prepare("SELECT 1 FROM fact WHERE id=?").get(Number(f.slice(1))));
+      if (unknown.length) throw new Error(`These fact ids do not exist: ${unknown.join(", ")}. Cite only ids you read.`);
+      const song = projectOf(b).song, blocks: any[] = [{ type: "text", style: "lead", text: a.summary }];
+      if (a.song_start != null && a.song_end != null) {
+        if (!song) throw new Error("There is no song on this board to take a moment from.");
+        if (!(a.song_end - a.song_start >= 0.5) || (song.dur && a.song_end > song.dur + 0.05)) throw new Error(`song_start/song_end must be a stretch inside the song (0–${song.dur?.toFixed(1)} s).`);
+        blocks.push({ type: "snippet", asset: song.id, start: +a.song_start.toFixed(2), end: +a.song_end.toFixed(2), label: a.moment_label });
+      }
+      blocks.push({ type: "pitch", hook: a.hook, mechanic: a.mechanic, moment: a.song_start != null ? `${a.song_start.toFixed(1)}–${a.song_end?.toFixed(1)} s${a.moment_label ? ` · ${a.moment_label}` : ""}` : undefined, why: a.why, seeding: a.seeding, friction: a.friction, frictionNote: a.friction_note });
+      blocks.push(...(a.blocks ?? []));
+      const it = addItem(t.board, { t: "idea", title: a.title, kind: a.kind ?? "idea", tags: a.tags, facts: a.facts, blocks: withIds(blocks), ...IDEA_SIZE }, t.dot, a.link_to, "ideas");
+      if (a.link_to) linkItems(t.board, a.link_to, it.id, a.link_label || "inspires", t.dot);
+      t.made.add(it.id); return `Idea ${it.id} is on the board.`;
+    },
+  }),
+  tool({
+    name: "idea_update", dots: "all", say: () => "Developing an idea",
+    description: "Develops an Idea card: rename it, add blocks (a format, a timed script, a shot list, a checklist, references), replace a block by its id, or remove one. Read the idea first with board_read(card) to see its block ids. Never remove what a person wrote unless asked.",
+    input: z.object({ id: z.string(), title: z.string().max(80).optional(), add: z.array(Block).max(6).optional(), replace: z.object({ block: z.string(), with: Block }).optional(), remove: z.string().optional(), facts: z.array(z.string().regex(/^f\d+$/)).max(20).optional() }),
+    async run(t, a) {
+      const b = getBoard(t.board), i = b.items.find((x) => x.id === a.id); if (!i || i.t !== "idea") throw new Error(`${a.id} is not an Idea card. Use board_read to find one.`);
+      const blocks = [...(i.blocks ?? [])];
+      if (a.replace) { const k = blocks.findIndex((x: any) => x.id === a.replace!.block); if (k < 0) throw new Error(`The idea has no block ${a.replace.block}.`); blocks[k] = { ...a.replace.with, id: a.replace.block }; }
+      if (a.remove) { const k = blocks.findIndex((x: any) => x.id === a.remove); if (k < 0) throw new Error(`The idea has no block ${a.remove}.`); blocks.splice(k, 1); }
+      if (a.add) blocks.push(...withIds(a.add as any));
+      const patch: any = { blocks }; if (a.title) patch.title = a.title; if (a.facts) patch.facts = [...new Set([...(i.facts ?? []), ...a.facts])];
+      updateItem(t.board, a.id, patch, t.dot); t.made.add(a.id);
+      return `Updated ${a.id}: ${blocks.length} blocks (${blocks.map((x: any) => `${x.id}:${x.type}`).join(", ")}).`;
+    },
+  }),
+  tool({
+    name: "audience_write", dots: ["byte"], say: () => "Writing the audience segments",
+    description: "Saves the artist's Audience DNA segments (shown on the Audience card): 5 to 10 segments, at least one core, then adjacent and potential ones. Each says who they are (demographics, only as far as facts support), what they care about (psychographics), how they use platforms (digitalBehaviour), what content they engage with, and what makes them adopt a song, as listeners (consumers) and as creators. Every segment cites the fact ids it rests on. Never put numbers in that are not in a fact. Replaces the previous segments.",
+    input: Profile,
+    async run(t, a) {
+      const artist = projectOf(getBoard(t.board)).artist; if (!artist) throw new Error("This board has no artist.");
+      writeProfile(artist.id, a, t.dot); emit({ type: "audience.changed", entity: artist.id });
+      return `Saved ${a.segments.length} segments for ${artist.name}: ${a.segments.map((s) => `${s.name} (${s.type})`).join("; ")}.`;
+    },
+  }),
+  tool({
+    name: "card_update", dots: "all", say: () => "Updating a card",
+    description: "Rewrites an idea card's title or text, a snippet's name, or a video/image card's note (what is in it). Only change what was asked; never empty a person's card.",
+    input: z.object({ id: z.string(), title: z.string().max(90).optional(), text: z.string().max(4000).optional(), note: z.string().max(1200).optional(), name: z.string().max(60).optional() }),
+    async run(t, a) {
+      const b = getBoard(t.board), i = b.items.find((x) => x.id === a.id); if (!i) throw new Error(`There is no card ${a.id}.`);
+      const patch: Record<string, any> = {};
+      if (i.t === "note") { if (a.title != null) patch.title = a.title; if (a.text != null) { if (!a.text.trim()) throw new Error("Refusing to empty a card."); patch.text = a.text; } Object.assign(patch, cardSize(patch.title ?? i.title ?? "", patch.text ?? i.text ?? "")); patch.h = Math.max(i.h, patch.h); patch.w = i.w; }
+      else if (i.t === "part" && a.name) patch.n = a.name;
+      else if ((i.t === "vid" || i.t === "img") && a.note) patch.note = a.note;
+      else throw new Error(`Nothing to change on a ${i.t} card with those fields.`);
+      updateItem(t.board, a.id, patch, t.dot); t.made.add(a.id); return `Updated ${a.id}.`;
+    },
+  }),
+  tool({
+    name: "card_link", dots: "all", say: () => "Connecting cards",
+    description: "Draws a labelled arrow from one card to another (e.g. idea → script 'becomes', song → snippet 'excerpt').",
+    input: z.object({ from: z.string(), to: z.string(), label: z.string().max(30) }),
+    async run(t, a) { const l = linkItems(t.board, a.from, a.to, a.label, t.dot); return l ? "Linked." : "Already linked."; },
+  }),
+
+  // ---- Byte: research and live numbers
+  tool({
+    name: "web_search", dots: ["byte"], say: (a) => `Searching the web: ${a.queries[0]}`,
+    description: "Searches the web (Tavily) for up to 5 queries at once and returns pages with snippets. Write specific queries in the language the sources use (Romanian, Spanish …). Then read promising pages with web_read and file what you learn with kb_add_facts.",
+    input: z.object({ queries: z.array(z.string().min(3)).min(1).max(5), recent_days: z.number().int().min(1).max(365).optional().describe("Only news from the last N days.") }),
+    async run(t, a) {
+      const r = await webSearch(a.queries, { days: a.recent_days, signal: t.signal });
+      kb().prepare("INSERT INTO research_run(entity, question, queries, pages, added, ran_at) VALUES(?,?,?,?,?,?)").run(projectOf(getBoard(t.board)).artist?.id ?? null, a.queries[0], JSON.stringify(a.queries), r.length, 0, now());
+      return r.length ? r.map((x, k) => `${k + 1}. ${x.title} <${x.url}>${x.published ? ` (${x.published.slice(0, 10)})` : ""}\n   ${x.snippet.replace(/\s+/g, " ")}`).join("\n") : "No results.";
+    },
+  }),
+  tool({
+    name: "web_read", dots: ["byte"], say: (a) => `Reading ${new URL(a.url).hostname}`,
+    description: "The readable text of one web page (first 12,000 characters, or a window around `find`).",
+    input: z.object({ url: z.string().url(), find: z.string().optional().describe("A phrase to centre the excerpt on.") }),
+    async run(t, a) {
+      const p = await webRead(a.url, t.signal); let text = p.text.replace(/\n{3,}/g, "\n\n");
+      if (a.find) { const k = text.toLowerCase().indexOf(a.find.toLowerCase()); if (k > 0) text = text.slice(Math.max(0, k - 4000), k + 8000); }
+      return `# ${p.title}\n<${p.url}>\n${text.slice(0, 12000)}${text.length > 12000 ? "\n…(cut)" : ""}`;
+    },
+  }),
+  tool({
+    name: "kb_add_facts", dots: ["byte"], say: (a) => `Filing ${a.facts.length} facts`,
+    description: "Files what research found, so every Dot can reuse it later. One plain sentence per fact. A sourced fact needs the page url and a verbatim quote from it (checked against the page; a quote that is not on the page is refused). Use basis 'inferred' for your own reading of sources (no quote needed, filed as unconfirmed). entity: an existing id, or new_entity to create one (creator, format, campaign, post …).",
+    input: z.object({
+      entity: z.string().optional(),
+      new_entity: z.object({ id: z.string().regex(/^[a-z]+:[a-z0-9:/._-]+$/), type: z.string(), name: z.string(), summary: z.string().optional() }).optional(),
+      facts: z.array(z.object({ text: z.string().min(12).max(600), topic: z.string().min(2).max(40), basis: z.enum(["sourced", "inferred"]), url: z.string().url().optional(), quote: z.string().max(500).optional(), period: z.string().max(20).optional() })).min(1).max(20),
+      relate: z.array(z.object({ predicate: z.string().regex(/^[A-Z_]+$/), object: z.string() })).max(10).optional(),
+    }),
+    async run(t, a) {
+      let id = a.entity;
+      if (a.new_entity) { upsertEntity(a.new_entity); id = a.new_entity.id; }
+      if (!id || !kb().prepare("SELECT 1 FROM entity WHERE id=?").get(id)) throw new Error(`Unknown entity ${id ?? "(none)"}. Give an existing id or new_entity.`);
+      const out: string[] = [], added: number[] = [];
+      for (const f of a.facts) {
+        if (f.basis === "sourced") {
+          if (!f.url || !f.quote) { out.push(`refused "${f.text.slice(0, 50)}…": a sourced fact needs url and quote`); continue; }
+          if (!(await quoteOnPage(f.url, f.quote, t.signal))) { out.push(`refused "${f.text.slice(0, 50)}…": the quote is not on ${f.url}`); continue; }
+        }
+        const src = f.url ? upsertSource({ url: f.url }) : null;
+        const r = addFact({ entity: id, topic: f.topic.toLowerCase().replace(/\s+/g, "_"), text: f.text, basis: f.basis, source: src, quote: f.quote ?? null, period: f.period ?? null, status: f.basis === "sourced" ? "approved" : "proposed", made_by: t.dot });
+        out.push(r.added ? `filed f${r.id}` : `already known f${r.id}`); if (r.added) added.push(r.id);
+      }
+      for (const r of a.relate ?? []) { if (kb().prepare("SELECT 1 FROM entity WHERE id=?").get(r.object)) addRelation(id, r.predicate, r.object, "sourced"); }
+      if (added.length) { embedFacts(added).catch(() => {}); kb().prepare("UPDATE research_run SET added = added + ? WHERE id = (SELECT max(id) FROM research_run)").run(added.length); emit({ type: "kb.changed", entity: id }); }
+      return out.join("\n");
+    },
+  }),
+  tool({
+    name: "market_live", dots: ["byte"], say: () => "Reading live numbers",
+    description: "Live numbers from Soundcharts, read now and not stored: the artist's followers and listeners against four weeks ago, the song's streams, TikTok videos and Shazams, and (audience) who follows the artist on Instagram, TikTok and YouTube: ages, gender, countries, cities, interests, engagement. Quote them with 'Source: Soundcharts', the platform and the period; never add platforms together.",
+    input: z.object({ song: z.boolean().optional().describe("Also look up this project's song."), audience: z.boolean().optional().describe("Also read the follower demographics per platform.") }),
+    async run(t, a) {
+      if (!soundchartsOn()) return "Soundcharts is not set up, so there are no live numbers.";
+      const p = projectOf(getBoard(t.board)), uuid = p.artist && (kb().prepare("SELECT value FROM ext_id WHERE entity=? AND provider='soundcharts'").get(p.artist.id) as any)?.value;
+      const out: any = {}; if (uuid) out.artist = await reach(uuid);
+      if (a.song && p.song) { const hit = (await searchSong(`${p.song.name}`))[0]; if (hit) out.song = { ...hit, ...(await songNow(hit.uuid)) }; }
+      if (a.audience && p.artist) {
+        const L = (await liveAudience(p.artist.id) as any)?.live, top = (l: any[] | undefined, k: string) => (l ?? []).slice(0, 6).map((x) => `${x[k]} ${x.share}%`).join(", ");
+        if (L) out.audience = { period: L.period, platforms: Object.fromEntries(Object.entries<any>(L.platforms).filter(([, x]) => x && !x.error).map(([k, x]) => [k, { followers: x.followers, engagementRate: x.engagementRate, ages: top(x.ages, "age"), gender: top(x.genders, "gender"), countries: top(x.countries, "country"), cities: top(x.cities, "city"), interests: (x.interests ?? []).slice(0, 8).join(", ") }])) };
+      }
+      return JSON.stringify(out);
+    },
+  }),
+
+  // ---- Echo: the song
+  tool({
+    name: "song_analysis", dots: ["echo", "byte", "cut"], say: () => "Listening to the song",
+    description: "Measures the song: tempo, sections with energy, drops, build-ups and the strongest 8-bar hook windows, with times in seconds. Measured by software (librosa), so the numbers are facts; what they mean is yours to say.",
+    input: z.object({ song: z.string().optional().describe("Song card id or audio asset id. Default: the project's song.") }),
+    async run(t, a) {
+      const b = getBoard(t.board), id = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!id) throw new Error("There is no song on this board.");
+      const s = asset(id, ["audio"]), x = await analyzeSong(s, t.signal);
+      return JSON.stringify({ asset: s.id, name: s.name, bpm: x.bpm, duration: x.duration, sections: x.sections.map((q: any) => ({ label: q.label, start: q.start, end: q.end, energy: q.energy })), drops: x.drops, buildups: x.buildups, hooks: x.hooks, barSeconds: +(240 / x.bpm).toFixed(3), method: x.method });
+    },
+  }),
+  tool({
+    name: "snippet_cut", dots: ["echo"], say: (a) => `Cutting “${a.name}”`,
+    description: "Marks a stretch of the song as a snippet card the team can play, loop and use. Cut on bar lines from song_analysis. kind: hook, loop, transition, drop, intro, outro, vocal.",
+    input: z.object({ song: z.string().optional(), start: z.number().min(0), end: z.number(), name: z.string().min(2).max(50), kind: z.enum(["hook", "loop", "transition", "drop", "intro", "outro", "vocal"]), loop: z.boolean().optional(), why: z.string().max(300).optional() }),
+    async run(t, a) {
+      const b = getBoard(t.board), id = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!id) throw new Error("There is no song on this board.");
+      const s = asset(id, ["audio"]); if (a.end - a.start < 0.5) throw new Error("A snippet must be at least half a second."); if (s.dur && a.end > s.dur + 0.05) throw new Error(`The song is ${s.dur.toFixed(2)} s long.`);
+      const songCard = b.items.find((i) => i.t === "song" && i.a === s.id);
+      const it = addItem(t.board, { t: "part", a: s.id, s: +a.start.toFixed(3), e: +a.end.toFixed(3), n: a.name, kind: a.kind, lp: a.loop ? 1 : 0, why: a.why, w: 300, h: 148 }, t.dot, songCard?.id);
+      if (songCard) linkItems(t.board, songCard.id, it.id, a.kind, t.dot);
+      t.made.add(it.id); return `Snippet ${it.id} (${a.start.toFixed(2)}–${a.end.toFixed(2)} s) is on the board.`;
+    },
+  }),
+
+  // ---- Cut: footage and edits
+  tool({
+    name: "footage_look", dots: ["cut"], say: () => "Looking at the footage",
+    description: "Shows you a video (8 frames across it, with timestamps) or an image, plus measured shots, motion, camera movement, light and sharpness. Describe what you see with card_update(note) on the video card.",
+    input: z.object({ asset: z.string().describe("Video/image card id or asset id.") }),
+    async run(t, a) {
+      const b = getBoard(t.board), x = asset(cardOrAsset(b, a.asset), ["video", "image"]);
+      const sheet = await frameSheet(x, 8, t.signal);
+      let measured: any = null; if (x.kind === "video") measured = await analyzeFootage(x, t.signal).catch((e) => ({ error: e.message }));
+      return { text: JSON.stringify({ asset: x.id, name: x.name, kind: x.kind, duration: x.dur, size: x.w ? `${x.w}x${x.h}` : undefined, frameTimes: sheet.times, measured }), image: { data: sheet.jpeg.toString("base64"), mimeType: "image/jpeg" } };
+    },
+  }),
+  tool({
+    name: "sync_find", dots: ["cut"], say: () => "Matching the take to the song",
+    description: "Finds where in the song a take filmed to playback starts, from the take's own audio. offset = seconds into the song at the video's first frame; null when unclear.",
+    input: z.object({ video: z.string(), song: z.string().optional() }),
+    async run(t, a) {
+      const b = getBoard(t.board), v = asset(cardOrAsset(b, a.video), ["video"]), sid = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!sid) throw new Error("There is no song on this board.");
+      return JSON.stringify(await syncOffset(asset(sid, ["audio"]), v, t.signal));
+    },
+  }),
+  tool({
+    name: "edit_build", dots: ["cut"], say: (a) => `Building the edit “${a.title}”`,
+    description: "Lays out a cut list as an edit card: clips (video or image assets with in/out seconds) placed end to end over the song from `start`. Cut on beats (song_analysis gives barSeconds). Checked against the files; fix and retry on errors. Render it with render_edit.",
+    input: z.object({ title: z.string().min(2).max(80), song: z.string().optional(), start: z.number().min(0), aspect: z.enum(["9:16", "1:1", "16:9"]).optional(), clips: z.array(z.object({ asset: z.string(), in: z.number().min(0), out: z.number(), note: z.string().max(120).optional() })).min(1).max(40), idea: z.string().optional().describe("The idea card this edit makes.") }),
+    async run(t, a) {
+      const b = getBoard(t.board), sid = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!sid) throw new Error("There is no song on this board.");
+      const plan = planEdit({ song: sid, start: a.start, aspect: a.aspect, clips: a.clips.map((c) => ({ ...c, asset: cardOrAsset(b, c.asset) })) });
+      const it = addItem(t.board, { t: "edit", title: a.title, plan, w: 300, h: 330 }, t.dot, a.idea);
+      if (a.idea && b.items.some((i) => i.id === a.idea)) linkItems(t.board, a.idea, it.id, "becomes", t.dot);
+      t.made.add(it.id); return `Edit card ${it.id}: ${plan.clips.length} clips, ${plan.duration.toFixed(2)} s.`;
+    },
+  }),
+  tool({
+    name: "render_edit", dots: ["cut"], say: () => "Rendering the video",
+    description: "Renders an edit card to an MP4 (1080p, song underneath) and shows it on the card. Takes a while for long edits.",
+    input: z.object({ card: z.string() }),
+    async run(t, a) { const it = await renderCard(t.board, a.card, t.dot, t.signal); return `Rendered asset ${it.output} (${db.assets[it.output]?.dur?.toFixed(1)} s).`; },
+  }),
+];
+
+/** Renders an edit card; used by Cut and by the Render button. */
+export async function renderCard(boardId: string, cardId: string, by: string, signal?: AbortSignal) {
+  const b = getBoard(boardId), i = b.items.find((x) => x.id === cardId); if (!i || i.t !== "edit" || !i.plan) throw new Error("That is not an edit card.");
+  updateItem(boardId, cardId, { status: "rendering", error: null }, by);
+  try {
+    const a = await render(i.plan, i.title || "Edit", signal);
+    if (!b.assets.includes(a.id)) b.assets.push(a.id);
+    return updateItem(boardId, cardId, { status: "done", output: a.id }, by);
+  } catch (e: any) { updateItem(boardId, cardId, { status: "failed", error: `Render failed: ${e.message}` }, by); throw e; }
+}
+
+export const toolsFor = (dot: Dot) => TOOLS.filter((t) => t.dots === "all" || t.dots.includes(dot));
+function clean(s: any): any {
+  if (Array.isArray(s)) return s.map(clean);
+  if (!s || typeof s !== "object") return s;
+  const o: any = {}; for (const [k, v] of Object.entries(s)) { if (k === "$schema" || k === "propertyNames" || k === "format") continue; o[k] = clean(v); } return o;
+}
+export const mcpTools = (dot: Dot) => toolsFor(dot).map((t) => ({ name: t.name, description: t.description, inputSchema: clean(z.toJSONSchema(t.input)) }));
+
+/** Runs one tool call for a turn. Errors go back to the model as tool errors so it can correct itself. */
+export async function callTool(t: Turn, name: string, args: unknown) {
+  const def = toolsFor(t.dot).find((x) => x.name === name);
+  if (!def) return { content: [{ type: "text", text: `${name} is not one of your tools.` }], isError: true };
+  const parsed = def.input.safeParse(args ?? {});
+  if (!parsed.success) return { content: [{ type: "text", text: `Invalid input: ${parsed.error.issues.map((i) => `${i.path.join(".") || "input"}: ${i.message}`).join("; ")}` }], isError: true };
+  t.step(def.say(parsed.data));
+  try {
+    const out = await def.run(t, parsed.data);
+    if (typeof out === "string") return { content: [{ type: "text", text: out.slice(0, 60000) }] };
+    return { content: [{ type: "text", text: out.text.slice(0, 60000) }, ...(out.image ? [{ type: "image", data: out.image.data, mimeType: out.image.mimeType }] : [])] };
+  } catch (e: any) {
+    if (t.signal.aborted) throw e;
+    t.step(`${def.say(parsed.data)}: ${String(e.message).slice(0, 120)}`, false);
+    return { content: [{ type: "text", text: String(e?.message ?? e).slice(0, 2000) }], isError: true };
+  }
+}

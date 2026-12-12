@@ -1,0 +1,225 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Anchor every visual asset on the hood, sunglasses and painted makeup mask.",
+    "kind": "rule",
+    "basis": "A source describes the signature look as instantly recognisable and says it should anchor every visual asset."
+   },
+   {
+    "text": "Seed remixes and sped-up edits of the song alongside the original.",
+    "kind": "suggested",
+    "basis": "The Midi Culture remix of Sub pielea mea is the most-streamed track on the Spotify profile, and fans already make sped-up edits."
+   },
+   {
+    "text": "Invite fans to recreate the makeup mask as a beauty or comedy look.",
+    "kind": "suggested",
+    "basis": "Fans already recreate the makeup mask as a beauty or comedy trend."
+   },
+   {
+    "text": "Point creators at the lyrics as the hook to react to, quote and interpret.",
+    "kind": "suggested",
+    "basis": "Sources say anonymity pushes fans to engage with the lyrics rather than idolize the members."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Never show or hint at a member's unmasked face in any public content.",
+    "kind": "rule",
+    "basis": "A source reports that every public appearance keeps the disguise and unmasked moments stay private."
+   },
+   {
+    "text": "Keep the focus on the music, not on members' personal identities.",
+    "kind": "rule",
+    "basis": "A source reports this as part of the project's deliberate anonymity policy."
+   },
+   {
+    "text": "Do not make or boost content speculating about members' relatives or private lives.",
+    "kind": "suggested",
+    "basis": "Curiosity content such as searches about the singer's sister exists, and promoting it would cut against the music-first anonymity rule."
+   },
+   {
+    "text": "Avoid generic, conformist pop framing in copy and creative.",
+    "kind": "preference",
+    "basis": "Inferred from the label's official line calling the project one of the most nonconformist in the music industry."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Refer to the singer only as 'Sergiu' or as Carla's Dreams, never by names from third-party wikis.",
+    "kind": "preference",
+    "basis": "Inferred from the anonymity policy; not an approved rule."
+   },
+   {
+    "text": "Do not produce behind-the-scenes footage or photos that could show unmasked faces.",
+    "kind": "preference",
+    "basis": "Inferred from the disguise protocol; not an approved rule."
+   },
+   {
+    "text": "Get label sign-off before publishing any creator asset that features the singer or the members.",
+    "kind": "suggested",
+    "basis": "The facts name no approver, so a label check is recommended to protect the disguise protocol."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "2016",
+   "title": "Sub pielea mea #Eroina",
+   "mechanism": "Remix-led expansion",
+   "summary": "Hashtag-titled single plus same-year Midi Culture remix",
+   "strategy": "The single was released as 'Sub Pielea Mea | #Eroina', and a Midi Culture remix came out the same year to push it beyond Romania.",
+   "content": "The original single and the Midi Culture remix, distributed through streaming, radio and Shazam discovery.",
+   "performance": "The song reached #11 on Shazam worldwide, found success in Ukraine, Russia, Poland and France, and the remix has about 19M Spotify streams.",
+   "ugc": "Russian-speaking fans keep the 2016–2019 hits alive through nostalgia playlists and dance videos.",
+   "reusable": "Pair a new single with a remix and a hashtag title to give it a second, more international entry point.",
+   "evidence": "reconstructed",
+   "song": "Sub Pielea Mea",
+   "photo": ""
+  },
+  {
+   "period": "Ongoing fan trend",
+   "title": "Makeup mask recreations",
+   "mechanism": "Visual UGC hook",
+   "summary": "Fans copy the painted mask as beauty or comedy",
+   "strategy": "The signature hood, sunglasses and makeup mask give fans a look that is easy to copy without needing to know who the singer is.",
+   "content": "",
+   "performance": "",
+   "ugc": "Fans recreate the makeup mask as a beauty or comedy trend.",
+   "reusable": "Build a song launch around a mask-recreation prompt that fans can film in front of a mirror.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "face paint makeup mirror"
+  },
+  {
+   "period": "2016–2018 archive",
+   "title": "X Factor jury clips",
+   "mechanism": "Archive repurposing",
+   "summary": "Old masked-juror TV moments recirculating on TikTok",
+   "strategy": "The masked singer served as a juror on X Factor, The Four and SuperStar România, building family-TV recognition while staying masked.",
+   "content": "Talent-show jury clips from X Factor.",
+   "performance": "Old X Factor jury clips keep circulating on TikTok.",
+   "ugc": "",
+   "reusable": "Cut short clips from the talent-show archive and use them as a familiar, masked face to lead into a new song.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "talent show judges panel"
+  },
+  {
+   "period": "2019, about 200 days",
+   "title": "Nocturn story series",
+   "mechanism": "Serialized storytelling",
+   "summary": "Six characters, six stories across linked night-shot videos",
+   "strategy": "The Nocturn era told 6 stories through 6 characters over about 200 days, across 13 songs plus testimonials, in linked videos directed by Roman Burlacă and all shot at night.",
+   "content": "A run of linked, cinematic night-time music videos plus testimonials.",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Release a song as one chapter in a recurring story so each short-form post feeds into the next.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "city street at night"
+  },
+  {
+   "period": "Ongoing fan activity",
+   "title": "Covers and sped-up edits",
+   "mechanism": "Fan-made versions",
+   "summary": "Fans post guitar covers and sped-up song edits",
+   "strategy": "The catalogue's hooks are simple enough for fans to rework themselves on guitar or as sped-up edits.",
+   "content": "",
+   "performance": "",
+   "ugc": "Fans actively make guitar covers and sped-up edits of the songs.",
+   "reusable": "Supply a stems-free sped-up version and chord sheet at launch so cover and edit creators can start quickly.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "acoustic guitar cover phone"
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Remix versions",
+   "why": "Remixes and sped-up edits recur in the Sub pielea mea #Eroina breakout and in ongoing fan edits."
+  },
+  {
+   "name": "Mask as hook",
+   "why": "The masked look recurs in the makeup mask recreations, the X Factor jury clips and the Nocturn visuals."
+  },
+  {
+   "name": "Archive reuse",
+   "why": "Older material keeps working, from recirculating X Factor clips to nostalgia playlists around the 2016–2019 hits."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Makeup and comedy creators",
+   "focus": "Mask recreation looks",
+   "why": "The painted mask is already copied as a beauty and comedy trend, so the look connects the song to an existing habit.",
+   "formats": [
+    "Mask makeup tutorial",
+    "Transformation reveal to the hook",
+    "Comedy masked-singer skit",
+    "Get-ready-with-me to the song"
+   ],
+   "ugc": "The mask is a single, recognisable look that viewers can copy at home without revealing anyone's identity.",
+   "photo": "woman applying face paint"
+  },
+  {
+   "name": "Dance creators",
+   "focus": "Nostalgia dance videos",
+   "why": "Russian-speaking fans already keep the 2016–2019 hits alive with dance videos, so dance creators reach a proven audience.",
+   "formats": [
+    "Short choreography to the hook",
+    "Remix dance challenge",
+    "Then-and-now nostalgia dance",
+    "Duet dance to sped-up edit"
+   ],
+   "ugc": "A short routine on a remix or sped-up edit is easy for fans to copy and duet.",
+   "photo": "young people dancing phone"
+  },
+  {
+   "name": "Cover and edit musicians",
+   "focus": "Guitar covers & edits",
+   "why": "Fans already make guitar covers and sped-up edits, and the anonymity steers attention to lyrics and melody.",
+   "formats": [
+    "Acoustic guitar cover",
+    "Sped-up edit",
+    "Lyric breakdown",
+    "Mashup with a past hit"
+   ],
+   "ugc": "Covers and edits give fans a way to take part through the music itself, which fits the music-first policy.",
+   "photo": "man playing guitar recording"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "Midi Culture",
+   "relation": "Past remix partner",
+   "why": "Their remix of Sub pielea mea is the most-streamed track on the Spotify profile, making a new remix a proven second entry point.",
+   "song": "Sub Pielea Mea"
+  },
+  {
+   "name": "INNA",
+   "relation": "Past collaborator",
+   "why": "The project broke through in 2013 with Inna, and she is one of the Global Records female stars whose duets have produced #1s.",
+   "song": null
+  },
+  {
+   "name": "Delia",
+   "relation": "Past collaborator",
+   "why": "She is among the Global Records female pop stars whose duets with the project have produced several #1s.",
+   "song": null
+  },
+  {
+   "name": "Loredana",
+   "relation": "Past collaborator",
+   "why": "She belongs to the same Global Records female-star duet pattern that has produced #1s.",
+   "song": null
+  },
+  {
+   "name": "Satoshi",
+   "relation": "Past collaborator",
+   "why": "He links the project to hip hop and urban audiences beyond its pop duet base.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:27:35.677Z"
+}

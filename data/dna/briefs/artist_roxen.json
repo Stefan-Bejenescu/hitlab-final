@@ -1,0 +1,197 @@
+{
+ "positioning": "Ethereal deep-house voice, openly honest about mental health",
+ "stage": "Established",
+ "genres": [
+  "deep house",
+  "electropop",
+  "dance-pop",
+  "pop",
+  "electronic dance"
+ ],
+ "soundsLike": [
+  "Dua Lipa",
+  "Billie Eilish",
+  "Pam Rabbit",
+  "Alina Eremia"
+ ],
+ "moods": [
+  {
+   "word": "melancholic",
+   "weight": 3
+  },
+  {
+   "word": "vulnerable",
+   "weight": 3
+  },
+  {
+   "word": "solidarity",
+   "weight": 3
+  },
+  {
+   "word": "dark",
+   "weight": 2
+  },
+  {
+   "word": "ethereal",
+   "weight": 2
+  },
+  {
+   "word": "dreamy",
+   "weight": 2
+  },
+  {
+   "word": "intimate",
+   "weight": 1
+  }
+ ],
+ "themes": [
+  "mental health",
+  "self-love",
+  "heartbreak",
+  "unrequited love",
+  "loss",
+  "self-discovery"
+ ],
+ "visual": [
+  "black against white",
+  "contemporary dance",
+  "theatrical staging",
+  "empty theatre",
+  "alt-pop styling"
+ ],
+ "cultural": [
+  "Eurovision fandom",
+  "Romanian Eurovision fans",
+  "Cluj-Napoca",
+  "Electric Castle",
+  "Romanian radio",
+  "Warsaw / Polish scene"
+ ],
+ "sensitivities": [
+  "Mental health: keep it supportive and help-seeking, not sensational (inferred)",
+  "Non-binary, uses all pronouns",
+  "Lyme disease history",
+  "Vegetarian: avoid meat brand tie-ins (inferred)",
+  "Do not over-polish her unscripted self"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 35
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 75
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 60
+  }
+ ],
+ "map": null,
+ "milestones": [
+  {
+   "year": "2019",
+   "label": "Breakthrough on 'You Don't Love Me'"
+  },
+  {
+   "year": "2020",
+   "label": "Eurovision entry, contest cancelled"
+  },
+  {
+   "year": "2020",
+   "label": "'Spune-mi' second radio No. 1"
+  },
+  {
+   "year": "2021",
+   "label": "Eurovision semi-final exit"
+  },
+  {
+   "year": "2024",
+   "label": "Debut EP Alternative Dreams"
+  },
+  {
+   "year": "2025",
+   "label": "Signs Universal Music Romania"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "Selecția Națională 2020",
+   "what": "Five songs released together, televised national final",
+   "outcome": "mixed",
+   "lesson": "A multi-song pre-release built a lasting catalogue, even after the contest was cancelled."
+  },
+  {
+   "name": "Loncolor HEMPstyle",
+   "what": "Face of hair-colour product, song 'Storm' in advert",
+   "outcome": "no data",
+   "lesson": "Her music and image fit beauty-brand creative."
+  },
+  {
+   "name": "Global Records x Warner",
+   "what": "Major-label partnership releases via Warner Music Poland",
+   "outcome": "worked",
+   "lesson": "The Polish label route came before her Polish chart success, though the campaign's share of the result is not stated."
+  },
+  {
+   "name": "Amnesia, Eurovision 2021",
+   "what": "Dance-led video mirrored in stage show, press interviews",
+   "outcome": "mixed",
+   "lesson": "Strong message and visuals won praise but not qualification; coordinate release timing with the broadcaster."
+  },
+  {
+   "name": "Universal debut 2025",
+   "what": "Warsaw-written singles with videos, remixes, Eurovision pre-",
+   "outcome": "mixed",
+   "lesson": "Eurovision-season visibility can still be activated years after her own entry."
+  }
+ ],
+ "hits": [
+  {
+   "title": "You Don't Love Me",
+   "year": "2019"
+  },
+  {
+   "title": "Ce-Ţi Cântă Dragostea",
+   "year": "2019"
+  },
+  {
+   "title": "Spune-Mi",
+   "year": "2020"
+  },
+  {
+   "title": "Amnesia",
+   "year": "2021"
+  }
+ ],
+ "formats": [
+  "music videos",
+  "remixes and alternative versions",
+  "stripped live sessions",
+  "covers",
+  "film sync"
+ ],
+ "resources": [
+  "Official YouTube channel",
+  "Producer Jungleboi",
+  "Writer-producer Vicky Red (Victor Bouroșu)",
+  "Warsaw writing sessions",
+  "Universal Music Romania",
+  "Island Polska"
+ ],
+ "markets": [
+  "Romania",
+  "Poland",
+  "CIS / Russia",
+  "Lithuania",
+  "Netherlands"
+ ],
+ "ambition": "Grow a global audience beyond Romania",
+ "madeAt": "2026-12-10T15:21:35.500Z",
+ "statement": "Ethereal deep-house pop about mental health and heartbreak, built for Romanian and European export.",
+ "scope": "Regional"
+}

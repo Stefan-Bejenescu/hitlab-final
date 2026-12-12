@@ -1,0 +1,242 @@
+{
+ "signature": {
+  "label": "Romanian club-pop",
+  "tagline": "Club-ready, vocal-led and pop-focused.",
+  "description": "Club-leaning house and dance-pop production built around a recognisable lead vocal she often writes herself, aimed at international radio."
+ },
+ "genres": [
+  {
+   "name": "Dance-pop",
+   "why": "Her singles pair pop vocal hooks with electronic dance production, and Wikidata lists her as dance-pop."
+  },
+  {
+   "name": "House",
+   "why": "She is positioned as a house vocalist, so club-leaning beats sit at the core of her records."
+  },
+  {
+   "name": "Romanian pop",
+   "why": "She comes out of the Bucharest pop/dance scene and has written hits for other Romanian pop acts."
+  }
+ ],
+ "contexts": [
+  {
+   "name": "Nightlife",
+   "why": "Club-leaning house production suits bars and clubs, which points to DJ-set and club-night content.",
+   "evidence": "suggested",
+   "basis": "Rests on her positioning as a dance-pop and house vocalist; no playlist or venue data is given.",
+   "songs": [
+    "Rampampam",
+    "MMM",
+    "Full Option"
+   ],
+   "photo": "crowd dancing club lights"
+  },
+  {
+   "name": "Social challenges",
+   "why": "Her TikTok already runs 'leapșa' tag challenges built around her songs, so participatory short-video formats fit.",
+   "evidence": "suggested",
+   "basis": "Rests on her own TikTok challenge posts; no data shows how many listeners take part.",
+   "songs": [
+    "Rampampam",
+    "Bug a Boo",
+    "MMM"
+   ],
+   "photo": "friends filming phone dance"
+  },
+  {
+   "name": "Workout",
+   "why": "Steady dance tempos and upbeat energy suit gym and running playlists and fitness creator content.",
+   "evidence": "suggested",
+   "basis": "Rests on the upbeat, club-leaning character of her dance singles.",
+   "songs": [
+    "Rampampam",
+    "Addicted",
+    "Full Option"
+   ],
+   "photo": "people working out gym"
+  },
+  {
+   "name": "Pre-party",
+   "why": "Upbeat vocal dance-pop works for getting ready to go out, which suggests getting-ready and car sing-along clips.",
+   "evidence": "suggested",
+   "basis": "Rests on her upbeat dance singles and their radio-pop structure.",
+   "songs": [
+    "Rampampam",
+    "Sun Goes Down",
+    "Bug a Boo"
+   ],
+   "photo": "friends getting ready night"
+  }
+ ],
+ "sound": [
+  {
+   "name": "R3HAB",
+   "tag": "Club-pop production",
+   "why": "The knowledge base lists him as sounding like Minelli, and he is one of her collaborators.",
+   "similar": "Both build on electronic dance production made for clubs and streaming.",
+   "different": "He is a producer and DJ, while Minelli is the singer and songwriter at the front of the track.",
+   "use": "Pitch her vocal-led tracks into the same electronic dance playlists that carry producer-led club-pop.",
+   "song": null,
+   "ours": "Rampampam"
+  },
+  {
+   "name": "SICKOTOY",
+   "tag": "Romanian dance production",
+   "why": "The knowledge base lists him as sounding like her, and he is both a collaborator and her top shared-listener artist.",
+   "similar": "Both come from the Romanian dance-pop scene and work in the same club-leaning sound.",
+   "different": "He works as a producer, while she supplies the vocal and writing.",
+   "use": "Treat SICKOTOY releases and playlists as the closest neighbour when targeting her sound.",
+   "song": null,
+   "ours": "Deep Sea"
+  },
+  {
+   "name": "Imanbek",
+   "tag": "Shared dance audience",
+   "why": "His listeners also play Minelli on Deezer, which points to overlapping club-pop taste.",
+   "similar": "Both reach listeners of internationally streamed dance music.",
+   "different": "He is a producer and remixer, not a singer-songwriter.",
+   "use": "Use the producer-led dance playlists where his work appears as targets for her club singles.",
+   "song": null,
+   "ours": "MMM"
+  }
+ ],
+ "audience": [
+  {
+   "name": "SICKOTOY",
+   "tag": "Shared Romanian dance fans",
+   "why": "He is the top artist whose Deezer listeners also play Minelli, and they have worked together.",
+   "similar": "Both serve fans of Romanian dance-pop exports.",
+   "different": "He is a producer brand, while she is the voice and face of her records.",
+   "use": "Run joint or cross-promoted content with SICKOTOY to reach listeners who already know both.",
+   "song": null,
+   "ours": "Rampampam"
+  },
+  {
+   "name": "Edward Maya",
+   "tag": "Romanian dance export",
+   "why": "His listeners are the second-largest group that also plays Minelli on Deezer.",
+   "similar": "Both are Romanian dance acts heard well beyond Romania.",
+   "different": "He is known mainly as a producer, while she is a singer-songwriter.",
+   "use": "Target listeners of earlier Romanian dance exports as a ready-made audience for her singles.",
+   "song": "Stereo Love",
+   "ours": "Rampampam"
+  },
+  {
+   "name": "Alexandra Stan",
+   "tag": "Romanian female dance-pop",
+   "why": "Her listeners also play Minelli on Deezer, which shows a shared audience for Romanian female dance-pop voices.",
+   "similar": "Both are Romanian female singers in the dance-pop space.",
+   "different": "Minelli also built a long writing and feature career before her solo breakthrough.",
+   "use": "Place Minelli in playlists and campaigns aimed at fans of Romanian female dance-pop singers.",
+   "song": "Mr. Saxobeat",
+   "ours": "Addicted"
+  },
+  {
+   "name": "Burak Yeter",
+   "tag": "International dance radio",
+   "why": "His listeners also play Minelli on Deezer, which links her to wider European dance-radio audiences.",
+   "similar": "Both reach listeners of radio-friendly dance music across borders.",
+   "different": "He is a DJ and producer, not a Romanian singer-songwriter.",
+   "use": "Use cross-border dance radio and playlist outlets that carry his music to place her singles.",
+   "song": "Tuesday",
+   "ours": "Sun Goes Down"
+  }
+ ],
+ "positioning": [
+  {
+   "name": "INNA",
+   "tag": "Romanian pop export",
+   "why": "The knowledge base marks INNA as commercially comparable, and the two have collaborated.",
+   "similar": "Both are Romanian female dance-pop singers built for international radio and streaming.",
+   "different": "Minelli's path ran through a girl group, songwriting and features before her solo break in 2019.",
+   "use": "Study how INNA's export positioning was built and apply it to Minelli's cross-border campaigns.",
+   "song": "Hot",
+   "ours": "Rampampam"
+  },
+  {
+   "name": "Andra",
+   "tag": "Romanian pop peer",
+   "why": "The knowledge base marks Andra as culturally close to Minelli.",
+   "similar": "Both are female voices rooted in the Romanian pop market.",
+   "different": "Minelli is positioned more as a dance and house export act than as a domestic pop star.",
+   "use": "Use the domestic Romanian pop audience Andra represents as the home-market base for Minelli's releases.",
+   "song": null,
+   "ours": "Addicted"
+  },
+  {
+   "name": "Alexandra Stan",
+   "tag": "Club hit to abroad",
+   "why": "Both are Romanian female dance-pop singers whose reach extends past Romania, and they share listeners.",
+   "similar": "Both moved from domestic dance-pop success toward international markets.",
+   "different": "Minelli's international reach is strongest in Central/Eastern Europe and the CIS.",
+   "use": "Focus export spending on the regions where Minelli already has proof: Poland, France and Central/Eastern Europe.",
+   "song": "Mr. Saxobeat",
+   "ours": "Rampampam"
+  }
+ ],
+ "eras": [
+  {
+   "years": "2006–2009",
+   "title": "Wassabi years",
+   "sound": "Girl-group pop",
+   "description": "She started in the girl group Wassabi, which tried to enter Eurovision 2007 and showed early ambition for big-stage, cross-border pop.",
+   "track": null
+  },
+  {
+   "years": "2009–2018",
+   "title": "Writer and feature",
+   "sound": "Producer-led dance vocals",
+   "description": "She spent years writing for other Romanian pop acts and singing featured and uncredited vocals on producers' records, which made her voice known in the Romanian dance scene.",
+   "track": null
+  },
+  {
+   "years": "2019",
+   "title": "Solo breakthrough",
+   "sound": "Romanian dance-pop",
+   "description": "Her solo career took off when \"Mariola\" became her first Romanian #1.",
+   "track": "Addicted"
+  },
+  {
+   "years": "2021",
+   "title": "International step",
+   "sound": "Club-leaning dance-pop",
+   "description": "\"Rampampam\" spread across Central/Eastern Europe and the CIS, reached #139 on Billboard Global Excl. U.S., and went 3× Platinum in Poland and Gold in France.",
+   "track": "Rampampam"
+  },
+  {
+   "years": "2022–2026",
+   "title": "Export catalogue",
+   "sound": "House and dance-pop",
+   "description": "She kept releasing as a Global Records export act, with new singles through 2026.",
+   "track": "Deep Sea"
+  }
+ ],
+ "continuity": [
+  "Dance-pop core",
+  "Self-written material",
+  "Cross-border ambition"
+ ],
+ "tracks": [
+  {
+   "title": "Rampampam",
+   "year": "2021",
+   "role": "International breakthrough single"
+  },
+  {
+   "title": "Addicted",
+   "year": "2019",
+   "role": "Solo breakthrough era"
+  },
+  {
+   "title": "Deep Sea",
+   "year": "2022",
+   "role": "Post-breakthrough export single"
+  },
+  {
+   "title": "Full Option",
+   "year": "2026",
+   "role": "Current release"
+  }
+ ],
+ "madeAt": "2026-12-10T19:47:07.540Z"
+}

@@ -1,0 +1,236 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Present the artist name as INNA, in all caps, as a single name.",
+    "kind": "rule",
+    "basis": "A source reports that the artist name is presented as the mononym INNA, stylized in all caps."
+   },
+   {
+    "text": "Credit and include fans in captions, posts and calls to action.",
+    "kind": "preference",
+    "basis": "Inferred from how she frames her music as being about her fans and publicly thanks people who build fan pages for her."
+   },
+   {
+    "text": "Share behind-the-scenes clips of INNA writing and recording with her producers.",
+    "kind": "suggested",
+    "basis": "Our recommendation, based on the filmed Dance Queen's House writing camp vlog and her hands-on co-writing role."
+   },
+   {
+    "text": "Build short-form hooks from the 2008–2011 classics such as Hot, Amazing and Sun Is Up.",
+    "kind": "suggested",
+    "basis": "Our recommendation, based on 'Amazing' still drawing more weekly YouTube views than newer videos and on the reported 2025 TikTok revival of 'Caliente'."
+   },
+   {
+    "text": "Repost and thank fan-made videos from her own account, tagging the creator.",
+    "kind": "suggested",
+    "basis": "Our recommendation, based on her TikTok post thanking and tagging the Paris street musician after fans filmed their set."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Do not re-upload official videos from INNA's channel to other channels; link or use platform sharing tools instead.",
+    "kind": "rule",
+    "basis": "A source reports that official video content from INNA's channel must not be re-uploaded to other channels."
+   },
+   {
+    "text": "Check that brand partners do not clash with her work on domestic violence, children's rights and the environment.",
+    "kind": "preference",
+    "basis": "Inferred from her activism with UNICEF, Save the Children Romania and Let's Do It, Romania!; not a stated rule."
+   },
+   {
+    "text": "Do not publish milestone figures such as view or sales totals without a dated, named source.",
+    "kind": "suggested",
+    "basis": "Our recommendation, because several figures (YouTube totals, the 'Caliente' TikTok numbers, the 1 billion views claim) are dated, self-reported or unsourced."
+   },
+   {
+    "text": "Avoid content that revisits the cancelled Mexico City show or the dispute with its promoter.",
+    "kind": "suggested",
+    "basis": "Our recommendation, because the cancellation led to a public apology video that was later removed and fan complaints against the promoter."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Get INNA's approval on any major change of creative direction before content goes out.",
+    "kind": "preference",
+    "basis": "Inferred from her leading major pivots herself, such as the Spanish-language album Yo, which was entirely her vision."
+   },
+   {
+    "text": "Involve INNA when choosing the concept or hook of a song-led campaign.",
+    "kind": "preference",
+    "basis": "Inferred from sources saying she co-writes and chooses the beat and lyrical concept with producers."
+   },
+   {
+    "text": "Keep campaign messaging warm and grateful toward fans rather than focused on numbers.",
+    "kind": "preference",
+    "basis": "Inferred from her saying she does not check her YouTube view counts and frames success as making people happy."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "2012 and 2025",
+   "title": "Caliente",
+   "mechanism": "Fan thank-you, revival",
+   "summary": "Released as fan thank-you, later revived by TikTok fans",
+   "strategy": "INNA released 'Caliente' in May 2012 explicitly as a thank-you to her Mexican fans. In 2025 the 13-year-old song resurfaced on TikTok.",
+   "content": "The single release in 2012, dedicated to her Mexican fans.",
+   "performance": "INNA said in a DJ Mag Germany interview that the song went viral on TikTok in 2025 with millions of views; this is her own claim.",
+   "ugc": "INNA said fans made thousands of TikTok videos with the song in 2025.",
+   "reusable": "Dedicate a song to a specific fan community and let older catalogue tracks resurface through fan-made short videos.",
+   "evidence": "documented",
+   "song": "Caliente",
+   "photo": ""
+  },
+  {
+   "period": "April 2025",
+   "title": "Paris street set",
+   "mechanism": "Impromptu fan moment",
+   "summary": "Surprise street performance, then a concert invitation and thank-you",
+   "strategy": "INNA joined street musician Sergio Muñoz at Sacré-Cœur for an impromptu set and publicly invited him onto the stage at her 8 May Zénith concert. She then posted her own TikTok thanking him in French and tagging him.",
+   "content": "INNA's TikTok post thanking and tagging the street musician in French.",
+   "performance": "Fan-shot TikTok videos of the set reportedly drew hundreds of thousands of views and comments.",
+   "ugc": "A fan (TikTok user Sarah) filmed and posted videos of the street performance.",
+   "reusable": "Stage a spontaneous live moment in a tour city, let fans film it, then follow up from the artist's own account.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "street musician crowd Paris"
+  },
+  {
+   "period": "2008–2009",
+   "title": "Hot",
+   "mechanism": "Organic breakout",
+   "summary": "Romanian radio plus YouTube, spread organically into clubs",
+   "strategy": "The single was serviced to Romanian radio in August 2008 and posted on YouTube. It spread organically, including as a ringtone, and its Romanian number-one status led to nightclub bookings and an Ultra Records deal in 2009.",
+   "content": "A radio single and a YouTube upload of the video.",
+   "performance": "It topped the Romanian chart and Billboard's Hot Dance Airplay, and became a hit in the UK, France and other European countries.",
+   "ugc": "",
+   "reusable": "Pair home-market radio with an early YouTube video so online listening can build before wider media pick it up.",
+   "evidence": "reconstructed",
+   "song": "Hot",
+   "photo": ""
+  },
+  {
+   "period": "2009",
+   "title": "Déjà Vu",
+   "mechanism": "Mystery reveal",
+   "summary": "Released under pseudonyms, identities revealed after speculation",
+   "strategy": "INNA and Bogdan Croitoru released the single as Anni and Bob Taylor, then revealed their real identities after a period of speculation.",
+   "content": "A single release followed by an identity reveal.",
+   "performance": "The single was as commercially successful as her previous singles.",
+   "ugc": "",
+   "reusable": "Tease a new track without the artist's name and reward listeners who guess with a reveal moment.",
+   "evidence": "documented",
+   "song": "Deja Vu",
+   "photo": ""
+  },
+  {
+   "period": "Content series",
+   "title": "Dance Queen's House",
+   "mechanism": "Process vlog",
+   "summary": "Writing camp filmed and posted as daily vlog",
+   "strategy": "INNA filmed the Dance Queen's House writing camp and posted it as a daily vlog for fans, alongside fan-question formats like Global Questions on her YouTube channel.",
+   "content": "Daily vlog episodes from the writing camp.",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Turn the making of a song into a daily series that brings fans into the studio before release.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "songwriter studio vlog camera"
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Fan-first gestures",
+   "why": "It recurs in 'Caliente' as a thank-you to Mexican fans, the Paris street set with its personal thank-you post, and the fan-facing Dance Queen's House vlog."
+  },
+  {
+   "name": "Organic online spread",
+   "why": "It recurs in 'Hot' spreading via YouTube and ringtones, the fan-led TikTok revival of 'Caliente', and fan-shot videos of the Paris street set."
+  },
+  {
+   "name": "Curiosity and access",
+   "why": "It recurs in the 'Déjà Vu' pseudonym reveal and in the Dance Queen's House vlog, both of which give fans something to follow over time."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Dance creators",
+   "focus": "Choreography & challenges",
+   "why": "INNA's catalogue is upbeat dance-pop built for clubs and parties, and her videos often feature dance routines, including duet staging with one partner.",
+   "formats": [
+    "Short choreography challenge",
+    "Partner duet routine",
+    "Club-hook dance transition",
+    "Tutorial breakdown"
+   ],
+   "ugc": "A simple routine on a recognisable hook like 'Hot' or 'Caliente' is easy for viewers to copy and post, as fans already did with 'Caliente' in 2025.",
+   "photo": "woman dancing phone camera"
+  },
+  {
+   "name": "Fitness creators",
+   "focus": "Workout & gym clips",
+   "why": "Her tracks sit on large Spotify playlists labelled for workouts and parties, including a Portuguese-language gym playlist.",
+   "formats": [
+    "Workout set to a hook",
+    "Gym transformation edit",
+    "Dance cardio routine",
+    "Pre-workout hype clip"
+   ],
+   "ugc": "Gym-goers often film their own workouts and may reuse a high-energy track they already hear in that setting.",
+   "photo": "woman workout gym phone"
+  },
+  {
+   "name": "Throwback creators",
+   "focus": "Nostalgia & club memories",
+   "why": "Her 2008–2011 classics like 'Amazing' still outdraw newer videos on YouTube, pointing to a catalogue and nostalgia audience.",
+   "formats": [
+    "Then-vs-now outfit edit",
+    "Songs that defined summer list",
+    "Old club video reaction",
+    "Lip-sync throwback"
+   ],
+   "ugc": "Viewers who grew up with these songs are likely to share their own memories and recreate the trend with a familiar track.",
+   "photo": "friends nostalgic party phone"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "Bob Taylor",
+   "relation": "Past collaborator (Bogdan Croito",
+   "why": "The Déjà Vu pseudonym duo gives a ready-made story for an anniversary or reveal-style tease.",
+   "song": "Deja Vu"
+  },
+  {
+   "name": "Pitbull",
+   "relation": "Past collaborator",
+   "why": "He is part of her Latin and urban collaboration network, which has helped her reach Latin American audiences.",
+   "song": null
+  },
+  {
+   "name": "Carla's Dreams",
+   "relation": "Past collaborator",
+   "why": "He is part of her Romanian scene network, where she has a strong home-market fanbase.",
+   "song": null
+  },
+  {
+   "name": "Irina Rimes",
+   "relation": "Past collaborator",
+   "why": "She is part of the Romanian scene INNA has released group and duet tracks with, reaching the same home audience.",
+   "song": null
+  },
+  {
+   "name": "The Motans",
+   "relation": "Past collaborator",
+   "why": "They are part of her Romanian and Balkan duet network, which supports cross-posting to local fans.",
+   "song": null
+  },
+  {
+   "name": "SICKOTOY",
+   "relation": "Past collaborator",
+   "why": "Her release with Sickotoy and Albania's Elvana Gjata links her to Balkan audiences beyond Romania.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:27:40.930Z"
+}

@@ -1,0 +1,205 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Lead creative with her voice and lyrics.",
+    "kind": "preference",
+    "basis": "Inferred from the label's positioning of her as a vocal powerhouse led by voice and lyrics."
+   },
+   {
+    "text": "Use playful duet interviews with collaborators to explain what a song means.",
+    "kind": "preference",
+    "basis": "Her content mix includes playful duet interviews, such as the Tata Vlad Q&A for 'Plouă'."
+   },
+   {
+    "text": "Feature her Poland/CIS gold record and #1 airplay when introducing her to new audiences.",
+    "kind": "preference",
+    "basis": "The official channel bio leads with these results."
+   },
+   {
+    "text": "Make some spoken content in English for international fans.",
+    "kind": "suggested",
+    "basis": "Our recommendation, because fans ask for more English-language interviews."
+   },
+   {
+    "text": "Use her acting training for narrative or on-camera story clips.",
+    "kind": "suggested",
+    "basis": "Our recommendation, based on her Caragiale University acting degree and how she describes her expression."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Do not re-upload official Global Records videos; share links or use native sharing.",
+    "kind": "rule",
+    "basis": "A source reports that Global Records forbids re-uploads of its official videos."
+   },
+   {
+    "text": "Do not lead with Miss Mary-era material.",
+    "kind": "preference",
+    "basis": "Inferred from her 2019 relaunch as Holy Molly as a clean break; not a stated rule."
+   },
+   {
+    "text": "Handle mental-health topics with care and do not use them as a gimmick.",
+    "kind": "preference",
+    "basis": "Inferred because she speaks openly about mental health and fans draw strength from it; not a stated rule."
+   },
+   {
+    "text": "Keep copy and visuals within the label's femininity and sensuality framing.",
+    "kind": "preference",
+    "basis": "Inferred from the label bio; a positioning guideline, not an approved restriction."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Keep a playful, self-deprecating tone in on-camera moments.",
+    "kind": "preference",
+    "basis": "Observed in interviews, where she says she would rather be the silly one at the table; the source is an auto-transcript."
+   },
+   {
+    "text": "Ask the label to confirm sign-off before any mental-health-themed or Miss Mary-related content goes out.",
+    "kind": "suggested",
+    "basis": "Our recommendation; the facts name no approval owner, and both are sensitive inferred areas."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "2022",
+   "title": "Plouă",
+   "mechanism": "Duet personality interview",
+   "summary": "Playful head-to-head Q&A with Tata Vlad, closing with call-to-listen",
+   "strategy": "A Q&A video with both artists on her channel showed their chemistry and framed the song as one for couples kept apart. It ended with a direct call to listen whatever the weather or mood.",
+   "content": "An interview video distributed on YouTube, Instagram and TikTok.",
+   "performance": "The interview had 30,588 views, and the song topped Romanian charts for weeks per Global Records; no causal link is documented.",
+   "ugc": "",
+   "reusable": "Pair her with the featured artist in a personality-led video that ends with one clear emotional reason to listen.",
+   "evidence": "reconstructed",
+   "song": "Plouă",
+   "photo": ""
+  },
+  {
+   "period": "2021",
+   "title": "Shot a friend",
+   "mechanism": "Radio-led breakout",
+   "summary": "Radio push in Poland and the CIS",
+   "strategy": "The sources do not describe the strategy; the results point to a radio-led push in Poland and the CIS.",
+   "content": "",
+   "performance": "The song earned a gold record and #1 airplay in Poland and the CIS.",
+   "ugc": "",
+   "reusable": "Treat Poland/CIS radio as the proven international channel and support it with short-form content aimed at those markets.",
+   "evidence": "reconstructed",
+   "song": "Shot a friend",
+   "photo": ""
+  },
+  {
+   "period": "2019",
+   "title": "Menage A Trois",
+   "mechanism": "Producer-led crossover",
+   "summary": "Collaboration with German producer Lizot for European dance",
+   "strategy": "Her single with German producer Lizot brought her first international notice, and Lizot remained a recurring partner on later singles.",
+   "content": "",
+   "performance": "The song brought early international notice.",
+   "ugc": "",
+   "reusable": "Use a European dance producer collaboration as the entry point for each new market.",
+   "evidence": "reconstructed",
+   "song": "Menage A Trois",
+   "photo": ""
+  },
+  {
+   "period": "2025",
+   "title": "PULS launch session",
+   "mechanism": "Release-tied live session",
+   "summary": "Live session around the debut album launch",
+   "strategy": "She tied live sessions to her releases, including the launch of the debut album Puls; the 'aproape:' EP also got a launch show.",
+   "content": "Live sessions connected to the PULS launch.",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Use a live session at launch to show her vocals and create clips for short-form channels.",
+   "evidence": "reconstructed",
+   "song": null,
+   "photo": "singer live studio session"
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Collaborator duet content",
+   "why": "Collaborations appear in the 'Plouă' interview push and the Lizot crossover on 'Menage A Trois'."
+  },
+  {
+   "name": "Market-specific international pu",
+   "why": "Both the 'Shot a friend' Poland/CIS radio breakthrough and the Lizot European dance bridge target specific markets beyond Romania."
+  },
+  {
+   "name": "Voice-first live moments",
+   "why": "The PULS launch session and the label's vocal-powerhouse positioning both put her live voice at the centre."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Vocal cover creators",
+   "focus": "Covers & harmony duets",
+   "why": "The label sells her on strong vocals, so singers who take on demanding pop vocals fit her songs.",
+   "formats": [
+    "Vocal cover",
+    "Duet stitch",
+    "High-note challenge",
+    "Acoustic version"
+   ],
+   "ugc": "A hard but singable vocal line invites other singers to try it and compare takes.",
+   "photo": "woman singing phone microphone"
+  },
+  {
+   "name": "Beauty & GRWM creators",
+   "focus": "Makeup & get-ready videos",
+   "why": "Her visuals are built on femininity and sensuality, and fans have noticed a strong lipstick look, though that evidence is weak.",
+   "formats": [
+    "Get ready with me",
+    "Lipstick look tutorial",
+    "Transition reveal",
+    "Outfit lip-sync"
+   ],
+   "ugc": "Look recreations are easy to copy and let viewers pair the song with their own makeup.",
+   "photo": "woman applying lipstick mirror"
+  },
+  {
+   "name": "Couples & storytelling creators",
+   "focus": "Relationship skits & stories",
+   "why": "'Plouă' was framed as a song for couples kept apart, and her acting training suits narrative content.",
+   "formats": [
+    "Long-distance couple skit",
+    "POV story",
+    "Lip-sync drama",
+    "Duet reaction"
+   ],
+   "ugc": "Viewers can map their own relationship stories onto a clear emotional theme.",
+   "photo": "couple filming phone video"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "LIZOT",
+   "relation": "Recurring producer partner",
+   "why": "He is her main bridge to the European dance market and can reach that audience for a new song.",
+   "song": "Menage A Trois"
+  },
+  {
+   "name": "Tata Vlad",
+   "relation": "Past duet partner",
+   "why": "Their joint interview and Romanian #1 show they have duet chemistry that could be revisited.",
+   "song": "Plouă"
+  },
+  {
+   "name": "Shanguy",
+   "relation": "Past collaborator",
+   "why": "His francophone dance audience opens a French-language and European crossover angle.",
+   "song": null
+  },
+  {
+   "name": "The Motans",
+   "relation": "Past collaborator",
+   "why": "As a Romanian collaborator, they can help push domestic distribution.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:29:20.522Z"
+}

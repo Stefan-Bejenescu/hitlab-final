@@ -1,0 +1,234 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Lead content with her up-tempo dance-pop/house sound.",
+    "kind": "preference",
+    "basis": "Inferred from her positioning as a dance-pop/house export act; this is not an approved rule."
+   },
+   {
+    "text": "Make story-behind-the-song clips that answer real fan questions about where a song came from.",
+    "kind": "preference",
+    "basis": "She already uses TikTok for fan Q&A about song origins and cross-posts podcast clips there."
+   },
+   {
+    "text": "Build leapșa (tag/challenge) prompts around catalogue songs so fans can join in.",
+    "kind": "preference",
+    "basis": "Her TikTok already includes leapșa content built around her songs."
+   },
+   {
+    "text": "Put Poland and the wider CEE region first when seeding creators for a new single.",
+    "kind": "suggested",
+    "basis": "Rampampam went 3× Platinum in Poland, and the follow-ups Nothing Hurts and MMM also went Gold there."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Separate Minelli (Luisa Ionela Luca, Global Records) from the darkwave 'Minelli' project in metadata, ad targeting and search assets.",
+    "kind": "preference",
+    "basis": "Sources say unrelated acts share the name; the disambiguation rule is inferred and not approved."
+   },
+   {
+    "text": "Do not use family or parenting topics as campaign hooks.",
+    "kind": "preference",
+    "basis": "She speaks about these topics on podcasts in her own framing; careful handling is inferred, not a stated rule."
+   },
+   {
+    "text": "Do not claim any specific tactic drove the success of Rampampam.",
+    "kind": "suggested",
+    "basis": "The knowledge base records the results of that campaign but not the strategy behind them."
+   },
+   {
+    "text": "Check the credit status before promoting a past vocal, such as the one on Scara 2, etajul 7, as her work.",
+    "kind": "suggested",
+    "basis": "Many of her vocals were uncredited, so billing claims need checking first."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Get Minelli's sign-off before any content touches her family or parenting.",
+    "kind": "preference",
+    "basis": "Inferred from the guidance to use personal topics only in the framing she chose, with her approval."
+   },
+   {
+    "text": "Keep introspective material such as Nostalgic Illusions as a deeper second layer, not the headline.",
+    "kind": "preference",
+    "basis": "Inferred creative boundary, not an approved rule."
+   },
+   {
+    "text": "Keep fan replies conversational and direct, in her own voice.",
+    "kind": "preference",
+    "basis": "She answers fan questions herself on TikTok."
+   },
+   {
+    "text": "Ask the label to confirm which inferred preferences are approved rules before launch.",
+    "kind": "suggested",
+    "basis": "None of the creative boundaries in the knowledge base is marked as approved."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "2021",
+   "title": "Rampampam international breakout",
+   "mechanism": "Regional radio spread",
+   "summary": "Spread through radio and streaming across CEE and CIS",
+   "strategy": "The aim was cross-border expansion beyond Romania through radio and streaming. The pages do not describe the creative strategy.",
+   "content": "",
+   "performance": "The song became a hit in Bulgaria, the Czech Republic, Hungary, the CIS, Lithuania and Poland, reached #139 on Billboard Global Excl. U.S., and was certified ZPAV 3× Platinum and SNEP Gold.",
+   "ugc": "",
+   "reusable": "Target the CEE and CIS markets that have already responded to her up-tempo dance-pop.",
+   "evidence": "reconstructed",
+   "song": "Rampampam",
+   "photo": ""
+  },
+  {
+   "period": "Content series",
+   "title": "Leapșa song challenges",
+   "mechanism": "Participatory challenge",
+   "summary": "Tag/challenge posts on TikTok built around her songs",
+   "strategy": "She posts leapșa (tag/challenge) content on TikTok that is built around her own songs.",
+   "content": "TikTok leapșa posts built around her catalogue songs.",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Set a simple, repeatable challenge on a catalogue song that fans can pass on.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "friends phone dance challenge"
+  },
+  {
+   "period": "Content series",
+   "title": "Song-origin fan Q&A",
+   "mechanism": "Story-behind-the-song",
+   "summary": "Answers fan questions on TikTok and cross-posts podcast clips",
+   "strategy": "She answers fan questions about how her songs came about directly on TikTok and cross-posts podcast clips there.",
+   "content": "TikTok replies to fan questions about song origins, plus podcast clips.",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Collect fan questions about a new song and answer them in short clips.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "singer talking phone camera"
+  },
+  {
+   "period": "After Rampampam",
+   "title": "Poland follow-up singles",
+   "mechanism": "Repeat-market follow-up",
+   "summary": "Follow-up singles released into an already responsive Polish market",
+   "strategy": "Nothing Hurts and MMM followed Rampampam. The facts do not describe how they were promoted.",
+   "content": "",
+   "performance": "Both Nothing Hurts and MMM were certified Gold in Poland.",
+   "ugc": "",
+   "reusable": "Treat Poland as a home-base export market for each new single.",
+   "evidence": "documented",
+   "song": "Nothing Hurts",
+   "photo": ""
+  },
+  {
+   "period": "Feature work",
+   "title": "Scara 2 vocal",
+   "mechanism": "Uncredited feature vocal",
+   "summary": "Her voice carried another act's single without billing",
+   "strategy": "She sang an uncredited vocal on Carla's Dreams' Scara 2, etajul 7.",
+   "content": "",
+   "performance": "The song reached the Romanian airplay top 3.",
+   "ugc": "",
+   "reusable": "Use features on producer and peer records to put her voice in front of new audiences.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "female singer recording studio"
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Regional market focus",
+   "why": "Poland and wider CEE recur in the Rampampam breakout and in the Gold follow-ups Nothing Hurts and MMM."
+  },
+  {
+   "name": "Story-behind-the-song",
+   "why": "It recurs in her TikTok fan Q&A and in the podcast clips she cross-posts."
+  },
+  {
+   "name": "Participatory challenges",
+   "why": "Her leapșa content turns catalogue songs into tag/challenge formats."
+  },
+  {
+   "name": "Feature vocals",
+   "why": "Scara 2, etajul 7 and her many features with Romanian producers show her voice travelling on other acts' records."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Dance creators",
+   "focus": "Choreography & challenges",
+   "why": "Her up-tempo dance-pop/house songs suit short routines, and leapșa challenges already exist around her songs.",
+   "formats": [
+    "Short choreography",
+    "Tag-a-friend challenge",
+    "Duet dance",
+    "Transition clips"
+   ],
+   "ugc": "A simple routine passed on by tagging friends is easy to copy and spread.",
+   "photo": "woman dancing phone camera"
+  },
+  {
+   "name": "Polish lifestyle creators",
+   "focus": "Party & everyday clips",
+   "why": "Poland has repeatedly certified her singles, so local creators reach a proven audience.",
+   "formats": [
+    "Night-out montage",
+    "Get-ready-with-me",
+    "Car singalong",
+    "Summer vibe clips"
+   ],
+   "ugc": "Fans who already know her songs can drop a new single into their own clips.",
+   "photo": "friends party phone video"
+  },
+  {
+   "name": "Vocal & songwriting creators",
+   "focus": "Covers & song breakdowns",
+   "why": "Her long songwriting and feature career, including uncredited hits, gives them material for story and cover content.",
+   "formats": [
+    "Acoustic cover",
+    "Hook breakdown",
+    "Story-behind-the-song reaction",
+    "Duet with her vocal"
+   ],
+   "ugc": "Singers like to duet or cover a strong hook and add their own version.",
+   "photo": "singer recording phone microphone"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "INNA",
+   "relation": "Duet partner and co-writer",
+   "why": "Their recurring work as duet partners, plus Minelli writing for her, makes INNA her strongest peer link in Global Records-era Romanian dance-pop.",
+   "song": null
+  },
+  {
+   "name": "SICKOTOY",
+   "relation": "Repeat producer",
+   "why": "He has worked with her on featured, lead and uncredited credits from 2019 to 2025, so he is a natural partner for cross-posting.",
+   "song": null
+  },
+  {
+   "name": "R3HAB",
+   "relation": "Past collaborator",
+   "why": "He links her to the global EDM network beyond CEE.",
+   "song": null
+  },
+  {
+   "name": "Vanotek",
+   "relation": "Feature partner",
+   "why": "She has sung on his records, so his Romanian producer audience already knows her voice.",
+   "song": null
+  },
+  {
+   "name": "Gran Error",
+   "relation": "Feature partner",
+   "why": "Her vocals on his tracks give a ready audience for cross-promotion.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:28:22.243Z"
+}

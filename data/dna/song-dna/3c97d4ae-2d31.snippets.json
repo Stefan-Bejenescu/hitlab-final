@@ -1,0 +1,509 @@
+{
+ "960b16e06a0cca": {
+  "key": "960b16e06a0cca",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 38,
+  "end": 49,
+  "duration": 11,
+  "title": "Selection 0:38",
+  "contour": "Focused excerpt",
+  "question": "Where should a visual reveal occur in this 11s excerpt?",
+  "directAnswer": "1. DIRECT ANSWER / CHARACTER: The excerpt features a brief, high-energy vocal burst with a bright, melodic synth line and a driving electronic beat, creating a sense of anticipation. The music is in Ab minor, giving it a slightly moody unde",
+  "musicalCharacter": "1. DIRECT ANSWER / CHARACTER: The excerpt features a brief, high-energy vocal burst with a bright, melodic synth line and a driving electronic beat, creating a sense of anticipation. The music is in Ab minor, giving it a",
+  "emotionMeaning": "Standalone musical mood usable for creator POV or rhythmic cuts.",
+  "syncCues": [
+   {
+    "time": 43.5,
+    "type": "Rhythmic accent",
+    "description": "Central pulse alignment point for visual cut or reveal."
+   }
+  ],
+  "affordances": [
+   "POV",
+   "Montage"
+  ],
+  "participationMechanism": "Repeatable beat cadence supports creator reinterpretation.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "Short standalone clip length."
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": true,
+   "needsContext": false,
+   "note": "Usable as standalone excerpt."
+  },
+  "beatCountInRegion": 20,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-11T14:14:12.667Z",
+  "staleSinceBoundaryEdit": false,
+  "previousRegion": {
+   "start": 35,
+   "end": 49
+  },
+  "basis": "audio-observed+hypothesis"
+ },
+ "b46d378955fc81": {
+  "key": "b46d378955fc81",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 42,
+  "end": 53,
+  "duration": 11,
+  "title": "Selection 0:42",
+  "contour": "Focused excerpt",
+  "question": "Where should a visual reveal land and what formats fit best?",
+  "directAnswer": "1. DIRECT ANSWER / CHARACTER: The excerpt features a brief, high-energy vocal phrase in Spanish, delivered with a confident, assertive tone. The phrase \"Pídeme lo que quieres, Morenito\" (\"Ask me what you want, little dark-skinned one\") is r",
+  "musicalCharacter": "1. DIRECT ANSWER / CHARACTER: The excerpt features a brief, high-energy vocal phrase in Spanish, delivered with a confident, assertive tone. The phrase \"Pídeme lo que quieres, Morenito\" (\"Ask me what you want, little dar",
+  "emotionMeaning": "Standalone musical mood usable for creator POV or rhythmic cuts.",
+  "syncCues": [
+   {
+    "time": 47.5,
+    "type": "Rhythmic accent",
+    "description": "Central pulse alignment point for visual cut or reveal."
+   }
+  ],
+  "affordances": [
+   "POV",
+   "Montage"
+  ],
+  "participationMechanism": "Repeatable beat cadence supports creator reinterpretation.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "Short standalone clip length."
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": true,
+   "needsContext": false,
+   "note": "Usable as standalone excerpt."
+  },
+  "beatCountInRegion": 20,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-11T14:17:51.046Z",
+  "basis": "audio-observed+hypothesis"
+ },
+ "4c74413cb223b5": {
+  "key": "4c74413cb223b5",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 3,
+  "end": 17,
+  "duration": 14,
+  "title": "Greeting & Inquisitive",
+  "contour": "Anticipation",
+  "question": "Identify the single sharpest secondary synchronization point or visual reveal timestamp strictly inside 3.0s to 17.0s (14.0s window).",
+  "directAnswer": "The snippet features a brief spoken greeting followed by a short melodic phrase, establishing an intimate, inquisitive mood.",
+  "musicalCharacter": "A brief spoken greeting followed by a short melodic phrase, set against a minimal instrumental backdrop.",
+  "emotionMeaning": "The snippet conveys a casual, friendly curiosity, inviting the listener into a personal conversation.",
+  "syncCues": [
+   {
+    "time": 3,
+    "type": "Reveal cue",
+    "description": "14.0s"
+   },
+   {
+    "time": 3,
+    "type": "Reveal cue",
+    "description": "Visual reveal"
+   }
+  ],
+  "affordances": [
+   "Voiceover",
+   "Transformation",
+   "Dance"
+  ],
+  "participationMechanism": "The abrupt cut at 14.0s creates a sense of anticipation, making it suitable for teasers or transitions.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "low"
+  },
+  "usability": {
+   "standalone": false,
+   "clearBoundaries": true,
+   "loopable": true,
+   "needsContext": true,
+   "note": "standalone, clear boundaries, loopable, needs context, note, This clip is best used as a teaser, intro, or transitional element in a larger video or audio proje"
+  },
+  "beatCountInRegion": 25,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-11T14:45:35.376Z",
+  "basis": "audio-observed+hypothesis"
+ },
+ "7aba27bf2837d3": {
+  "key": "7aba27bf2837d3",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 3,
+  "end": 17,
+  "duration": 14,
+  "title": "Selection 0:03",
+  "contour": "Focused excerpt",
+  "question": "Suggest a concrete, reproducible creator content format grounded in this 14.0s slice (3.0s–17.0s), with shot structure and participation friction.",
+  "directAnswer": "1. DIRECT ANSWER / CHARACTER: The excerpt features a brief spoken greeting followed by a short melodic phrase, likely from a female vocalist, set against a minimal backdrop of ambient synth pads and a subtle percussive pulse. The music is i",
+  "musicalCharacter": "1. DIRECT ANSWER / CHARACTER: The excerpt features a brief spoken greeting followed by a short melodic phrase, likely from a female vocalist, set against a minimal backdrop of ambient synth pads and a subtle percussive p",
+  "emotionMeaning": "Standalone musical mood usable for creator POV or rhythmic cuts.",
+  "syncCues": [
+   {
+    "time": 10,
+    "type": "Rhythmic accent",
+    "description": "Central pulse alignment point for visual cut or reveal."
+   }
+  ],
+  "affordances": [
+   "POV",
+   "Montage"
+  ],
+  "participationMechanism": "Repeatable beat cadence supports creator reinterpretation.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "Short standalone clip length."
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": true,
+   "needsContext": false,
+   "note": "Usable as standalone excerpt."
+  },
+  "beatCountInRegion": 25,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-11T14:49:53.344Z",
+  "basis": "audio-observed+hypothesis"
+ },
+ "0111d71a014cec": {
+  "key": "0111d71a014cec",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 17.9,
+  "end": 30.9,
+  "duration": 13,
+  "title": "Spanish melodic hook",
+  "contour": "Intimate, slightly mysterious",
+  "question": "Suggest a concrete, reproducible creator content format grounded in this 13.0s slice (17.9s–30.9s), with shot structure and participation friction.",
+  "directAnswer": "The excerpt features a brief, melodic vocal phrase delivered in Spanish, with a clean, unprocessed timbre that sits atop a minimal harmonic backdrop.",
+  "musicalCharacter": "A short, melodic vocal line with a clean timbre and minimal accompaniment, creating a hook-like feel.",
+  "emotionMeaning": "The lyrical content conveys a promise of support and a hint of romantic devotion, expressed through the line 'Si no tienes un blanco, lo haré yo.'",
+  "syncCues": [
+   {
+    "time": 17.9,
+    "type": "Voice-over teaser",
+    "description": "A concise Spanish phrase that could serve as a teaser or intro."
+   },
+   {
+    "time": 17.9,
+    "type": "Reveal cue",
+    "description": "affordances”: ["
+   }
+  ],
+  "affordances": [
+   "POV",
+   "Montage"
+  ],
+  "participationMechanism": "The clip is self-contained and could be used as a teaser or intro, with minimal participation friction.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "low"
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": false,
+   "needsContext": false,
+   "note": "standalone"
+  },
+  "beatCountInRegion": 23,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-11T14:52:32.103Z",
+  "basis": "audio-observed+hypothesis"
+ },
+ "695a3835b09d5d": {
+  "key": "695a3835b09d5d",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 26,
+  "end": 42.5,
+  "duration": 16.5,
+  "title": "Morenito, eh",
+  "contour": "Anticipation → Release",
+  "question": "Where is the sharpest visual reveal cut point in this 26.0s to 42.5s excerpt? Identify the exact musical transition, vocal cue, percussion impact, or drop that creates the strongest visual reveal moment, and compare any competing cut points in this window.",
+  "directAnswer": "The excerpt features a sudden, high-energy cut that drops the full band and leaves only a bright synth stab and a vocal phrase, creating an immediate, attention-grabbing reveal.",
+  "musicalCharacter": "The moment is characterized by a sharp synth stab and a confident, slightly breathy vocal delivery, with the full instrumentation abruptly disappearing.",
+  "emotionMeaning": "The brief, isolated moment conveys a playful, flirtatious vibe, emphasizing the singer's self-assured character.",
+  "syncCues": [
+   {
+    "time": 26,
+    "type": "Visual reveal",
+    "description": "The full band drops out, leaving only the synth stab and vocal phrase.",
+    "musicalBasis": "",
+    "source": "flamingo+dsp"
+   }
+  ],
+  "affordances": [
+   "Lip-sync challenges",
+   "Dance choreography",
+   "Voice-over transitions"
+  ],
+  "participationMechanism": "The cut creates a dramatic contrast that can be used to punctuate a montage or highlight a visual reveal.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "low"
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": false,
+   "needsContext": false,
+   "note": "standalone"
+  },
+  "beatCountInRegion": 30,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-11T16:31:40.012Z",
+  "basis": "audio-observed+hypothesis"
+ },
+ "7438219dd2f5ab": {
+  "key": "7438219dd2f5ab",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 8.96,
+  "end": 24.52,
+  "duration": 15.56,
+  "title": "Confident Spanish Rap Intro",
+  "contour": "Anticipation → Release",
+  "question": "Describe the vocal delivery, lyrics, groove energy, and standout musical or rhythmic cues in this opening verse/groove excerpt for short-form video promotion.",
+  "directAnswer": "A confident, rhythmic female rap delivery in Spanish, asking 'Hola, ¿qué tal? ¿Qué vas a hacer esta noche?' and offering to take charge of the night.",
+  "musicalCharacter": "The excerpt features a steady 4/4 beat with a simple looped groove, maintaining consistent volume and a forward-projected vocal timbre.",
+  "emotionMeaning": "The mood is playful and self-assured, projecting a flirtatious, 'take-charge' attitude.",
+  "syncCues": [
+   {
+    "time": 9,
+    "type": "Visual reveal",
+    "description": "Starts with a confident vocal line and a steady beat.",
+    "musicalBasis": "",
+    "source": "flamingo+dsp"
+   }
+  ],
+  "affordances": [
+   "Intro for short-form video",
+   "Loopable for dance content"
+  ],
+  "participationMechanism": "The vocal line invites listeners to engage, making it ideal for call-to-action moments.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "Low, as the groove is straightforward and the vocal is easily repeatable."
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": true,
+   "needsContext": false,
+   "note": "Great for opening a video or setting a confident tone."
+  },
+  "beatCountInRegion": 29,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-12T00:40:35.542Z",
+  "basis": "audio-observed+hypothesis"
+ },
+ "7c1c6faf878633": {
+  "key": "7c1c6faf878633",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 82,
+  "end": 98.5,
+  "duration": 16.5,
+  "title": "Flirty Latin Pop Hook",
+  "contour": "Anticipation → Release",
+  "question": "Describe the vocal hook, energy peak, lyrics, and rhythmic/drop cues in this second chorus excerpt for short-form video promotion.",
+  "directAnswer": "The excerpt features a high-energy, dance-floor-ready moment with a prominent vocal hook that repeats the phrase 'Morenito, moreno, eh'. The driving electronic beat and bright synth layers create a celebratory, flirtatious atmosphere typical of contemporary La",
+  "musicalCharacter": "The excerpt begins at 82.0 seconds, immediately introducing the vocal hook over a full-beat electronic rhythm. The synth lead and side-chain-compressed bass enter shortly after, building momentum toward the chorus. The section ends around 98.5 seconds, cutting",
+  "emotionMeaning": "The mood is upbeat and joyful, centered on admiration and playful romance. The repeated 'Morenito, moreno, eh' functions as a catchy chant that invites listeners to join in, reinforcing the track's party vibe.",
+  "syncCues": [
+   {
+    "time": 82,
+    "type": "Visual reveal",
+    "description": "The vocal hook drops in over a full beat.",
+    "musicalBasis": "",
+    "source": "flamingo+dsp"
+   }
+  ],
+  "affordances": [
+   "Vlog intro",
+   "Social media teaser",
+   "Live stream opener"
+  ],
+  "participationMechanism": "The repetitive vocal hook encourages audience participation through clapping or singing along.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "low"
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": true,
+   "needsContext": false,
+   "note": "This segment is ideal for short-form video promotion, providing an instantly recognizable hook that can be looped or truncated as needed."
+  },
+  "beatCountInRegion": 30,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-12T00:41:27.303Z",
+  "basis": "audio-observed+hypothesis"
+ },
+ "9e353421698dc8": {
+  "key": "9e353421698dc8",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 37.26,
+  "end": 50.59,
+  "duration": 13.33,
+  "title": "Build to '¡Hey!' Hook",
+  "contour": "Understated Build -> Vocal Burst -> Full Chorus",
+  "question": "Describe the exact musical energy, vocal phrases, and instrumentation from 37.26s to 50.59s. Is 37.26s–43.92s an understated build or already full chorus energy, and what actually happens at 43.92s–43.95s?",
+  "directAnswer": "37.26s–43.92s is an understated, lighter verse-like build rather than full chorus energy; at 43.92s–43.95s, a brief pause and sharp percussive '¡Hey!' vocal exclamation release the tension and launch the full-energy chorus hook.",
+  "musicalCharacter": "Opening cleanly after a short instrumental intro, the slice builds with lighter verse-like energy before a split-second pause and percussive '¡Hey!' at 43.92s–43.95s ignite the high-energy pop chorus. Confident, flirtatious vocals and dance-floor production ca",
+  "emotionMeaning": "Creators can project exuberant, celebratory, and flirtatious confidence with an immediate, audience-engaging dance-floor energy.",
+  "syncCues": [
+   {
+    "time": 37.3,
+    "type": "Clean entry",
+    "description": "Understated build begins cleanly right after the instrumental intro.",
+    "musicalBasis": "",
+    "source": "flamingo+dsp"
+   },
+   {
+    "time": 43.9,
+    "type": "Transition / Vocal hit",
+    "description": "Brief tension pause and sharp '¡Hey!' vocal exclamation launch the full-energy chorus.",
+    "musicalBasis": "",
+    "source": "flamingo+dsp"
+   }
+  ],
+  "affordances": [
+   "Lip-sync challenges",
+   "Dance challenges",
+   "Promotional montages"
+  ],
+  "participationMechanism": "The unmistakable '¡Hey!' vocal burst gives creators a natural, high-impact cue for a lip-sync hit, choreography switch, or visual reveal.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "Clean start, instantly recognizable vocal exclamation, and clear energy transition make timing effortless."
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": false,
+   "needsContext": false,
+   "note": "Clean entry at 37.26s and a sharp 43.92s hook transition make this a self-contained, high-impact short-form clip."
+  },
+  "beatCountInRegion": 25,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-12T02:26:36.788Z",
+  "basis": "audio-observed+hypothesis"
+ },
+ "9e8d1f01624ddc": {
+  "key": "9e8d1f01624ddc",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 62.3,
+  "end": 85,
+  "duration": 22.7,
+  "title": "Subtle Bridge-to-Chorus Drop",
+  "contour": "Anticipation -> Release",
+  "question": "Describe the transition from the stripped-back bridge (around 62s–77s) into the vocal re-entry and chorus (77s–85s). Is there an understated build into a vocal drop or chorus hit here, and at what exact musical moment does it land?",
+  "directAnswer": "Yes—an understated build in the synth pad and low-end energy carries the stripped-back bridge into the main vocal re-entry and chorus-like drop at exactly 77.04s.",
+  "musicalCharacter": "A minimalistic, stripped-back bridge (62.32s–77.04s) holds tension with reduced instrumentation while the underlying synth pad and low-end subtly swell. At 77.04s, the main vocal hook re-enters over a fuller pop-dance arrangement for the emotional payoff.",
+  "emotionMeaning": "Creators can express a flirtatious, playful shift from quiet anticipation into upbeat, dance-floor release.",
+  "syncCues": [
+   {
+    "time": 62.3,
+    "type": "Minimalist setup",
+    "description": "Stripped-back bridge opens with reduced instrumentation for a calm buildup or POV setup.",
+    "musicalBasis": "",
+    "source": "flamingo+dsp"
+   },
+   {
+    "time": 77,
+    "type": "Vocal drop / reveal",
+    "description": "Main vocal hook and fuller arrangement land, marking the exact cue for a visual reveal or transition.",
+    "musicalBasis": "",
+    "source": "flamingo+dsp"
+   }
+  ],
+  "affordances": [
+   "Before-and-after transitions",
+   "Outfit or glow-up reveals",
+   "Flirtatious POV skits",
+   "Upbeat dance-floor clips"
+  ],
+  "participationMechanism": "The clean contrast between the restrained bridge and the catchy bilingual vocal drop at 77.04s gives creators an intuitive, high-payoff sync point for reveals and playful narrative",
+  "participationFriction": {
+   "level": "low",
+   "reason": "The unmistakable 77.04s vocal re-entry requires only a single cut or movement shift to execute cleanly."
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": false,
+   "needsContext": false,
+   "note": "Self-contained 22.7s arc with a crisp 77.04s payoff; works well as-is or trimmed tighter around the transition."
+  },
+  "beatCountInRegion": 40,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-12T02:27:17.663Z",
+  "basis": "audio-observed+hypothesis"
+ },
+ "b5aae70e859548": {
+  "key": "b5aae70e859548",
+  "songId": "3c97d4ae-2d31",
+  "audioHash": "db44cc7118fcfed0",
+  "start": 105,
+  "end": 126,
+  "duration": 21,
+  "title": "Driving Pop-Dance Hook",
+  "contour": "Urgent Drive -> Sustained Momentum",
+  "question": "Describe the exact musical energy, vocals, and instrumentation from 105s to 126s. Is there an understated build leading into a vocal drop around 115.5s, or what happens here?",
+  "directAnswer": "Rather than an understated build into a 115.5s vocal drop, this slice maintains steady, high-energy momentum with a prominent vocal phrase over a driving electronic beat, synth bass, and tight percussion.",
+  "musicalCharacter": "A brief, high-energy vocal phrase sits prominently atop a driving electronic beat with synth bass and tight percussive elements. Clean, polished production keeps the instrumental backdrop rhythmic and propulsive throughout the 21-second segment.",
+  "emotionMeaning": "Creators can convey urgency, forward motion, and pop-dance energy through the vocal delivery and propulsive rhythm alone, without relying on explicit lyrical context.",
+  "syncCues": [
+   {
+    "time": 105,
+    "type": "Energetic entry",
+    "description": "Self-contained high-energy vocal phrase and driving electronic beat begin",
+    "musicalBasis": "",
+    "source": "flamingo+dsp"
+   },
+   {
+    "time": 126,
+    "type": "Segment boundary",
+    "description": "Clean end of the 21-second hook/transition slice",
+    "musicalBasis": "",
+    "source": "flamingo+dsp"
+   }
+  ],
+  "affordances": [
+   "Dance montage",
+   "Voice-over cue",
+   "Transformation scene",
+   "Transition hook"
+  ],
+  "participationMechanism": "Creators can drop this concise, polished burst of pop-dance energy directly into fast-paced edits or transitions without needing lyrical setup.",
+  "participationFriction": {
+   "level": "low",
+   "reason": "Self-contained, polished 21-second segment that works immediately without additional lyrical or musical context."
+  },
+  "usability": {
+   "standalone": true,
+   "clearBoundaries": true,
+   "loopable": false,
+   "needsContext": false,
+   "note": "Self-contained 21-second burst with clear boundaries from 105.0s to 126.0s, ready to punctuate a sequence or serve as a transition."
+  },
+  "beatCountInRegion": 37,
+  "model": "nvidia/music-flamingo-hf (Q4_K_M + mmproj-Q8_0 GGUF)",
+  "analyzedAt": "2026-12-12T02:27:57.138Z",
+  "basis": "audio-observed+hypothesis"
+ }
+}

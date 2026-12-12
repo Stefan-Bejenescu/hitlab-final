@@ -1,0 +1,246 @@
+{
+ "signature": {
+  "label": "Vocal electro-dance pop",
+  "tagline": "Big voice over hypnotic beats.",
+  "description": "Hypnotic electronic dance beats carry a powerful, emotional lead vocal; intense, bittersweet romance in English and Romanian, Romanian export-pop roots."
+ },
+ "genres": [
+  {
+   "name": "Dance-pop",
+   "why": "Her listed genre: club-ready electronic beats built around a pop vocal hook."
+  },
+  {
+   "name": "Electro-dance",
+   "why": "Her later work, including the album PULS, is framed as electro-dance."
+  },
+  {
+   "name": "Romanian pop",
+   "why": "Romanian-language songs like 'Plouă' topped the domestic charts."
+  },
+  {
+   "name": "Vocal pop ballad",
+   "why": "Classical training and a big voice let songs work in stripped-down, emotional formats."
+  }
+ ],
+ "contexts": [
+  {
+   "name": "Radio",
+   "why": "Hook-led vocal dance-pop built for repeat airplay; suits radio promos and station sessions.",
+   "evidence": "observed",
+   "basis": "'Shot a Friend' reached #1 airplay in Poland and the CIS.",
+   "songs": [
+    "Shot a friend",
+    "Plouă",
+    "Menage A Trois"
+   ],
+   "photo": "woman driving car radio"
+  },
+  {
+   "name": "Nightlife",
+   "why": "Hypnotic electronic beats and a sensual, feminine edge fit club and late-night dance settings; suggests club-night visuals.",
+   "evidence": "suggested",
+   "basis": "Rests on her dance-pop sound and the label's focus on sensuality.",
+   "songs": [
+    "Shot a friend",
+    "Bang Bang",
+    "Menage A Trois"
+   ],
+   "photo": "crowd dancing club lights"
+  },
+  {
+   "name": "Heartbreak",
+   "why": "Longing and bittersweet romance on danceable tracks suit reflective listening; suggests rainy-day or late-night mood content.",
+   "evidence": "suggested",
+   "basis": "Rests on 'Plouă' being pitched as a song of longing and love.",
+   "songs": [
+    "Plouă",
+    "Spune-mi",
+    "ascunsă"
+   ],
+   "photo": "woman window rainy night"
+  },
+  {
+   "name": "Live sessions",
+   "why": "Piano, guitar and canto training support stripped-down performances; suggests acoustic videos around releases.",
+   "evidence": "suggested",
+   "basis": "Rests on her classical training and live sessions tied to the PULS launch.",
+   "songs": [
+    "Plouă",
+    "am ajuns",
+    "proasta"
+   ],
+   "photo": "singer piano small stage"
+  }
+ ],
+ "sound": [
+  {
+   "name": "LIZOT",
+   "tag": "Electronic dance-pop",
+   "why": "Listed in the knowledge base as sounding like Holy Molly and a repeat collaborator.",
+   "similar": "Both work in electronic dance-pop with a clear vocal hook.",
+   "different": "Holy Molly's records are led by her own voice and lyrics rather than by production.",
+   "use": "Pitch joint releases to the same dance and electronic playlists.",
+   "song": null,
+   "ours": "Shot a friend"
+  },
+  {
+   "name": "Tata Vlad",
+   "tag": "Romanian-language pop",
+   "why": "He is her partner on the Romanian #1 'Plouă'.",
+   "similar": "Both make danceable Romanian-language songs about longing and love.",
+   "different": "Holy Molly also works in English for export markets.",
+   "use": "Use their joint chart success to frame her Romanian-language releases.",
+   "song": null,
+   "ours": "Plouă"
+  },
+  {
+   "name": "The Motans",
+   "tag": "Collaborator, shared fans",
+   "why": "A collaborator who also appears in her Deezer listener overlap.",
+   "similar": "Both sit in emotional Romanian pop with melodic hooks.",
+   "different": "Holy Molly leans harder into club beats and a powerhouse vocal.",
+   "use": "Target the emotional Romanian pop playlists where both appear.",
+   "song": null,
+   "ours": "Spune-mi"
+  }
+ ],
+ "audience": [
+  {
+   "name": "Roxen",
+   "tag": "Romanian female vocal pop",
+   "why": "Top of the list of artists whose Deezer listeners also play Holy Molly.",
+   "similar": "Both are Romanian female pop vocalists with strong voices.",
+   "different": "Holy Molly's sound is more firmly dance-pop.",
+   "use": "Target Roxen's listeners with vocal-led Romanian-language singles.",
+   "song": null,
+   "ours": "Plouă"
+  },
+  {
+   "name": "Olivia Addams",
+   "tag": "Shared pop audience",
+   "why": "Listed both as sharing an audience and in the Deezer overlap.",
+   "similar": "Both are Romanian female pop artists reaching the same listeners.",
+   "different": "Holy Molly's brand rests on emotional intensity and a big vocal.",
+   "use": "Use Olivia Addams' fan segments for paid targeting and playlist pitching.",
+   "song": null,
+   "ours": "Shot a friend"
+  },
+  {
+   "name": "Iraida",
+   "tag": "Overlapping Deezer listeners",
+   "why": "Third on the list of artists whose Deezer listeners also play Holy Molly.",
+   "similar": "Both draw on the same pop streaming audience.",
+   "different": "Holy Molly has proven international reach in Poland and the CIS.",
+   "use": "Include Iraida's audience in Romanian streaming campaigns.",
+   "song": null,
+   "ours": "Facem cum vrei tu"
+  },
+  {
+   "name": "Minelli",
+   "tag": "Overlapping Deezer listeners",
+   "why": "Fourth on the list of artists whose Deezer listeners also play Holy Molly.",
+   "similar": "Both reach listeners of Romanian pop on streaming.",
+   "different": "Holy Molly's lead hook is her powerful voice and lyrics.",
+   "use": "Add Minelli's listeners to lookalike targeting for new singles.",
+   "song": null,
+   "ours": "Twinkle Twinkle"
+  }
+ ],
+ "positioning": [
+  {
+   "name": "Tata Vlad",
+   "tag": "Commercial peer",
+   "why": "Listed as commercially comparable and her partner on a Romanian #1.",
+   "similar": "Both have Romanian chart success with Romanian-language pop.",
+   "different": "Holy Molly also has a gold record and #1 airplay abroad.",
+   "use": "Pair domestic releases with collaborators of similar chart standing.",
+   "song": null,
+   "ours": "Plouă"
+  },
+  {
+   "name": "Irina Rimes",
+   "tag": "Cultural neighbour",
+   "why": "Listed as culturally close and in her Deezer listener overlap.",
+   "similar": "Both are female singer-songwriters in Romanian-language pop who write their own material.",
+   "different": "Holy Molly is positioned more on dance beats and international proof.",
+   "use": "Stress songwriting credibility the way a singer-songwriter is marketed, not only as a club voice.",
+   "song": null,
+   "ours": "am ajuns"
+  },
+  {
+   "name": "Olivia Addams",
+   "tag": "Same-audience rival",
+   "why": "Shares an audience with her in the knowledge base and on Deezer.",
+   "similar": "Both compete for the same Romanian pop listeners.",
+   "different": "Holy Molly leads with export success in Poland and the CIS.",
+   "use": "Lead with the international gold record to stand out in a shared audience.",
+   "song": null,
+   "ours": "Shot a friend"
+  }
+ ],
+ "eras": [
+  {
+   "years": "2010",
+   "title": "Miss Mary",
+   "sound": "Teen pop",
+   "description": "She started as the teen pop act Miss Mary.",
+   "track": null
+  },
+  {
+   "years": "2019",
+   "title": "Holy Molly relaunch",
+   "sound": "Sensual dance-pop",
+   "description": "After a difficult year she relaunched as Holy Molly, and 'Ménage à trois' brought early international notice.",
+   "track": "Menage A Trois"
+  },
+  {
+   "years": "2021",
+   "title": "International breakthrough",
+   "sound": "English club dance-pop",
+   "description": "'Shot a Friend' went gold in Poland with #1 airplay in Poland and the CIS.",
+   "track": "Shot a friend"
+  },
+  {
+   "years": "2022–2023",
+   "title": "Romanian #1",
+   "sound": "Romanian-language longing pop",
+   "description": "'Plouă' with Tata Vlad topped the Romanian charts, opening a domestic Romanian-language line.",
+   "track": "Plouă"
+  },
+  {
+   "years": "2025–2026",
+   "title": "Long-form storytelling",
+   "sound": "Electro-dance, personal lyrics",
+   "description": "She moved from singles to the debut album PULS and the EP 'aproape:', framed as electro-dance with personal storytelling.",
+   "track": "ascunsă"
+  }
+ ],
+ "continuity": [
+  "Powerful lead vocal",
+  "Emotional intensity",
+  "Dance beats"
+ ],
+ "tracks": [
+  {
+   "title": "Shot a friend",
+   "year": "2021",
+   "role": "International gold breakthrough"
+  },
+  {
+   "title": "Plouă",
+   "year": "2022",
+   "role": "Romanian #1 duet"
+  },
+  {
+   "title": "Menage A Trois",
+   "year": "2019",
+   "role": "Relaunch, first international notice"
+  },
+  {
+   "title": "ascunsă",
+   "year": "2026",
+   "role": "Recent long-form era"
+  }
+ ],
+ "madeAt": "2026-12-10T19:48:17.654Z"
+}

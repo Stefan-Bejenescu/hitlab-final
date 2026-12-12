@@ -1,0 +1,194 @@
+[
+ {
+  "id": "comp_mxjm098b_9lru",
+  "createdAt": "2026-12-11T23:20:48.059Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "3c97d4ae-2d31",
+   "audioHash": "db44cc7118fcfed0",
+   "title": "Build to Morenito",
+   "artist": "INNA",
+   "start": 26,
+   "end": 42.5,
+   "duration": 16.5,
+   "syncCues": [
+    {
+     "time": 31.53,
+     "type": "Momentum shift",
+     "description": "Pre-chorus vocal surge ('pídeme lo que quieres, yo te lo daré') accelerates visual pacing.",
+     "musicalBasis": "Aligned to measured beat/onset peak in audio",
+     "source": "flamingo+dsp",
+     "relativeTime": 5.53
+    },
+    {
+     "time": 35.85,
+     "type": "Chorus hit",
+     "description": "Measured section boundary where the 'Morenito, moreno, eh' hook and bright synths hit full energy.",
+     "musicalBasis": "Aligned to measured beat/onset peak in audio",
+     "source": "flamingo+dsp",
+     "relativeTime": 9.85
+    }
+   ],
+   "affordances": [
+    "Transformation",
+    "Outfit reveal",
+    "Glow-up",
+    "Lip-sync"
+   ],
+   "musicalCharacter": "Heightened pre-chorus instrumentation and urgent Spanish phrasing climb into the 35.85s chorus boundary, where bright synth leads and layered harmonies burst open on 'Morenito, moreno, eh'.",
+   "contour": "Anticipation -> Bright release"
+  },
+  "target": {
+   "id": "idea_d9cd95aa",
+   "type": "idea",
+   "title": "idea"
+  }
+ },
+ {
+  "id": "comp_mxjm04pi_cz2q",
+  "createdAt": "2026-12-11T23:20:42.198Z",
+  "action": "extract",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "3c97d4ae-2d31",
+   "audioHash": "db44cc7118fcfed0",
+   "title": "Build to Morenito",
+   "artist": "INNA",
+   "start": 26,
+   "end": 42.5,
+   "duration": 16.5,
+   "syncCues": [
+    {
+     "time": 31.53,
+     "type": "Momentum shift",
+     "description": "Pre-chorus vocal surge ('pídeme lo que quieres, yo te lo daré') accelerates visual pacing.",
+     "musicalBasis": "Aligned to measured beat/onset peak in audio",
+     "source": "flamingo+dsp",
+     "relativeTime": 5.53
+    },
+    {
+     "time": 35.85,
+     "type": "Chorus hit",
+     "description": "Measured section boundary where the 'Morenito, moreno, eh' hook and bright synths hit full energy.",
+     "musicalBasis": "Aligned to measured beat/onset peak in audio",
+     "source": "flamingo+dsp",
+     "relativeTime": 9.85
+    }
+   ],
+   "affordances": [
+    "Transformation",
+    "Outfit reveal",
+    "Glow-up",
+    "Lip-sync"
+   ],
+   "musicalCharacter": "Heightened pre-chorus instrumentation and urgent Spanish phrasing climb into the 35.85s chorus boundary, where bright synth leads and layered harmonies burst open on 'Morenito, moreno, eh'.",
+   "contour": "Anticipation -> Bright release"
+  },
+  "target": null
+ },
+ {
+  "id": "comp_mxja72kn_5xwj",
+  "createdAt": "2026-12-11T17:50:10.631Z",
+  "action": "extract",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "3c97d4ae-2d31",
+   "audioHash": "db44cc7118fcfed0",
+   "title": "Build to Morenito",
+   "artist": "INNA",
+   "start": 26,
+   "end": 42.5,
+   "duration": 16.5,
+   "syncCues": [
+    {
+     "time": 31.53,
+     "type": "Momentum shift",
+     "description": "Pre-chorus vocal surge ('pídeme lo que quieres, yo te lo daré') accelerates visual pacing.",
+     "musicalBasis": "Aligned to measured beat/onset peak in audio",
+     "source": "flamingo+dsp"
+    },
+    {
+     "time": 35.85,
+     "type": "Chorus hit",
+     "description": "Measured section boundary where the 'Morenito, moreno, eh' hook and bright synths hit full energy.",
+     "musicalBasis": "Aligned to measured beat/onset peak in audio",
+     "source": "flamingo+dsp"
+    }
+   ],
+   "affordances": [
+    "Transformation",
+    "Outfit reveal",
+    "Glow-up",
+    "Lip-sync"
+   ],
+   "musicalCharacter": "Heightened pre-chorus instrumentation and urgent Spanish phrasing climb into the 35.85s chorus boundary, where bright synth leads and layered harmonies burst open on 'Morenito, moreno, eh'.",
+   "contour": "Anticipation -> Bright release"
+  },
+  "target": null
+ },
+ {
+  "id": "comp_mxj2tlgw_6n8y",
+  "createdAt": "2026-12-11T14:23:44.624Z",
+  "action": "idea",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "3c97d4ae-2d31",
+   "audioHash": "db44cc7118fcfed0",
+   "title": "Peak chorus groove",
+   "artist": "INNA",
+   "start": 30,
+   "end": 52.2,
+   "duration": 22.2,
+   "syncCues": [
+    {
+     "time": 37.5,
+     "type": "Downbeat accent",
+     "description": "Downbeat emphasis suited for partner or group movement."
+    }
+   ],
+   "affordances": [
+    "Dance",
+    "Group edit",
+    "Performance"
+   ],
+   "musicalCharacter": "Fullest vocal layering and peak mid-range drive across the rhythm section.",
+   "contour": "Sustained release"
+  },
+  "target": {
+   "id": "f7c5a4b2-425a",
+   "type": "note",
+   "title": ""
+  }
+ },
+ {
+  "id": "comp_mxj2otod_dva0",
+  "createdAt": "2026-12-11T14:20:01.981Z",
+  "action": "extract",
+  "nonDestructive": true,
+  "snippet": {
+   "songId": "3c97d4ae-2d31",
+   "audioHash": "db44cc7118fcfed0",
+   "title": "Peak chorus groove",
+   "artist": "INNA",
+   "start": 30,
+   "end": 52.2,
+   "duration": 22.2,
+   "syncCues": [
+    {
+     "time": 37.5,
+     "type": "Downbeat accent",
+     "description": "Downbeat emphasis suited for partner or group movement."
+    }
+   ],
+   "affordances": [
+    "Dance",
+    "Group edit",
+    "Performance"
+   ],
+   "musicalCharacter": "Fullest vocal layering and peak mid-range drive across the rhythm section.",
+   "contour": "Sustained release"
+  },
+  "target": null
+ }
+]

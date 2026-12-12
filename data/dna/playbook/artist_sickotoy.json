@@ -1,0 +1,240 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Open each clip with the song's hook or melody before anything else.",
+    "kind": "preference",
+    "basis": "Inferred from his stated view that every track needs a strong hook and from positioning him as a songwriter with hit instinct."
+   },
+   {
+    "text": "Name and feature the guest vocalist on screen in every post about a release.",
+    "kind": "preference",
+    "basis": "Inferred from a brand built on producer-plus-featured-vocalist singles such as Addicted with Minelli and You Don't Love Me with Roxen."
+   },
+   {
+    "text": "Use the club edit, remix, slowed and sped-up versions to fit different video moods.",
+    "kind": "preference",
+    "basis": "Sources say his releases are often extended with these alternate versions for different listening contexts."
+   },
+   {
+    "text": "Show him with guitar and keyboard in the studio, and use his rock and metal guitar roots as the origin story.",
+    "kind": "preference",
+    "basis": "Sources say his Instagram shows instrument-centric studio imagery and that he talks about rock and heavy-metal guitar roots."
+   },
+   {
+    "text": "Cut short, candid clips from his interviews where he explains why a hook works.",
+    "kind": "suggested",
+    "basis": "Our recommendation, built on his sourced candid, process-focused interview style and existing long-form interview pillars."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Write the artist name as SICKOTOY in all capitals.",
+    "kind": "rule",
+    "basis": "A source reports this as the explicit way to render the name."
+   },
+   {
+    "text": "Describe the Grammy only as a composer contribution to Pitbull's Grammy-winning album Dale, never as a personal Grammy for a SICKOTOY releas",
+    "kind": "preference",
+    "basis": "Inferred from the sourced fact that his Grammy credit comes from co-writing Pitbull's Baddest Girl in Town on Dale."
+   },
+   {
+    "text": "Do not imply recent chart success; cite only the documented peaks with their year.",
+    "kind": "suggested",
+    "basis": "Our recommendation, since sources show most 2021–2025 singles did not chart and no chart peaks are listed after 2023."
+   },
+   {
+    "text": "Do not lead with beat-making or technical production talk.",
+    "kind": "preference",
+    "basis": "Inferred preference to market the hook and songwriting craft rather than technical production."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Treat a strong hook as required in every piece of content, even over a minimal beat.",
+    "kind": "preference",
+    "basis": "Sources quote him saying a strong hook is non-negotiable."
+   },
+   {
+    "text": "Give creators open briefs instead of tight scripts.",
+    "kind": "suggested",
+    "basis": "Our recommendation, drawn by analogy from his sourced view that narrow artist-specific briefs usually fail and open sessions work better."
+   },
+   {
+    "text": "Confirm with the label who approves content and Grammy wording before publishing.",
+    "kind": "suggested",
+    "basis": "Our recommendation, because the knowledge base names no approver or sign-off process."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "2019",
+   "title": "You Don't Love Me",
+   "mechanism": "Radio-led release",
+   "summary": "Single, club video three weeks later, then edits.",
+   "strategy": "A digital single was released, followed three weeks later by a club-set music video, then pushed through radio and TV airplay with a later club edit and remix.",
+   "content": "A music video in a club setting with prominent strobe lighting, plus a club edit and a remix.",
+   "performance": "It reached #3 on Romania Airplay 100 and #7 in Bulgaria, was playlisted by radio in France, the US, Russia and Spain, and resurfaced on Moldovan airplay charts in 2025–2026.",
+   "ugc": "",
+   "reusable": "Stagger the single, the video and alternate versions so each step gives the song a fresh reason to be played.",
+   "evidence": "documented",
+   "song": "You Don't Love Me",
+   "photo": ""
+  },
+  {
+   "period": "2021",
+   "title": "Papa",
+   "mechanism": "Multi-star video",
+   "summary": "Three-artist single launched with a YouTube music video.",
+   "strategy": "A three-artist single with Elvana Gjata and INNA was released with a music video on YouTube and also reached radio.",
+   "content": "A music video on YouTube featuring the three artists.",
+   "performance": "The video passed 20 million YouTube views and the song reached #18 on Romania Airplay 100.",
+   "ugc": "",
+   "reusable": "Pair him with more than one well-known vocalist so each artist's audience brings views to the video.",
+   "evidence": "reconstructed",
+   "song": "Papa",
+   "photo": ""
+  },
+  {
+   "period": "2019",
+   "title": "Addicted",
+   "mechanism": "Featured vocalist single",
+   "summary": "Producer alias single built around Minelli's vocal.",
+   "strategy": "Released as a SICKOTOY single with Minelli as the featured vocalist; the promotion details are not documented.",
+   "content": "",
+   "performance": "It reached #2 on Romania Airplay 100, his highest documented chart peak.",
+   "ugc": "",
+   "reusable": "Build the release around a trusted returning vocalist and present it as a joint song.",
+   "evidence": "reconstructed",
+   "song": "Addicted",
+   "photo": ""
+  },
+  {
+   "period": "Ongoing",
+   "title": "Alternate version series",
+   "mechanism": "Version extensions",
+   "summary": "Club edit, remix, slowed and sped-up versions per release.",
+   "strategy": "Releases are extended with alternate versions so the same song fits clubs, relaxed listening and fast-paced clips.",
+   "content": "Club edits, remixes, slowed and sped-up versions of singles.",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Ship slowed and sped-up versions early so creators can pick the tempo that fits their video.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "dj club headphones"
+  },
+  {
+   "period": "Content series",
+   "title": "Craft interview series",
+   "mechanism": "Long-form interviews",
+   "summary": "Candid talks on production craft, Grammy story, label advice.",
+   "strategy": "He gives long-form interviews where he explains hit-making, tells the Grammy story and advises aspiring artists.",
+   "content": "Long-form interviews on production craft, the Grammy story and label advice.",
+   "performance": "",
+   "ugc": "",
+   "reusable": "Cut interview moments into short clips that explain the hook of a new single.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "podcast studio interview"
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Featured vocalist singles",
+   "why": "It recurs in Addicted with Minelli, You Don't Love Me with Roxen and Papa with Elvana Gjata and INNA."
+  },
+  {
+   "name": "Alternate versions",
+   "why": "It recurs in the club edit and remix of You Don't Love Me and in his general habit of releasing slowed, sped-up and club versions."
+  },
+  {
+   "name": "Music video launches",
+   "why": "It recurs in the club-set video for You Don't Love Me and the YouTube video that carried Papa."
+  },
+  {
+   "name": "Craft storytelling",
+   "why": "It recurs in his long-form interview series on production craft, the Grammy story and label advice."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Club and nightlife creators",
+   "focus": "Night-out clips & transitions",
+   "why": "His dance-pop singles, club edits and strobe-lit club video style match night-out content.",
+   "formats": [
+    "Getting-ready-to-go-out clips",
+    "Club outfit transitions",
+    "Strobe light edits",
+    "DJ booth moments"
+   ],
+   "ugc": "A clear hook over a club edit gives viewers an easy sound to drop into their own night-out videos.",
+   "photo": "friends nightclub phone filming"
+  },
+  {
+   "name": "Songwriting and producer creator",
+   "focus": "Hook breakdowns & tutorials",
+   "why": "His audience comes partly through his story as the writer behind Romania's big pop names and his hook-first view of hits.",
+   "formats": [
+    "Why this hook works",
+    "Guitar or keyboard cover of the hook",
+    "Before and after hook rewrite",
+    "Stitch with his interview advice"
+   ],
+   "ugc": "Aspiring writers can try their own take on the hook and compare it with the original.",
+   "photo": "musician keyboard home studio"
+  },
+  {
+   "name": "Edit and mood creators",
+   "focus": "Slowed & sped-up edits",
+   "why": "His slowed and sped-up versions fit the emotional edits and fast montages these creators already make.",
+   "formats": [
+    "Slowed mood edits",
+    "Sped-up photo montages",
+    "Lyric overlay videos",
+    "Before and after transformations"
+   ],
+   "ugc": "Having ready-made tempo versions lowers the effort for viewers to make their own edits.",
+   "photo": "young woman editing video phone"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "Minelli",
+   "relation": "Most recurring creative partner",
+   "why": "She has returned as singer and lyricist from 2019 to 2026, so her audience already links her voice to his productions.",
+   "song": "Addicted"
+  },
+  {
+   "name": "INNA",
+   "relation": "High-profile featured artist",
+   "why": "She is a recurring featured artist and a top listener-overlap act, so her channels reach his core audience.",
+   "song": "Papa"
+  },
+  {
+   "name": "Roxen",
+   "relation": "Past featured vocalist",
+   "why": "Her vocal is on his #3 hit and she sits in his listener-overlap cluster.",
+   "song": "You Don't Love Me"
+  },
+  {
+   "name": "Elvana Gjata",
+   "relation": "Past collaborator",
+   "why": "She was part of the cross-market Papa collaboration, which opens an audience beyond Romania.",
+   "song": "Papa"
+  },
+  {
+   "name": "Misha Miller",
+   "relation": "Returning collaborator",
+   "why": "She returns across his releases, so a new joint post would feel familiar to both fan bases.",
+   "song": null
+  },
+  {
+   "name": "Eva Timush",
+   "relation": "Returning collaborator",
+   "why": "She returns across his releases and could share a new song with her existing audience.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:28:54.143Z"
+}

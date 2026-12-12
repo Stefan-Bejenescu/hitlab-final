@@ -1,0 +1,3176 @@
+{
+ "emotions": [
+  {
+   "word": "Reflective",
+   "meaning": "Poetic, inward-looking lyrics about love and self invite content where people think back on their own stories.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Her lyrics are poetic and introspective, built around love, heartbreak and self-reflection. This is what differentiates her from other Romanian pop acts.",
+     "quote": "her lyrics—often described as poetic and introspective—that truly set her apart",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    },
+    {
+     "text": "Listeners treat her heartbreak songs as personal anthems. The relationship rests on people recognising their own stories in her lyrics.",
+     "quote": "melodies that invite her audience to find pieces of their own stories in her lyrics",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    },
+    {
+     "text": "Her songwriting roots go back to childhood poetry. This supports a 'poet of pop' narrative.",
+     "quote": "I started writing poetry when I was in grade 0.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Irina Rimes",
+      "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+     }
+    }
+   ],
+   "support": 3,
+   "status": "sourced"
+  },
+  {
+   "word": "Melancholic",
+   "meaning": "Fragile, intimate sadness about love and loss that always keeps a thread of hope, so content should feel quiet and close rather than dramatic or bleak.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Her core emotional register is fragile, intimate melancholy about love and loss that stays hopeful. This is the tone to protect in creative work.",
+     "quote": "transforms them into something deeply intimate and melancholic—but never devoid of hope",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    },
+    {
+     "text": "Critics frame her as an artist who captures emotional vulnerability. Her voice is described as delicate yet powerful.",
+     "quote": "has built a career on her ability to capture the fragility of human emotions",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Vulnerable",
+   "meaning": "Her songs and her voice, described as delicate yet powerful, show open feeling, so content works best when people show real, unpolished emotion.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Critics frame her as an artist who captures emotional vulnerability. Her voice is described as delicate yet powerful.",
+     "quote": "has built a career on her ability to capture the fragility of human emotions",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    },
+    {
+     "text": "She openly admits pre-show anxiety and keeps a quiet, private ritual before concerts. This candid, vulnerable persona matches the tone of her music.",
+     "quote": "oui oui je suis assez ancieuse avant le concert donc j'essaie de prendre intimité",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "\"J'ai un amour pour la France et la culture française\" Voici l'interview d'Irina Rimes à Paris.",
+      "url": "https://www.youtube.com/watch?v=o7oOdDmEE5I"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Longing",
+   "meaning": "'Dor', a Romanian mix of longing, nostalgia and sorrow for someone or something distant, carried by content about missing people, places and roots.",
+   "songs": [
+    "De dor"
+   ],
+   "evidence": [
+    {
+     "text": "In the Origini era the unifying theme is 'dor': longing, nostalgia and connection to roots, nature and love.",
+     "quote": "In Romanian culture, the concept of dor is a profound emotional state, merging longing, nostalgia, and sorrow for something or someone distant",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "sourced"
+  },
+  {
+   "word": "Hopeful",
+   "meaning": "The sadness never closes the door, so content can end on a small sign of light or moving on.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Her core emotional register is fragile, intimate melancholy about love and loss that stays hopeful. This is the tone to protect in creative work.",
+     "quote": "transforms them into something deeply intimate and melancholic—but never devoid of hope",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "sourced"
+  }
+ ],
+ "narratives": [
+  {
+   "title": "Longing",
+   "description": "Missing someone or something far away, mixing nostalgia, sorrow and love.",
+   "songs": [
+    "De dor"
+   ],
+   "photo": "woman looking out window",
+   "evidence": [
+    {
+     "text": "In the Origini era the unifying theme is 'dor': longing, nostalgia and connection to roots, nature and love.",
+     "quote": "In Romanian culture, the concept of dor is a profound emotional state, merging longing, nostalgia, and sorrow for something or someone distant",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Self-reflection",
+   "description": "Looking inward after love ends and trying to understand yourself.",
+   "songs": [],
+   "photo": "woman writing journal alone",
+   "evidence": [
+    {
+     "text": "Her lyrics are poetic and introspective, built around love, heartbreak and self-reflection. This is what differentiates her from other Romanian pop acts.",
+     "quote": "her lyrics—often described as poetic and introspective—that truly set her apart",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Hope after loss",
+   "description": "Grief over love that still leaves room for hope.",
+   "songs": [],
+   "photo": "woman walking sunrise alone",
+   "evidence": [
+    {
+     "text": "Her core emotional register is fragile, intimate melancholy about love and loss that stays hopeful. This is the tone to protect in creative work.",
+     "quote": "transforms them into something deeply intimate and melancholic—but never devoid of hope",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    }
+   ],
+   "status": "sourced"
+  }
+ ],
+ "cultural": [
+  {
+   "name": "Romanian-Moldovan folk roots",
+   "description": "Family folk heritage gives the Origini era an authentic origin story.",
+   "status": "established",
+   "communities": [
+    "Romanian and Moldovan listeners on both sides of the Prut"
+   ],
+   "codes": [
+    "dor as a shared feeling",
+    "carol singing",
+    "church choir singing"
+   ],
+   "references": [
+    "Origini",
+    "dor",
+    "her grandmother singing carols"
+   ],
+   "creators": [
+    "family and heritage storytellers",
+    "folk singers"
+   ],
+   "opportunity": "Invite creators to share their own family songs or memories of grandparents singing, tied to the dor theme.",
+   "evidence": [
+    {
+     "text": "In the Origini era the unifying theme is 'dor': longing, nostalgia and connection to roots, nature and love.",
+     "quote": "In Romanian culture, the concept of dor is a profound emotional state, merging longing, nostalgia, and sorrow for something or someone distant",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    },
+    {
+     "text": "She is Moldovan-born and works across Romania and Moldova, with a third base in Paris. Her cultural story bridges both sides of the Prut and Western Europe.",
+     "quote": "Rimes works and lives in Bucharest, Chișinău, and Paris.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Irina Rimes",
+      "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+     }
+    },
+    {
+     "text": "Her folk heritage comes from family: a grandmother who sang in a church choir and sang carols. This gives an authentic origin story for the Origini folk direction.",
+     "quote": "grandma used to be a part of a church choir and I remember how she would sit on the stove and sing carols to us",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Irina Rimes",
+      "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Romanian pop songwriting",
+   "description": "She writes for major Romanian female pop artists, proving author credibility.",
+   "status": "established",
+   "communities": [
+    "Romanian pop fans",
+    "Vocea României viewers"
+   ],
+   "codes": [
+    "poetic lyrics",
+    "author-behind-the-hits status"
+   ],
+   "references": [
+    "Vocea României",
+    "songs written for Inna, Raluka, Andra, Alina Eremia, Nicolet"
+   ],
+   "creators": [
+    "songwriters",
+    "lyric and poetry creators"
+   ],
+   "opportunity": "Frame her as the 'poet of pop' with content about how her lyrics are written, starting from her childhood poetry.",
+   "evidence": [
+    {
+     "text": "Her lyrics are poetic and introspective, built around love, heartbreak and self-reflection. This is what differentiates her from other Romanian pop acts.",
+     "quote": "her lyrics—often described as poetic and introspective—that truly set her apart",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Poetess of Pop — Raandoom",
+      "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+     }
+    },
+    {
+     "text": "Her mainstream TV presence as a Vocea României coach made her a household figure. Sources give the end date as 2025 (Wikiwand) or 2026 (Wikipedia).",
+     "quote": "From 2018 to 2026, she was one of the four coaches of Vocea României.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Irina Rimes",
+      "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+     }
+    },
+    {
+     "text": "She is positioned as a singer-songwriter first. She writes her own material and also writes hits for other major Romanian female pop artists, which gives her credibility as an author, not only as a performer.",
+     "quote": "Rimes has also penned songs for various Romanian artists, such as Inna, Raluka, Andra, Alina Eremia, Nicoleta Nucă and Antonia.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.95,
+     "source": {
+      "title": "Irina Rimes",
+      "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+     }
+    },
+    {
+     "text": "Her songwriting roots go back to childhood poetry. This supports a 'poet of pop' narrative.",
+     "quote": "I started writing poetry when I was in grade 0.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Irina Rimes",
+      "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Young cover musicians",
+   "description": "Young fans busk and cover her songs; joining them builds goodwill.",
+   "status": "established",
+   "communities": [
+    "street buskers",
+    "TikTok cover singers",
+    "lyric audio editors"
+   ],
+   "codes": [
+    "street guitar covers",
+    "sped-up lyric audios",
+    "fan-filmed live moments"
+   ],
+   "references": [
+    "street duet of 'Cosmos' in Chișinău"
+   ],
+   "creators": [
+    "acoustic cover singers",
+    "buskers",
+    "lyric and audio edit accounts"
+   ],
+   "opportunity": "Seed songs to young cover singers and buskers and repost or join the best covers.",
+   "evidence": [
+    {
+     "text": "Spontaneous, fan-filmed live moments perform well on TikTok. Authentic street-level content is a proven format for her.",
+     "quote": "Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "„Absolut minunată!” Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok | PRO TV",
+      "url": "https://www.protv.ro/articol/98278-absolut-minunata-irina-rimes-a-cantat-pe-o-strada-din-chisinau-iar-momentul-a-devenit-viral-pe-tiktok"
+     }
+    },
+    {
+     "text": "Fans build TikTok content from her songs, such as sped-up lyric audios of 'Visele'. Her catalogue works as user-generated audio material.",
+     "quote": "#visele #irinarimes #lyrics #audios #spotify #speedupsongs",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "Irina Rimes - Visele (Versuri) | TikTok",
+      "url": "https://www.tiktok.com/@speedaudiiiios/video/7260822465943719173"
+     }
+    },
+    {
+     "text": "Young fans busk and cover her songs. Joining them in person produces goodwill and viral reach.",
+     "quote": "Artista s-a apropiat de ea și, împreună, au creat un moment memorabil, interpretnd piesa „Cosmos”.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "„Absolut minunată!” Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok | PRO TV",
+      "url": "https://www.protv.ro/articol/98278-absolut-minunata-irina-rimes-a-cantat-pe-o-strada-din-chisinau-iar-momentul-a-devenit-viral-pe-tiktok"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Francophone pop",
+   "description": "Paris base and French release open a French-speaking audience.",
+   "status": "established",
+   "communities": [
+    "French-speaking pop listeners"
+   ],
+   "codes": [
+    "French-language lyrics"
+   ],
+   "references": [
+    "'Changer'",
+    "Paris"
+   ],
+   "creators": [
+    "French-speaking music creators"
+   ],
+   "opportunity": "Brief French-speaking creators with the French release and her Paris-based story.",
+   "evidence": [
+    {
+     "text": "She is Moldovan-born and works across Romania and Moldova, with a third base in Paris. Her cultural story bridges both sides of the Prut and Western Europe.",
+     "quote": "Rimes works and lives in Bucharest, Chișinău, and Paris.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Irina Rimes",
+      "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+     }
+    },
+    {
+     "text": "She is multilingual (Romanian, Russian, English, French). This lets her release in several languages, including the Russian 'Навсегда' and the French 'Changer'.",
+     "quote": "Besides her native Romanian, she speaks Russian, English and French.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Irina Rimes",
+      "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+     }
+    }
+   ],
+   "basis": "sourced"
+  }
+ ],
+ "visual": {
+  "eras": [
+   {
+    "id": "e1",
+    "years": "2016–2019",
+    "label": "Moody urban Lolita",
+    "look": "Long dark hair, from 2017 with bangs, in intimate, moody cinematic videos and playful latex and sporty-white studio editorials.",
+    "current": false
+   },
+   {
+    "id": "e2",
+    "years": "2020–2023",
+    "label": "Bob and colour reset",
+    "look": "A medium bob or blunt-fringed hair, retro-tinged outfits, colour-washed portraits and character-led cinematic narratives.",
+    "current": false
+   },
+   {
+    "id": "e3",
+    "years": "2024–2026",
+    "label": "Origini folk revival",
+    "look": "Romanian folk textiles and rural, mystical tableaux sit alongside joyful communal performance and casual comic social shorts.",
+    "current": true
+   }
+  ],
+  "traits": [
+   {
+    "era": "all",
+    "aspect": "styling",
+    "label": "Signature blunt bangs",
+    "descriptors": [
+     "Dark hair",
+     "Constant through look changes"
+    ],
+    "text": "Keep the dark, eyebrow-skimming fringe visible and unobstructed in every key frame, whatever the length or styling of the rest of the hair.",
+    "context": "both",
+    "use": "What is the single recognisable visual anchor for the artist?",
+    "contradicts": "Image 1 (2016, long wavy hair without bangs) and image 8 (blonde wigs in 'Flori de mai')",
+    "basis": "observed",
+    "observed": "2017–2026-12-10",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/CPcYPtOdWJg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CPcYPtOdWJg",
+      "title": "Irina Rimes - Cosmos | Official Video",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Over-the-shoulder glance by the sea, dark hair with bangs, rocky islets"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/NbvdSxAijwM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NbvdSxAijwM",
+      "title": "Irina Rimes - Acasă | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Medium bob with bangs, beige corset top with flame appliqués, red trousers, textured facade"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/Sjm9S28QaDE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Sjm9S28QaDE",
+      "title": "Irina Rimes - Changer | Official Music Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Vintage train compartment, blunt bangs, retro check blouse and vest, red lip, newspaper"
+     },
+     {
+      "src": "https://fpm.ro/wp-content/uploads/Rimes03BW-1.jpg",
+      "url": "https://fpm.ro/interviu-cu-irina-rimes/",
+      "title": "Interviu cu Irina Rimes – FPM Fashion Premium Magazine",
+      "year": 2018,
+      "kind": "Editorial",
+      "note": "Studio editorial: white windbreaker and skirt, white sunglasses, bubble ponytail, giant 'I' and 'R' letter props"
+     },
+     {
+      "src": "https://perfecte.protv.ro/img/2018/08/28/153405/toata-lumea-o-apreciaza-pentru-modul-unic-in-care-se-imbraca-care-sunt-secretele-stilului-vestimentar.jpg",
+      "url": "https://perfecte.protv.ro/people/irina-rimes-si-secretele-stilului-ei-vestimentar-zimi-plac-lucrurile-autentice.html",
+      "title": "Irina Rimes și secretele stilului ei vestimentar",
+      "year": 2018,
+      "kind": "Press photo",
+      "note": "Two-panel studio shoot: black latex crop top and skirt, rainbow bead straps, straight hair with blunt bangs"
+     },
+     {
+      "src": "https://cdn.dor.ro/wp-content/uploads/2021/08/19155049/irina-rimes-4.jpg",
+      "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+      "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+      "year": 2021,
+      "kind": "Editorial",
+      "note": "Low-key studio portrait in profile, medium bob with bangs, plaid skirt, speakers and brick wall"
+     },
+     {
+      "src": "https://luxury.ro/wp-content/smush-webp/2023/06/Huawei_IrinaRimes_20230508_3121.jpg.webp",
+      "url": "https://luxury.ro/06/irina-rimes-viata-prin-lentilele-mele/",
+      "title": "Irina Rimes: Viața prin lentilele lui HUAWEI P60 Pro",
+      "year": 2023,
+      "kind": "Campaign",
+      "note": "Campaign: crew hands styling her, layered pearls, white robe, red lip, selfie with phone"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172332176%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172332176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172332176).jpg",
+      "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172332176)",
+      "year": 2024,
+      "kind": "Photo",
+      "note": "Same show, arm raised with mic, broad smile"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Irina_Rimes_-_Untold_2023_%2853113427837%29.jpg/960px-Irina_Rimes_-_Untold_2023_%2853113427837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Irina_Rimes_-_Untold_2023_(53113427837).jpg",
+      "title": "Irina Rimes - Untold 2023 (53113427837)",
+      "year": 2023,
+      "kind": "Photo",
+      "note": "Untold stage: giant twisted braids, black croc buckle corset, red tulle skirt, red lip"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/e1C0wl_Pe5E/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=e1C0wl_Pe5E",
+      "title": "Irina Rimes - Dorul călător",
+      "year": 2024,
+      "kind": "Music video",
+      "note": "Dusk countryside, folk-patterned coat and braids, burning haystack and smoke, letterboxed"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0QW1VZZCiNI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0QW1VZZCiNI",
+      "title": "Irina Rimes - Picătura chinezească",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Close-up, long black hair and bangs, white ruffled nightgown, upward glance; 'Finder' tooltip visible"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/3JsrEd3gaAs/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/3JsrEd3gaAs",
+      "title": "“nu știi tu să fii bărbat”? 😅😅😅 @mayagiotea @bogdanselagea @VoceaRomaniei",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Rehearsal room, singing playfully with two others, pink top and wide black trousers"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/cSuJ_JVKScM/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/cSuJ_JVKScM",
+      "title": "bine ai venit, rău ai nimerit @erikaisacmusic",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Comedy skit as a 'psychologist': glasses, messy bun with bangs, cream knit and corduroy skirt"
+     }
+    ],
+    "sources": [
+     {
+      "text": "In mid-2020 her team ran an 'Irina turns 30' look change: long hair cut to a medium bob, fewer little dresses and skirts, more colourful and daring outfits. Her signature bangs stayed. Wardrobe was by Olivia Stoica, hair and make-up by Alex",
+      "quote": "Conceptul a fost «Irina face 30 ani» și trebuie să renunțăm un pic la rochițe și fustițe",
+      "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+      "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+      "date": "2021-08-20"
+     },
+     {
+      "text": "The same DoR profile says her bangs survived the change as a signature feature.",
+      "quote": "Bretonul, un semn distinctiv, a rămas neatins.",
+      "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+      "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+      "date": "2021-08-20"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "styling",
+    "label": "Red as signature accent",
+    "descriptors": [
+     "Red lip",
+     "Single red garment"
+    ],
+    "text": "Introduce one strong red element, a red lip or a red key piece, against otherwise muted or dark styling.",
+    "context": "official",
+    "use": "Which accent colour ties content to the artist across eras?",
+    "contradicts": "Images 13 and 14 (all-white and all-black looks with no red)",
+    "basis": "observed",
+    "observed": "2017–2024",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/lOHWS7RrQ6A/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lOHWS7RrQ6A",
+      "title": "Irina Rimes - Octombrie Rosu | Official Video",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Red hooded coat against pale sky, eyes closed, red lip"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/NbvdSxAijwM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NbvdSxAijwM",
+      "title": "Irina Rimes - Acasă | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Medium bob with bangs, beige corset top with flame appliqués, red trousers, textured facade"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/Sjm9S28QaDE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Sjm9S28QaDE",
+      "title": "Irina Rimes - Changer | Official Music Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Vintage train compartment, blunt bangs, retro check blouse and vest, red lip, newspaper"
+     },
+     {
+      "src": "https://luxury.ro/wp-content/smush-webp/2023/06/Huawei_IrinaRimes_20230508_3121.jpg.webp",
+      "url": "https://luxury.ro/06/irina-rimes-viata-prin-lentilele-mele/",
+      "title": "Irina Rimes: Viața prin lentilele lui HUAWEI P60 Pro",
+      "year": 2023,
+      "kind": "Campaign",
+      "note": "Campaign: crew hands styling her, layered pearls, white robe, red lip, selfie with phone"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172776125%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172776125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172776125).jpg",
+      "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172776125)",
+      "year": 2024,
+      "kind": "Photo",
+      "note": "Arena half-time show, arms wide, red corset over woven folk-textile patchwork and club scarf"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Irina_Rimes_-_Untold_2023_%2853113427837%29.jpg/960px-Irina_Rimes_-_Untold_2023_%2853113427837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:Irina_Rimes_-_Untold_2023_(53113427837).jpg",
+      "title": "Irina Rimes - Untold 2023 (53113427837)",
+      "year": 2023,
+      "kind": "Photo",
+      "note": "Untold stage: giant twisted braids, black croc buckle corset, red tulle skirt, red lip"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/18140e3369cae01d26e4cc625a5ec4fa/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Bolnavi Amandoi",
+      "year": 2017,
+      "kind": "Release artwork",
+      "note": "Red-lit extreme close-up, glitter eyes, a hand on her face, torn-paper edge"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/c0c38beb1dfb92e55270267dbb4b4761/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Muzica E Pentru Toti",
+      "year": 2019,
+      "kind": "Release artwork",
+      "note": "Typographic artwork, brush lettering on red, no artist shown"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e1",
+    "aspect": "styling",
+    "label": "Urban Lolita styling",
+    "descriptors": [
+     "Latex and sporty pieces",
+     "Playful accessories"
+    ],
+    "text": "Combine girlish silhouettes with street pieces, such as glossy latex skirts, beaded straps, sporty white separates, statement sunglasses and playful ponytails.",
+    "context": "official",
+    "use": "How should early-era or throwback fashion content be styled?",
+    "contradicts": "N3: she says demure clothes represent her most of the time; images 2–4 show subdued, simple clothing",
+    "basis": "observed",
+    "observed": "2018–2018-09-10",
+    "images": [
+     {
+      "src": "https://fpm.ro/wp-content/uploads/Rimes03BW-1.jpg",
+      "url": "https://fpm.ro/interviu-cu-irina-rimes/",
+      "title": "Interviu cu Irina Rimes – FPM Fashion Premium Magazine",
+      "year": 2018,
+      "kind": "Editorial",
+      "note": "Studio editorial: white windbreaker and skirt, white sunglasses, bubble ponytail, giant 'I' and 'R' letter props"
+     },
+     {
+      "src": "https://perfecte.protv.ro/img/2018/08/28/153405/toata-lumea-o-apreciaza-pentru-modul-unic-in-care-se-imbraca-care-sunt-secretele-stilului-vestimentar.jpg",
+      "url": "https://perfecte.protv.ro/people/irina-rimes-si-secretele-stilului-ei-vestimentar-zimi-plac-lucrurile-autentice.html",
+      "title": "Irina Rimes și secretele stilului ei vestimentar",
+      "year": 2018,
+      "kind": "Press photo",
+      "note": "Two-panel studio shoot: black latex crop top and skirt, rainbow bead straps, straight hair with blunt bangs"
+     }
+    ],
+    "sources": [
+     {
+      "text": "Stylist Olivia Stoica describes the 2018 look as a mix: an urban Lolita with Harajuku influences and light grunge touches.",
+      "quote": "Este o combinație de stiluri, o Lolita Urbană cu influențe Harajuku, cu ușoare influențe Grunge",
+      "url": "https://perfecte.protv.ro/people/irina-rimes-si-secretele-stilului-ei-vestimentar-zimi-plac-lucrurile-autentice.html",
+      "title": "Irina Rimes și secretele stilului ei vestimentar: „Îmi plac lucrurile autentice”",
+      "date": "2018-08-27"
+     },
+     {
+      "text": "Rimes says the urban Lolita style complements the music she writes. Stylist Olivia Stoica praises her innate aesthetic sense, her attitude and a naivety that gives her charm.",
+      "quote": "Stilul acesta de Lolita Urbană completează muzica pe care eu o scriu și o cânt.",
+      "url": "https://perfecte.protv.ro/people/irina-rimes-si-secretele-stilului-ei-vestimentar-zimi-plac-lucrurile-autentice.html",
+      "title": "Irina Rimes și secretele stilului ei vestimentar: „Îmi plac lucrurile autentice”",
+      "date": "2018-08-27"
+     },
+     {
+      "text": "Rimes describes her style as a 1980s Lolita with lots of tulle and latex, though she says demure clothes represent her most of the time. Her three signature pieces are ruffled socks, chunky-heeled sandals and a vintage denim jacket.",
+      "quote": "Lolita anilor `80 cu mult tull și latex, însă, de cele mai multe ori, cred că mă reprezintă hainele cuminți.",
+      "url": "https://fpm.ro/interviu-cu-irina-rimes/",
+      "title": "Interviu cu Irina Rimes – FPM",
+      "date": "2018-09-10"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e2",
+    "aspect": "styling",
+    "label": "Medium bob reset",
+    "descriptors": [
+     "Shoulder-length cut",
+     "Fringe kept"
+    ],
+    "text": "Show hair at shoulder length or shorter with the fringe intact, paired with more colourful, less 'little-dress' outfits.",
+    "context": "official",
+    "use": "How did the artist's look change around age 30?",
+    "contradicts": "Images 7, 18 and 22 (long straight or braided hair in 2023)",
+    "basis": "observed",
+    "observed": "2020–2022",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/NbvdSxAijwM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NbvdSxAijwM",
+      "title": "Irina Rimes - Acasă | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Medium bob with bangs, beige corset top with flame appliqués, red trousers, textured facade"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/cTPPYdXAPg0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=cTPPYdXAPg0",
+      "title": "Irina Rimes - Sunt a nimănui | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Wide shot, small centred figure on basalt columns, white bandeau and ripped jeans"
+     },
+     {
+      "src": "https://cdn.dor.ro/wp-content/uploads/2021/08/19155049/irina-rimes-4.jpg",
+      "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+      "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+      "year": 2021,
+      "kind": "Editorial",
+      "note": "Low-key studio portrait in profile, medium bob with bangs, plaid skirt, speakers and brick wall"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/16060c3ea1d1cc49b8d3455edd8487ba/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Pastila",
+      "year": 2020,
+      "kind": "Release artwork",
+      "note": "Purple-washed face with motion-blurred hair, deliberate blur"
+     }
+    ],
+    "sources": [
+     {
+      "text": "In mid-2020 her team ran an 'Irina turns 30' look change: long hair cut to a medium bob, fewer little dresses and skirts, more colourful and daring outfits. Her signature bangs stayed. Wardrobe was by Olivia Stoica, hair and make-up by Alex",
+      "quote": "Conceptul a fost «Irina face 30 ani» și trebuie să renunțăm un pic la rochițe și fustițe",
+      "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+      "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+      "date": "2021-08-20"
+     },
+     {
+      "text": "The same DoR profile says her bangs survived the change as a signature feature.",
+      "quote": "Bretonul, un semn distinctiv, a rămas neatins.",
+      "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+      "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+      "date": "2021-08-20"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "styling",
+    "label": "Folk-textile reinvention",
+    "descriptors": [
+     "Woven patchwork",
+     "Traditional silhouettes"
+    ],
+    "text": "Build looks from Romanian-style woven, embroidered and patterned textiles, layered or patchworked into contemporary shapes like corsets and coats.",
+    "context": "official",
+    "use": "How should current-era performance and release visuals be dressed?",
+    "contradicts": "Image 12 (plain white ruffled nightgown, 2026)",
+    "basis": "observed",
+    "observed": "2024–2025",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/e1C0wl_Pe5E/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=e1C0wl_Pe5E",
+      "title": "Irina Rimes - Dorul călător",
+      "year": 2024,
+      "kind": "Music video",
+      "note": "Dusk countryside, folk-patterned coat and braids, burning haystack and smoke, letterboxed"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/9pJl3vXxSXQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=9pJl3vXxSXQ",
+      "title": "Irina Rimes – Dudadu",
+      "year": 2024,
+      "kind": "Music video",
+      "note": "Symmetrical staged frame, folk costume, spinning wool under hanging traditional rugs"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172776125%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172776125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172776125).jpg",
+      "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172776125)",
+      "year": 2024,
+      "kind": "Photo",
+      "note": "Arena half-time show, arms wide, red corset over woven folk-textile patchwork and club scarf"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172602673%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172602673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172602673).jpg",
+      "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172602673)",
+      "year": 2024,
+      "kind": "Photo",
+      "note": "Same show, singing with hands together, full patchwork folk-textile dress"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172332176%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172332176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172332176).jpg",
+      "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172332176)",
+      "year": 2024,
+      "kind": "Photo",
+      "note": "Same show, arm raised with mic, broad smile"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/abeb880be2786bb672ece857716b7948/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Hora fetelor",
+      "year": 2025,
+      "kind": "Release artwork",
+      "note": "Illustration of girls in red-and-white folk costume dancing a hora"
+     }
+    ],
+    "sources": [
+     {
+      "text": "'Dorul călător', the first of six 'Origini' videos, is about reconnection. It is set in calm, gentle places where nature is still left alone.",
+      "quote": "ilustrează perfect liniștea, blândețea și stabilitatea locurilor în care natura încă stă în voie",
+      "url": "https://virginradio.ro/irina-rimes-descopera-videoclipurile-ep-ului-origini-dorul-calator/",
+      "title": "Irina Rimes descoperă videoclipurile EP-ului „Origini”",
+      "date": "2024-08-08"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "styling",
+    "label": "Relaxed everyday wear",
+    "descriptors": [
+     "Soft knits",
+     "Wide trousers"
+    ],
+    "text": "In social content, keep her in simple knitwear, wide trousers and soft neutrals, with hair loosely done, not costume-styled.",
+    "context": "social",
+    "use": "How should she look in casual short-form content?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2026-12-08–2026-12-10",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/3JsrEd3gaAs/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/3JsrEd3gaAs",
+      "title": "“nu știi tu să fii bărbat”? 😅😅😅 @mayagiotea @bogdanselagea @VoceaRomaniei",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Rehearsal room, singing playfully with two others, pink top and wide black trousers"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/cSuJ_JVKScM/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/cSuJ_JVKScM",
+      "title": "bine ai venit, rău ai nimerit @erikaisacmusic",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Comedy skit as a 'psychologist': glasses, messy bun with bangs, cream knit and corduroy skirt"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "cinematography",
+    "label": "Cinematic narrative production",
+    "descriptors": [
+     "Film-like colour grade",
+     "Shallow depth of field"
+    ],
+    "text": "Shoot with a filmic grade and shallow focus so each frame reads as a still from a story, not a performance clip.",
+    "context": "official",
+    "use": "What production standard should official visuals meet?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2017–2026-11-17",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/CPcYPtOdWJg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CPcYPtOdWJg",
+      "title": "Irina Rimes - Cosmos | Official Video",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Over-the-shoulder glance by the sea, dark hair with bangs, rocky islets"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/lOHWS7RrQ6A/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lOHWS7RrQ6A",
+      "title": "Irina Rimes - Octombrie Rosu | Official Video",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Red hooded coat against pale sky, eyes closed, red lip"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/rA_11Vy2xjo/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rA_11Vy2xjo",
+      "title": "Irina Rimes - In Palme | Official Video",
+      "year": 2019,
+      "kind": "Music video",
+      "note": "Half-hidden behind a door, bare shoulder, warm backlight"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/Sjm9S28QaDE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Sjm9S28QaDE",
+      "title": "Irina Rimes - Changer | Official Music Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Vintage train compartment, blunt bangs, retro check blouse and vest, red lip, newspaper"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/e1C0wl_Pe5E/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=e1C0wl_Pe5E",
+      "title": "Irina Rimes - Dorul călător",
+      "year": 2024,
+      "kind": "Music video",
+      "note": "Dusk countryside, folk-patterned coat and braids, burning haystack and smoke, letterboxed"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0QW1VZZCiNI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0QW1VZZCiNI",
+      "title": "Irina Rimes - Picătura chinezească",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Close-up, long black hair and bangs, white ruffled nightgown, upward glance; 'Finder' tooltip visible"
+     }
+    ],
+    "sources": [
+     {
+      "text": "For 'Acasă' and 'Sunt a nimănui' (both 2022), the team changed from the usual Bogdan Paun crew to director Barna Nemethi (Stay Sharp Film), with DOP Nicolae Anghel and colourist Ruxandra Staicu.",
+      "quote": null,
+      "url": "https://imvdb.com/video/irina-rimes/sunt-a-nimanui",
+      "title": "Irina Rimes – Sunt a nimănui (IMVDb)",
+      "date": "2022-06-28"
+     },
+     {
+      "text": "Alexandru Muresan is the recurring director of photography. IMVDb credits him on 'Octombrie Roșu' (2017), 'În palme' (2019), '3 Inimi' (2020), 'Laisse tomber les filles' (2022), 'Changer' (2023), 'Flori de mai' (2023) and 'Dis-moi Maman' (2",
+      "quote": null,
+      "url": "https://imvdb.com/video/irina-rimes/dis-moi-maman",
+      "title": "Irina Rimes – Dis-moi Maman (IMVDb)",
+      "date": "2024-04-12"
+     },
+     {
+      "text": "The 'Dudadu' video was directed by Bogdan Păun with DOP Gosh and produced by Loops Production. It mixes mysticism, fantastical characters and striking images.",
+      "quote": "Îmbinând misticismul cu personaje fantastice și imagini captivante, acest videoclip aduce magia piesei la viață.",
+      "url": "https://virginradio.ro/videoclipul-oficial-al-piesei-dudadu-de-irina-rimes-e-aici/",
+      "title": "Videoclipul oficial al piesei „Dudadu” de Irina Rimes e aici!",
+      "date": "2024-09-04"
+     },
+     {
+      "text": "In 'Picătura chinezească', a song about a toxic relationship, Rimes plays the lead herself in dramatic scenes built around a road accident.",
+      "quote": "Protagonista clipului video este chiar artista, care potrivit scenariului, este implicată într-un accident rutier.",
+      "url": "https://unimedia.info/ro/news/d35c97d628eed8f2/video-nu-mi-place-corpul-tau-nici-fata-ta-irina-rimes-susprinde-din-nou-cu-o-piesa-despre-relatiile-toxice-scene-dramatice-cu-un-accident-in-clipul-picatura-chinezeasca.html",
+      "title": "Irina Rimes surprinde din nou cu o piesă despre relațiile toxice: Scene dramatice cu un accident, în clipul „Picătura chinezească”",
+      "date": "2026-11-17"
+     }
+    ],
+    "evidence": [
+     {
+      "text": "Her albums are presented as immersive visual and literary experiences through crafted music videos and staged live shows. Visual storytelling is part of the release package.",
+      "quote": "A deep appreciation for visual arts and literature helped Rimes convert her albums into immersive experiences",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Poetess of Pop — Raandoom",
+       "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+      }
+     },
+     {
+      "text": "She makes her videos with a long-standing in-house team in Romania. This allows fast, consistent visual output.",
+      "quote": "j'ai fait le clip avec mon équipe en Roumanie que j'ai construit depuis des années et",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "\"J'ai un amour pour la France et la culture française\" Voici l'interview d'Irina Rimes à Paris.",
+       "url": "https://www.youtube.com/watch?v=o7oOdDmEE5I"
+      }
+     }
+    ]
+   },
+   {
+    "era": "all",
+    "aspect": "cinematography",
+    "label": "Intimate face-led framing",
+    "descriptors": [
+     "Tight close-ups",
+     "Over-the-shoulder glances"
+    ],
+    "text": "Frame tight on the face, often turned or partly obscured, and let the expression carry the shot.",
+    "context": "official",
+    "use": "How close should the camera get to the artist?",
+    "contradicts": "Images 6 and 9 (wide shots with the artist small in the landscape)",
+    "basis": "observed",
+    "observed": "2016–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/UJ5b99IqF-E/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UJ5b99IqF-E",
+      "title": "Irina Rimes - Visele (Videoclip Oficial)",
+      "year": 2016,
+      "kind": "Music video",
+      "note": "Warm reddish close-up, long wavy hair without bangs, smoky eyes"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/CPcYPtOdWJg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CPcYPtOdWJg",
+      "title": "Irina Rimes - Cosmos | Official Video",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Over-the-shoulder glance by the sea, dark hair with bangs, rocky islets"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/rA_11Vy2xjo/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rA_11Vy2xjo",
+      "title": "Irina Rimes - In Palme | Official Video",
+      "year": 2019,
+      "kind": "Music video",
+      "note": "Half-hidden behind a door, bare shoulder, warm backlight"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0QW1VZZCiNI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0QW1VZZCiNI",
+      "title": "Irina Rimes - Picătura chinezească",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Close-up, long black hair and bangs, white ruffled nightgown, upward glance; 'Finder' tooltip visible"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/18140e3369cae01d26e4cc625a5ec4fa/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Bolnavi Amandoi",
+      "year": 2017,
+      "kind": "Release artwork",
+      "note": "Red-lit extreme close-up, glitter eyes, a hand on her face, torn-paper edge"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/16060c3ea1d1cc49b8d3455edd8487ba/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Pastila",
+      "year": 2020,
+      "kind": "Release artwork",
+      "note": "Purple-washed face with motion-blurred hair, deliberate blur"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/c1cd51943087827ec2840bd48af9e917/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Origini",
+      "year": 2024,
+      "kind": "Release artwork",
+      "note": "Black-and-white, frayed linen hood covering the eyes, long wavy hair"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e2",
+    "aspect": "cinematography",
+    "label": "Colour-washed portraits",
+    "descriptors": [
+     "Saturated backdrops",
+     "Monochrome light"
+    ],
+    "text": "Set studio portraits against a single strong colour field or bathe the face in one hue, like pink, purple or blue.",
+    "context": "official",
+    "use": "How should release and press portraits from this era look?",
+    "contradicts": "Image 16 (low-key natural-toned studio portrait)",
+    "basis": "observed",
+    "observed": "2020–2023",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/ysyN1byxpUM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ysyN1byxpUM",
+      "title": "Irina Rimes - Flori de mai | Official Music Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Grid of character looks: wigs, sunglasses, headscarf, coloured backdrops"
+     },
+     {
+      "src": "http://just-music.fr/wp-content/uploads/2023/05/Irina-Rimes-JustMusic.fr_-1024x478.png",
+      "url": "https://just-music.fr/changer-nouveau-single-dirina-rimes/",
+      "title": "\"Changer\", le nouveau single d'Irina Rimes",
+      "year": 2023,
+      "kind": "Press photo",
+      "note": "Cover art on pink backdrop, long straight black hair and blunt bangs, tattoo-print mesh top, framed in borders"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/16060c3ea1d1cc49b8d3455edd8487ba/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Pastila",
+      "year": 2020,
+      "kind": "Release artwork",
+      "note": "Purple-washed face with motion-blurred hair, deliberate blur"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "cinematography",
+    "label": "Mystical staged tableaux",
+    "descriptors": [
+     "Symmetrical wide frames",
+     "Muted dusky grade"
+    ],
+    "text": "Compose still, theatrical frames with the artist placed deliberately within ritual-like scenes, in muted or monochrome grading.",
+    "context": "official",
+    "use": "How should current-era video and artwork feel?",
+    "contradicts": "Image 11 (handheld, bright, spontaneous street energy)",
+    "basis": "observed",
+    "observed": "2024–2024-09-04",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/e1C0wl_Pe5E/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=e1C0wl_Pe5E",
+      "title": "Irina Rimes - Dorul călător",
+      "year": 2024,
+      "kind": "Music video",
+      "note": "Dusk countryside, folk-patterned coat and braids, burning haystack and smoke, letterboxed"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/9pJl3vXxSXQ/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=9pJl3vXxSXQ",
+      "title": "Irina Rimes – Dudadu",
+      "year": 2024,
+      "kind": "Music video",
+      "note": "Symmetrical staged frame, folk costume, spinning wool under hanging traditional rugs"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/c1cd51943087827ec2840bd48af9e917/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Origini",
+      "year": 2024,
+      "kind": "Release artwork",
+      "note": "Black-and-white, frayed linen hood covering the eyes, long wavy hair"
+     }
+    ],
+    "sources": [
+     {
+      "text": "'Dorul călător', the first of six 'Origini' videos, is about reconnection. It is set in calm, gentle places where nature is still left alone.",
+      "quote": "ilustrează perfect liniștea, blândețea și stabilitatea locurilor în care natura încă stă în voie",
+      "url": "https://virginradio.ro/irina-rimes-descopera-videoclipurile-ep-ului-origini-dorul-calator/",
+      "title": "Irina Rimes descoperă videoclipurile EP-ului „Origini”",
+      "date": "2024-08-08"
+     },
+     {
+      "text": "The 'Dudadu' video was directed by Bogdan Păun with DOP Gosh and produced by Loops Production. It mixes mysticism, fantastical characters and striking images.",
+      "quote": "Îmbinând misticismul cu personaje fantastice și imagini captivante, acest videoclip aduce magia piesei la viață.",
+      "url": "https://virginradio.ro/videoclipul-oficial-al-piesei-dudadu-de-irina-rimes-e-aici/",
+      "title": "Videoclipul oficial al piesei „Dudadu” de Irina Rimes e aici!",
+      "date": "2024-09-04"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "environments",
+    "label": "Open sky and nature",
+    "descriptors": [
+     "Coastal and rural",
+     "Big skies"
+    ],
+    "text": "Place her alone in wide, uncrowded natural settings, such as sea, cliffs, fields or open sky, with the horizon or sky taking up much of the frame.",
+    "context": "official",
+    "use": "Which outdoor settings fit the artist?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2017–2024-08-16",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/CPcYPtOdWJg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CPcYPtOdWJg",
+      "title": "Irina Rimes - Cosmos | Official Video",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Over-the-shoulder glance by the sea, dark hair with bangs, rocky islets"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/lOHWS7RrQ6A/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lOHWS7RrQ6A",
+      "title": "Irina Rimes - Octombrie Rosu | Official Video",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Red hooded coat against pale sky, eyes closed, red lip"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/cTPPYdXAPg0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=cTPPYdXAPg0",
+      "title": "Irina Rimes - Sunt a nimănui | Official Video",
+      "year": 2022,
+      "kind": "Music video",
+      "note": "Wide shot, small centred figure on basalt columns, white bandeau and ripped jeans"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/e1C0wl_Pe5E/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=e1C0wl_Pe5E",
+      "title": "Irina Rimes - Dorul călător",
+      "year": 2024,
+      "kind": "Music video",
+      "note": "Dusk countryside, folk-patterned coat and braids, burning haystack and smoke, letterboxed"
+     },
+     {
+      "src": "https://api.kissfm.md/resized/articole/2022/01/26/tu_esti_rimes.jpg?w=1280&h=&c=",
+      "url": "https://www.kissfm.md/articol/963/irina-rimes-tu-esti-uite-cum-a-fost-fotografiata-artista",
+      "title": "Irina Rimes, tu ești? Uite cum a fost fotografiată artista! (Touch Magazine, October 2020 issue)",
+      "year": 2020,
+      "kind": "Editorial",
+      "note": "Beach portrait with curly hair and grey hoodie, inset of cable-covered futuristic look"
+     }
+    ],
+    "sources": [
+     {
+      "text": "'Dorul călător', the first of six 'Origini' videos, is about reconnection. It is set in calm, gentle places where nature is still left alone.",
+      "quote": "ilustrează perfect liniștea, blândețea și stabilitatea locurilor în care natura încă stă în voie",
+      "url": "https://virginradio.ro/irina-rimes-descopera-videoclipurile-ep-ului-origini-dorul-calator/",
+      "title": "Irina Rimes descoperă videoclipurile EP-ului „Origini”",
+      "date": "2024-08-08"
+     },
+     {
+      "text": "The 'Pădure' video places Rimes under trees in torrential rain, with an enigmatic atmosphere and strong imagery about the bond between people and nature.",
+      "quote": "în umbra copacilor, într-o ploaie torențială",
+      "url": "https://www.kissfm.ro/articol/31965/un-nou-videoclip-de-exceptie-de-la-irina-rimes-padure",
+      "title": "Un nou videoclip de excepție de la Irina Rimes – „Pădure”",
+      "date": "2024-08-16"
+     }
+    ],
+    "evidence": []
+   },
+   {
+    "era": "all",
+    "aspect": "environments",
+    "label": "Warm intimate interiors",
+    "descriptors": [
+     "Lived-in rooms",
+     "Wood, leather, brick"
+    ],
+    "text": "Use small, warm, textured interiors like doorways, home studios, vintage compartments and plain rooms rather than glossy sets.",
+    "context": "official",
+    "use": "Which indoor settings fit the artist?",
+    "contradicts": "Image 13 (neutral grey studio backdrop with letter props)",
+    "basis": "observed",
+    "observed": "2019–2026",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/rA_11Vy2xjo/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rA_11Vy2xjo",
+      "title": "Irina Rimes - In Palme | Official Video",
+      "year": 2019,
+      "kind": "Music video",
+      "note": "Half-hidden behind a door, bare shoulder, warm backlight"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/Sjm9S28QaDE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Sjm9S28QaDE",
+      "title": "Irina Rimes - Changer | Official Music Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Vintage train compartment, blunt bangs, retro check blouse and vest, red lip, newspaper"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0QW1VZZCiNI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0QW1VZZCiNI",
+      "title": "Irina Rimes - Picătura chinezească",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Close-up, long black hair and bangs, white ruffled nightgown, upward glance; 'Finder' tooltip visible"
+     },
+     {
+      "src": "https://cdn.dor.ro/wp-content/uploads/2021/08/19155049/irina-rimes-4.jpg",
+      "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+      "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+      "year": 2021,
+      "kind": "Editorial",
+      "note": "Low-key studio portrait in profile, medium bob with bangs, plaid skirt, speakers and brick wall"
+     }
+    ],
+    "sources": [],
+    "evidence": []
+   },
+   {
+    "era": "e3",
+    "aspect": "environments",
+    "label": "Everyday street settings",
+    "descriptors": [
+     "Tree-lined streets",
+     "Spontaneous public space"
+    ],
+    "text": "Take her into ordinary streets and public spaces where people can join in.",
+    "context": "official",
+    "use": "Where can spontaneous, community-style content be filmed?",
+    "contradicts": null,
+    "basis": "inferred",
+    "observed": "2025–2025-06-25",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/ktD7ppGjBq0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ktD7ppGjBq0",
+      "title": "Irina Rimes - Hora fetelor",
+      "year": 2025,
+      "kind": "Music video",
+      "note": "Low-angle street dance with a group of women under trees, laughing, arm raised"
+     }
+    ],
+    "sources": [
+     {
+      "text": "The 'Hora fetelor' video moves from spontaneous street horas to big concert scenes and includes a scene where Rimes is arrested. It stresses energy, free spirit and female friendship, and her mother co-directed.",
+      "quote": "mama artistei a contribuit direct la regizarea clipului",
+      "url": "https://click.ro/vedete/vedete-romanesti/irina-rimes-lanseaza-videoclipul-piesei-hora-2453250.html",
+      "title": "Irina Rimes lansează videoclipul piesei „Hora fetelor”. Are un regizor surpriză",
+      "date": "2025-06-25"
+     }
+    ],
+    "evidence": [
+     {
+      "text": "Spontaneous, fan-filmed live moments perform well on TikTok. Authentic street-level content is a proven format for her.",
+      "quote": "Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "„Absolut minunată!” Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok | PRO TV",
+       "url": "https://www.protv.ro/articol/98278-absolut-minunata-irina-rimes-a-cantat-pe-o-strada-din-chisinau-iar-momentul-a-devenit-viral-pe-tiktok"
+      }
+     },
+     {
+      "text": "She is approachable in public. A spontaneous street duet with a young busker playing her songs in Chișinău went viral.",
+      "quote": "Irina Rimes trecea prin centrul Chișinăului și a văzut o tnăra care interpreta piesele ei la chitară.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "„Absolut minunată!” Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok | PRO TV",
+       "url": "https://www.protv.ro/articol/98278-absolut-minunata-irina-rimes-a-cantat-pe-o-strada-din-chisinau-iar-momentul-a-devenit-viral-pe-tiktok"
+      }
+     }
+    ]
+   },
+   {
+    "era": "e3",
+    "aspect": "environments",
+    "label": "Studio and work rooms",
+    "descriptors": [
+     "Rehearsal spaces",
+     "Behind the scenes"
+    ],
+    "text": "Film social content in real working rooms such as rehearsal studios and offices, as found, without set dressing.",
+    "context": "social",
+    "use": "Where should casual social content take place?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2026-12-08–2026-12-10",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/3JsrEd3gaAs/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/3JsrEd3gaAs",
+      "title": "“nu știi tu să fii bărbat”? 😅😅😅 @mayagiotea @bogdanselagea @VoceaRomaniei",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Rehearsal room, singing playfully with two others, pink top and wide black trousers"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/cSuJ_JVKScM/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/cSuJ_JVKScM",
+      "title": "bine ai venit, rău ai nimerit @erikaisacmusic",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Comedy skit as a 'psychologist': glasses, messy bun with bangs, cream knit and corduroy skirt"
+     }
+    ],
+    "sources": [],
+    "evidence": [
+     {
+      "text": "Her mainstream TV presence as a Vocea României coach made her a household figure. Sources give the end date as 2025 (Wikiwand) or 2026 (Wikipedia).",
+      "quote": "From 2018 to 2026, she was one of the four coaches of Vocea României.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Irina Rimes",
+       "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+      }
+     }
+    ]
+   },
+   {
+    "era": "all",
+    "aspect": "attitude",
+    "label": "Introspective and guarded",
+    "descriptors": [
+     "Averted or hidden eyes",
+     "Quiet vulnerability"
+    ],
+    "text": "Direct her toward stillness: looking away, eyes closed, face half-hidden, or a cool sideways glance.",
+    "context": "official",
+    "use": "What emotional register should official visuals convey?",
+    "contradicts": "Images 11, 19 and 21 (open, laughing, exuberant)",
+    "basis": "observed",
+    "observed": "2017–2024",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/CPcYPtOdWJg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=CPcYPtOdWJg",
+      "title": "Irina Rimes - Cosmos | Official Video",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Over-the-shoulder glance by the sea, dark hair with bangs, rocky islets"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/lOHWS7RrQ6A/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lOHWS7RrQ6A",
+      "title": "Irina Rimes - Octombrie Rosu | Official Video",
+      "year": 2017,
+      "kind": "Music video",
+      "note": "Red hooded coat against pale sky, eyes closed, red lip"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/rA_11Vy2xjo/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rA_11Vy2xjo",
+      "title": "Irina Rimes - In Palme | Official Video",
+      "year": 2019,
+      "kind": "Music video",
+      "note": "Half-hidden behind a door, bare shoulder, warm backlight"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/Sjm9S28QaDE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Sjm9S28QaDE",
+      "title": "Irina Rimes - Changer | Official Music Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Vintage train compartment, blunt bangs, retro check blouse and vest, red lip, newspaper"
+     },
+     {
+      "src": "https://cdn.dor.ro/wp-content/uploads/2021/08/19155049/irina-rimes-4.jpg",
+      "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+      "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+      "year": 2021,
+      "kind": "Editorial",
+      "note": "Low-key studio portrait in profile, medium bob with bangs, plaid skirt, speakers and brick wall"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/18140e3369cae01d26e4cc625a5ec4fa/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Bolnavi Amandoi",
+      "year": 2017,
+      "kind": "Release artwork",
+      "note": "Red-lit extreme close-up, glitter eyes, a hand on her face, torn-paper edge"
+     },
+     {
+      "src": "https://cdn-images.dzcdn.net/images/cover/c1cd51943087827ec2840bd48af9e917/500x500-000000-80-0-0.jpg",
+      "url": null,
+      "title": "Origini",
+      "year": 2024,
+      "kind": "Release artwork",
+      "note": "Black-and-white, frayed linen hood covering the eyes, long wavy hair"
+     }
+    ],
+    "sources": [],
+    "evidence": [
+     {
+      "text": "She openly admits pre-show anxiety and keeps a quiet, private ritual before concerts. This candid, vulnerable persona matches the tone of her music.",
+      "quote": "oui oui je suis assez ancieuse avant le concert donc j'essaie de prendre intimité",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "\"J'ai un amour pour la France et la culture française\" Voici l'interview d'Irina Rimes à Paris.",
+       "url": "https://www.youtube.com/watch?v=o7oOdDmEE5I"
+      }
+     }
+    ]
+   },
+   {
+    "era": "all",
+    "aspect": "attitude",
+    "label": "Actor-led characters",
+    "descriptors": [
+     "Role-play",
+     "Narrative personas"
+    ],
+    "text": "Cast her as a character inside a story, such as a period traveller, a shifting persona or a dramatic lead, instead of simply presenting her as a singer.",
+    "context": "official",
+    "use": "How should video concepts position the artist?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2023–2026-11-17",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/Sjm9S28QaDE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Sjm9S28QaDE",
+      "title": "Irina Rimes - Changer | Official Music Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Vintage train compartment, blunt bangs, retro check blouse and vest, red lip, newspaper"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/ysyN1byxpUM/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ysyN1byxpUM",
+      "title": "Irina Rimes - Flori de mai | Official Music Video",
+      "year": 2023,
+      "kind": "Music video",
+      "note": "Grid of character looks: wigs, sunglasses, headscarf, coloured backdrops"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/0QW1VZZCiNI/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0QW1VZZCiNI",
+      "title": "Irina Rimes - Picătura chinezească",
+      "year": 2026,
+      "kind": "Music video",
+      "note": "Close-up, long black hair and bangs, white ruffled nightgown, upward glance; 'Finder' tooltip visible"
+     }
+    ],
+    "sources": [
+     {
+      "text": "The 'Dudadu' video was directed by Bogdan Păun with DOP Gosh and produced by Loops Production. It mixes mysticism, fantastical characters and striking images.",
+      "quote": "Îmbinând misticismul cu personaje fantastice și imagini captivante, acest videoclip aduce magia piesei la viață.",
+      "url": "https://virginradio.ro/videoclipul-oficial-al-piesei-dudadu-de-irina-rimes-e-aici/",
+      "title": "Videoclipul oficial al piesei „Dudadu” de Irina Rimes e aici!",
+      "date": "2024-09-04"
+     },
+     {
+      "text": "In 'Picătura chinezească', a song about a toxic relationship, Rimes plays the lead herself in dramatic scenes built around a road accident.",
+      "quote": "Protagonista clipului video este chiar artista, care potrivit scenariului, este implicată într-un accident rutier.",
+      "url": "https://unimedia.info/ro/news/d35c97d628eed8f2/video-nu-mi-place-corpul-tau-nici-fata-ta-irina-rimes-susprinde-din-nou-cu-o-piesa-despre-relatiile-toxice-scene-dramatice-cu-un-accident-in-clipul-picatura-chinezeasca.html",
+      "title": "Irina Rimes surprinde din nou cu o piesă despre relațiile toxice: Scene dramatice cu un accident, în clipul „Picătura chinezească”",
+      "date": "2026-11-17"
+     }
+    ],
+    "evidence": [
+     {
+      "text": "Her albums are presented as immersive visual and literary experiences through crafted music videos and staged live shows. Visual storytelling is part of the release package.",
+      "quote": "A deep appreciation for visual arts and literature helped Rimes convert her albums into immersive experiences",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Poetess of Pop — Raandoom",
+       "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+      }
+     }
+    ]
+   },
+   {
+    "era": "e3",
+    "aspect": "attitude",
+    "label": "Exuberant and communal",
+    "descriptors": [
+     "Group joy",
+     "Open-armed performer"
+    ],
+    "text": "Show her laughing, arms open, surrounded by friends or a crowd, sharing the moment rather than posing.",
+    "context": "official",
+    "use": "How should current live and community content feel?",
+    "contradicts": "Images 9 and 26 (solemn, still, mystical)",
+    "basis": "observed",
+    "observed": "2024–2025-06-25",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/ktD7ppGjBq0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ktD7ppGjBq0",
+      "title": "Irina Rimes - Hora fetelor",
+      "year": 2025,
+      "kind": "Music video",
+      "note": "Low-angle street dance with a group of women under trees, laughing, arm raised"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172776125%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172776125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172776125).jpg",
+      "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172776125)",
+      "year": 2024,
+      "kind": "Photo",
+      "note": "Arena half-time show, arms wide, red corset over woven folk-textile patchwork and club scarf"
+     },
+     {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172332176%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172332176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172332176).jpg",
+      "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172332176)",
+      "year": 2024,
+      "kind": "Photo",
+      "note": "Same show, arm raised with mic, broad smile"
+     }
+    ],
+    "sources": [
+     {
+      "text": "The 'Hora fetelor' video moves from spontaneous street horas to big concert scenes and includes a scene where Rimes is arrested. It stresses energy, free spirit and female friendship, and her mother co-directed.",
+      "quote": "mama artistei a contribuit direct la regizarea clipului",
+      "url": "https://click.ro/vedete/vedete-romanesti/irina-rimes-lanseaza-videoclipul-piesei-hora-2453250.html",
+      "title": "Irina Rimes lansează videoclipul piesei „Hora fetelor”. Are un regizor surpriză",
+      "date": "2025-06-25"
+     }
+    ],
+    "evidence": [
+     {
+      "text": "Spontaneous, fan-filmed live moments perform well on TikTok. Authentic street-level content is a proven format for her.",
+      "quote": "Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "„Absolut minunată!” Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok | PRO TV",
+       "url": "https://www.protv.ro/articol/98278-absolut-minunata-irina-rimes-a-cantat-pe-o-strada-din-chisinau-iar-momentul-a-devenit-viral-pe-tiktok"
+      }
+     },
+     {
+      "text": "She is approachable in public. A spontaneous street duet with a young busker playing her songs in Chișinău went viral.",
+      "quote": "Irina Rimes trecea prin centrul Chișinăului și a văzut o tnăra care interpreta piesele ei la chitară.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "„Absolut minunată!” Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok | PRO TV",
+       "url": "https://www.protv.ro/articol/98278-absolut-minunata-irina-rimes-a-cantat-pe-o-strada-din-chisinau-iar-momentul-a-devenit-viral-pe-tiktok"
+      }
+     }
+    ]
+   },
+   {
+    "era": "e3",
+    "aspect": "attitude",
+    "label": "Playful and self-ironic",
+    "descriptors": [
+     "Comic skits",
+     "Candid reactions"
+    ],
+    "text": "In social content, let her play exaggerated comic roles and reactions alongside collaborators.",
+    "context": "social",
+    "use": "What tone works for casual short-form content?",
+    "contradicts": null,
+    "basis": "observed",
+    "observed": "2026-12-08–2026-12-10",
+    "images": [
+     {
+      "src": "https://i.ytimg.com/vi/3JsrEd3gaAs/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/3JsrEd3gaAs",
+      "title": "“nu știi tu să fii bărbat”? 😅😅😅 @mayagiotea @bogdanselagea @VoceaRomaniei",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Rehearsal room, singing playfully with two others, pink top and wide black trousers"
+     },
+     {
+      "src": "https://i.ytimg.com/vi/cSuJ_JVKScM/oardefault.jpg",
+      "url": "https://www.youtube.com/shorts/cSuJ_JVKScM",
+      "title": "bine ai venit, rău ai nimerit @erikaisacmusic",
+      "year": 2026,
+      "kind": "Short",
+      "note": "Comedy skit as a 'psychologist': glasses, messy bun with bangs, cream knit and corduroy skirt"
+     }
+    ],
+    "sources": [],
+    "evidence": [
+     {
+      "text": "Her mainstream TV presence as a Vocea României coach made her a household figure. Sources give the end date as 2025 (Wikiwand) or 2026 (Wikipedia).",
+      "quote": "From 2018 to 2026, she was one of the four coaches of Vocea României.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Irina Rimes",
+       "url": "https://en.wikipedia.org/wiki/Irina_Rimes"
+      }
+     }
+    ]
+   }
+  ],
+  "mosaic": {
+   "e1": [
+    {
+     "kind": "Editorial",
+     "src": "https://fpm.ro/wp-content/uploads/Rimes03BW-1.jpg",
+     "url": "https://fpm.ro/interviu-cu-irina-rimes/",
+     "title": "Interviu cu Irina Rimes – FPM Fashion Premium Magazine",
+     "year": 2018,
+     "source": "official",
+     "credit": "Photo: Catalin Muntean; styling: Cristina Anty & Lavine Jianu; hair: Alexandru Crăciun; make-up: Ioana Cristea; Mediahol",
+     "era": "e1",
+     "note": "Studio editorial: white windbreaker and skirt, white sunglasses, bubble ponytail, giant 'I' and 'R' letter props",
+     "issues": [],
+     "usable": true
+    }
+   ],
+   "e2": [
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/Sjm9S28QaDE/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=Sjm9S28QaDE",
+     "title": "Irina Rimes - Changer | Official Music Video",
+     "year": 2023,
+     "source": "official",
+     "credit": "Irina Rimes",
+     "era": "e2",
+     "note": "Vintage train compartment, blunt bangs, retro check blouse and vest, red lip, newspaper",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Editorial",
+     "src": "https://cdn.dor.ro/wp-content/uploads/2021/08/19155049/irina-rimes-4.jpg",
+     "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+     "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+     "year": 2021,
+     "source": "official",
+     "credit": "DoR; photo: Raluca Mărgescu; wardrobe: Olivia Stoica; hair/make-up: Alex Ifimov",
+     "era": "e2",
+     "note": "Low-key studio portrait in profile, medium bob with bangs, plaid skirt, speakers and brick wall",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Release artwork",
+     "src": "https://cdn-images.dzcdn.net/images/cover/16060c3ea1d1cc49b8d3455edd8487ba/500x500-000000-80-0-0.jpg",
+     "url": null,
+     "title": "Pastila",
+     "year": 2020,
+     "source": "official",
+     "credit": "",
+     "era": "e2",
+     "note": "Purple-washed face with motion-blurred hair, deliberate blur",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Campaign",
+     "src": "https://luxury.ro/wp-content/smush-webp/2023/06/Huawei_IrinaRimes_20230508_3121.jpg.webp",
+     "url": "https://luxury.ro/06/irina-rimes-viata-prin-lentilele-mele/",
+     "title": "Irina Rimes: Viața prin lentilele lui HUAWEI P60 Pro",
+     "year": 2023,
+     "source": "official",
+     "credit": "Luxury Magazine România (filed under 'Cover'; Huawei ambassador feature); no photographer stated",
+     "era": "e2",
+     "note": "Campaign: crew hands styling her, layered pearls, white robe, red lip, selfie with phone",
+     "issues": [],
+     "usable": true
+    }
+   ],
+   "e3": [
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/e1C0wl_Pe5E/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=e1C0wl_Pe5E",
+     "title": "Irina Rimes - Dorul călător",
+     "year": 2024,
+     "source": "official",
+     "credit": "Irina Rimes",
+     "era": "e3",
+     "note": "Dusk countryside, folk-patterned coat and braids, burning haystack and smoke, letterboxed",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Release artwork",
+     "src": "https://cdn-images.dzcdn.net/images/cover/c1cd51943087827ec2840bd48af9e917/500x500-000000-80-0-0.jpg",
+     "url": null,
+     "title": "Origini",
+     "year": 2024,
+     "source": "official",
+     "credit": "",
+     "era": "e3",
+     "note": "Black-and-white, frayed linen hood covering the eyes, long wavy hair",
+     "issues": [],
+     "usable": true
+    },
+    {
+     "kind": "Music video",
+     "src": "https://i.ytimg.com/vi/ktD7ppGjBq0/maxresdefault.jpg",
+     "url": "https://www.youtube.com/watch?v=ktD7ppGjBq0",
+     "title": "Irina Rimes - Hora fetelor",
+     "year": 2025,
+     "source": "official",
+     "credit": "Irina Rimes",
+     "era": "e3",
+     "note": "Low-angle street dance with a group of women under trees, laughing, arm raised",
+     "issues": [],
+     "usable": true
+    }
+   ]
+  },
+  "assets": [
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/UJ5b99IqF-E/mqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=UJ5b99IqF-E",
+    "title": "Irina Rimes - Visele (Videoclip Oficial)",
+    "year": 2016,
+    "source": "official",
+    "credit": "Quantum Music",
+    "era": "e1",
+    "note": "Warm reddish close-up, long wavy hair without bangs, smoky eyes",
+    "issues": [
+     "watermark",
+     "burned-in text or ti",
+     "low resolution"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/CPcYPtOdWJg/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=CPcYPtOdWJg",
+    "title": "Irina Rimes - Cosmos | Official Video",
+    "year": 2017,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e1",
+    "note": "Over-the-shoulder glance by the sea, dark hair with bangs, rocky islets",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/lOHWS7RrQ6A/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=lOHWS7RrQ6A",
+    "title": "Irina Rimes - Octombrie Rosu | Official Video",
+    "year": 2017,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e1",
+    "note": "Red hooded coat against pale sky, eyes closed, red lip",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/rA_11Vy2xjo/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=rA_11Vy2xjo",
+    "title": "Irina Rimes - In Palme | Official Video",
+    "year": 2019,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e1",
+    "note": "Half-hidden behind a door, bare shoulder, warm backlight",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/NbvdSxAijwM/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=NbvdSxAijwM",
+    "title": "Irina Rimes - Acasă | Official Video",
+    "year": 2022,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e2",
+    "note": "Medium bob with bangs, beige corset top with flame appliqués, red trousers, textured facade",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/cTPPYdXAPg0/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=cTPPYdXAPg0",
+    "title": "Irina Rimes - Sunt a nimănui | Official Video",
+    "year": 2022,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e2",
+    "note": "Wide shot, small centred figure on basalt columns, white bandeau and ripped jeans",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/Sjm9S28QaDE/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Sjm9S28QaDE",
+    "title": "Irina Rimes - Changer | Official Music Video",
+    "year": 2023,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e2",
+    "note": "Vintage train compartment, blunt bangs, retro check blouse and vest, red lip, newspaper",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/ysyN1byxpUM/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ysyN1byxpUM",
+    "title": "Irina Rimes - Flori de mai | Official Music Video",
+    "year": 2023,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e2",
+    "note": "Grid of character looks: wigs, sunglasses, headscarf, coloured backdrops",
+    "issues": [
+     "collage of frames"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/e1C0wl_Pe5E/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=e1C0wl_Pe5E",
+    "title": "Irina Rimes - Dorul călător",
+    "year": 2024,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e3",
+    "note": "Dusk countryside, folk-patterned coat and braids, burning haystack and smoke, letterboxed",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/9pJl3vXxSXQ/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=9pJl3vXxSXQ",
+    "title": "Irina Rimes – Dudadu",
+    "year": 2024,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e3",
+    "note": "Symmetrical staged frame, folk costume, spinning wool under hanging traditional rugs",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/ktD7ppGjBq0/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ktD7ppGjBq0",
+    "title": "Irina Rimes - Hora fetelor",
+    "year": 2025,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e3",
+    "note": "Low-angle street dance with a group of women under trees, laughing, arm raised",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Music video",
+    "src": "https://i.ytimg.com/vi/0QW1VZZCiNI/maxresdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=0QW1VZZCiNI",
+    "title": "Irina Rimes - Picătura chinezească",
+    "year": 2026,
+    "source": "official",
+    "credit": "Irina Rimes",
+    "era": "e3",
+    "note": "Close-up, long black hair and bangs, white ruffled nightgown, upward glance; 'Finder' tooltip visible",
+    "issues": [
+     "interface"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Editorial",
+    "src": "https://fpm.ro/wp-content/uploads/Rimes03BW-1.jpg",
+    "url": "https://fpm.ro/interviu-cu-irina-rimes/",
+    "title": "Interviu cu Irina Rimes – FPM Fashion Premium Magazine",
+    "year": 2018,
+    "source": "official",
+    "credit": "Photo: Catalin Muntean; styling: Cristina Anty & Lavine Jianu; hair: Alexandru Crăciun; make-up: Ioana Cristea; Mediahol",
+    "era": "e1",
+    "note": "Studio editorial: white windbreaker and skirt, white sunglasses, bubble ponytail, giant 'I' and 'R' letter props",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Press photo",
+    "src": "https://perfecte.protv.ro/img/2018/08/28/153405/toata-lumea-o-apreciaza-pentru-modul-unic-in-care-se-imbraca-care-sunt-secretele-stilului-vestimentar.jpg",
+    "url": "https://perfecte.protv.ro/people/irina-rimes-si-secretele-stilului-ei-vestimentar-zimi-plac-lucrurile-autentice.html",
+    "title": "Irina Rimes și secretele stilului ei vestimentar",
+    "year": 2018,
+    "source": "official",
+    "credit": "Perfecte (ProTV); no photographer stated. Look by stylist Olivia Stoica and Alex Ifimov.",
+    "era": "e1",
+    "note": "Two-panel studio shoot: black latex crop top and skirt, rainbow bead straps, straight hair with blunt bangs",
+    "issues": [
+     "collage of frames"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Editorial",
+    "src": "https://api.kissfm.md/resized/articole/2022/01/26/tu_esti_rimes.jpg?w=1280&h=&c=",
+    "url": "https://www.kissfm.md/articol/963/irina-rimes-tu-esti-uite-cum-a-fost-fotografiata-artista",
+    "title": "Irina Rimes, tu ești? Uite cum a fost fotografiată artista! (Touch Magazine, October 2020 issue)",
+    "year": 2020,
+    "source": "official",
+    "credit": "Touch Magazine; photo: Tibi Vântur",
+    "era": "e2",
+    "note": "Beach portrait with curly hair and grey hoodie, inset of cable-covered futuristic look",
+    "issues": [
+     "collage of frames"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Editorial",
+    "src": "https://cdn.dor.ro/wp-content/uploads/2021/08/19155049/irina-rimes-4.jpg",
+    "url": "https://www.dor.ro/la-30-de-ani-irina-rimes-cauta-timp/",
+    "title": "La 30 de ani, Irina Rimes caută timp pentru tot ce contează",
+    "year": 2021,
+    "source": "official",
+    "credit": "DoR; photo: Raluca Mărgescu; wardrobe: Olivia Stoica; hair/make-up: Alex Ifimov",
+    "era": "e2",
+    "note": "Low-key studio portrait in profile, medium bob with bangs, plaid skirt, speakers and brick wall",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Campaign",
+    "src": "https://luxury.ro/wp-content/smush-webp/2023/06/Huawei_IrinaRimes_20230508_3121.jpg.webp",
+    "url": "https://luxury.ro/06/irina-rimes-viata-prin-lentilele-mele/",
+    "title": "Irina Rimes: Viața prin lentilele lui HUAWEI P60 Pro",
+    "year": 2023,
+    "source": "official",
+    "credit": "Luxury Magazine România (filed under 'Cover'; Huawei ambassador feature); no photographer stated",
+    "era": "e2",
+    "note": "Campaign: crew hands styling her, layered pearls, white robe, red lip, selfie with phone",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Press photo",
+    "src": "http://just-music.fr/wp-content/uploads/2023/05/Irina-Rimes-JustMusic.fr_-1024x478.png",
+    "url": "https://just-music.fr/changer-nouveau-single-dirina-rimes/",
+    "title": "\"Changer\", le nouveau single d'Irina Rimes",
+    "year": 2023,
+    "source": "official",
+    "credit": "just-music.fr; no photographer stated",
+    "era": "e2",
+    "note": "Cover art on pink backdrop, long straight black hair and blunt bangs, tattoo-print mesh top, framed in borders",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Photo",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172776125%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172776125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172776125).jpg",
+    "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172776125)",
+    "year": 2024,
+    "source": "official",
+    "credit": "Nuță Lucian from Cluj-Napoca, Romania · CC BY-SA 2.0",
+    "era": "e3",
+    "note": "Arena half-time show, arms wide, red corset over woven folk-textile patchwork and club scarf",
+    "issues": [
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Photo",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172602673%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172602673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172602673).jpg",
+    "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172602673)",
+    "year": 2024,
+    "source": "official",
+    "credit": "Nuță Lucian from Cluj-Napoca, Romania · CC BY-SA 2.0",
+    "era": "e3",
+    "note": "Same show, singing with hands together, full patchwork folk-textile dress",
+    "issues": [
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Photo",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172332176%29.jpg/960px-HALF-TIME_SHOW_Irina_Rimes_%40_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_%2854172332176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://commons.wikimedia.org/wiki/File:HALF-TIME_SHOW_Irina_Rimes_@_U-BT_Cluj-Napoca_vs._Aris_Thessaloniki_28_nov_19_00_BTarena_Cluj-Napoca_-cluj_-clujulmagic_(54172332176).jpg",
+    "title": "HALF-TIME SHOW Irina Rimes @ U-BT Cluj-Napoca vs. Aris Thessaloniki 28 nov 19 00 BTarena Cluj-Napoca -cluj -clujulmagic (54172332176)",
+    "year": 2024,
+    "source": "official",
+    "credit": "Nuță Lucian from Cluj-Napoca, Romania · CC BY-SA 2.0",
+    "era": "e3",
+    "note": "Same show, arm raised with mic, broad smile",
+    "issues": [
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Photo",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Irina_Rimes_-_Untold_2023_%2853113427837%29.jpg/960px-Irina_Rimes_-_Untold_2023_%2853113427837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://commons.wikimedia.org/wiki/File:Irina_Rimes_-_Untold_2023_(53113427837).jpg",
+    "title": "Irina Rimes - Untold 2023 (53113427837)",
+    "year": 2023,
+    "source": "official",
+    "credit": "Nuță Lucian from Cluj-Napoca, Romania · CC BY-SA 2.0",
+    "era": "e2",
+    "note": "Untold stage: giant twisted braids, black croc buckle corset, red tulle skirt, red lip",
+    "issues": [
+     "watermark"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/18140e3369cae01d26e4cc625a5ec4fa/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Bolnavi Amandoi",
+    "year": 2017,
+    "source": "official",
+    "credit": "",
+    "era": "e1",
+    "note": "Red-lit extreme close-up, glitter eyes, a hand on her face, torn-paper edge",
+    "issues": [
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/c0c38beb1dfb92e55270267dbb4b4761/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Muzica E Pentru Toti",
+    "year": 2019,
+    "source": "official",
+    "credit": "",
+    "era": "e1",
+    "note": "Typographic artwork, brush lettering on red, no artist shown",
+    "issues": [
+     "artist barely visibl",
+     "burned-in text or ti"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/16060c3ea1d1cc49b8d3455edd8487ba/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Pastila",
+    "year": 2020,
+    "source": "official",
+    "credit": "",
+    "era": "e2",
+    "note": "Purple-washed face with motion-blurred hair, deliberate blur",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/c1cd51943087827ec2840bd48af9e917/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Origini",
+    "year": 2024,
+    "source": "official",
+    "credit": "",
+    "era": "e3",
+    "note": "Black-and-white, frayed linen hood covering the eyes, long wavy hair",
+    "issues": [],
+    "usable": true
+   },
+   {
+    "kind": "Release artwork",
+    "src": "https://cdn-images.dzcdn.net/images/cover/abeb880be2786bb672ece857716b7948/500x500-000000-80-0-0.jpg",
+    "url": null,
+    "title": "Hora fetelor",
+    "year": 2025,
+    "source": "official",
+    "credit": "",
+    "era": "e3",
+    "note": "Illustration of girls in red-and-white folk costume dancing a hora",
+    "issues": [
+     "artist barely visibl"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Short",
+    "src": "https://i.ytimg.com/vi/3JsrEd3gaAs/oardefault.jpg",
+    "url": "https://www.youtube.com/shorts/3JsrEd3gaAs",
+    "title": "“nu știi tu să fii bărbat”? 😅😅😅 @mayagiotea @bogdanselagea @VoceaRomaniei",
+    "year": 2026,
+    "date": "2026-12-10",
+    "source": "social",
+    "credit": "Irina Rimes's YouTube channel",
+    "era": "e3",
+    "note": "Rehearsal room, singing playfully with two others, pink top and wide black trousers",
+    "issues": [
+     "subtitles"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Short",
+    "src": "https://i.ytimg.com/vi/cSuJ_JVKScM/oardefault.jpg",
+    "url": "https://www.youtube.com/shorts/cSuJ_JVKScM",
+    "title": "bine ai venit, rău ai nimerit @erikaisacmusic",
+    "year": 2026,
+    "date": "2026-12-08",
+    "source": "social",
+    "credit": "Irina Rimes's YouTube channel",
+    "era": "e3",
+    "note": "Comedy skit as a 'psychologist': glasses, messy bun with bangs, cream knit and corduroy skirt",
+    "issues": [
+     "subtitles"
+    ],
+    "usable": false
+   },
+   {
+    "kind": "Short",
+    "src": "https://i.ytimg.com/vi/pmkIc6Bmnoo/oardefault.jpg",
+    "url": "https://www.youtube.com/shorts/pmkIc6Bmnoo",
+    "title": "ce ciudați....",
+    "year": 2026,
+    "date": "2026-12-07",
+    "source": "social",
+    "credit": "Irina Rimes's YouTube channel",
+    "era": "e3",
+    "note": "Image could not be loaded; not assessed",
+    "issues": [
+     "could not be loaded"
+    ],
+    "usable": false
+   }
+  ],
+  "rejected": [
+   {
+    "observation": "Cable-covered futuristic body look (image 15 inset, N5)",
+    "why": "isolated: a single editorial shoot"
+   },
+   {
+    "observation": "Blonde wigs and multiple character transformations (image 8)",
+    "why": "isolated: one music video's concept"
+   },
+   {
+    "observation": "Giant twisted braids with red tulle skirt and croc buckle corset (image 22)",
+    "why": "isolated: one stage outfit; tulle is otherwise only named in N3, not visible elsewhere"
+   },
+   {
+    "observation": "Football club scarves worked into the dress (images 19–21)",
+    "why": "isolated: one event-specific outfit, all three photos from the same show"
+   },
+   {
+    "observation": "Burning haystack and smoke (image 9)",
+    "why": "isolated: one video's set piece"
+   },
+   {
+    "observation": "Giant 3D letter props 'I' and 'R' (image 13)",
+    "why": "isolated: one shoot"
+   },
+   {
+    "observation": "Layered pearls and crew hands in frame (image 17)",
+    "why": "isolated: one campaign concept"
+   },
+   {
+    "observation": "Glasses and messy bun (image 29)",
+    "why": "isolated: one social skit costume"
+   },
+   {
+    "observation": "Bandana and cosmos motifs (N17)",
+    "why": "not visible in the supplied images"
+   },
+   {
+    "observation": "Ruffled socks, chunky-heeled sandals, vintage denim jacket as signature pieces (N3)",
+    "why": "not visible in the supplied images"
+   },
+   {
+    "observation": "Torrential rain under trees (N14)",
+    "why": "isolated: one video, not visible in the supplied images"
+   },
+   {
+    "observation": "Personal childhood footage and fan-submitted clips (N18)",
+    "why": "isolated: one video, not visible in the supplied images"
+   },
+   {
+    "observation": "Road-accident drama scenes (N19)",
+    "why": "isolated: one video's plot"
+   },
+   {
+    "observation": "Brush-lettered typographic artwork without the artist (image 24)",
+    "why": "wrong aspect: graphic design, not a representation of the artist"
+   },
+   {
+    "observation": "Purple motion-blurred face (image 25)",
+    "why": "isolated as a blur technique; used only as part of the colour-washed portraits trait"
+   }
+  ],
+  "method": "Web research of the catalogue's visual material, then a look at the images themselves; a characteristic needs two images, or an image and a source.",
+  "madeAt": "2026-12-11T15:18:36.518Z"
+ },
+ "persona": {
+  "words": [
+   "Story-led",
+   "Candid",
+   "Unifying"
+  ],
+  "summary": "Irina Rimes presents her music and opinions as her own stories, rooted in origins, childhood and relationships. She frames claims through personal hedges ('Pentru mine', 'mi se pare', 'Pour moi') and undercuts herself with deadpan self-mockery (R1, R7, R10, R11). She addresses her audience as a 'we' she steers toward togetherness, even when making a pointed public demand (R2, R6).",
+  "traits": [
+   {
+    "aspect": "tone",
+    "label": "Hedges opinions as personal",
+    "text": "She marks views as her own with 'mi se pare', 'Pentru mine', 'cred' and 'Pour moi', and builds long compound sentences that qualify a claim around a concrete personal example.",
+    "write": [
+     "Open opinion lines with 'Pentru mine' / 'Pour moi' instead of flat assertions",
+     "Let one firm line stand, then soften it with a colloquial hedge such as 'dacă nu mă înșel'",
+     "Anchor abstract points in one concrete personal detail, such as her grandmother, a studio night or a cooked di"
+    ],
+    "basis": "observed",
+    "contradicts": "In R2 she opens with an unhedged exclamatory demand ('Vreau să văd publică lista juriului!'). In R1 she says she has spoken 'tare şi răspicat'. R12 (2021) calls her diplomatic on politics, but by 2025",
+    "refs": [
+     "https://context.ro/interviu-irina-rimes-despre-alegerile-din-moldova-ttraditiile-sunt-folosite-ca-arme-in-contextul-politic-pana-si-biserica-mi-se-pare-ca-este-politizata-democratia-trebuie-aparata-e-tot-ce-avem/",
+     "https://newsweek.ro/actualitate/irina-rimes-despre-punctajul-acordat-romaniei-de-republica-moldova-vreau-sa-vad-publicata-lista-juriului",
+     "https://pressone.ro/interviu-irina-rimes-si-intoarcerea-ei-la-origini-si-folclor-esti-mai-mult-decat-cine-e-mama-sau-bunica-ta-ne-nastem-cu-o-mostenire-culturala",
+     "https://www.gandul.ro/diverse/showbiz/cum-se-intelege-irina-rimes-cu-iubitul-ei-lucrurile-intre-noi-sunt-cu-bune-si-cu-mai-putin-bune-20343680",
+     "https://www.symanews.com/2023/10/19/irina-rimes-la-musique-que-je-fais-en-francais-est-beaucoup-plus-mature-que-celle-avec-laquelle-jai-du-succes-en-roumanie-entretien/"
+    ],
+    "evidence": []
+   },
+   {
+    "aspect": "humor",
+    "label": "Undercuts herself with deadpan",
+    "text": "She ends her own stories on self-deprecating punchlines: she brushes off the future hit with 'Ei, mare hit.', says her first French lesson was swear words, and jokes about her accent. She also uses comic repetition in re",
+    "write": [
+     "End a backstory on a short deadpan undercut, not a boast",
+     "Use comic repetition in reported dialogue ('s-a supărat… toată lumea s-a supărat')",
+     "Aim jokes at herself (accent, language slips) and keep them out of civic posts, where she stays earnest (R1, R"
+    ],
+    "basis": "observed",
+    "contradicts": null,
+    "refs": [
+     "https://evz.ro/irina-rimes-si-dudadu-ce-a-iesit-intr-o-zi-in-care-o-lasase-inspiratia-video.html",
+     "https://www.symanews.com/2023/10/19/irina-rimes-la-musique-que-je-fais-en-francais-est-beaucoup-plus-mature-que-celle-avec-laquelle-jai-du-succes-en-roumanie-entretien/",
+     "https://www.aficia.info/interview/linterview-flash/irina-rimes/237052"
+    ],
+    "evidence": []
+   },
+   {
+    "aspect": "presence",
+    "label": "Joins in, sings unplanned",
+    "text": "She steps into moments unscripted. She asks a contestant, by first name, if she can sing the chorus with him, and she joins a Chișinău busker on 'Cosmos'. She then says in one short line what it meant ('Mi-am îndeplinit ",
+    "write": [
+     "Favour fan-filmed, unpolished live moments over staged clips",
+     "Script her reactions as one short declarative line",
+     "Address people by first name and use informal second person ('Dacă vreți…')"
+    ],
+    "basis": "observed",
+    "contradicts": "She admits pre-show anxiety and keeps a private ritual before concerts (fact 3). R12 notes she is guarded about her private life. The spontaneity belongs to stage and street, not backstage.",
+    "refs": [
+     "https://www.fanatik.ro/irina-rimes-a-cantat-piesa-lui-killa-fonic-pe-scena-vocea-romaniei-faptul-ca-un-concurent-a-venit-si-a-cantat-cu-mine-a-fost-emotionant-20854670",
+     "https://www.romaniatv.net/?p=9786997"
+    ],
+    "evidence": [
+     {
+      "text": "She is approachable in public. A spontaneous street duet with a young busker playing her songs in Chișinău went viral.",
+      "quote": "Irina Rimes trecea prin centrul Chișinăului și a văzut o tnăra care interpreta piesele ei la chitară.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "„Absolut minunată!” Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok | PRO TV",
+       "url": "https://www.protv.ro/articol/98278-absolut-minunata-irina-rimes-a-cantat-pe-o-strada-din-chisinau-iar-momentul-a-devenit-viral-pe-tiktok"
+      }
+     },
+     {
+      "text": "Young fans busk and cover her songs. Joining them in person produces goodwill and viral reach.",
+      "quote": "Artista s-a apropiat de ea și, împreună, au creat un moment memorabil, interpretnd piesa „Cosmos”.",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "„Absolut minunată!” Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok | PRO TV",
+       "url": "https://www.protv.ro/articol/98278-absolut-minunata-irina-rimes-a-cantat-pe-o-strada-din-chisinau-iar-momentul-a-devenit-viral-pe-tiktok"
+      }
+     },
+     {
+      "text": "Spontaneous, fan-filmed live moments perform well on TikTok. Authentic street-level content is a proven format for her.",
+      "quote": "Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "„Absolut minunată!” Irina Rimes a cântat pe o stradă din Chișinău, iar momentul a devenit viral pe TikTok | PRO TV",
+       "url": "https://www.protv.ro/articol/98278-absolut-minunata-irina-rimes-a-cantat-pe-o-strada-din-chisinau-iar-momentul-a-devenit-viral-pe-tiktok"
+      }
+     }
+    ]
+   },
+   {
+    "aspect": "relationship",
+    "label": "Rallies followers as 'we'",
+    "text": "She addresses her audience as a collective she steers ('să canalizăm', 'cu toții… împreună') and wants people to sing 'mes histoires' with her. She describes the artist's job as uniting camps, not dividing them.",
+    "write": [
+     "Write calls to action in inclusive first-person plural",
+     "Close on a short, slogan-like line that bridges groups or places",
+     "Invite listeners to find their own story in the song rather than praising the song"
+    ],
+    "basis": "observed",
+    "contradicts": "In R2 the same 'we' redirects online hate onto a specific group ('7 la număr'), so her unifying framing can carry a confrontational edge.",
+    "refs": [
+     "https://newsweek.ro/actualitate/irina-rimes-despre-punctajul-acordat-romaniei-de-republica-moldova-vreau-sa-vad-publicata-lista-juriului",
+     "https://pressone.ro/interviu-irina-rimes-si-intoarcerea-ei-la-origini-si-folclor-esti-mai-mult-decat-cine-e-mama-sau-bunica-ta-ne-nastem-cu-o-mostenire-culturala",
+     "https://www.aficia.info/interview/linterview-flash/irina-rimes/237052",
+     "https://context.ro/interviu-irina-rimes-despre-alegerile-din-moldova-ttraditiile-sunt-folosite-ca-arme-in-contextul-politic-pana-si-biserica-mi-se-pare-ca-este-politizata-democratia-trebuie-aparata-e-tot-ce-avem/"
+    ],
+    "evidence": [
+     {
+      "text": "Listeners treat her heartbreak songs as personal anthems. The relationship rests on people recognising their own stories in her lyrics.",
+      "quote": "melodies that invite her audience to find pieces of their own stories in her lyrics",
+      "basis": "sourced",
+      "period": null,
+      "source": {
+       "title": "Poetess of Pop — Raandoom",
+       "url": "https://www.raandoom.com/our-blog/poetess-of-pop"
+      }
+     }
+    ]
+   }
+  ],
+  "languages": [
+   {
+    "language": "Romanian",
+    "contexts": "Main language for TV coaching, Instagram posts, promo and civic interviews and podcasts. She mixes in English internet and studio terms ('hate-ul', 'take-uri', ",
+    "refs": [
+     "https://context.ro/interviu-irina-rimes-despre-alegerile-din-moldova-ttraditiile-sunt-folosite-ca-arme-in-contextul-politic-pana-si-biserica-mi-se-pare-ca-este-politizata-democratia-trebuie-aparata-e-tot-ce-avem/",
+     "https://newsweek.ro/actualitate/irina-rimes-despre-punctajul-acordat-romaniei-de-republica-moldova-vreau-sa-vad-publicata-lista-juriului",
+     "https://www.romaniatv.net/?p=9786997",
+     "https://www.fanatik.ro/irina-rimes-a-cantat-piesa-lui-killa-fonic-pe-scena-vocea-romaniei-faptul-ca-un-concurent-a-venit-si-a-cantat-cu-mine-a-fost-emotionant-20854670",
+     "https://zilesinopti.ro/2024/08/29/irina-rimes-origini/",
+     "https://pressone.ro/interviu-irina-rimes-si-intoarcerea-ei-la-origini-si-folclor-esti-mai-mult-decat-cine-e-mama-sau-bunica-ta-ne-nastem-cu-o-mostenire-culturala",
+     "https://evz.ro/irina-rimes-si-dudadu-ce-a-iesit-intr-o-zi-in-care-o-lasase-inspiratia-video.html",
+     "https://www.gandul.ro/diverse/showbiz/cum-se-intelege-irina-rimes-cu-iubitul-ei-lucrurile-intre-noi-sunt-cu-bune-si-cu-mai-putin-bune-20343680",
+     "https://www.bzi.ro/irina-rimes-povestea-nestiuta-a-artistei-care-si-a-transformat-iubirile-in-rol-de-salvatoare-5421353"
+    ]
+   },
+   {
+    "language": "French",
+    "contexts": "Promo interviews for the French market, in informal spoken French ('trop hâte', 'en vrai'), with jokes about her accent and learning the language",
+    "refs": [
+     "https://www.symanews.com/2023/10/19/irina-rimes-la-musique-que-je-fais-en-francais-est-beaucoup-plus-mature-que-celle-avec-laquelle-jai-du-succes-en-roumanie-entretien/",
+     "https://www.aficia.info/interview/linterview-flash/irina-rimes/237052"
+    ]
+   },
+   {
+    "language": "English",
+    "contexts": "An English-language profile interview for an international outlet. Elsewhere, English terms appear embedded in her Romanian.",
+    "refs": [
+     "https://tol.org/client/article/songs-from-the-heart.html",
+     "https://newsweek.ro/actualitate/irina-rimes-despre-punctajul-acordat-romaniei-de-republica-moldova-vreau-sa-vad-publicata-lista-juriului",
+     "https://evz.ro/irina-rimes-si-dudadu-ce-a-iesit-intr-o-zi-in-care-o-lasase-inspiratia-video.html"
+    ]
+   }
+  ],
+  "expressions": [
+   {
+    "text": "Pour moi",
+    "meaning": "'For me': introduces a personal stance rather than a flat claim. R1 uses the Romanian equivalent 'Pentru mine' the same way.",
+    "refs": [
+     "https://www.symanews.com/2023/10/19/irina-rimes-la-musique-que-je-fais-en-francais-est-beaucoup-plus-mature-que-celle-avec-laquelle-jai-du-succes-en-roumanie-entretien/",
+     "https://www.aficia.info/interview/linterview-flash/irina-rimes/237052"
+    ]
+   },
+   {
+    "text": "mes histoires",
+    "meaning": "'My stories': her framing of songs as lived personal stories rather than hits",
+    "refs": [
+     "https://www.symanews.com/2023/10/19/irina-rimes-la-musique-que-je-fais-en-francais-est-beaucoup-plus-mature-que-celle-avec-laquelle-jai-du-succes-en-roumanie-entretien/",
+     "https://www.aficia.info/interview/linterview-flash/irina-rimes/237052"
+    ]
+   },
+   {
+    "text": "împreună",
+    "meaning": "'Together': her collective framing of music, audience and relationships",
+    "refs": [
+     "https://pressone.ro/interviu-irina-rimes-si-intoarcerea-ei-la-origini-si-folclor-esti-mai-mult-decat-cine-e-mama-sau-bunica-ta-ne-nastem-cu-o-mostenire-culturala",
+     "https://www.gandul.ro/diverse/showbiz/cum-se-intelege-irina-rimes-cu-iubitul-ei-lucrurile-intre-noi-sunt-cu-bune-si-cu-mai-putin-bune-20343680"
+    ]
+   }
+  ],
+  "modes": {
+   "promotional": "She presents each release as a chapter of her own story ('histoires plutôt que hits'), rooted in childhood, her grandmother and her origins. Written Q&As run long, polished and metaphor-heavy (weaving, 'o poezie vie'). She describes craft as sport or training and gives encouraging second-person advice to aspiring artists. Song origins com",
+   "conversational": "She hedges with 'mi se pare', 'cred' and 'Pentru mine' in long, qualified sentences. She admits imperfection plainly but briefly ('fix ca în orice relație'), steers private questions back to music, names her own patterns ('mama salvatoare') and turns them into second-person life lessons. On social media she opens with a firm demand, softe",
+   "performance": "She speaks to contestants by first name with personal requests, breaks into impromptu sung choruses, explains a song's backstory to viewers, and reacts in short declarative lines ('Mi-am îndeplinit un vis.'). She delivers announcements in one plain sentence plus a teasing aside to the audience. She joins fans' street covers, and those mom"
+  },
+  "references": [
+   {
+    "url": "https://newsweek.ro/actualitate/irina-rimes-despre-punctajul-acordat-romaniei-de-republica-moldova-vreau-sa-vad-publicata-lista-juriului",
+    "sourceTitle": "Irina Rimes, despre punctajul acordat României de Republica Moldova: Vreau să văd publicată lista juriului",
+    "date": "2026-05-17",
+    "kind": "Social post",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Vreau să văd publică lista juriului din Republica Moldova!",
+      "english": "I want to see the Republic of Moldova's jury list made public!",
+      "verified": true
+     },
+     {
+      "text": "Aș vrea să canalizăm hate-ul online către niște persoane, 7 la număr, dacă nu mă înșel,",
+      "english": "I'd like us to channel the online hate toward a few people, 7 of them, if I'm not mistaken,",
+      "verified": true
+     },
+     {
+      "text": "și nu către o întreagă națiune, care, sunt sigură că a votat altfel.",
+      "english": "and not toward an entire nation, which I'm sure voted differently.",
+      "verified": true
+     },
+     {
+      "text": "Moldova iubește România!",
+      "english": "Moldova loves Romania!",
+      "verified": false
+     }
+    ],
+    "observed": [
+     "This Instagram post opens with a firm, exclamatory demand and then turns conciliatory.",
+     "She uses the inclusive 'we' ('să canalizăm') to steer her followers' reaction, and mixes in English internet slang ('hate-ul').",
+     "A colloquial hedge ('dacă nu mă înșel') softens an otherwise pointed statement.",
+     "It closes on a short, slogan-like line of affection that bridges Moldova and Romania. According to the article, she also congratulated the Romanian producer of the winning Eurovision song in the same post."
+    ],
+    "timestamp": null,
+    "checked": "3 of 4 quotes found on the page",
+    "thumb": "https://newsweek.ro/resize/Fbr-rD19h4LxvTzSS5j5z09OYB6zffErNe93egTEpVY/rs:fill:1200:630:1/g:ce/aHR0cHM6Ly9uZXdzd2Vlay5yby9zdG9yYWdlL211bHRpbWVkaWEvMjAyNi8wNS9xZHA0RTl2ZG1VOEpWWGNGRDg1U1loRXFLc1FrUmR0REMycTA1Q3B2LmpwZw.webp",
+    "title": "Firm-then-conciliatory post",
+    "demonstrates": "Steers followers with an inclusive 'we'"
+   },
+   {
+    "url": "https://www.fanatik.ro/irina-rimes-a-cantat-piesa-lui-killa-fonic-pe-scena-vocea-romaniei-faptul-ca-un-concurent-a-venit-si-a-cantat-cu-mine-a-fost-emotionant-20854670",
+    "sourceTitle": "Irina Rimes a cântat piesa lui Killa Fonic pe scena Vocea României. Faptul că un concurent a venit și a cântat cu mine a fost emoționant",
+    "date": "2024-10-11",
+    "kind": "TV appearance",
+    "language": "Romanian",
+    "context": "performance",
+    "quotes": [
+     {
+      "text": "Pot să cânt cu tine partea de refren?",
+      "english": "Can I sing the chorus part with you?",
+      "verified": true
+     },
+     {
+      "text": "Mi-am îndeplinit un vis.",
+      "english": "I fulfilled a dream.",
+      "verified": true
+     },
+     {
+      "text": "Eu știam că nu o să cânt niciodată piesa asta LIVE",
+      "english": "I knew I would never sing this song LIVE",
+      "verified": true
+     },
+     {
+      "text": "Faptul că un concurent a venit și a cântat cu mine, a fost emoționant",
+      "english": "The fact that a contestant came and sang with me was moving",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She addresses the contestant informally by first name ('Auzi, Ștefan') and makes a personal request ('poți să-mi faci o bucurie mie, personal?').",
+     "She breaks into an impromptu sung chorus of her own song (Killa Fonic's 'Baby blues') with the contestant on stage.",
+     "She explains the song's backstory to viewers, then says openly what the moment means to her. The article notes she was visibly moved.",
+     "Her emotional reactions come in short declarative lines ('Mi-am îndeplinit un vis.')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.fanatik.ro/wp-content/uploads/2024/10/irina-rimes-a-cantat-piesa-lui-killa-fonic-pe-scena-vocea-romaniei.jpg",
+    "title": "Spontaneous on-stage duet",
+    "demonstrates": "Joins contestant, then names what it means"
+   },
+   {
+    "url": "https://evz.ro/irina-rimes-si-dudadu-ce-a-iesit-intr-o-zi-in-care-o-lasase-inspiratia-video.html",
+    "sourceTitle": "Irina Rimes și „Dudadu”. Ce a ieșit într-o zi în care o lăsase inspirația. Video",
+    "date": "2024-09-08",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Și eu m-am supărat că s-a supărat Bubu, toată lumea s-a supărat că s-a supărat toată lumea",
+      "english": "And I got upset that Bubu got upset, everyone got upset that everyone got upset",
+      "verified": true
+     },
+     {
+      "text": "Te rog, dă-mi o șansă, încă 20 de minute și dacă nu iese nimic în 20 de minute, mergem la culcare",
+      "english": "Please, give me a chance, 20 more minutes, and if nothing comes out in 20 minutes, we go to bed",
+      "verified": true
+     },
+     {
+      "text": "Și am tras dudadu, direct, fără să gândesc, fără să caut prea mult.",
+      "english": "And I recorded dudadu, straight away, without thinking, without searching too much.",
+      "verified": true
+     },
+     {
+      "text": "Iar eu am răspuns: Ei, mare hit. Și uite așa s-a născut",
+      "english": "And I answered: Eh, big hit. And that's how it was born",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She tells the song's origin as a studio anecdote with reported dialogue and named collaborators (Bubu, Andrei, 'băieții').",
+     "The humour comes from comic repetition ('s-a supărat… toată lumea s-a supărat că s-a supărat toată lumea') and a deadpan, self-deprecating punchline ('Ei, mare hit.').",
+     "She uses studio slang ('take-uri', 'beat', 'am tras') in a colloquial spoken register.",
+     "The page credits a Facebook photo but does not identify the original video or format of her account, so the exact setting of the quote is unconfirmed."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://evz.ro/wp-content/uploads/2024/09/irina.rime_-e1730464403260.jpg",
+    "title": "Deadpan studio anecdote",
+    "demonstrates": "Tells song origin with self-deprecating punchline"
+   },
+   {
+    "url": "https://www.symanews.com/2023/10/19/irina-rimes-la-musique-que-je-fais-en-francais-est-beaucoup-plus-mature-que-celle-avec-laquelle-jai-du-succes-en-roumanie-entretien/",
+    "sourceTitle": "Irina Rimes « La musique que je fais en français est beaucoup plus mature que celle avec laquelle j'ai du succès en Roumanie » Entretien",
+    "date": "2023-10-19",
+    "kind": "Interview",
+    "language": "French",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Je chante mes histoires, mes expériences de vie, mes amours et mes sentiments.",
+      "english": "I sing my stories, my life experiences, my loves and my feelings.",
+      "verified": true
+     },
+     {
+      "text": "Ma première leçon en français c'était les gros mots.",
+      "english": "My first French lesson was the swear words.",
+      "verified": true
+     },
+     {
+      "text": "Il faut bien quitter le nid mais jamais oublier ses origines.",
+      "english": "You have to leave the nest, but never forget your origins.",
+      "verified": true
+     },
+     {
+      "text": "Pour moi c'est important que l'album raconte une histoire de A à Z, la mienne.",
+      "english": "For me it's important that the album tells a story from A to Z, mine.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She answers in informal spoken French. Answers are short to medium: a direct reply plus one personal example.",
+     "Her humour is self-deprecating about learning the language (swear words first; 'Il me faut toujours quelqu'un pour me corriger').",
+     "Recurring openers and fillers include 'Pour moi', 'Après', 'quand même' and 'en tout cas'.",
+     "Her lasting themes are storytelling over hits, origins and loyalty to Romania ('je ne peux pas quitter le pays qui m'a donné ma chance')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.symanews.com/wp-content/uploads/2023/10/irina-rimes-changer-.001.jpeg",
+    "title": "Story-first personal framing",
+    "demonstrates": "Frames songs as her own life stories"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://context.ro/interviu-irina-rimes-despre-alegerile-din-moldova-ttraditiile-sunt-folosite-ca-arme-in-contextul-politic-pana-si-biserica-mi-se-pare-ca-este-politizata-democratia-trebuie-aparata-e-tot-ce-avem/",
+    "sourceTitle": "INTERVIU Irina Rimes, despre alegerile din Moldova: Tradițiile sunt folosite ca arme în contextul politic / Până şi Biserica mi se pare că este politizată / Democraţia trebuie apărată, e tot ce avem",
+    "date": "2025-09-24",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Eu iubesc foarte mult ziua de votare. Pentru mine, ziua de votare e o zi de sărbătoare",
+      "english": "I really love election day. For me, election day is a day of celebration",
+      "verified": true
+     },
+     {
+      "text": "Eu tot timpul am spus tare şi răspicat că funcţia artistului în societate este să unească taberele, nu să le dezbine",
+      "english": "I have always said loud and clear that the artist's role in society is to unite the camps, not to divide them",
+      "verified": true
+     },
+     {
+      "text": "Niciodată nu primesc o informaţie dintr-o singură sursă.",
+      "english": "I never take in information from a single source.",
+      "verified": true
+     },
+     {
+      "text": "mi se pare că în ultimii ani tradițiile sunt folosite ca arme în contextul politic",
+      "english": "it seems to me that in recent years traditions have been used as weapons in the political context",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "This is a filmed interview published with the full video embedded. The quotes on the page are the editors' list of key statements, and the page gives no chapter times.",
+     "She frames her views in personal, hedged terms ('mi se pare', 'mă neliniștește', 'Pentru mine') rather than stating them as flat assertions.",
+     "Her sentences are long and compound, with qualifying clauses. Civic vocabulary (democracy, rule of law, press freedom) sits alongside emotional imagery, as when she calls voting day 'o zi de sărbătoare'.",
+     "She describes her public role as unifying ('să unească taberele') and uses the emphatic stock phrase 'tare şi răspicat'."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://context.ro/wp-content/uploads/2025/09/context-thumbnails-YouTube-Thumbnail.jpg"
+   },
+   {
+    "url": "https://newsweek.ro/actualitate/irina-rimes-despre-punctajul-acordat-romaniei-de-republica-moldova-vreau-sa-vad-publicata-lista-juriului",
+    "sourceTitle": "Irina Rimes, despre punctajul acordat României de Republica Moldova: Vreau să văd publicată lista juriului",
+    "date": "2026-05-17",
+    "kind": "Social post",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Vreau să văd publică lista juriului din Republica Moldova!",
+      "english": "I want to see the Republic of Moldova's jury list made public!",
+      "verified": true
+     },
+     {
+      "text": "Aș vrea să canalizăm hate-ul online către niște persoane, 7 la număr, dacă nu mă înșel,",
+      "english": "I'd like us to channel the online hate toward a few people, 7 of them, if I'm not mistaken,",
+      "verified": true
+     },
+     {
+      "text": "și nu către o întreagă națiune, care, sunt sigură că a votat altfel.",
+      "english": "and not toward an entire nation, which I'm sure voted differently.",
+      "verified": true
+     },
+     {
+      "text": "Moldova iubește România!",
+      "english": "Moldova loves Romania!",
+      "verified": false
+     }
+    ],
+    "observed": [
+     "This Instagram post opens with a firm, exclamatory demand and then turns conciliatory.",
+     "She uses the inclusive 'we' ('să canalizăm') to steer her followers' reaction, and mixes in English internet slang ('hate-ul').",
+     "A colloquial hedge ('dacă nu mă înșel') softens an otherwise pointed statement.",
+     "It closes on a short, slogan-like line of affection that bridges Moldova and Romania. According to the article, she also congratulated the Romanian producer of the winning Eurovision song in the same post."
+    ],
+    "timestamp": null,
+    "checked": "3 of 4 quotes found on the page",
+    "thumb": "https://newsweek.ro/resize/Fbr-rD19h4LxvTzSS5j5z09OYB6zffErNe93egTEpVY/rs:fill:1200:630:1/g:ce/aHR0cHM6Ly9uZXdzd2Vlay5yby9zdG9yYWdlL211bHRpbWVkaWEvMjAyNi8wNS9xZHA0RTl2ZG1VOEpWWGNGRDg1U1loRXFLc1FrUmR0REMycTA1Q3B2LmpwZw.webp"
+   },
+   {
+    "url": "https://www.romaniatv.net/?p=9786997",
+    "sourceTitle": "Irina Rimes pleacă de la Vocea României. Anunțul a fost făcut chiar de ea: ”Dacă vreți vă zic și motivul”",
+    "date": "2026-09-04",
+    "kind": "TV appearance",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Anul ăsta e ultimul meu an la «Vocea României».",
+      "english": "This year is my last year on 'Vocea României'.",
+      "verified": true
+     },
+     {
+      "text": "Dacă vreți vă zic și motivul…",
+      "english": "If you want, I'll tell you the reason too…",
+      "verified": true
+     },
+     {
+      "text": "nu-mi permit să scap o voce bună",
+      "english": "I can't afford to let a good voice slip away",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She makes the big announcement in one short, plain sentence on air, in the first episode of season 14.",
+     "The teasing aside 'Dacă vreți vă zic și motivul…' builds suspense and speaks to the audience directly in informal second-person plural.",
+     "The article says she chose the moment to tell the public and 'colegii mei' together.",
+     "Her coaching talk is in casual spoken register, with contractions such as 'ăsta' and 'nu-mi'."
+    ],
+    "timestamp": null,
+    "checked": "3 of 3 quotes found on the page",
+    "thumb": "https://www.romaniatv.net/wp-content/uploads/2026/09/irina-rimes.jpg"
+   },
+   {
+    "url": "https://www.fanatik.ro/irina-rimes-a-cantat-piesa-lui-killa-fonic-pe-scena-vocea-romaniei-faptul-ca-un-concurent-a-venit-si-a-cantat-cu-mine-a-fost-emotionant-20854670",
+    "sourceTitle": "Irina Rimes a cântat piesa lui Killa Fonic pe scena Vocea României. Faptul că un concurent a venit și a cântat cu mine a fost emoționant",
+    "date": "2024-10-11",
+    "kind": "TV appearance",
+    "language": "Romanian",
+    "context": "performance",
+    "quotes": [
+     {
+      "text": "Pot să cânt cu tine partea de refren?",
+      "english": "Can I sing the chorus part with you?",
+      "verified": true
+     },
+     {
+      "text": "Mi-am îndeplinit un vis.",
+      "english": "I fulfilled a dream.",
+      "verified": true
+     },
+     {
+      "text": "Eu știam că nu o să cânt niciodată piesa asta LIVE",
+      "english": "I knew I would never sing this song LIVE",
+      "verified": true
+     },
+     {
+      "text": "Faptul că un concurent a venit și a cântat cu mine, a fost emoționant",
+      "english": "The fact that a contestant came and sang with me was moving",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She addresses the contestant informally by first name ('Auzi, Ștefan') and makes a personal request ('poți să-mi faci o bucurie mie, personal?').",
+     "She breaks into an impromptu sung chorus of her own song (Killa Fonic's 'Baby blues') with the contestant on stage.",
+     "She explains the song's backstory to viewers, then says openly what the moment means to her. The article notes she was visibly moved.",
+     "Her emotional reactions come in short declarative lines ('Mi-am îndeplinit un vis.')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.fanatik.ro/wp-content/uploads/2024/10/irina-rimes-a-cantat-piesa-lui-killa-fonic-pe-scena-vocea-romaniei.jpg"
+   },
+   {
+    "url": "https://zilesinopti.ro/2024/08/29/irina-rimes-origini/",
+    "sourceTitle": "Dialog despre „Origini” cu IRINA RIMES",
+    "date": "2024-08-29",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Creativitatea nu este doar inspirație divină; este și un mușchi care se formează prin muncă și dăruire.",
+      "english": "Creativity isn't just divine inspiration; it's also a muscle built through work and dedication.",
+      "verified": false
+     },
+     {
+      "text": "Un om este țesut din trei fire esențiale: ereditatea, educația și mediul în care își trăiește povestea.",
+      "english": "A person is woven from three essential threads: heredity, upbringing and the environment in which they live their story.",
+      "verified": false
+     },
+     {
+      "text": "Suntem, așadar, o poezie vie, scrisă cu cuvintele trecutului și ale prezentului.",
+      "english": "We are, therefore, a living poem, written with the words of the past and the present.",
+      "verified": false
+     },
+     {
+      "text": "Muzica mea își are originile în melodiile care m-au înconjurat în copilărie.",
+      "english": "My music has its origins in the melodies that surrounded me in childhood.",
+      "verified": false
+     }
+    ],
+    "observed": [
+     "In this written promo Q&A for the Origini EP, her answers are long, multi-paragraph and polished.",
+     "Her vocabulary is literary and metaphor-heavy: weaving, threads, 'o poezie vie', 'o mantie de amintiri'.",
+     "She returns repeatedly to childhood, family and her grandmother as the source of the music.",
+     "Occasional plain conversational lines, such as 'Suntem ca o familie' about her team, soften the lyrical register."
+    ],
+    "timestamp": null,
+    "checked": "0 of 4 quotes found on the page",
+    "thumb": "https://zilesinopti.ro/wp-content/uploads/2024/08/irina-rimes-01.jpg"
+   },
+   {
+    "url": "https://pressone.ro/interviu-irina-rimes-si-intoarcerea-ei-la-origini-si-folclor-esti-mai-mult-decat-cine-e-mama-sau-bunica-ta-ne-nastem-cu-o-mostenire-culturala",
+    "sourceTitle": "Interviu. Irina Rimes și întoarcerea ei la origini și folclor: „Ești mai mult decât cine e mama sau bunica ta, ne naștem cu o moștenire culturală”",
+    "date": "2024-08-30",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Este o întoarcere la esența mea și la natura din jur",
+      "english": "It is a return to my essence and to the nature around me",
+      "verified": true
+     },
+     {
+      "text": "E ca un sport, chiar dacă acolo sunt sentimente și experiențe reale, personale.",
+      "english": "It's like a sport, even though there are real, personal feelings and experiences in it.",
+      "verified": true
+     },
+     {
+      "text": "Merită să mai lupți încă puțin; totul depinde de cât de mult îți dorești, iar succesul va veni.",
+      "english": "It's worth fighting a little longer; everything depends on how much you want it, and success will come.",
+      "verified": true
+     },
+     {
+      "text": "Vreau să ne întoarcem cu toții puțin la rădăcinile noastre și să ne bucurăm mai mult, împreună.",
+      "english": "I want all of us to return a little to our roots and enjoy things more, together.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She compares songwriting to sport and training ('ai nevoie de antrenament'), which presents craft as discipline.",
+     "She hedges often with 'cred' and explains her views through personal experience: childhood, grandmother, band.",
+     "She gives encouraging, second-person advice to aspiring artists ('Merită să mai lupți încă puțin').",
+     "Her calls to action are collective and gentle ('cu toții', 'împreună'), and she uses English music-industry terms naturally within Romanian."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://img.pressone.ro/V79GoPS9grr0XKU5iMw9OSGLkt0=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2024%2F08%2F30151015%2FIrina-Rimes-foto-1.jpg"
+   },
+   {
+    "url": "https://evz.ro/irina-rimes-si-dudadu-ce-a-iesit-intr-o-zi-in-care-o-lasase-inspiratia-video.html",
+    "sourceTitle": "Irina Rimes și „Dudadu”. Ce a ieșit într-o zi în care o lăsase inspirația. Video",
+    "date": "2024-09-08",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Și eu m-am supărat că s-a supărat Bubu, toată lumea s-a supărat că s-a supărat toată lumea",
+      "english": "And I got upset that Bubu got upset, everyone got upset that everyone got upset",
+      "verified": true
+     },
+     {
+      "text": "Te rog, dă-mi o șansă, încă 20 de minute și dacă nu iese nimic în 20 de minute, mergem la culcare",
+      "english": "Please, give me a chance, 20 more minutes, and if nothing comes out in 20 minutes, we go to bed",
+      "verified": true
+     },
+     {
+      "text": "Și am tras dudadu, direct, fără să gândesc, fără să caut prea mult.",
+      "english": "And I recorded dudadu, straight away, without thinking, without searching too much.",
+      "verified": true
+     },
+     {
+      "text": "Iar eu am răspuns: Ei, mare hit. Și uite așa s-a născut",
+      "english": "And I answered: Eh, big hit. And that's how it was born",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She tells the song's origin as a studio anecdote with reported dialogue and named collaborators (Bubu, Andrei, 'băieții').",
+     "The humour comes from comic repetition ('s-a supărat… toată lumea s-a supărat că s-a supărat toată lumea') and a deadpan, self-deprecating punchline ('Ei, mare hit.').",
+     "She uses studio slang ('take-uri', 'beat', 'am tras') in a colloquial spoken register.",
+     "The page credits a Facebook photo but does not identify the original video or format of her account, so the exact setting of the quote is unconfirmed."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://evz.ro/wp-content/uploads/2024/09/irina.rime_-e1730464403260.jpg"
+   },
+   {
+    "url": "https://www.gandul.ro/diverse/showbiz/cum-se-intelege-irina-rimes-cu-iubitul-ei-lucrurile-intre-noi-sunt-cu-bune-si-cu-mai-putin-bune-20343680",
+    "sourceTitle": "Cum se înțelege Irina Rimes cu IUBITUL ei. ”Lucrurile între noi sunt cu bune și cu mai puțin bune”",
+    "date": "2024-11-06",
+    "kind": "Interview",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Lucrurile între noi sunt cu bune și cu mai puțin bune, fix ca în orice relație.",
+      "english": "Things between us have good and less good sides, just like in any relationship.",
+      "verified": true
+     },
+     {
+      "text": "Pe noi ne-a adus împreună muzica și în continuare ne unește muzica",
+      "english": "Music brought us together and music still unites us",
+      "verified": true
+     },
+     {
+      "text": "suntem amândoi foarte fericiți de succesul pe care îl are „Dudadu",
+      "english": "we are both very happy about the success 'Dudadu' is having",
+      "verified": true
+     },
+     {
+      "text": "Uneori e suficient să îmi fie alături și să văd cum se implică să mă ajute cu proiectele pe care le am",
+      "english": "Sometimes it's enough for him to be by my side and to see how he gets involved in helping me with my projects",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "In this interview, given to Viva magazine and relayed by Gândul, she admits imperfection plainly ('fix ca în orice relație') without going into detail.",
+     "She grounds private topics in small concrete examples, such as 'o cină gătită de el' or a session idea.",
+     "She steers personal questions back to music and current releases ('Dudadu').",
+     "Her tone is measured and warm, using a balanced 'uneori… alteori' structure."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.gandul.ro/wp-content/uploads/2024/11/irina-rimes1.jpg"
+   },
+   {
+    "url": "https://www.bzi.ro/irina-rimes-povestea-nestiuta-a-artistei-care-si-a-transformat-iubirile-in-rol-de-salvatoare-5421353",
+    "sourceTitle": "Irina Rimes, povestea neștiută a artistei care și-a transformat iubirile în rol de salvatoare",
+    "date": "2025-12-08",
+    "kind": "Podcast",
+    "language": "Romanian",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "Lipsa părinților și în special a tatălui m-a făcut să fiu mama salvatoare.",
+      "english": "The absence of my parents, and especially of my father, made me become the 'rescuing mother'.",
+      "verified": true
+     },
+     {
+      "text": "Și am învățat în noua mea relație că o relație între doi oameni merge bine atunci când tu te faci pe tine fericit.",
+      "english": "And I've learned in my new relationship that a relationship between two people goes well when you make yourself happy.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "The article says she spoke 'într-un podcast' but does not name the show, and it cites only two direct quotes.",
+     "She names her own pattern with a self-coined label ('mama salvatoare'), in self-analytical language.",
+     "She turns personal experience into a general life lesson addressed in the second person ('tu te faci pe tine fericit')."
+    ],
+    "timestamp": null,
+    "checked": "2 of 2 quotes found on the page",
+    "thumb": "https://media.bzi.ro/unsafe/1200x630/smart/filters:contrast(5):format(80)/https://bzi.ro/wp-content/uploads/2025/12/Irina-Rimes.webp"
+   },
+   {
+    "url": "https://www.symanews.com/2023/10/19/irina-rimes-la-musique-que-je-fais-en-francais-est-beaucoup-plus-mature-que-celle-avec-laquelle-jai-du-succes-en-roumanie-entretien/",
+    "sourceTitle": "Irina Rimes « La musique que je fais en français est beaucoup plus mature que celle avec laquelle j'ai du succès en Roumanie » Entretien",
+    "date": "2023-10-19",
+    "kind": "Interview",
+    "language": "French",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Je chante mes histoires, mes expériences de vie, mes amours et mes sentiments.",
+      "english": "I sing my stories, my life experiences, my loves and my feelings.",
+      "verified": true
+     },
+     {
+      "text": "Ma première leçon en français c'était les gros mots.",
+      "english": "My first French lesson was the swear words.",
+      "verified": true
+     },
+     {
+      "text": "Il faut bien quitter le nid mais jamais oublier ses origines.",
+      "english": "You have to leave the nest, but never forget your origins.",
+      "verified": true
+     },
+     {
+      "text": "Pour moi c'est important que l'album raconte une histoire de A à Z, la mienne.",
+      "english": "For me it's important that the album tells a story from A to Z, mine.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "She answers in informal spoken French. Answers are short to medium: a direct reply plus one personal example.",
+     "Her humour is self-deprecating about learning the language (swear words first; 'Il me faut toujours quelqu'un pour me corriger').",
+     "Recurring openers and fillers include 'Pour moi', 'Après', 'quand même' and 'en tout cas'.",
+     "Her lasting themes are storytelling over hits, origins and loyalty to Romania ('je ne peux pas quitter le pays qui m'a donné ma chance')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.symanews.com/wp-content/uploads/2023/10/irina-rimes-changer-.001.jpeg"
+   },
+   {
+    "url": "https://www.aficia.info/interview/linterview-flash/irina-rimes/237052",
+    "sourceTitle": "Irina Rimes en interview ‘Flash’ : “Je veux conquérir le cœur des français !”",
+    "date": "2022-12-12",
+    "kind": "Interview",
+    "language": "French",
+    "context": "promotional",
+    "quotes": [
+     {
+      "text": "Quand je construis un album, j’essaye de raconter une histoire plutôt que de faire des hits.",
+      "english": "When I build an album, I try to tell a story rather than make hits.",
+      "verified": true
+     },
+     {
+      "text": "Je veux juste pouvoir chanter mes histoires et que les gens chantent avec moi, mes histoires.",
+      "english": "I just want to be able to sing my stories and for people to sing them with me, my stories.",
+      "verified": true
+     },
+     {
+      "text": "Je voulais recommencer à zéro, parce que pour moi, les commencements me donnent des ailes",
+      "english": "I wanted to start from zero, because for me, beginnings give me wings",
+      "verified": true
+     },
+     {
+      "text": "J’ai trop hâte de faire écouter cet album aux gens car j’y ai mis toute mon âme dedans et toute ma passion.",
+      "english": "I can't wait for people to hear this album, because I put my whole soul and all my passion into it.",
+      "verified": true
+     }
+    ],
+    "observed": [
+     "This older source is kept because it shows a lasting pattern: the 'histoires plutôt que hits' line recurs almost word for word in the 2023 Syma News interview.",
+     "She uses casual youthful French ('trop hâte', 'en vrai') and exclamations ('ça suffit !').",
+     "The page notes she jokes about her own accent and makes light self-deprecating remarks.",
+     "She repeats key words for emphasis ('mes histoires… mes histoires') and uses imagery of new beginnings ('me donnent des ailes')."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://www.aficia.info/wp-content/uploads/2022/12/Irina-Rimes-Laisse-tomber-les-filles-DR.png"
+   },
+   {
+    "url": "https://tol.org/client/article/songs-from-the-heart.html",
+    "sourceTitle": "Songs From the Heart",
+    "date": "2021-12-07",
+    "kind": "Interview",
+    "language": "English",
+    "context": "conversational",
+    "quotes": [
+     {
+      "text": "If I don't make a major change every few years, I don't feel like I'm evolving.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I had such a busy schedule that at times I was crashing like an overheated laptop.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "I can get over scandals, over betrayals. I've learned that I'm a strong woman.",
+      "english": null,
+      "verified": true
+     },
+     {
+      "text": "Wherever I end up in this life, I'm still going home.",
+      "english": null,
+      "verified": true
+     }
+    ],
+    "observed": [
+     "This older source is kept because it shows a lasting pattern: everyday comparisons ('overheated laptop', 'jumping into the ocean without a life jacket') used to explain feelings.",
+     "Reinvention comes up repeatedly ('Every five years there's a radical change in my life'), which matches her later Origini and French-language moves.",
+     "She is open about work and emotions but guarded about her private life. The article describes her as diplomatic on politics, preferring to talk about love and bravery.",
+     "She uses short, quotable affirmations about resilience and home."
+    ],
+    "timestamp": null,
+    "checked": "4 of 4 quotes found on the page",
+    "thumb": "https://i0.wp.com/tol.org/wp-content/uploads/23035DF4-FA93-4E4A-8C46-7259D034602D.jpeg?fit=1200%2C1000&ssl=1"
+   }
+  ],
+  "method": "Web research of public communication the researcher read; quotes checked against the pages, videos against YouTube. Observable behaviour only.",
+  "madeAt": "2026-12-11T15:17:18.950Z"
+ },
+ "gaps": [
+  {
+   "section": "emotions",
+   "question": "Which catalogue songs carry which emotion? Facts only link 'Cosmos' to a fan duet and 'De dor' to the dor theme by title."
+  },
+  {
+   "section": "narratives",
+   "question": "What specific stories do songs like 'Bolnavi Amandoi', 'Piesa Noastra' or 'Ce S-A Intamplat Cu Noi' tell?"
+  },
+  {
+   "section": "cultural",
+   "question": "How do French-speaking and Russian-speaking audiences respond to her releases, and which communities share them?"
+  },
+  {
+   "section": "visual",
+   "question": "What are her styling, clothing, colour and setting choices, and how did the look change across eras such as Origini?"
+  },
+  {
+   "section": "persona",
+   "question": "Does she use humour in public, and in what form?"
+  }
+ ],
+ "madeAt": "2026-12-10T20:33:23.639Z"
+}

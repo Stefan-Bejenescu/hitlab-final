@@ -1,0 +1,225 @@
+{
+ "guardrails": {
+  "encourage": [
+   {
+    "text": "Keep captions and hooks upbeat and focused on partying and dancing, using empowerment or romance as the emotional angle.",
+    "kind": "preference",
+    "basis": "Inferred from the project's messaging, which consistently stays party- and dance-focused."
+   },
+   {
+    "text": "Use youthful party settings with neon pink and turquoise light and retro-style inserts.",
+    "kind": "preference",
+    "basis": "Observed in the official videos, for example the Clap Clap karting arena and gaming centre shoot."
+   },
+   {
+    "text": "Quote featured artists' warm words about Marco & Seba as top producers in promo copy.",
+    "kind": "suggested",
+    "basis": "A source reports that featured artists speak warmly of the duo, which makes peer endorsement usable."
+   },
+   {
+    "text": "Cut clips around the most danceable hook and keep them short.",
+    "kind": "suggested",
+    "basis": "Tracks run about 2:17–3:11, which suggests a radio- and short-form-friendly length; this is an inferred pattern, not a stated rule."
+   }
+  ],
+  "restrict": [
+   {
+    "text": "Do not re-upload official Gran Error videos to other channels; link to or embed the official upload instead.",
+    "kind": "rule",
+    "basis": "The official videos carry an explicit Global Records instruction not to re-upload them."
+   },
+   {
+    "text": "Do not build content around the duo's personal lives or private story.",
+    "kind": "preference",
+    "basis": "Inferred from press, which leads with the duo's résumé rather than personality."
+   },
+   {
+    "text": "Do not put Marco & Seba in front of the camera as the main faces.",
+    "kind": "preference",
+    "basis": "Inferred from videos, where the producers appear only briefly and in low light while the vocalists carry the visuals."
+   },
+   {
+    "text": "Quote Pa Mi's YouTube views as 'over 7.5 million' rather than one exact figure.",
+    "kind": "suggested",
+    "basis": "Sources differ on the exact Pa Mi view count, giving roughly 7.5–8M."
+   },
+   {
+    "text": "Check names such as 'Humo tropa cannabis' with the label before tagging or featuring them.",
+    "kind": "suggested",
+    "basis": "The name appears on the collaborator list, but the facts give no context on the link or how it should be presented."
+   }
+  ],
+  "preferences": [
+   {
+    "text": "Send all licensing and booking requests to Global Records for approval.",
+    "kind": "rule",
+    "basis": "A source states that licensing and booking go through Global Records."
+   },
+   {
+    "text": "Let the featured vocalist front the visuals and the premiere.",
+    "kind": "preference",
+    "basis": "Inferred from past videos and premieres, such as Clap Clap on Gjata's channel and Levitate promoting Antonia's channel; this is not an approved rule."
+   },
+   {
+    "text": "Lead press angles with the duo's producer credits (INNA, Akon, Nicki Minaj & Nick Jonas, 30+ awards).",
+    "kind": "preference",
+    "basis": "Inferred from the brand positioning as a hit-factory pedigree project; this is not an approved rule."
+   },
+   {
+    "text": "Agree premiere plans and channel use with the featured vocalist's team before launch.",
+    "kind": "suggested",
+    "basis": "Premieres have run on the guests' own channels, so their side is involved in release content."
+   }
+  ]
+ },
+ "precedents": [
+  {
+   "period": "2022",
+   "title": "Clap Clap",
+   "mechanism": "Guest-channel premiere",
+   "summary": "Romanian and Albanian stars, premiere on Gjata's channel",
+   "strategy": "Released on 8 July 2022 with Elvana Gjata and Antonia. The video premiered the same day on Gjata's YouTube channel, and the single was worked to radio across Europe and CIS.",
+   "content": "An official music video filmed at a Bucharest karting and gaming arena, with pink and turquoise lighting and retro-style footage.",
+   "performance": "The song reached #1 in Albania, #3 on Romania airplay, #3 in Lithuania and #32 in Poland, and it remains the top Spotify track at about 23K weekly streams.",
+   "ugc": "",
+   "reusable": "Pair vocalists from two home markets and premiere on the guest's channel to borrow their audience.",
+   "evidence": "documented",
+   "song": "Clap Clap",
+   "photo": ""
+  },
+  {
+   "period": "2026",
+   "title": "Levitate",
+   "mechanism": "Recurring star feature",
+   "summary": "Antonia-fronted video promoting her channel and socials",
+   "strategy": "Gran Error returned with a romantic dance-pop single fronted by recurring partner Antonia. The video description promotes her channel and socials alongside Gran Error and Global Records.",
+   "content": "An official music video directed by Ciolpan.",
+   "performance": "The video has about 1.33M YouTube views and 10K likes, and the song is third in Gran Error's Spotify top tracks.",
+   "ugc": "",
+   "reusable": "Bring back a proven vocalist partner and cross-promote their channels in the release.",
+   "evidence": "reconstructed",
+   "song": "Levitate",
+   "photo": ""
+  },
+  {
+   "period": "2019",
+   "title": "Pa Mi",
+   "mechanism": "Club-first launch",
+   "summary": "Debut with Spania 99 on a brand-new YouTube channel",
+   "strategy": "The duo launched the project with a club-aimed debut single featuring Spania 99, released on a newly created YouTube channel.",
+   "content": "An official music video on the new Gran Error channel.",
+   "performance": "The video reached roughly 7.5–8M YouTube views from a zero start and the single saw strong club traction; sources differ on the exact view count.",
+   "ugc": "",
+   "reusable": "Seed a club-ready single with a featured vocalist through clubs and DJs, without relying on an existing fanbase.",
+   "evidence": "documented",
+   "song": "Pa Mi",
+   "photo": ""
+  },
+  {
+   "period": "Ongoing",
+   "title": "Remix and playlist circulation",
+   "mechanism": "DJ playlist circulation",
+   "summary": "Tracks spread through DJ remix, mashup and pregame playlists",
+   "strategy": "The music travels through DJ remix, mashup and pregame party playlists as well as Romanian hits playlists. Reach flows mainly through playlists, radio and guest fanbases rather than a direct fan community.",
+   "content": "",
+   "performance": "The Spotify audience is led by Bucharest, then Cluj-Napoca, Chișinău, Iași and Warsaw.",
+   "ugc": "The facts describe DJ remix and mashup playlists featuring the songs, but not who made them.",
+   "reusable": "Feed new singles to DJ, mashup and party playlist curators in Romania, Moldova and Poland.",
+   "evidence": "documented",
+   "song": null,
+   "photo": "DJ mixing party crowd"
+  }
+ ],
+ "approaches": [
+  {
+   "name": "Guest-led releases",
+   "why": "Every release is fronted by a featured vocalist: Spania 99 on Pa Mi, Gjata and Antonia on Clap Clap, and Antonia on Levitate."
+  },
+  {
+   "name": "Guest-channel premieres",
+   "why": "Clap Clap premiered on Gjata's channel, and Levitate's description promotes Antonia's channel and socials."
+  },
+  {
+   "name": "Club and DJ circulation",
+   "why": "Pa Mi was aimed at the club scene, and the catalogue keeps circulating in DJ remix, mashup and pregame playlists."
+  },
+  {
+   "name": "Cross-border pairings",
+   "why": "Clap Clap paired a Romanian and an Albanian star and was followed by Baltic, Polish and CIS airplay."
+  }
+ ],
+ "ecosystems": [
+  {
+   "name": "Dance creators",
+   "focus": "Choreography & challenges",
+   "why": "The songs are short, upbeat party tracks with hooks like Clap Clap's that suit simple routines.",
+   "formats": [
+    "Hook choreography",
+    "Duet dance challenge",
+    "Group dance trend",
+    "Tutorial breakdown"
+   ],
+   "ugc": "Simple, clap-and-move routines on a party track are easy for friends to copy and post together.",
+   "photo": "friends dancing phone camera"
+  },
+  {
+   "name": "DJ and mashup creators",
+   "focus": "Live mixes & mashups",
+   "why": "The catalogue already circulates in DJ remix, mashup and pregame playlists, and Gran Error is positioned as a club-focused project.",
+   "formats": [
+    "Transition clips",
+    "Mashup reveals",
+    "Booth crowd reactions",
+    "Remix drop teasers"
+   ],
+   "ugc": "Bedroom DJs and party hosts can mix the tracks into their own sets and transitions.",
+   "photo": "DJ controller home studio"
+  },
+  {
+   "name": "Party lifestyle creators",
+   "focus": "Pregame & night-out vlogs",
+   "why": "Neon party visuals and pregame playlist use fit night-out content in Bucharest, Cluj-Napoca, Chișinău, Iași and Warsaw.",
+   "formats": [
+    "Get-ready-with-me",
+    "Pregame montage",
+    "Night-out vlog",
+    "Neon-light outfit reveal"
+   ],
+   "ugc": "Audiences already soundtrack their own pregames and nights out, so the songs fit as a background track.",
+   "photo": "friends party neon lights"
+  }
+ ],
+ "relationships": [
+  {
+   "name": "Antonia",
+   "relation": "Recurring partner",
+   "why": "She fronted Clap Clap and Levitate, the duo produced hits for her via Play & Win, and her channel has already been used to promote Gran Error releases.",
+   "song": "Levitate"
+  },
+  {
+   "name": "Elvana Gjata",
+   "relation": "Past collaborator",
+   "why": "Clap Clap premiered on her YouTube channel and reached #1 in Albania, giving access to the Albanian market.",
+   "song": "Clap Clap"
+  },
+  {
+   "name": "Minelli",
+   "relation": "Two-way collaborator",
+   "why": "Credits run both ways, with Chop Chop credited to Gran Error & Minelli and Gran Error featured on her Don't U Worry, so cross-promotion has a basis.",
+   "song": "Chop Chop"
+  },
+  {
+   "name": "Spania '99",
+   "relation": "Launch collaborator",
+   "why": "He fronted the debut single that built the channel to roughly 7.5–8M views.",
+   "song": "Pa Mi"
+  },
+  {
+   "name": "Alfie Arcuri",
+   "relation": "Past collaborator",
+   "why": "As The Voice Australia 2016 winner, he could carry an English-language angle beyond the Romanian base.",
+   "song": null
+  }
+ ],
+ "madeAt": "2026-12-10T20:28:52.844Z"
+}

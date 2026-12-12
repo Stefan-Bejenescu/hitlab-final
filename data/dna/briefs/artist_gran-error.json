@@ -1,0 +1,186 @@
+{
+ "positioning": "Hit-factory producers' club pop, fronted by guest vocalists",
+ "stage": "Established",
+ "genres": [
+  "Dance-pop",
+  "Commercial EDM",
+  "Club",
+  "Techno-tinged pop",
+  "Classic remakes"
+ ],
+ "soundsLike": [
+  "Minelli",
+  "INNA",
+  "Sasha Lopez",
+  "Farruko"
+ ],
+ "moods": [
+  {
+   "word": "Carefree",
+   "weight": 3
+  },
+  {
+   "word": "Party",
+   "weight": 3
+  },
+  {
+   "word": "Sensual",
+   "weight": 2
+  },
+  {
+   "word": "Romantic",
+   "weight": 2
+  },
+  {
+   "word": "Bold",
+   "weight": 2
+  },
+  {
+   "word": "Lovestruck",
+   "weight": 1
+  }
+ ],
+ "themes": [
+  "Dance-floor freedom",
+  "Self-expression",
+  "Letting go",
+  "Romantic devotion",
+  "Infatuation",
+  "Flirtation"
+ ],
+ "visual": [
+  "Neon colour",
+  "Youthful party settings",
+  "Retro inserts",
+  "Pink and turquoise",
+  "Low-key producers"
+ ],
+ "cultural": [
+  "Romanian pop and club scene",
+  "Moldovan audience",
+  "Albanian pop",
+  "Polish audience",
+  "DJ remix and pregame playlists",
+  "Classic standards remade"
+ ],
+ "sensitivities": [
+  "Official videos must not be re-uploaded; licensing and booking go through Global Records",
+  "Pa Mi view count differs across sources (7.5–8M)",
+  "Spotify activity is modest; avoid overclaiming current reach",
+  "Producers keep a low profile in visuals (inferred preference)",
+  "Collaborator name referencing cannabis (Humo tropa cannabis)"
+ ],
+ "persona": [
+  {
+   "left": "Warm",
+   "right": "Cool",
+   "value": 50
+  },
+  {
+   "left": "Playful",
+   "right": "Serious",
+   "value": 20
+  },
+  {
+   "left": "Polished",
+   "right": "Raw",
+   "value": 15
+  }
+ ],
+ "map": null,
+ "milestones": [
+  {
+   "year": "2019",
+   "label": "Launch with Pa Mi"
+  },
+  {
+   "year": "2020",
+   "label": "Buona Sera remake"
+  },
+  {
+   "year": "2021",
+   "label": "Shukar release"
+  },
+  {
+   "year": "2022",
+   "label": "Clap Clap #1 Albania"
+  },
+  {
+   "year": "2026",
+   "label": "Return with Levitate"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "Pa Mi launch",
+   "what": "Club single with guest vocalist on new YouTube channel",
+   "outcome": "worked",
+   "lesson": "A club-ready single with a featured vocalist can build an audience on a new channel without a prior fanbase."
+  },
+  {
+   "name": "Buona Sera remake",
+   "what": "Classic remake with The Voice Australia winner",
+   "outcome": "no data",
+   "lesson": "A famous standard plus a reality-TV-winner vocalist gives instant recognisability for international press."
+  },
+  {
+   "name": "Clap Clap summer release",
+   "what": "Romanian and Albanian star vocalists, premiere on guest's ch",
+   "outcome": "worked",
+   "lesson": "Pairing a Romanian and an Albanian star and premiering on the guest's channel unlocked two home markets plus Baltic/CIS "
+  },
+  {
+   "name": "Levitate with Antonia",
+   "what": "Romantic single, video promoting Antonia's channel",
+   "outcome": "worked",
+   "lesson": "The recurring Antonia partnership still delivers video reach."
+  }
+ ],
+ "hits": [
+  {
+   "title": "Clap Clap",
+   "year": "2022"
+  },
+  {
+   "title": "Pa Mi",
+   "year": "2019"
+  },
+  {
+   "title": "Levitate",
+   "year": "2026"
+  },
+  {
+   "title": "Unde mi-am dorit",
+   "year": "2026"
+  },
+  {
+   "title": "Chop Chop",
+   "year": "2022"
+  }
+ ],
+ "formats": [
+  "Music video",
+  "Single",
+  "Radio single",
+  "Classic remake",
+  "Guest-channel video premiere"
+ ],
+ "resources": [
+  "Gran Error YouTube channel",
+  "Spotify artist profile",
+  "Global Records (label, licensing, booking)",
+  "Producer duo Marco & Seba",
+  "Co-producers Achi and Loops"
+ ],
+ "markets": [
+  "Romania",
+  "Moldova",
+  "Albania",
+  "Poland",
+  "Lithuania"
+ ],
+ "ambition": "Own club-focused artist brand beyond producing for others",
+ "madeAt": "2026-12-10T15:21:16.429Z",
+ "statement": "Producer-led club pop from proven hitmakers, built on dance-floor freedom, romance and cross-border appeal.",
+ "scope": "Regional"
+}

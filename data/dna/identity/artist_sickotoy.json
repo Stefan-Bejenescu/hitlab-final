@@ -1,0 +1,880 @@
+{
+ "emotions": [
+  {
+   "word": "Upbeat",
+   "meaning": "Melodic, catchy dance-pop built around an instant hook, so clips should land the hook in the first seconds.",
+   "songs": [
+    "Addicted",
+    "You Don't Love Me"
+   ],
+   "evidence": [
+    {
+     "text": "He is described as making melodic, catchy dance-pop, built for immediate hooks rather than dark or experimental club moods.",
+     "quote": "Musician known for melodic EDM and pop hits, including Addicted You Don't Love Me VKTM.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "SICKOTOY - Age, Bio, Family | Famous Birthdays",
+      "url": "https://www.famousbirthdays.com/people/sickotoy.html"
+     }
+    },
+    {
+     "text": "He sees himself as a melody- and hook-led songwriter-producer rather than a beat maker. That is a useful framing for press.",
+     "quote": "I'm definitely not like a beat maker, that's for sure.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+      "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+     }
+    },
+    {
+     "text": "His hits typically begin as simple acoustic sketches on guitar or piano, built around a central hook, before full production.",
+     "quote": "starting with an acoustic version, a very simplified rendition of the song, and focusing on the melodies",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+      "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+     }
+    }
+   ],
+   "support": 3,
+   "status": "sourced"
+  },
+  {
+   "word": "Bittersweet",
+   "meaning": "Sad love stories set to bright dance beats, so content can pair a hurt lyric or caption with joyful movement.",
+   "songs": [
+    "You Don't Love Me",
+    "Addicted",
+    "Dancin' to Forget"
+   ],
+   "evidence": [
+    {
+     "text": "Many titles suggest bittersweet romantic tension danced through: unrequited love, addiction to a partner, dancing to forget.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    },
+    {
+     "text": "Love, obsession and heartbreak recur across the singles' titles (Addicted, You Don't Love Me, Dancin' to Forget, Runnin' Out of Love, Don't Let Me Go), set against dance beats.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.45,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "inferred"
+  },
+  {
+   "word": "Obsessive",
+   "meaning": "Being hooked on a partner like a habit, which content can show as can't-stop-replaying or can't-let-go moments.",
+   "songs": [
+    "Addicted"
+   ],
+   "evidence": [
+    {
+     "text": "Many titles suggest bittersweet romantic tension danced through: unrequited love, addiction to a partner, dancing to forget.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    },
+    {
+     "text": "Love, obsession and heartbreak recur across the singles' titles (Addicted, You Don't Love Me, Dancin' to Forget, Runnin' Out of Love, Don't Let Me Go), set against dance beats.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.45,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "inferred"
+  },
+  {
+   "word": "Energetic",
+   "meaning": "Fast, dynamic club energy that content can carry with quick cuts, flashing light and movement.",
+   "songs": [
+    "You Don't Love Me"
+   ],
+   "evidence": [
+    {
+     "text": "Some releases lean into a sexy, energetic, futuristic attitude, as the VKTM video shows.",
+     "quote": "The futuristic, sexy, fashionable, dynamic and energetic music video",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "Sickotoy releases ”VKTM” - a super collab with INNA and TAG - Balkanika",
+      "url": "https://balkanika.tv/sickotoy-releases-vktm-a-super-collab-with-inna-and-tag"
+     }
+    },
+    {
+     "text": "The You Don't Love Me video uses a club setting with prominent strobe lighting, matching the nightlife dance-pop positioning.",
+     "quote": "The visual features Roxen residing in a club and interacting with several people; the use of strobe lightning is prominent.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "You Don't Love Me (Sickotoy song)",
+      "url": "https://en.wikipedia.org/wiki/You_Don%27t_Love_Me_(Sickotoy_song)"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Seductive",
+   "meaning": "A sexy, confident, futuristic attitude on some releases, carried by styled looks and bold poses rather than romance.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Some releases lean into a sexy, energetic, futuristic attitude, as the VKTM video shows.",
+     "quote": "The futuristic, sexy, fashionable, dynamic and energetic music video",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.6,
+     "source": {
+      "title": "Sickotoy releases ”VKTM” - a super collab with INNA and TAG - Balkanika",
+      "url": "https://balkanika.tv/sickotoy-releases-vktm-a-super-collab-with-inna-and-tag"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "sourced"
+  }
+ ],
+ "narratives": [
+  {
+   "title": "Unrequited love",
+   "description": "Loving someone who does not love you back, and dancing anyway.",
+   "songs": [
+    "You Don't Love Me"
+   ],
+   "photo": "woman alone crowded club",
+   "evidence": [
+    {
+     "text": "Many titles suggest bittersweet romantic tension danced through: unrequited love, addiction to a partner, dancing to forget.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    },
+    {
+     "text": "Love, obsession and heartbreak recur across the singles' titles (Addicted, You Don't Love Me, Dancin' to Forget, Runnin' Out of Love, Don't Let Me Go), set against dance beats.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.45,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    }
+   ],
+   "status": "inferred"
+  },
+  {
+   "title": "Romantic obsession",
+   "description": "Being hooked on a partner like an addiction you cannot quit.",
+   "songs": [
+    "Addicted"
+   ],
+   "photo": "couple close neon light",
+   "evidence": [
+    {
+     "text": "Many titles suggest bittersweet romantic tension danced through: unrequited love, addiction to a partner, dancing to forget.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    },
+    {
+     "text": "Love, obsession and heartbreak recur across the singles' titles (Addicted, You Don't Love Me, Dancin' to Forget, Runnin' Out of Love, Don't Let Me Go), set against dance beats.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.45,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    }
+   ],
+   "status": "inferred"
+  },
+  {
+   "title": "Dancing to forget",
+   "description": "Using the dance floor to shake off a painful relationship.",
+   "songs": [
+    "Dancin' to Forget"
+   ],
+   "photo": "friends dancing letting go",
+   "evidence": [
+    {
+     "text": "Many titles suggest bittersweet romantic tension danced through: unrequited love, addiction to a partner, dancing to forget.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    },
+    {
+     "text": "Love, obsession and heartbreak recur across the singles' titles (Addicted, You Don't Love Me, Dancin' to Forget, Runnin' Out of Love, Don't Let Me Go), set against dance beats.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.45,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    }
+   ],
+   "status": "inferred"
+  }
+ ],
+ "cultural": [
+  {
+   "name": "Romanian dance-pop export",
+   "description": "His core world; fans already follow the Romanian pop scene.",
+   "status": "established",
+   "communities": [
+    "Romanian pop listeners",
+    "Eastern European dance-pop fans"
+   ],
+   "codes": [
+    "producer fronting tracks with guest vocalists",
+    "melodic hook-first dance-pop",
+    "club edits and remixes of singles"
+   ],
+   "references": [
+    "INNA",
+    "Carla's Dreams",
+    "Minelli",
+    "Roxen"
+   ],
+   "creators": [
+    "dance-pop vocalists",
+    "DJs",
+    "Romanian pop fan pages"
+   ],
+   "opportunity": "Seed tracks to creators whose audiences already follow INNA, Minelli or Roxen and frame him as a hitmaker behind Romanian pop.",
+   "evidence": [
+    {
+     "text": "He is a Romanian producer credited with helping bring Romanian pop and dance music to international audiences.",
+     "quote": "helping bring Romanian pop and dance music to an international audience.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "SICKOTOY - Age, Bio, Family | Famous Birthdays",
+      "url": "https://www.famousbirthdays.com/people/sickotoy.html"
+     }
+    },
+    {
+     "text": "Listener overlap clusters around Romanian pop acts INNA, Carla's Dreams, Minelli, Roxen and DJ Project.",
+     "quote": "Related Artists",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.55,
+     "source": {
+      "title": "RecentMusic - SICKOTOY New Releases",
+      "url": "https://recentmusic.com/artist/4oE7f7lNFkh0EbEZWEawBF"
+     }
+    },
+    {
+     "text": "The people who look him up also look up Alexandra Stan, Pitbull, Mohombi and Wisin, which suggests interest driven by the Pitbull/Grammy story and Romanian pop export.",
+     "quote": "SICKOTOY fans also viewed",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "SICKOTOY - Age, Bio, Family | Famous Birthdays",
+      "url": "https://www.famousbirthdays.com/people/sickotoy.html"
+     }
+    },
+    {
+     "text": "A Romanian songwriter, producer and DJ working in EDM and house, who releases under the Sickotoy alias and fronts tracks with guest vocalists.",
+     "quote": "Alexandru (Alex) Cotoi, known professionally as Sickotoy (stylised in all capitals) is a Romanian sound producer, composer, and DJ.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.95,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Songwriter-producer craft",
+   "description": "His interviews already teach hit-making; strong for behind-the-scenes content.",
+   "status": "established",
+   "communities": [
+    "aspiring artists",
+    "bedroom producers",
+    "songwriters"
+   ],
+   "codes": [
+    "acoustic sketch before production",
+    "hook-first writing",
+    "writing camps",
+    "working without waiting for inspiration"
+   ],
+   "references": [
+    "Grammy story",
+    "writing camps in Oslo and Dubai",
+    "One True Singer"
+   ],
+   "creators": [
+    "music production educators",
+    "songwriting tutorial creators",
+    "producer reaction channels"
+   ],
+   "opportunity": "Run acoustic-sketch-to-final-drop breakdowns of a single and invite creators to try their own hook on the sketch.",
+   "evidence": [
+    {
+     "text": "He works in international writing camps (Oslo, a Global Records camp in Dubai), mixing Romanian and foreign writers.",
+     "quote": "it was actually a song written in Dubai during a writing camp organized by Global Records.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+      "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+     }
+    },
+    {
+     "text": "He has on-screen experience as a talent judge on the HBO Max and Global Records show One True Singer.",
+     "quote": "In 2022, he was a jury member on One True Singer, a music competition that was produced by HBO Max in collaboration with Global Records.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "Sickotoy",
+      "url": "https://en.wikipedia.org/wiki/Sickotoy"
+     }
+    },
+    {
+     "text": "In interviews he comes across as a candid, process-focused craftsman who demystifies hit-making and gives advice to aspiring artists.",
+     "quote": "I don't really believe in that thing to of waiting for inspiration, especially nowadays.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+      "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+     }
+    },
+    {
+     "text": "Long-form interviews about production craft, the Grammy story and label advice are existing content pillars.",
+     "quote": "Alex Cotoi provides invaluable insights into the art of producing music for top artists",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Grammy-Winning Artist sickotoy interview: Unveiling the Musical Secrets | GrooveTalks",
+      "url": "https://www.youtube.com/watch?v=5qdUUK1KGyg"
+     }
+    },
+    {
+     "text": "He sees himself as a melody- and hook-led songwriter-producer rather than a beat maker. That is a useful framing for press.",
+     "quote": "I'm definitely not like a beat maker, that's for sure.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.9,
+     "source": {
+      "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+      "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+     }
+    },
+    {
+     "text": "His hits typically begin as simple acoustic sketches on guitar or piano, built around a central hook, before full production.",
+     "quote": "starting with an acoustic version, a very simplified rendition of the song, and focusing on the melodies",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+      "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Latin pop crossover",
+   "description": "Spanish titles and Pitbull-adjacent search interest point to this audience.",
+   "status": "opportunity",
+   "communities": [
+    "Latin pop listeners",
+    "reggaeton and Latin dance fans"
+   ],
+   "codes": [
+    "Spanish or Latin-flavoured song titles",
+    "Latin dance rhythms"
+   ],
+   "references": [
+    "Pitbull",
+    "Mohombi",
+    "Wisin"
+   ],
+   "creators": [
+    "Latin dance creators",
+    "Spanish-language pop creators"
+   ],
+   "opportunity": "Pitch Latin-flavoured releases to Latin dance creators, using the Pitbull link as the hook for interest.",
+   "evidence": [
+    {
+     "text": "Several later titles are Spanish or Latin-flavoured (Gasolina, Como El Agua, Rakata, Favela), pointing to a recurring Latin-pop theme.",
+     "quote": null,
+     "basis": "inferred",
+     "period": null,
+     "confidence": 0.4,
+     "source": {
+      "title": "RecentMusic - SICKOTOY New Releases",
+      "url": "https://recentmusic.com/artist/4oE7f7lNFkh0EbEZWEawBF"
+     }
+    },
+    {
+     "text": "The people who look him up also look up Alexandra Stan, Pitbull, Mohombi and Wisin, which suggests interest driven by the Pitbull/Grammy story and Romanian pop export.",
+     "quote": "SICKOTOY fans also viewed",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "SICKOTOY - Age, Bio, Family | Famous Birthdays",
+      "url": "https://www.famousbirthdays.com/people/sickotoy.html"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Rock and metal guitar",
+   "description": "His guitar roots give an unexpected origin angle for an EDM producer.",
+   "status": "opportunity",
+   "communities": [
+    "guitar players",
+    "rock and metal fans"
+   ],
+   "codes": [
+    "guitar-first songwriting",
+    "instrument-in-studio imagery"
+   ],
+   "references": [
+    "his rock and heavy-metal roots"
+   ],
+   "creators": [
+    "guitar cover creators",
+    "rock-to-pop reimagining creators"
+   ],
+   "opportunity": "Brief guitar creators to play a hook as a rock version, tying back to his own guitar origin story.",
+   "evidence": [
+    {
+     "text": "His Instagram reportedly shows him with a guitar and keyboard, so instrument-centric studio imagery fits his songwriter image.",
+     "quote": "I saw a few Instagram pictures of you with a guitar.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.5,
+     "source": {
+      "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+      "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+     }
+    },
+    {
+     "text": "He talks about rock and heavy-metal guitar roots, which gives him a more authentic origin story than a typical EDM producer.",
+     "quote": "I was always connected to music but mainly like to rock music and like heavy metal and stuff like that",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.7,
+     "source": {
+      "title": "Grammy-Winning Artist sickotoy interview: Unveiling the Musical Secrets | GrooveTalks",
+      "url": "https://www.youtube.com/watch?v=5qdUUK1KGyg"
+     }
+    },
+    {
+     "text": "His hits typically begin as simple acoustic sketches on guitar or piano, built around a central hook, before full production.",
+     "quote": "starting with an acoustic version, a very simplified rendition of the song, and focusing on the melodies",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+      "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+     }
+    }
+   ],
+   "basis": "sourced"
+  }
+ ],
+ "visual": {
+  "traits": [
+   {
+    "aspect": "styling",
+    "label": "Guitar-and-keys songwriter",
+    "text": "Show SICKOTOY with a guitar or at a keyboard as his recurring prop, framing him as a hook-first songwriter with rock-guitar roots rather than a decks-only DJ.",
+    "recurs": "Several Instagram photos with guitar and keyboard; matches his acoustic guitar/piano sketch process and the rock/heavy-metal origin story he repeats in intervie",
+    "years": null,
+    "evidence": [
+     {
+      "text": "His Instagram reportedly shows him with a guitar and keyboard, so instrument-centric studio imagery fits his songwriter image.",
+      "quote": "I saw a few Instagram pictures of you with a guitar.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.5,
+      "source": {
+       "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+       "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+      }
+     },
+     {
+      "text": "He talks about rock and heavy-metal guitar roots, which gives him a more authentic origin story than a typical EDM producer.",
+      "quote": "I was always connected to music but mainly like to rock music and like heavy metal and stuff like that",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Grammy-Winning Artist sickotoy interview: Unveiling the Musical Secrets | GrooveTalks",
+       "url": "https://www.youtube.com/watch?v=5qdUUK1KGyg"
+      }
+     },
+     {
+      "text": "He sees himself as a melody- and hook-led songwriter-producer rather than a beat maker. That is a useful framing for press.",
+      "quote": "I'm definitely not like a beat maker, that's for sure.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+       "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+      }
+     },
+     {
+      "text": "His hits typically begin as simple acoustic sketches on guitar or piano, built around a central hook, before full production.",
+      "quote": "starting with an acoustic version, a very simplified rendition of the song, and focusing on the melodies",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+       "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "attitude",
+    "label": "Vocalist-fronted, producer behin",
+    "text": "Build the video around the featured vocalist as the on-screen lead, and keep SICKOTOY in the producer role behind the act rather than at the centre of the frame.",
+    "recurs": "Producer-plus-featured-vocalist release model from the 2019 hits through 2026; the You Don't Love Me video is carried by Roxen",
+    "years": null,
+    "evidence": [
+     {
+      "text": "The You Don't Love Me video uses a club setting with prominent strobe lighting, matching the nightlife dance-pop positioning.",
+      "quote": "The visual features Roxen residing in a club and interacting with several people; the use of strobe lightning is prominent.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "You Don't Love Me (Sickotoy song)",
+       "url": "https://en.wikipedia.org/wiki/You_Don%27t_Love_Me_(Sickotoy_song)"
+      }
+     },
+     {
+      "text": "A Romanian songwriter, producer and DJ working in EDM and house, who releases under the Sickotoy alias and fronts tracks with guest vocalists.",
+      "quote": "Alexandru (Alex) Cotoi, known professionally as Sickotoy (stylised in all capitals) is a Romanian sound producer, composer, and DJ.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.95,
+      "source": {
+       "title": "Sickotoy",
+       "url": "https://en.wikipedia.org/wiki/Sickotoy"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "attitude",
+    "label": "Candid craftsman mentor",
+    "text": "When he speaks on camera, present him as the plain-talking expert who explains how hits are made and advises newcomers, not as a hype-party DJ persona.",
+    "recurs": "One True Singer jury role (2022); long-form interviews on production craft, the Grammy story and label advice",
+    "years": null,
+    "evidence": [
+     {
+      "text": "He has on-screen experience as a talent judge on the HBO Max and Global Records show One True Singer.",
+      "quote": "In 2022, he was a jury member on One True Singer, a music competition that was produced by HBO Max in collaboration with Global Records.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "Sickotoy",
+       "url": "https://en.wikipedia.org/wiki/Sickotoy"
+      }
+     },
+     {
+      "text": "In interviews he comes across as a candid, process-focused craftsman who demystifies hit-making and gives advice to aspiring artists.",
+      "quote": "I don't really believe in that thing to of waiting for inspiration, especially nowadays.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.75,
+      "source": {
+       "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+       "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+      }
+     },
+     {
+      "text": "Long-form interviews about production craft, the Grammy story and label advice are existing content pillars.",
+      "quote": "Alex Cotoi provides invaluable insights into the art of producing music for top artists",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Grammy-Winning Artist sickotoy interview: Unveiling the Musical Secrets | GrooveTalks",
+       "url": "https://www.youtube.com/watch?v=5qdUUK1KGyg"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ],
+  "eras": [],
+  "rejected": [
+   {
+    "observation": "Club setting with prominent strobe lighting in the You Don't Love Me video",
+    "why": "one-off: a single video's setting and lighting, not shown to recur in other releases"
+   },
+   {
+    "observation": "Futuristic, sexy, fashionable, energetic look of the VKTM video",
+    "why": "one-off: one video's concept"
+   },
+   {
+    "observation": "Recurring video crew (Loops Production, Alexandru Mureșan) on You Don't Love Me ",
+    "why": "generic: names a crew but describes no shared framing, light or grade a creator could reproduce"
+   },
+   {
+    "observation": "Spanish/Latin-flavoured titles (Gasolina, Como El Agua, Rakata, Favela)",
+    "why": "wrong aspect: thematic, with no visual treatment described"
+   },
+   {
+    "observation": "Love, obsession and heartbreak titles",
+    "why": "wrong aspect: lyrical theme, not a visual pattern"
+   },
+   {
+    "observation": "International writing camps in Oslo and Dubai",
+    "why": "wrong aspect: working method, no imagery from the camps described"
+   },
+   {
+    "observation": "Alternate versions (club edit, remix, slowed, sped up)",
+    "why": "wrong aspect: release format, not visual"
+   },
+   {
+    "observation": "Spread of tagged dance subgenres and listener overlaps with Romanian pop acts",
+    "why": "wrong aspect: genre and audience data, not visual"
+   }
+  ],
+  "madeAt": "2026-12-11T10:29:22.467Z"
+ },
+ "persona": {
+  "words": [
+   "Candid",
+   "Practical",
+   "Grounded"
+  ],
+  "summary": "In public he comes across as a straight-talking songwriter-producer who explains how hits are made and gives aspiring artists practical advice. He frames himself as a melody and hook writer with rock-guitar roots, not a ",
+  "traits": [
+   {
+    "aspect": "tone",
+    "label": "Candid craft talk",
+    "text": "He speaks plainly about process and rejects waiting for inspiration.",
+    "write": [
+     "Use direct, practical lines about how a song was made",
+     "Lead with the hook or melody, not the beat",
+     "Mention the guitar or piano sketch behind the track"
+    ],
+    "evidence": [
+     {
+      "text": "In interviews he comes across as a candid, process-focused craftsman who demystifies hit-making and gives advice to aspiring artists.",
+      "quote": "I don't really believe in that thing to of waiting for inspiration, especially nowadays.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.75,
+      "source": {
+       "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+       "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+      }
+     },
+     {
+      "text": "He talks about rock and heavy-metal guitar roots, which gives him a more authentic origin story than a typical EDM producer.",
+      "quote": "I was always connected to music but mainly like to rock music and like heavy metal and stuff like that",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Grammy-Winning Artist sickotoy interview: Unveiling the Musical Secrets | GrooveTalks",
+       "url": "https://www.youtube.com/watch?v=5qdUUK1KGyg"
+      }
+     },
+     {
+      "text": "He sees himself as a melody- and hook-led songwriter-producer rather than a beat maker. That is a useful framing for press.",
+      "quote": "I'm definitely not like a beat maker, that's for sure.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+       "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+      }
+     },
+     {
+      "text": "His hits typically begin as simple acoustic sketches on guitar or piano, built around a central hook, before full production.",
+      "quote": "starting with an acoustic version, a very simplified rendition of the song, and focusing on the melodies",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+       "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "presence",
+    "label": "Experienced on camera",
+    "text": "He has sat on a talent show jury and gives long-form interviews about production, the Grammy story and label advice.",
+    "write": [
+     "Brief him as the expert explaining, not the performer",
+     "Cut interview clips into short process tips",
+     "Reference his One True Singer jury role for credibility"
+    ],
+    "evidence": [
+     {
+      "text": "He has on-screen experience as a talent judge on the HBO Max and Global Records show One True Singer.",
+      "quote": "In 2022, he was a jury member on One True Singer, a music competition that was produced by HBO Max in collaboration with Global Records.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.9,
+      "source": {
+       "title": "Sickotoy",
+       "url": "https://en.wikipedia.org/wiki/Sickotoy"
+      }
+     },
+     {
+      "text": "Long-form interviews about production craft, the Grammy story and label advice are existing content pillars.",
+      "quote": "Alex Cotoi provides invaluable insights into the art of producing music for top artists",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Grammy-Winning Artist sickotoy interview: Unveiling the Musical Secrets | GrooveTalks",
+       "url": "https://www.youtube.com/watch?v=5qdUUK1KGyg"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "relationship",
+    "label": "Mentor to aspiring artists",
+    "text": "He shares advice with people trying to make music, which positions fans as learners and fellow creators.",
+    "write": [
+     "Invite creators to try their own hook or version",
+     "Answer common aspiring-artist questions",
+     "Keep advice concrete and step by step"
+    ],
+    "evidence": [
+     {
+      "text": "In interviews he comes across as a candid, process-focused craftsman who demystifies hit-making and gives advice to aspiring artists.",
+      "quote": "I don't really believe in that thing to of waiting for inspiration, especially nowadays.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.75,
+      "source": {
+       "title": "15 questions | Interview | Sickotoy | \"It's always fascinating to see how a demo ends up on Spotify.\"",
+       "url": "https://15questions.net/interview/sickotoy-shares-his-creative-process"
+      }
+     },
+     {
+      "text": "Long-form interviews about production craft, the Grammy story and label advice are existing content pillars.",
+      "quote": "Alex Cotoi provides invaluable insights into the art of producing music for top artists",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.7,
+      "source": {
+       "title": "Grammy-Winning Artist sickotoy interview: Unveiling the Musical Secrets | GrooveTalks",
+       "url": "https://www.youtube.com/watch?v=5qdUUK1KGyg"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ]
+ },
+ "gaps": [
+  {
+   "section": "emotions",
+   "question": "What moods do Papa, Touché, Too Deep, Said and Done, Nobody, Feel It in Your Body and Yesterday carry? No fact describes them."
+  },
+  {
+   "section": "narratives",
+   "question": "What do the lyrics actually say? Current narratives are inferred from titles only, and the Latin-flavoured singles are not in our catalogue."
+  },
+  {
+   "section": "cultural",
+   "question": "Which short-form creators, hashtags or fan communities already use his songs, and in which countries?"
+  },
+  {
+   "section": "visual",
+   "question": "How does he style himself on camera, and how did his video look change over time? No eras or personal styling are described."
+  },
+  {
+   "section": "visual",
+   "question": "What visuals exist for catalogue songs other than You Don't Love Me?"
+  },
+  {
+   "section": "persona",
+   "question": "Does he use humor in public, and how does he talk on his own social channels as opposed to long interviews?"
+  }
+ ],
+ "madeAt": "2026-12-10T20:34:06.852Z"
+}

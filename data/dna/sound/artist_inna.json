@@ -1,0 +1,235 @@
+{
+ "signature": {
+  "label": "Euro club-pop",
+  "tagline": "Bright, rhythmic, made for dancing.",
+  "description": "Club and house production under bright, rhythmic vocal hooks, high party energy, with Latin and Romanian-folk touches on later records."
+ },
+ "genres": [
+  {
+   "name": "Dance-pop",
+   "why": "Pop hooks and bright vocals sit on top of electronic club arrangements."
+  },
+  {
+   "name": "House (Romanian popcorn)",
+   "why": "Her breakout came from the late-2000s Romanian popcorn/house wave with minimal-infused club beats."
+  },
+  {
+   "name": "Latin pop",
+   "why": "Spanish-language songs, the album Yo and collaborations with Latin artists mix club music with salsa, dembow and flamenco."
+  }
+ ],
+ "contexts": [
+  {
+   "name": "Workout",
+   "why": "Steady club tempos and upbeat hooks suit training, which points to gym-playlist pitching and fitness content.",
+   "evidence": "observed",
+   "basis": "Her top Spotify playlist (4.80M followers) is labelled for workouts, gaming and parties, and she appears on the gym-oriented 'Academia 2026' playlist (1.34M followers).",
+   "songs": [
+    "Hot",
+    "Amazing",
+    "Sun Is Up"
+   ],
+   "photo": "people working out gym"
+  },
+  {
+   "name": "Throwback",
+   "why": "Her 2008–2011 hits drive most listening, which suits dance-classics and nostalgia content.",
+   "evidence": "observed",
+   "basis": "Spotify places her on Dance Classics and Dance Hits of 2013/2014, and 'Amazing' still outdraws newer videos on YouTube.",
+   "songs": [
+    "Hot",
+    "Amazing",
+    "Deja Vu"
+   ],
+   "photo": "cassette tapes"
+  },
+  {
+   "name": "Summer",
+   "why": "Her seaside upbringing and sunny, upbeat sound suit beach and holiday campaigns.",
+   "evidence": "observed",
+   "basis": "She is on Spotify's 'Beach Party' playlist, and her label first licensed 'Hot' in holiday destinations.",
+   "songs": [
+    "Sun Is Up",
+    "Caliente",
+    "Hot"
+   ],
+   "photo": "beach party sunset crowd"
+  },
+  {
+   "name": "Nightlife",
+   "why": "The music is built for club floors and nonstop celebration, which suits party and club-night content.",
+   "evidence": "observed",
+   "basis": "Her top playlist is labelled for parties, and 82.9M Shazams suggest many people hear her in clubs and other public places.",
+   "songs": [
+    "Hot",
+    "Rock My Body",
+    "Sun Is Up"
+   ],
+   "photo": "crowd dancing club lights"
+  }
+ ],
+ "sound": [
+  {
+   "name": "Swedish House Mafia",
+   "tag": "Big-room house",
+   "why": "INNA named them among artists she loves, and the knowledge base lists them as sounding like her.",
+   "similar": "Both build uplifting, anthemic club tracks for collective release.",
+   "different": "They are a producer group with mostly guest vocals, while INNA is a vocalist whose voice leads each track.",
+   "use": "Lean on euphoric drop moments in club and festival edits of her catalogue.",
+   "song": "Don't You Worry Child",
+   "ours": "Sun Is Up"
+  },
+  {
+   "name": "Alexandra Stan",
+   "tag": "Popcorn-house roots",
+   "why": "Both came out of the Romanian popcorn/house wave with female vocals over club beats.",
+   "similar": "Both pair catchy female vocal hooks with Romanian-made commercial house.",
+   "different": "INNA has added Latin and Romanian-folk elements, a wider stylistic range.",
+   "use": "Package early hits within the Romanian dance-wave story for throwback playlists.",
+   "song": "Mr. Saxobeat",
+   "ours": "Hot"
+  },
+  {
+   "name": "Edward Maya",
+   "tag": "Romanian club era",
+   "why": "His listeners also play INNA, and both represent the same late-2000s Romanian dance sound.",
+   "similar": "Both use melodic, Eastern-European-tinged house built for summer clubs.",
+   "different": "He is a producer-led act, while INNA is a frontwoman with a persona and visual brand.",
+   "use": "Pitch her early catalogue next to his for Euro-dance nostalgia placements.",
+   "song": "Stereo Love",
+   "ours": "Amazing"
+  }
+ ],
+ "audience": [
+  {
+   "name": "Alexandra Stan",
+   "tag": "Popcorn-era fans",
+   "why": "Listeners who remember the Romanian dance wave play both artists.",
+   "similar": "Both have streaming audiences built on late-2000s and early-2010s club hits.",
+   "different": "INNA has bigger scale and a stronger Latin crossover.",
+   "use": "Target listeners of Alexandra Stan with INNA catalogue ads and joint throwback playlists.",
+   "song": "Mr. Saxobeat",
+   "ours": "Hot"
+  },
+  {
+   "name": "David Guetta",
+   "tag": "Mainstream EDM fans",
+   "why": "Both serve listeners of commercial EDM and dance-pop with vocal hooks.",
+   "similar": "Both make high-energy club tracks with pop vocals.",
+   "different": "Guetta is a producer-DJ with rotating vocalists, while INNA is the vocalist and the face of her music.",
+   "use": "Reach EDM-pop audiences through party and workout playlists where Guetta tracks sit.",
+   "song": "Titanium",
+   "ours": "Rock My Body"
+  },
+  {
+   "name": "Minelli",
+   "tag": "Romanian pop listeners",
+   "why": "Both draw on the Romanian home-market dance-pop audience.",
+   "similar": "Both are Romanian female artists making dance-oriented pop.",
+   "different": "INNA has a long international catalogue going back to 2008.",
+   "use": "Use Romanian pop placements to keep the home-market core active around new releases.",
+   "song": "Rampampam",
+   "ours": "Rock My Body"
+  },
+  {
+   "name": "SICKOTOY",
+   "tag": "Collaborator crossover",
+   "why": "As a past collaborator, his listeners already overlap with hers.",
+   "similar": "Both work in Romanian commercial dance-pop.",
+   "different": "He is a producer, while INNA is the vocal and visual lead.",
+   "use": "Cross-promote shared tracks to each other's followers.",
+   "song": null,
+   "ours": null
+  }
+ ],
+ "positioning": [
+  {
+   "name": "J Balvin",
+   "tag": "Latin crossover",
+   "why": "He is listed as commercially comparable and featured on her 2014 World Cup song 'Cola Song'.",
+   "similar": "Both reach global audiences through danceable, Spanish-friendly pop and collaborations.",
+   "different": "He is a core Latin-market star, while INNA enters Latin markets from Euro dance.",
+   "use": "Use cross-market features to open new territories, as with 'Cola Song'.",
+   "song": "Mi Gente",
+   "ours": "Caliente"
+  },
+  {
+   "name": "Pitbull",
+   "tag": "Party-hit collaborator",
+   "why": "A collaborator whose listeners also play INNA, built on party anthems across Latin and US markets.",
+   "similar": "Both sell celebration and nightlife energy across borders with collaborations.",
+   "different": "He is anchored in the US market, where INNA's audience is small.",
+   "use": "Treat collaborations as market-entry tools and measure results by country.",
+   "song": "Give Me Everything",
+   "ours": "Caliente"
+  },
+  {
+   "name": "Carla's Dreams",
+   "tag": "Eastern European pop",
+   "why": "A culturally close collaborator on 'Tu Si Eu' and part of her 2020s Eastern European pop scene.",
+   "similar": "Both have strong home-region pop audiences.",
+   "different": "INNA has a large international catalogue, while Carla's Dreams is centred on the region.",
+   "use": "Use regional duets to keep her Eastern European momentum going between international pushes.",
+   "song": "Tu Si Eu",
+   "ours": "Rock My Body"
+  }
+ ],
+ "eras": [
+  {
+   "years": "2008–2011",
+   "title": "Club breakout",
+   "sound": "Romanian popcorn house",
+   "description": "She dropped her pop-rock past as Alessandra and became INNA, breaking out internationally with 'Hot' and follow-up club hits.",
+   "track": "Hot"
+  },
+  {
+   "years": "2012–2014",
+   "title": "Latin expansion",
+   "sound": "Club-pop with Latin flavour",
+   "description": "Mexico became a key market, so she thanked those fans with 'Caliente' and worked with Daddy Yankee and J Balvin as she moved to Atlantic.",
+   "track": "Caliente"
+  },
+  {
+   "years": "2017–2019",
+   "title": "Creative control",
+   "sound": "Spanish-language gypsy-tinged pop",
+   "description": "After a trip to Latin America she made Yo entirely in Spanish, mixing flamenco, salsa and dembow with club music and Romanian folk vocal inflections.",
+   "track": null
+  },
+  {
+   "years": "2020–2026",
+   "title": "Eastern European return",
+   "sound": "Dance-pop and EDM",
+   "description": "'Bebe', 'Flashbacks' and 'Up' brought a second wave of success in Eastern Europe, alongside the yearly Dance Queen's House album series.",
+   "track": "Rock My Body"
+  }
+ ],
+ "continuity": [
+  "Danceable club base",
+  "Bright rhythmic vocals",
+  "Cross-border collaborations"
+ ],
+ "tracks": [
+  {
+   "title": "Hot",
+   "year": "2009",
+   "role": "Breakthrough club classic"
+  },
+  {
+   "title": "Sun Is Up",
+   "year": "2010",
+   "role": "Summer dance anthem"
+  },
+  {
+   "title": "Caliente",
+   "year": "2012",
+   "role": "Latin-market thank-you"
+  },
+  {
+   "title": "Morenito",
+   "year": "2026",
+   "role": "Current Latin-tinged single"
+  }
+ ],
+ "madeAt": "2026-12-10T19:46:22.445Z"
+}

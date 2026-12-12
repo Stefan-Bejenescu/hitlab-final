@@ -1,0 +1,238 @@
+{
+ "signature": {
+  "label": "Masked genre-blend pop",
+  "tagline": "Intense, vulnerable, vocal-led love songs.",
+  "description": "Pop built around a distinctive lead voice, mixing hip hop, jazz, rock, R&B and electronic touches, centred on intense heartbreak."
+ },
+ "genres": [
+  {
+   "name": "Pop",
+   "why": "Singable, hook-driven songs with a long run of Romanian number-one singles."
+  },
+  {
+   "name": "Hip hop",
+   "why": "Hip hop is part of the project's listed genre mix and blended pop style."
+  },
+  {
+   "name": "Rhythm and blues",
+   "why": "The vocal-forward delivery and listed R&B influence shape the emotional songs."
+  },
+  {
+   "name": "Trip hop",
+   "why": "Listed alongside jazz and electronic elements that colour the moodier production."
+  }
+ ],
+ "contexts": [
+  {
+   "name": "Throwback",
+   "why": "The 2016–2019 hits carry strong nostalgia value, which suits throwback playlists and 'remember this' content.",
+   "evidence": "observed",
+   "basis": "Russian-speaking fans keep the 2016–2019 hits alive through nostalgia playlists.",
+   "songs": [
+    "Sub Pielea Mea",
+    "Te Rog",
+    "Acele"
+   ],
+   "photo": "cassette tapes"
+  },
+  {
+   "name": "Heartbreak",
+   "why": "The core theme is intense, almost addictive love and loss, which suits breakup and late-feelings content.",
+   "evidence": "observed",
+   "basis": "Fans on TikTok frame the songs as heartbreak and nostalgia soundtracks.",
+   "songs": [
+    "Sub Pielea Mea",
+    "N-Aud",
+    "Imperfect"
+   ],
+   "photo": "woman alone window rain"
+  },
+  {
+   "name": "Sped-up edits",
+   "why": "Remixes and sped-up versions already drive fan videos, so official edits and dance challenges are a natural format.",
+   "evidence": "observed",
+   "basis": "Fans make sped-up edits and dance videos, and the Midi Culture remix of Sub pielea mea is the most-streamed track on Spotify.",
+   "songs": [
+    "Sub Pielea Mea",
+    "Acele"
+   ],
+   "photo": "young people dancing phone"
+  },
+  {
+   "name": "Late night",
+   "why": "The moody, story-driven side of the catalogue suits evening listening and stripped, vocal-forward versions.",
+   "evidence": "suggested",
+   "basis": "Rests on the album title Nocturn, the evening-themed song titles and the voice being the band's hallmark.",
+   "songs": [
+    "Seara De Seara",
+    "Seara asta",
+    "Mai e"
+   ],
+   "photo": "city street night lights"
+  }
+ ],
+ "sound": [
+  {
+   "name": "The Motans",
+   "tag": "Moldovan emotional pop",
+   "why": "A culturally close Moldovan-rooted act and a collaborator.",
+   "similar": "Both make emotional, vocal-led pop for the Romanian and Moldovan market.",
+   "different": "The Motans do not build their brand on anonymity.",
+   "use": "Pair both acts in heartbreak and Moldovan-pop playlists.",
+   "song": null,
+   "ours": "N-Aud"
+  },
+  {
+   "name": "Irina Rimes",
+   "tag": "Vulnerable vocal pop",
+   "why": "A collaborator who shares an audience and an emotional, vocal-forward style.",
+   "similar": "Both centre songs on love and vulnerability carried by the voice.",
+   "different": "Irina Rimes is a visible solo artist rather than a masked collective.",
+   "use": "Use acoustic and stripped versions the way vocal-led pop singers do.",
+   "song": null,
+   "ours": "Imperfect"
+  },
+  {
+   "name": "Delia",
+   "tag": "Romanian radio pop",
+   "why": "A commercially comparable collaborator in the same Romanian pop space.",
+   "similar": "Both deliver hook-driven Romanian-language pop for radio and TV.",
+   "different": "Delia is a public-facing personality, while Carla's Dreams hides its singer.",
+   "use": "Target the same Romanian radio and TV formats with single releases.",
+   "song": null,
+   "ours": "Te Rog"
+  }
+ ],
+ "audience": [
+  {
+   "name": "Irina Rimes",
+   "tag": "Shared heartbreak listeners",
+   "why": "Deezer lists her first among artists Carla's Dreams listeners also play.",
+   "similar": "Both attract listeners who want emotional Romanian-language love songs.",
+   "different": "Her appeal rests on her public persona, not mystery.",
+   "use": "Cross-promote in emotional pop playlists aimed at the same fans.",
+   "song": null,
+   "ours": "Sub Pielea Mea"
+  },
+  {
+   "name": "The Motans",
+   "tag": "Moldovan-Romanian bridge",
+   "why": "Second on the Deezer list and culturally close.",
+   "similar": "Both connect Moldovan roots with the Romanian market.",
+   "different": "The Motans perform openly as a band.",
+   "use": "Target Moldovan and Romanian listeners together in joint campaigns.",
+   "song": null,
+   "ours": "N-Aud"
+  },
+  {
+   "name": "Smiley",
+   "tag": "Romanian pop mainstream",
+   "why": "Third on the Deezer list of shared listeners.",
+   "similar": "Both reach the broad Romanian pop audience.",
+   "different": "Smiley is a known public figure rather than an anonymous project.",
+   "use": "Place singles in mainstream Romanian pop playlists where Smiley appears.",
+   "song": null,
+   "ours": "Te Rog"
+  },
+  {
+   "name": "Alina Eremia",
+   "tag": "Romanian pop listeners",
+   "why": "Fourth on the Deezer list of shared listeners.",
+   "similar": "Both sit in Romanian-language pop with emotional themes.",
+   "different": "She is a solo singer with a visible image.",
+   "use": "Use her playlist neighbourhood to reach younger Romanian pop fans.",
+   "song": null,
+   "ours": "Imperfect"
+  }
+ ],
+ "positioning": [
+  {
+   "name": "INNA",
+   "tag": "Breakthrough partner",
+   "why": "Commercially comparable and the collaborator on the 2013 breakthrough.",
+   "similar": "Both are Romanian-market hit acts that reached audiences abroad.",
+   "different": "INNA's reach is built on a visible star image, while Carla's Dreams sells anonymity.",
+   "use": "Use collaborations with established stars to open new markets.",
+   "song": null,
+   "ours": "Sub Pielea Mea"
+  },
+  {
+   "name": "Delia",
+   "tag": "Romanian hit maker",
+   "why": "Commercially comparable and a collaborator.",
+   "similar": "Both hold a long-running place on Romanian radio and TV.",
+   "different": "Delia's brand is personality-led rather than mystery-led.",
+   "use": "Keep a steady single cadence to stay on radio and TV for weeks.",
+   "song": null,
+   "ours": "Te Rog"
+  },
+  {
+   "name": "EMAA",
+   "tag": "Newer comparable act",
+   "why": "Commercially comparable and a collaborator.",
+   "similar": "Both work in the current Romanian pop market.",
+   "different": "EMAA is a later-career act without Carla's Dreams' 2015–2017 catalogue peak.",
+   "use": "Use collaborations with newer acts to reach younger listeners.",
+   "song": null,
+   "ours": "Mai e"
+  }
+ ],
+ "eras": [
+  {
+   "years": "2012–2013",
+   "title": "Internet beginnings",
+   "sound": "Genre-mixing online release",
+   "description": "The project started with a free online album in 2012 and broke through in 2013 with Inna.",
+   "track": null
+  },
+  {
+   "years": "2015–2017",
+   "title": "Commercial peak",
+   "sound": "Hook-driven heartbreak pop",
+   "description": "A run of Romanian number-one singles and the albums Ngoc and Antiexemplu; Sub pielea mea reached #11 on Shazam worldwide.",
+   "track": "Sub Pielea Mea"
+  },
+  {
+   "years": "2019",
+   "title": "Nocturn stories",
+   "sound": "Serialized concept pop",
+   "description": "Nocturn told 6 stories through 6 characters over about 200 days across 13 songs.",
+   "track": "Seara De Seara"
+  },
+  {
+   "years": "2021–2026",
+   "title": "Ongoing releases",
+   "sound": "Continued emotional pop",
+   "description": "The project kept releasing singles such as N-aud, Lalele and Bem Coniac while touring Europe, with Mai e and Seara asta as the latest.",
+   "track": "Mai e"
+  }
+ ],
+ "continuity": [
+  "Anonymity",
+  "Distinctive voice",
+  "Love and heartbreak"
+ ],
+ "tracks": [
+  {
+   "title": "Sub Pielea Mea",
+   "year": "2016",
+   "role": "Biggest international hit"
+  },
+  {
+   "title": "Te Rog",
+   "year": "2015",
+   "role": "Early number-one single"
+  },
+  {
+   "title": "Seara De Seara",
+   "year": "2019",
+   "role": "Nocturn era track"
+  },
+  {
+   "title": "Mai e",
+   "year": "2026",
+   "role": "Latest release"
+  }
+ ],
+ "madeAt": "2026-12-10T19:49:33.872Z"
+}

@@ -1,0 +1,602 @@
+{
+ "emotions": [
+  {
+   "word": "Carefree",
+   "meaning": "Fun, upbeat dance-floor energy where stopping feels like a letdown; content should show people who keep moving in bright, youthful party spots.",
+   "songs": [
+    "Clap Clap"
+   ],
+   "evidence": [
+    {
+     "text": "The core feeling is carefree dance-floor fun: music meant to keep people moving and to make stopping feel like a letdown.",
+     "quote": "has been described as an anthem of fun with a catchy rhythm and a good energy.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+      "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+     }
+    },
+    {
+     "text": "Videos lean on youthful party settings with neon colour and retro inserts. Clap Clap used a karting arena and gaming centre, pink and turquoise lighting and retro-styled footage.",
+     "quote": "Further interspersed scenes throughout the main plot show retro-styled images and videos of the singers.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+      "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Lovestruck",
+   "meaning": "Simple, chantable infatuation, like feeling butterflies when looking at someone; content can show small lip-sync or eye-contact moments built around the love line.",
+   "songs": [
+    "Levitate"
+   ],
+   "evidence": [
+    {
+     "text": "Alongside the party energy there is a sensual-romantic register: flirtatious dance-floor encounters and lovestruck longing.",
+     "quote": "The song reminds us of the exciting encounters on the dance floor, sexy and upbeat, but also romantic and energizing.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Discover and listen to Gran Error x Alfie Arcuri - Buona Sera | Official Video, on Nagamag Music Magazine",
+      "url": "https://www.nagamag.com/the-latest/gran-error-x-alfie-arcuri-buona-sera-official-video-video"
+     }
+    },
+    {
+     "text": "Romantic devotion and infatuation are a recurring second theme, as in Levitate's simple, chantable love lines.",
+     "quote": "I look at you and then I feel butterflies.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Gran Error x ANTONIA - Levitate | Official Music Video",
+      "url": "https://www.youtube.com/watch?v=X60I9C0zTK0"
+     }
+    }
+   ],
+   "support": 2,
+   "status": "sourced"
+  },
+  {
+   "word": "Flirtatious",
+   "meaning": "The sexy, upbeat thrill of meeting someone on the dance floor; content can stage playful glances and partner dancing.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Alongside the party energy there is a sensual-romantic register: flirtatious dance-floor encounters and lovestruck longing.",
+     "quote": "The song reminds us of the exciting encounters on the dance floor, sexy and upbeat, but also romantic and energizing.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Discover and listen to Gran Error x Alfie Arcuri - Buona Sera | Official Video, on Nagamag Music Magazine",
+      "url": "https://www.nagamag.com/the-latest/gran-error-x-alfie-arcuri-buona-sera-official-video-video"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "sourced"
+  },
+  {
+   "word": "Bold",
+   "meaning": "Being bold, letting go and dropping whatever holds back your freedom; content can show people stepping out and dancing without caring who watches.",
+   "songs": [],
+   "evidence": [
+    {
+     "text": "Lyrical themes centre on freedom and self-expression on the dance floor, with an empowerment angle of being bold and letting go.",
+     "quote": "it encourages to be bold and transparent, and to let go of anything that stops their freedom.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+      "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+     }
+    }
+   ],
+   "support": 1,
+   "status": "sourced"
+  }
+ ],
+ "narratives": [
+  {
+   "title": "Letting go",
+   "description": "Being bold and dropping anything that stops your freedom on the dance floor.",
+   "songs": [],
+   "photo": "friends dancing freely night",
+   "evidence": [
+    {
+     "text": "Lyrical themes centre on freedom and self-expression on the dance floor, with an empowerment angle of being bold and letting go.",
+     "quote": "it encourages to be bold and transparent, and to let go of anything that stops their freedom.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+      "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Butterflies",
+   "description": "Looking at someone and feeling instant, simple, devoted infatuation.",
+   "songs": [
+    "Levitate"
+   ],
+   "photo": "couple smiling eye contact",
+   "evidence": [
+    {
+     "text": "Romantic devotion and infatuation are a recurring second theme, as in Levitate's simple, chantable love lines.",
+     "quote": "I look at you and then I feel butterflies.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Gran Error x ANTONIA - Levitate | Official Music Video",
+      "url": "https://www.youtube.com/watch?v=X60I9C0zTK0"
+     }
+    }
+   ],
+   "status": "sourced"
+  },
+  {
+   "title": "Dance-floor encounter",
+   "description": "An exciting, flirtatious meeting on the dance floor that turns romantic.",
+   "songs": [],
+   "photo": "couple dancing club lights",
+   "evidence": [
+    {
+     "text": "Alongside the party energy there is a sensual-romantic register: flirtatious dance-floor encounters and lovestruck longing.",
+     "quote": "The song reminds us of the exciting encounters on the dance floor, sexy and upbeat, but also romantic and energizing.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Discover and listen to Gran Error x Alfie Arcuri - Buona Sera | Official Video, on Nagamag Music Magazine",
+      "url": "https://www.nagamag.com/the-latest/gran-error-x-alfie-arcuri-buona-sera-official-video-video"
+     }
+    }
+   ],
+   "status": "sourced"
+  }
+ ],
+ "cultural": [
+  {
+   "name": "Romanian dance-pop scene",
+   "description": "Home base: core listeners in Romanian cities and Moldova.",
+   "status": "established",
+   "communities": [
+    "Romanian pop listeners",
+    "Moldovan pop listeners",
+    "Romanian hits playlist followers"
+   ],
+   "codes": [
+    "club-ready dance-pop",
+    "guest vocalist on every track"
+   ],
+   "references": [
+    "Play & Win"
+   ],
+   "creators": [
+    "Romanian dance and lifestyle creators",
+    "Moldovan creators"
+   ],
+   "opportunity": "Seed new releases first with creators in Bucharest, Cluj-Napoca, Iași and Chișinău, where the listeners already are.",
+   "evidence": [
+    {
+     "text": "Gran Error is a Romanian act whose fanbase is concentrated in Romanian cities and neighbouring Moldova.",
+     "quote": "MD Chisinau, Mda | 3.03K",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.8,
+     "source": {
+      "title": "Gran Error's Popularity Analytics",
+      "url": "https://www.viberate.com/artist/gran-error"
+     }
+    },
+    {
+     "text": "The Spotify audience is led by Bucharest, then Cluj-Napoca, Chișinău, Iași and Warsaw. The base is Romanian/Moldovan with a Polish foothold.",
+     "quote": "RO Bucharest, Rou | 9.11K",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Gran Error's Popularity Analytics",
+      "url": "https://www.viberate.com/artist/gran-error"
+     }
+    },
+    {
+     "text": "Gran Error is a producer duo project rather than a frontman act. Marcel Botezan and Sebastian Barac build club-ready dance-pop tracks and bring in guest vocalists.",
+     "quote": "Marcel Botezan and Sebastian Barac, the producer duo behind Gran Error, are also representants of the project Play & Win",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.95,
+     "source": {
+      "title": "Gran Error's Popularity Analytics",
+      "url": "https://www.viberate.com/artist/gran-error"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "DJ mashup and remix culture",
+   "description": "Tracks already travel through remix, mashup and pregame party playlists.",
+   "status": "established",
+   "communities": [
+    "DJ remix playlist listeners",
+    "mashup fans"
+   ],
+   "codes": [
+    "remixes",
+    "mashups"
+   ],
+   "references": [],
+   "creators": [
+    "DJs",
+    "mashup and remix creators"
+   ],
+   "opportunity": "Give DJs and mashup creators stems or remix-ready edits so tracks spread through their sets and playlists.",
+   "evidence": [
+    {
+     "text": "The project's music circulates heavily in DJ remix, mashup and pregame party playlists as well as in Romanian hits playlists.",
+     "quote": "Mashup - Remix ✘ Best of All-Time",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.65,
+     "source": {
+      "title": "Gran Error's Popularity Analytics",
+      "url": "https://www.viberate.com/artist/gran-error"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Polish dance listeners",
+   "description": "Warsaw is already a top listening city outside Romania and Moldova.",
+   "status": "opportunity",
+   "communities": [
+    "Warsaw dance-pop listeners"
+   ],
+   "codes": [],
+   "references": [],
+   "creators": [
+    "Polish dance creators"
+   ],
+   "opportunity": "Test creator seeding in Warsaw to grow the existing foothold.",
+   "evidence": [
+    {
+     "text": "The Spotify audience is led by Bucharest, then Cluj-Napoca, Chișinău, Iași and Warsaw. The base is Romanian/Moldovan with a Polish foothold.",
+     "quote": "RO Bucharest, Rou | 9.11K",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Gran Error's Popularity Analytics",
+      "url": "https://www.viberate.com/artist/gran-error"
+     }
+    }
+   ],
+   "basis": "sourced"
+  },
+  {
+   "name": "Retro classic remakes",
+   "description": "Modern dance remakes of classics plus retro video inserts invite nostalgic content.",
+   "status": "opportunity",
+   "communities": [
+    "fans of classic songs reworked as dance tracks"
+   ],
+   "codes": [
+    "retro-styled footage",
+    "old meets new"
+   ],
+   "references": [
+    "Buona Sera",
+    "Dean Martin"
+   ],
+   "creators": [
+    "retro and vintage-edit creators"
+   ],
+   "opportunity": "Brief creators to pair retro-styled clips with the modern dance drop for an old-meets-new contrast.",
+   "evidence": [
+    {
+     "text": "Videos lean on youthful party settings with neon colour and retro inserts. Clap Clap used a karting arena and gaming centre, pink and turquoise lighting and retro-styled footage.",
+     "quote": "Further interspersed scenes throughout the main plot show retro-styled images and videos of the singers.",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.75,
+     "source": {
+      "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+      "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+     }
+    },
+    {
+     "text": "The sound sits in commercial EDM/dance-pop and includes modernized remakes of classics, such as the Dean Martin-associated 'Buona Sera'.",
+     "quote": "together bring a fresh and modern remake of one of the most famous classic songs, Buona Sera",
+     "basis": "sourced",
+     "period": null,
+     "confidence": 0.85,
+     "source": {
+      "title": "Discover and listen to Gran Error x Alfie Arcuri - Buona Sera | Official Video, on Nagamag Music Magazine",
+      "url": "https://www.nagamag.com/the-latest/gran-error-x-alfie-arcuri-buona-sera-official-video-video"
+     }
+    }
+   ],
+   "basis": "sourced"
+  }
+ ],
+ "visual": {
+  "traits": [
+   {
+    "aspect": "attitude",
+    "label": "Producers in the shadows",
+    "text": "Make the guest vocalist the on-camera face of every piece, and show Marco & Seba only in brief, low-lit cameos rather than as performers or frontmen.",
+    "recurs": "All releases fronted by guest vocalists (Antonia, Elvana Gjata, Minelli, Alfie Arcuri); videos premiered on vocalists' channels (Clap Clap, Levitate); producers",
+    "years": null,
+    "evidence": [
+     {
+      "text": "The producers appear only briefly and in low light while the featured vocalists carry the visuals. This suggests a deliberately low-profile, behind-the-scenes look for the duo.",
+      "quote": null,
+      "basis": "inferred",
+      "period": null,
+      "confidence": 0.55,
+      "source": {
+       "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+       "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+      }
+     },
+     {
+      "text": "The public face is a pair of credentialed hitmaker producers, known as Marco & Seba, with no star frontperson. Press leads with their résumé rather than with personality.",
+      "quote": "Internationally acclaimed producers Marco&Seba are behind the Gran Error project.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "Discover and listen to Gran Error x Alfie Arcuri - Buona Sera | Official Video, on Nagamag Music Magazine",
+       "url": "https://www.nagamag.com/the-latest/gran-error-x-alfie-arcuri-buona-sera-official-video-video"
+      }
+     },
+     {
+      "text": "Flagship content is the official music video, often premiered on the featured vocalist's channel to borrow their audience. Clap Clap went to Gjata's channel, and the Levitate description promotes Antonia's subscription link.",
+      "quote": "uploaded to Gjata's YouTube channel alongside the single release",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.75,
+      "source": {
+       "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+       "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+      }
+     },
+     {
+      "text": "Gran Error is a producer duo project rather than a frontman act. Marcel Botezan and Sebastian Barac build club-ready dance-pop tracks and bring in guest vocalists.",
+      "quote": "Marcel Botezan and Sebastian Barac, the producer duo behind Gran Error, are also representants of the project Play & Win",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.95,
+      "source": {
+       "title": "Gran Error's Popularity Analytics",
+       "url": "https://www.viberate.com/artist/gran-error"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ],
+  "eras": [],
+  "rejected": [
+   {
+    "observation": "Neon pink and turquoise lighting",
+    "why": "one-off: documented only for the Clap Clap video. Fact 7's wording generalises to 'videos', but its "
+   },
+   {
+    "observation": "Retro-styled inserted images and footage of the singers",
+    "why": "one-off: Clap Clap video only"
+   },
+   {
+    "observation": "Karting arena and gaming centre locations",
+    "why": "one-off: the setting of a single video's concept (Clap Clap)"
+   },
+   {
+    "observation": "Youthful party and dance-floor settings",
+    "why": "wrong aspect: the recurring dance-floor material is lyrical and emotional (facts 1–3), not documente"
+   },
+   {
+    "observation": "Premiering videos on the featured vocalist's YouTube channel",
+    "why": "wrong aspect: a distribution tactic rather than a look. It is used here only as supporting evidence "
+   },
+   {
+    "observation": "Modern remake of 'Buona Sera' and English/Spanish techno-inspired lyrics",
+    "why": "wrong aspect: sound and language, not visual"
+   },
+   {
+    "observation": "Peer endorsement from featured artists",
+    "why": "wrong aspect: promo copy, not visual"
+   }
+  ],
+  "madeAt": "2026-12-11T10:29:21.381Z"
+ },
+ "persona": {
+  "words": [
+   "Credentialed",
+   "Understated",
+   "Collaborative"
+  ],
+  "summary": "Gran Error presents itself as a project by proven hitmaker producers Marco & Seba, who stay in the background and let guest vocalists front the songs. Its public voice leans on track record and praise from collaborators ",
+  "traits": [
+   {
+    "aspect": "tone",
+    "label": "Résumé-led",
+    "text": "Press leads with the duo's producer credits rather than with personality.",
+    "write": [
+     "Open with the producers' hit credits",
+     "Keep claims factual and short",
+     "Let the song and vocalist be the hook"
+    ],
+    "evidence": [
+     {
+      "text": "The public face is a pair of credentialed hitmaker producers, known as Marco & Seba, with no star frontperson. Press leads with their résumé rather than with personality.",
+      "quote": "Internationally acclaimed producers Marco&Seba are behind the Gran Error project.",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.85,
+      "source": {
+       "title": "Discover and listen to Gran Error x Alfie Arcuri - Buona Sera | Official Video, on Nagamag Music Magazine",
+       "url": "https://www.nagamag.com/the-latest/gran-error-x-alfie-arcuri-buona-sera-official-video-video"
+      }
+     },
+     {
+      "text": "Gran Error is a producer duo project rather than a frontman act. Marcel Botezan and Sebastian Barac build club-ready dance-pop tracks and bring in guest vocalists.",
+      "quote": "Marcel Botezan and Sebastian Barac, the producer duo behind Gran Error, are also representants of the project Play & Win",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.95,
+      "source": {
+       "title": "Gran Error's Popularity Analytics",
+       "url": "https://www.viberate.com/artist/gran-error"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "presence",
+    "label": "Behind the scenes",
+    "text": "The duo appears only briefly and in low light, so on-camera presence belongs to the featured vocalists.",
+    "write": [
+     "Put the guest vocalist on camera",
+     "Show the producers only as a brief, low-key cameo",
+     "Avoid scripts that ask the duo to front the content"
+    ],
+    "evidence": [
+     {
+      "text": "The producers appear only briefly and in low light while the featured vocalists carry the visuals. This suggests a deliberately low-profile, behind-the-scenes look for the duo.",
+      "quote": null,
+      "basis": "inferred",
+      "period": null,
+      "confidence": 0.55,
+      "source": {
+       "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+       "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+      }
+     },
+     {
+      "text": "Gran Error is a producer duo project rather than a frontman act. Marcel Botezan and Sebastian Barac build club-ready dance-pop tracks and bring in guest vocalists.",
+      "quote": "Marcel Botezan and Sebastian Barac, the producer duo behind Gran Error, are also representants of the project Play & Win",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.95,
+      "source": {
+       "title": "Gran Error's Popularity Analytics",
+       "url": "https://www.viberate.com/artist/gran-error"
+      }
+     }
+    ],
+    "status": "sourced"
+   },
+   {
+    "aspect": "relationship",
+    "label": "Reach through partners",
+    "text": "Audiences arrive through playlists, radio and the guest vocalists' channels, with collaborators publicly praising the duo.",
+    "write": [
+     "Premiere and post through the featured vocalist's channel",
+     "Quote collaborators' praise of the producers",
+     "Tag playlists and DJs that carry the track"
+    ],
+    "evidence": [
+     {
+      "text": "Featured artists speak warmly of the duo as top producers, which makes peer endorsement usable in promo copy.",
+      "quote": "And of course I love Gran Error, some of the most talented producers I've worked with",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.8,
+      "source": {
+       "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+       "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+      }
+     },
+     {
+      "text": "Flagship content is the official music video, often premiered on the featured vocalist's channel to borrow their audience. Clap Clap went to Gjata's channel, and the Levitate description promotes Antonia's subscription link.",
+      "quote": "uploaded to Gjata's YouTube channel alongside the single release",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.75,
+      "source": {
+       "title": "Clap Clap (Gran Error, Elvana Gjata and Antonia song)",
+       "url": "https://en.wikipedia.org/wiki/Clap_Clap_(Gran_Error,_Elvana_Gjata_and_Antonia_song)"
+      }
+     },
+     {
+      "text": "The project's music circulates heavily in DJ remix, mashup and pregame party playlists as well as in Romanian hits playlists.",
+      "quote": "Mashup - Remix ✘ Best of All-Time",
+      "basis": "sourced",
+      "period": null,
+      "confidence": 0.65,
+      "source": {
+       "title": "Gran Error's Popularity Analytics",
+       "url": "https://www.viberate.com/artist/gran-error"
+      }
+     },
+     {
+      "text": "Reach flows mainly through playlists, radio and guest vocalists' fanbases rather than a direct fan community around the duo. The pages show no fan-engagement activity by Gran Error itself.",
+      "quote": null,
+      "basis": "inferred",
+      "period": null,
+      "confidence": 0.5,
+      "source": {
+       "title": "Gran Error's Popularity Analytics",
+       "url": "https://www.viberate.com/artist/gran-error"
+      }
+     }
+    ],
+    "status": "sourced"
+   }
+  ]
+ },
+ "gaps": [
+  {
+   "section": "emotions",
+   "question": "Which emotions do Pa Mi, Slow Dance, Chop Chop, Unde mi-am dorit, Mezzanine, Shukar, Feel It in Your Body and Ave maria carry? No fact describes these songs."
+  },
+  {
+   "section": "emotions",
+   "question": "Which songs are described as the 'anthem of fun' and the 'sexy, upbeat, romantic' song in facts 1 and 2?"
+  },
+  {
+   "section": "narratives",
+   "question": "What are the lyrics and themes of the catalogue songs other than Levitate, so narratives can be tied to specific tracks?"
+  },
+  {
+   "section": "cultural",
+   "question": "Is there any short-form or UGC activity around the songs, such as trends, dances or sounds, and in which countries?"
+  },
+  {
+   "section": "cultural",
+   "question": "How do Polish and Moldovan listeners discover and use the music?"
+  },
+  {
+   "section": "visual",
+   "question": "How have the visuals changed between 2019 and 2026, and what do the Levitate and other videos look like?"
+  },
+  {
+   "section": "persona",
+   "question": "Is there any humour in the project's public communication?"
+  },
+  {
+   "section": "persona",
+   "question": "Do Gran Error's own social accounts post captions or talk to fans directly, and in what voice?"
+  }
+ ],
+ "madeAt": "2026-12-10T20:34:26.022Z"
+}
