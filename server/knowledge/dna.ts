@@ -170,3 +170,29 @@ export async function labelDna() {
   const r = await roster();
   return { ...L, roster: r.artists.map((a: any) => ({ id: a.id, name: a.name, image: a.image, positioning: a.positioning, genres: a.genres.slice(0, 3), songs: a.songs.length })), campaigns: camps };
 }
+
+/** What the Dots read to understand a song: the Song DNA's reading of how it sounds and feels, section by section, with the
+ *  moments it recommends and where to cut, the scenes people play it in and the visual worlds it suggests. Measurements
+ *  arrays (beats, waveform, embedding) are left out; times are in seconds. Null when the song has no Song DNA. */
+export function songBrief(asset: string) {
+  const d: any = songDna(asset); if (!d) return null;
+  const top = (l: any[] | undefined, n = 3) => (l ?? []).filter((x) => x.score >= 0.05).slice(0, n).map((x) => `${x.label} (${Math.round(x.score * 100)}%)`);
+  const P = d.audio?.perceptual ?? {}, E = d.emotionAndNarrative ?? {}, T = E.centralTheme ?? {};
+  const cue = (c: any) => `${c.time}s ${c.type}: ${c.description}`;
+  return {
+    song: `${d.title} by ${d.artist}`, bpm: d.temporal?.bpm ? Math.round(d.temporal.bpm * 10) / 10 : null, duration: d.temporal?.duration, energyArc: d.verifiedMeasurements?.energyArc,
+    signature: d.signature && `${d.signature.label}: ${d.signature.description}`,
+    sound: d.characteristics && Object.fromEntries(Object.entries<any>(d.characteristics).map(([k, v]) => [k, `${v.label}. ${v.detail}`])),
+    heardAs: { mood: top(P.mood), pace: top(P.pace), contexts: top(P.contexts, 4) },
+    emotions: [...(E.dominantEmotions ?? []), ...(E.secondaryEmotions ?? [])].map((e: any) => `${e.word}: ${e.meaning}`),
+    theme: T.statement, perspective: T.perspective,
+    language: { languages: d.foundational?.languages, whoUnderstands: T.languageAccessibility, verifiedLines: T.lyricEvidence, note: "The automatic transcript is unreliable; quote only the verified lines." },
+    sections: (d.temporal?.sections ?? []).map((s: any) => ({ label: s.label, start: s.start, end: s.end, energy: s.energy, feel: s.summary })),
+    moments: (d.temporal?.recommendedSnippets ?? []).map((s: any) => ({ title: s.title, start: s.start, end: s.end, contour: s.contour, sound: s.musicalCharacter, feeling: s.emotionMeaning, cutOn: (s.syncCues ?? []).map(cue), suits: s.affordances, participation: s.participationMechanism, effort: s.participationFriction?.level, loopable: s.usability?.loopable })),
+    scenes: (d.contexts ?? []).map((c: any) => `${c.name}: ${c.why}`),
+    lifeMoments: (E.experiences ?? []).map((x: any) => `${x.title} (${x.timestampStart}-${x.timestampEnd}s): ${x.description} ${x.mechanism ?? ""}`.trim()),
+    visualWorlds: (d.creativeWorlds ?? []).map((w: any) => ({ name: w.name, look: w.aesthetic, codes: w.culturalCodes, places: w.environments, forms: w.expressionForms })),
+    soundsLike: (d.comparable?.sound ?? []).map((c: any) => `${c.title} (${c.artist}): ${c.reason}`),
+    forTheArtist: d.artistPositioning && `${d.artistPositioning.headline}. ${d.artistPositioning.summary}`,
+  };
+}

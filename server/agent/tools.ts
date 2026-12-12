@@ -1,7 +1,7 @@
 // The Dots' tools. Each Dot gets the shared tools plus its own: Byte researches, Echo listens, Cut sees and edits.
 // Tools never write creative content themselves: they read, measure, check and file. The ideas come from the Dot.
 import { z } from "zod";
-import { db, board as getBoard, addItem, updateItem, linkItems, type Item, type Board } from "../store.ts";
+import { db, board as getBoard, addItem, updateItem, linkItems, removeItems, type Item, type Board } from "../store.ts";
 import { pack, search as kbSearch, get as kbGet, resolve, type Purpose } from "../knowledge/retrieve.ts";
 import { kb, addFact, upsertEntity, upsertSource, addRelation, now } from "../knowledge/db.ts";
 import { embedFacts } from "../knowledge/embed.ts";
@@ -11,7 +11,9 @@ import { analyzeSong, analyzeFootage, frameSheet, syncOffset, planEdit, render }
 import { emit } from "../events.ts";
 import { Block, withIds, describeIdea, IDEA_SIZE } from "./ideas.ts";
 import { Profile, writeProfile } from "../knowledge/audience.ts";
+import { songBrief } from "../knowledge/dna.ts";
 import { audience as liveAudience } from "../knowledge/cards.ts";
+import { SCOPES, searchWiki, readArticle, writeArticle, appendToArticle, evidence as wikiEvidence, wikiMap, addInquiry, closeInquiry, inquiries, clean as prose, article } from "../knowledge/wiki.ts";
 
 export type Dot = "echo" | "byte" | "cut";
 export interface Turn { board: string; dot: Dot; signal: AbortSignal; made: Set<string>; step: (text: string, ok?: boolean) => void }
@@ -48,15 +50,105 @@ export function describeBoard(b: Board) {
   const links = b.items.filter((i) => i.t === "link" && name(i.from) && name(i.to)).map((l) => `${l.from} —${l.n || "links"}→ ${l.to}`);
   return `${lines.join("\n")}${links.length ? `\nLinks:\n${links.join("\n")}` : ""}`;
 }
+/** What every turn starts from: the map of what is understood (wiki titles and summaries, never fact dumps), the label's
+ *  brand rules, which always hold, and the open research questions. Bodies are read on demand with wiki_read. */
+export function orientation(b: Board) {
+  const p = projectOf(b), m = wikiMap({ artist: p.artist?.id, song: p.songEntity?.id });
+  const lines = m.articles.map((a) => `- [[${a.slug}]] ${a.title} (${a.scope}): ${a.summary}`);
+  const rules = p.artist ? (kb().prepare("SELECT text, status FROM fact WHERE entity=? AND kind='rule' AND status!='rejected' ORDER BY status='approved' DESC LIMIT 16").all(p.artist.id) as any[]) : [];
+  const open = inquiries({ about: [p.artist?.id, p.songEntity?.id].filter(Boolean) as string[], limit: 5 });
+  return [
+    m.total ? `The wiki (${m.total} articles; showing the ones nearest this project). Read any with wiki_read and follow its links:\n${lines.join("\n")}` : "The wiki is empty: nothing has been synthesised yet. Research (Byte) writes it from the structured base and the web.",
+    m.wanted.length ? `Linked but not written yet: ${m.wanted.join(", ")}` : "",
+    rules.length ? `Brand rules (always hold; "unconfirmed" ones are the team's reading):\n${rules.map((r) => `- ${r.text}${r.status === "proposed" ? " (unconfirmed)" : ""}`).join("\n")}` : "",
+    open.length ? `Open research questions:\n${open.map((q: any) => `- #${q.id} ${q.question}`).join("\n")}` : "",
+  ].filter(Boolean).join("\n\n");
+}
+const wikiLine = (a: { slug: string; title: string; scope: string; summary: string; about?: string[] }) => `[[${a.slug}]] ${a.title} (${a.scope}${a.about?.length ? ` · ${a.about.join(", ")}` : ""}): ${a.summary}`;
 const cardSize = (title: string, text: string) => ({ w: 280, h: Math.min(460, Math.max(130, 64 + Math.ceil(((title ? title.length + 40 : 0) + text.length) / 34) * 20)) });
 const asset = (id: string, kinds: string[]) => { const a = db.assets[id]; if (!a) throw new Error(`There is no asset ${id}. Use board_read to see asset ids.`); if (!kinds.includes(a.kind)) throw new Error(`${a.name} is ${a.kind}, not ${kinds.join(" or ")}.`); return a; };
 const cardOrAsset = (b: Board, id: string) => b.items.find((i) => i.id === id)?.a ?? id;
 
 export const TOOLS: Tool[] = [
-  // ---- shared: the knowledge base
+  // ---- shared: the wiki, where understanding lives
   tool({
-    name: "kb_pack", dots: "all", say: (a) => `Reading what we know${a.entity ? ` about ${a.entity}` : ""}`,
-    description: "Everything the knowledge base knows about one entity for one job: overview, brand rules (always respect them), audiences, songs, and facts by topic with their basis. Without entity it packs this project's artist (and the song, if known). Read it before proposing anything.",
+    name: "wiki_search", dots: "all", say: (a) => `Looking in the wiki: ${a.query}`,
+    description: "Searches the wiki: articles that synthesise research into understanding (audience culture, communities and their content conventions, the artist's meaning to different audiences, the song's feel, trends, lessons from campaigns). Search with ideas, not just names. scope: culture, audience, artist, song or label; about: an entity id.",
+    input: z.object({ query: z.string().min(2), scope: z.enum(SCOPES).optional(), about: z.string().optional(), limit: z.number().int().min(1).max(20).optional() }),
+    async run(_t, a) {
+      const hits = await searchWiki(a.query, a);
+      return hits.length ? hits.map(wikiLine).join("\n") : `No article about "${a.query}" yet. If it matters, research it (Byte) or commission it (research_commission).`;
+    },
+  }),
+  tool({
+    name: "wiki_read", dots: "all", say: (a) => `Reading “${a.slug}”`,
+    description: "Reads one wiki article: its prose, the articles it links to ([[slug]], follow the ones that matter), the articles that link to it, and how much evidence it rests on (wiki_evidence shows it).",
+    input: z.object({ slug: z.string().min(2) }),
+    async run(_t, a) {
+      const x = readArticle(a.slug); if (!x) { const near = await searchWiki(a.slug.replace(/-/g, " "), { limit: 5 }); return `There is no article ${a.slug}.${near.length ? ` Nearest:\n${near.map(wikiLine).join("\n")}` : ""}`; }
+      return [`# ${x.title}`, `${x.scope}${x.about.length ? ` · about ${x.about.join(", ")}` : ""} · revision ${x.revision}, ${x.updated_by ?? "?"} ${String(x.updated_at ?? "").slice(0, 10)}`, `Summary: ${x.summary}`, "", prose(x.body),
+        x.links.length ? `\nLinks to: ${x.links.map((l: any) => `[[${l.slug}]] ${l.title}`).join("; ")}` : "", x.wanted.length ? `Links to unwritten: ${x.wanted.join(", ")}` : "",
+        x.backlinks.length ? `Linked from: ${x.backlinks.map((l: any) => `[[${l.slug}]] ${l.title}`).join("; ")}` : "",
+        x.evidence.facts ? `Rests on ${x.evidence.facts} facts from ${x.evidence.sources} sources (wiki_evidence to verify).` : "No filed evidence: treat it as interpretation."].filter((l) => l !== "").join("\n");
+    },
+  }),
+  tool({
+    name: "wiki_evidence", dots: "all", say: () => "Checking the evidence",
+    description: "The facts and sources behind a wiki article, or behind one passage of it (near: a phrase from that passage). Use it when you need to verify a claim, resolve a doubt or dig further, not by habit.",
+    input: z.object({ slug: z.string(), near: z.string().optional() }),
+    async run(_t, a) {
+      const ev = wikiEvidence(a.slug, a.near); if (!ev) return `There is no article ${a.slug}.`;
+      return ev.length ? ev.map((f: any) => `{f${f.id}} ${f.entity}: ${f.text}${f.basis !== "sourced" ? ` [${f.basis}]` : ""}${f.quote ? ` — “${String(f.quote).slice(0, 200)}”` : ""}${f.url ? ` <${f.url}>` : ""}`).join("\n") : "No filed evidence for that: it is interpretation.";
+    },
+  }),
+  tool({
+    name: "wiki_write", dots: "all", say: (a) => `Writing “${a.title}” in the wiki`,
+    description: "Writes or revises a wiki article. Articles are substantial prose that synthesises understanding: what was observed (with its source), what it means, examples, history, connections, and what is only a hypothesis, each said as such. No fixed template: write what the subject needs, in paragraphs, not fact lists. Link related articles in the prose as [[slug]] (also ones not written yet: that marks a gap). Tie passages to filed facts with {f123} markers right after the claim; readers see clean prose. scope: culture (reusable, not tied to one artist), audience, artist, song, label; about: entity ids it concerns (artist:…, song:…). To revise, wiki_read first and pass its revision as base_revision, keep what still holds, and say what changed in note.",
+    input: z.object({
+      slug: z.string().max(80).optional().describe("Default: from the title."), title: z.string().min(3).max(120), scope: z.enum(SCOPES), about: z.array(z.string()).max(8).optional(),
+      summary: z.string().min(40).max(500).describe("Two or three sentences: the understanding in short, for maps and search."),
+      body: z.string().min(600).max(40000), base_revision: z.number().int().optional(), note: z.string().max(300).optional(),
+    }),
+    async run(t, a) {
+      const r = writeArticle(a, t.dot); emit({ type: "wiki.changed", slug: r.slug });
+      return `${r.created ? "Wrote" : "Revised"} [[${r.slug}]] (revision ${r.revision}).${r.wanted.length ? ` It links to articles not written yet: ${r.wanted.join(", ")}.` : ""}`;
+    },
+  }),
+  tool({
+    name: "wiki_append", dots: "all", say: (a) => `Adding to “${a.slug}”`,
+    description: "Adds a passage to the end of an existing article without rewriting it: one new observation, a lesson from a campaign, a counter-example, a connection. Same writing rules as wiki_write.",
+    input: z.object({ slug: z.string(), passage: z.string().min(80).max(6000), note: z.string().max(300).optional() }),
+    async run(t, a) { const r = appendToArticle(a.slug, a.passage, t.dot, a.note); emit({ type: "wiki.changed", slug: r.slug }); return `Added to [[${r.slug}]] (revision ${r.revision}).`; },
+  }),
+  tool({
+    name: "research_commission", dots: "all", say: (a) => `Asking for research: ${a.question.slice(0, 60)}`,
+    description: "Puts a question on the research agenda when you meet a gap or a promising lead you cannot settle now. Say what you observed that makes it worth asking (why). Research (Byte) picks it up later. Not for things you can look up yourself in this turn.",
+    input: z.object({ question: z.string().min(12).max(400), why: z.string().min(12).max(600), scope: z.enum(SCOPES).optional(), about: z.array(z.string()).max(6).optional(), parent: z.number().int().optional().describe("The inquiry this one grew out of.") }),
+    async run(t, a) { const r = addInquiry(a, t.dot); emit({ type: "wiki.changed" }); return r.added ? `On the agenda as #${r.id}.` : `Already on the agenda as #${r.id} (${r.status}).`; },
+  }),
+  tool({
+    name: "research_agenda", dots: ["byte"], say: () => "Reading the research agenda",
+    description: "The open research questions (this project's first), with what prompted each, and the wiki articles that are linked but not written yet.",
+    input: z.object({}),
+    async run(t) {
+      const p = projectOf(getBoard(t.board)), q = inquiries({ about: [p.artist?.id, p.songEntity?.id].filter(Boolean) as string[], limit: 25 }), m = wikiMap({ artist: p.artist?.id, song: p.songEntity?.id });
+      return `${q.length ? q.map((x: any) => `#${x.id} ${x.question}${x.why ? ` — because ${x.why}` : ""}${x.made_by ? ` (${x.made_by})` : ""}`).join("\n") : "No open questions."}${m.wanted.length ? `\nUnwritten but linked: ${m.wanted.join(", ")}` : ""}`;
+    },
+  }),
+  tool({
+    name: "research_close", dots: ["byte"], say: (a) => `Closing question #${a.id}`,
+    description: "Closes a research question: done (say what was learned and which articles hold it) or dropped (say why). Put follow-up questions it opened on the agenda with research_commission, parent = this id.",
+    input: z.object({ id: z.number().int(), status: z.enum(["done", "dropped"]), outcome: z.string().min(10).max(800), articles: z.array(z.string()).max(10).optional() }),
+    async run(_t, a) {
+      const missing = (a.articles ?? []).filter((s) => !article(s)); if (missing.length) throw new Error(`These articles do not exist: ${missing.join(", ")}.`);
+      closeInquiry(a.id, a); emit({ type: "wiki.changed" }); return `Closed #${a.id}.`;
+    },
+  }),
+
+  // ---- shared: the structured base, for precise facts
+  tool({
+    name: "kb_pack", dots: "all", say: (a) => `Reading the record${a.entity ? ` on ${a.entity}` : ""}`,
+    description: "The structured record on one entity: overview, brand rules, audiences, songs, and filed facts by topic with their basis and ids. Use it when you need precise, checkable information (numbers, dates, what the label said, past campaign results), or when the wiki has nothing on the subject; the wiki is where the understanding is. Without entity: this project's artist (and the song, if known).",
     input: z.object({ entity: z.string().optional().describe("Entity id such as artist:inna or song:inna/morenito. Default: this project's artist."), purpose: z.enum(["ideation", "research", "overview"]).optional() }),
     async run(t, a) {
       const p = projectOf(getBoard(t.board)), id = a.entity || p.artist?.id; if (!id) return "This board has no artist. Use kb_search to find entities.";
@@ -66,7 +158,7 @@ export const TOOLS: Tool[] = [
   }),
   tool({
     name: "kb_search", dots: "all", say: (a) => `Searching the knowledge base: ${a.query}`,
-    description: "Ranked search over everything researched: facts, artists, songs, campaigns, creators, posts and content formats. Search with the words a source would use. Filter by type (artist, song, campaign, creator, post, format, audience) or by entity (its facts and what links to it).",
+    description: "Ranked search over the structured record: filed facts, artists, songs, campaigns, creators, posts and content formats, with sources. For precise facts and precedents; search with the words a source would use. Filter by type (artist, song, campaign, creator, post, format, audience) or by entity (its facts and what links to it).",
     input: z.object({ query: z.string().min(2), type: z.string().optional(), entity: z.string().optional(), limit: z.number().int().min(1).max(30).optional() }),
     async run(_t, a) {
       const hits = await kbSearch(a.query, a);
@@ -118,18 +210,22 @@ export const TOOLS: Tool[] = [
 
   tool({
     name: "idea_create", dots: "all", say: (a) => `Writing an idea: ${a.title}`,
-    description: "Puts one content idea on the board as an Idea card (a notebook the team can open, edit and develop). Fill the pitch fully: hook, mechanic, the song moment with times, why it fits this artist's audience (with facts), who seeds it, friction. song_start/song_end (seconds) attach the song stretch so it can be played on the card. facts: the fact ids it rests on (f123). Add extra blocks (format, script, shots, checklist, reference) only when you have them. Ideas are laid out in a grid automatically; link_to connects it to a card (a snippet, an opportunity).",
+    description: "Puts one content idea on the board as an Idea card the team opens and develops. An idea is a concept: the insight it grows from (where the song, a culture and a human motivation meet), the first second, what every copy repeats and what each creator makes their own, why people would make, watch and share it, and how it moves with the music. song_start/song_end (seconds) attach the stretch of the song it lives in so it can be played; production (Echo, Cut, the script and shot list) makes it precise later. draws_on: the wiki articles it comes from. facts: only when a specific claim rests on a filed fact. Ideas are laid out in a grid automatically; link_to connects it to a card.",
     input: z.object({
       title: z.string().min(2).max(80), summary: z.string().min(10).max(600).describe("One or two sentences a person reads first."),
-      hook: z.string().min(5).max(400), mechanic: z.string().min(5).max(400), why: z.string().max(600), seeding: z.string().max(400).optional(),
+      insight: z.string().min(20).max(600).describe("The understanding it grows from: what about the song, the audience's culture and people's motivations meets here."),
+      hook: z.string().min(5).max(400), mechanic: z.string().min(5).max(400),
+      feel: z.string().min(10).max(400).optional().describe("How the video moves with the music: the moment's energy and mood, and what happens on screen when the music turns."),
+      why: z.string().min(10).max(600).describe("Why people would make it, watch it and share it."), seeding: z.string().max(400).optional(),
       friction: z.enum(["low", "medium", "high"]), friction_note: z.string().max(300).optional(),
       song_start: z.number().min(0).optional(), song_end: z.number().optional(), moment_label: z.string().max(60).optional(),
       kind: z.enum(["idea", "opportunity"]).optional(), tags: z.array(z.string().max(30)).max(6).optional(),
-      facts: z.array(z.string().regex(/^f\d+$/)).max(20).optional(), blocks: z.array(Block).max(8).optional(),
+      facts: z.array(z.string().regex(/^f\d+$/)).max(20).optional(), draws_on: z.array(z.string()).max(8).optional(), blocks: z.array(Block).max(8).optional(),
       link_to: z.string().optional(), link_label: z.string().max(30).optional(),
     }),
     async run(t, a) {
-      const b = getBoard(t.board);
+      const b = getBoard(t.board), noArticle = (a.draws_on ?? []).filter((s) => !article(s));
+      if (noArticle.length) throw new Error(`These wiki articles do not exist: ${noArticle.join(", ")}.`);
       if (a.link_to && !b.items.some((i) => i.id === a.link_to)) throw new Error(`There is no card ${a.link_to} on this board.`);
       const unknown = (a.facts ?? []).filter((f) => !kb().prepare("SELECT 1 FROM fact WHERE id=?").get(Number(f.slice(1))));
       if (unknown.length) throw new Error(`These fact ids do not exist: ${unknown.join(", ")}. Cite only ids you read.`);
@@ -139,9 +235,9 @@ export const TOOLS: Tool[] = [
         if (!(a.song_end - a.song_start >= 0.5) || (song.dur && a.song_end > song.dur + 0.05)) throw new Error(`song_start/song_end must be a stretch inside the song (0–${song.dur?.toFixed(1)} s).`);
         blocks.push({ type: "snippet", asset: song.id, start: +a.song_start.toFixed(2), end: +a.song_end.toFixed(2), label: a.moment_label });
       }
-      blocks.push({ type: "pitch", hook: a.hook, mechanic: a.mechanic, moment: a.song_start != null ? `${a.song_start.toFixed(1)}–${a.song_end?.toFixed(1)} s${a.moment_label ? ` · ${a.moment_label}` : ""}` : undefined, why: a.why, seeding: a.seeding, friction: a.friction, frictionNote: a.friction_note });
+      blocks.push({ type: "pitch", insight: a.insight, hook: a.hook, mechanic: a.mechanic, moment: a.song_start != null ? `${a.song_start.toFixed(1)}–${a.song_end?.toFixed(1)} s${a.moment_label ? ` · ${a.moment_label}` : ""}` : undefined, feel: a.feel, why: a.why, seeding: a.seeding, friction: a.friction, frictionNote: a.friction_note });
       blocks.push(...(a.blocks ?? []));
-      const it = addItem(t.board, { t: "idea", title: a.title, kind: a.kind ?? "idea", tags: a.tags, facts: a.facts, blocks: withIds(blocks), ...IDEA_SIZE }, t.dot, a.link_to, "ideas");
+      const it = addItem(t.board, { t: "idea", title: a.title, kind: a.kind ?? "idea", tags: a.tags, facts: a.facts, wiki: a.draws_on?.map((s) => article(s)!.slug), blocks: withIds(blocks), ...IDEA_SIZE }, t.dot, a.link_to, "ideas");
       if (a.link_to) linkItems(t.board, a.link_to, it.id, a.link_label || "inspires", t.dot);
       t.made.add(it.id); return `Idea ${it.id} is on the board.`;
     },
@@ -183,6 +279,19 @@ export const TOOLS: Tool[] = [
       else if ((i.t === "vid" || i.t === "img") && a.note) patch.note = a.note;
       else throw new Error(`Nothing to change on a ${i.t} card with those fields.`);
       updateItem(t.board, a.id, patch, t.dot); t.made.add(a.id); return `Updated ${a.id}.`;
+    },
+  }),
+  tool({
+    name: "card_delete", dots: "all", say: (a) => `Removing ${a.cards.length} card${a.cards.length === 1 ? "" : "s"}`,
+    description: "Removes cards from the board, with their links. Use it only when the person asked to remove, clear or tidy up cards, and only for the cards they meant (board_read gives the ids); ask if unsure. The project's own cards (label, artist, audience, song) cannot be removed this way.",
+    input: z.object({ cards: z.array(z.string()).min(1).max(60), reason: z.string().max(200).optional() }),
+    async run(t, a) {
+      const b = getBoard(t.board), missing = a.cards.filter((id) => !b.items.some((i) => i.id === id));
+      if (missing.length) throw new Error(`There is no card ${missing.join(", ")} on this board. board_read gives the ids.`);
+      const own = b.items.filter((i) => a.cards.includes(i.id) && ["label", "artist", "audience", "song"].includes(i.t));
+      if (own.length) throw new Error(`${own.map((i) => i.t).join(", ")} ${own.length === 1 ? "is a project card" : "are project cards"}; the person removes ${own.length === 1 ? "it" : "them"} themselves.`);
+      const gone = removeItems(t.board, a.cards, t.dot), cards = gone.filter((i) => i.t !== "link");
+      return `Removed ${cards.length} card${cards.length === 1 ? "" : "s"}${gone.length > cards.length ? ` and ${gone.length - cards.length} link${gone.length - cards.length === 1 ? "" : "s"}` : ""}.`;
     },
   }),
   tool({
@@ -259,6 +368,16 @@ export const TOOLS: Tool[] = [
   }),
 
   // ---- Echo: the song
+  tool({
+    name: "song_dna", dots: "all", say: () => "Reading the Song DNA",
+    description: "How the song sounds and feels, from the Song DNA (listened to by an audio model and measured): its signature, mood and pace as heard, each section's energy and feel, the moments it recommends with where to cut, the scenes people play it in, the life moments and visual worlds it suggests, and which lyric lines are verified. Read this before any creative work on the song: it is the understanding of the song; song_analysis is only measurements.",
+    input: z.object({ song: z.string().optional().describe("Song card id or audio asset id. Default: the project's song.") }),
+    async run(t, a) {
+      const b = getBoard(t.board), id = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!id) throw new Error("There is no song on this board.");
+      const x = songBrief(id); if (!x) return "This song has no Song DNA yet. Use song_analysis for its measurements, and say in your reply that ideas would be better with a Song DNA (Echo can write the listening notes).";
+      return JSON.stringify(x);
+    },
+  }),
   tool({
     name: "song_analysis", dots: ["echo", "byte", "cut"], say: () => "Listening to the song",
     description: "Measures the song: tempo, sections with energy, drops, build-ups and the strongest 8-bar hook windows, with times in seconds. Measured by software (librosa), so the numbers are facts; what they mean is yours to say.",

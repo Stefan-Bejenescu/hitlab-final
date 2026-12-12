@@ -3,25 +3,26 @@ dot: byte
 label: Fill the board with ideas
 effort: high
 ---
-Research what we know and put a wall of strong, different content ideas for this song on the board: about twelve Idea cards.
+Put a wall of strong, different content ideas for this song on the board: up to twelve Idea cards someone can picture in one sentence and would want to film. This is ideation: concepts, not productions. Scripts, shot lists and exact cuts come later, when the team picks ideas to make.
 
-Research first (do all of it before writing):
-1. kb_pack (no entity): the artist, the song, brand rules. Respect every rule.
-2. song_analysis: sections, drops, hooks and bar length. Snippet cards already on the board are moments the team chose: use them.
-3. kb_search, several times, for what already works:
-   - type "format": proven content mechanics, and the posts that are examples of them;
-   - type "campaign": past campaigns for this label's artists and what they learned;
-   - type "post" and "creator": high-performing posts and creators for this artist, genre or market;
-   - type "audience": the audience segments, their platforms and what they respond to;
-   - the song's themes and lyrics (search the song title and its key words).
-4. If the knowledge base is thin on something important, say so in your reply; do not invent it.
+Understand before you invent.
+1. The song: song_dna, all of it (the signature, mood and pace as heard, the sections' energy and feel, the moments, the scenes it is played in, the life moments and visual worlds), and the song's wiki article if there is one. Say to yourself in two lines what this song is for: where people are and what their body and camera want to do when it plays.
+2. The people: read the wiki articles in <knowledge> about this artist's audiences, their culture and communities, and follow links that lead somewhere (wiki_read). What do these people find funny, nostalgic, aspirational, embarrassing; how do they talk; what do their communities make and share?
+3. The artist: what she means to these different audiences (the artist's articles), and the brand rules, which always hold.
+Use your own knowledge of internet culture and formats alongside the wiki. Go to the structured record only for something precise (kb_search type "format" or "campaign" for a precedent you want to check).
 
-Then write. Aim for 12 ideas (at least 8, never padded). Spread them across:
-- different mechanics (transition/reveal, duet/stitch, lip-sync/line delivery, challenge/dance, POV/storytelling, trend-jack of a proven format, comedy/relatable, aesthetic/vibe dump, behind-the-scenes, fan/creator collaboration);
-- different song moments (not all the hook);
-- different audience segments and creator types;
-- low to high friction (most should be low).
+Diverge first. Write down, for yourself, at least twenty-five premises, each from a different meeting point of three things: something in the song (a sound, a mood, a turn, a texture, a verified line that lands without translation), something in an audience's culture or community, and a human reason to make, watch or share (showing who you are, belonging, nostalgia, a joke only insiders get, showing off a skill or a look, flirting, being part of a moment, helping someone). Push past the obvious: no literal illustrations of the lyrics, no generic formats that only exist to land on a drop, no reskins of the same premise.
 
-For each idea call idea_create with: a short memorable title; a summary; the hook (what the first second looks and sounds like); the mechanic (what every copy repeats and what each creator changes); song_start/song_end on bar lines with a moment_label; why it fits (audience and artist facts, with their ids in facts); seeding (creator types and roughly how many); friction; 1–3 tags (mechanic, segment). Every idea must cite at least one fact id you actually read.
+Then judge each premise on five things and keep only those strong on all of them:
+- cultural authenticity: would people in that community recognise it as theirs, not as a brand imitating them?
+- musical relevance: does it live in the song's sound and energy, so it would feel wrong with another track?
+- originality: is it fresh, not a template everyone has seen?
+- creator motivation: what does the person filming get out of it?
+- replicability: can thousands of people make their own version with a phone, changing only their part?
+Keep at most twelve, from different premises, across different audiences and parts of the song; most should be easy to make.
 
-Finish with a short reply: how many ideas, the three you would test first and why, and what is missing from the knowledge base.
+For each kept idea call idea_create with: a short title; a summary someone reads and sees; the insight it grows from; the hook (the first second); the mechanic (what every copy repeats and what each creator changes); why people would make, watch and share it; the feel (how it moves with the music); the stretch of the song it lives in (song_start/song_end, roughly on section boundaries from song_dna, with a moment_label); seeding (which communities and creator types start it); friction; draws_on (the wiki articles it comes from); 1–3 tags.
+
+If you found a gap in understanding that held ideas back, research_commission it.
+
+Reply briefly: how many ideas you kept from how many premises, the three you would test first and why, and the gap that most limited the ideas.

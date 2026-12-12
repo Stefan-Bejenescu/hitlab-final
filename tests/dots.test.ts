@@ -33,6 +33,7 @@ before(async () => {
   cpSync(join(ROOT, "data", "db.json"), join(DATA, "db.json"));
   cpSync(join(ROOT, "data", "knowledge.db"), join(DATA, "knowledge.db"));
   cpSync(join(ROOT, "data", "files", SONG), join(DATA, "files", SONG));
+  cpSync(join(ROOT, "data", "dna", "song-dna"), join(DATA, "dna", "song-dna"), { recursive: true });
   // a 6-second test video with a tone, registered as an asset on the board
   execFileSync(FFMPEG, ["-y", "-v", "error", "-f", "lavfi", "-i", "testsrc2=size=640x360:rate=30:duration=6", "-f", "lavfi", "-i", "sine=frequency=440:duration=6", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", "-f", "mp4", join(DATA, "files", "testclip-0001")]);
   const db = JSON.parse(readFileSync(join(DATA, "db.json"), "utf8"));
@@ -54,7 +55,7 @@ test("the CLI gets only the Dot's tools, no secrets, and the job in its prompt",
   assert.equal(log.args.tools, ""); assert.equal(log.args.allowed, "mcp__hitlab"); assert.equal(log.args.effort, "high");
   assert.deepEqual(log.env, [], "no API keys or Anthropic settings reach the CLI");
   assert.ok(log.tools.includes("web_search") && log.tools.includes("kb_add_facts") && !log.tools.includes("snippet_cut") && !log.tools.includes("edit_build"));
-  assert.match(log.prompt, /<job>[\s\S]*Suggest content ideas/); assert.match(log.prompt, /Artist: INNA \{artist:inna\}/);
+  assert.match(log.prompt, /<job>[\s\S]*Suggest three content ideas/); assert.match(log.prompt, /<knowledge>[\s\S]*Brand rules/); assert.match(log.prompt, /Artist: INNA \{artist:inna\}/);
   assert.match(log.calls[0].text, /INNA/); assert.ok(log.calls[0].text.length > 3000, "the artist pack is substantial");
   assert.match(log.calls[1].text, /song "INNA - Morenito"/);
 });
@@ -73,14 +74,14 @@ test("Echo measures the song and cuts snippets onto the board, linked to the son
 
 test("Byte fills the board with grounded Idea cards in a grid; invented facts and moments are refused", async () => {
   const inna = await api("/api/kb/get?id=artist:inna"), hit = "f" + (Object.values(inna.topics)[0] as any)[0].id;
-  const idea = (n: number, extra: Record<string, unknown> = {}) => ({ name: "idea_create", args: { title: `Idea ${n}`, summary: `A grounded idea number ${n}.`, hook: "Two dancers mirror each other.", mechanic: "Mirror the move on the drop.", why: "Her audience dances.", friction: "low", facts: [hit], song_start: 10, song_end: 22, moment_label: "Drop", tags: ["dance"], ...extra } });
+  const idea = (n: number, extra: Record<string, unknown> = {}) => ({ name: "idea_create", args: { title: `Idea ${n}`, summary: `A grounded idea number ${n}.`, insight: "Her fans grew up dancing to her in Romanian clubs.", hook: "Two dancers mirror each other.", mechanic: "Mirror the move on the drop.", feel: "Bouncy and confident; the mirror flips on the chorus hit.", why: "Her audience dances.", friction: "low", facts: [hit], song_start: 10, song_end: 22, moment_label: "Drop", tags: ["dance"], ...extra } });
   const { reply, log } = await turn("byte", [
     { name: "kb_search", args: { query: "dance challenge", type: "format" } },
     idea(0, { facts: ["f99999999"] }),
     idea(0, { song_end: 999 }),
     ...[1, 2, 3, 4, 5, 6].map((n) => idea(n)),
   ], { text: "", recipe: "ideate" });
-  assert.match(log.prompt, /about twelve Idea cards/);
+  assert.match(log.prompt, /up to twelve Idea cards/);
   assert.ok(log.calls[1].isError); assert.match(log.calls[1].text, /do not exist/);
   assert.ok(log.calls[2].isError); assert.match(log.calls[2].text, /inside the song/);
   assert.ok(log.calls.slice(3).every((c: any) => !c.isError), JSON.stringify(log.calls.slice(3)));
@@ -110,6 +111,22 @@ test("Byte fills the board with grounded Idea cards in a grid; invented facts an
   assert.ok(after.blocks.every((x: any) => x.id));
 });
 
+test("Dots read the song's feel from its Song DNA, and remove cards only when asked, for good", async () => {
+  const { reply, log } = await turn("byte", [{ name: "song_dna", args: {} }, { name: "board_read", args: {} }], { text: "How does the song feel?" });
+  assert.ok(!reply.error, reply.text);
+  const brief = JSON.stringify(log); assert.match(brief, /confident and bold/); assert.match(brief, /verifiedLines/); assert.doesNotMatch(brief, /waveformPeaks|embedding/);
+  // a stale page: it loaded the board before the Dot deleted anything
+  const stale = await board(); delete stale.assetData;
+  const ideas = stale.items.filter((i: any) => i.t === "idea"), two = ideas.slice(0, 2).map((i: any) => i.id), song = stale.items.find((i: any) => i.t === "song").id;
+  assert.ok(two.length === 2, "the ideation test leaves ideas on the board");
+  const r = await turn("byte", [{ name: "card_delete", args: { cards: [song] } }, { name: "card_delete", args: { cards: two } }], { text: "Remove those two ideas." });
+  assert.ok(!r.reply.error, r.reply.text); assert.match(JSON.stringify(r.log), /project card/);
+  const after = await board(); assert.ok(!after.items.some((i: any) => two.includes(i.id))); assert.ok(after.items.some((i: any) => i.id === song));
+  assert.ok(!after.items.some((i: any) => i.t === "link" && (two.includes(i.from) || two.includes(i.to))));
+  await fetch(`${BASE}/api/boards/${BOARD}`, { method: "PUT", body: JSON.stringify({ ...stale, removed: [] }) });
+  assert.ok(!(await board()).items.some((i: any) => two.includes(i.id)), "a stale save must not bring deleted cards back");
+});
+
 test("Byte writes the Audience DNA segments, each citing real facts", async () => {
   const inna = await api("/api/kb/get?id=artist:inna"), f = "f" + (Object.values(inna.topics)[0] as any)[0].id;
   const seg = (name: string, type: string, facts = [f]) => ({ name, type, summary: `People in the ${name} segment.`, demographics: ["Mostly 18-24 on TikTok"], psychographics: ["Proud of a local star"], digitalBehaviour: ["Watch TikTok at night"], contentPreferences: ["Dance clips"], musicAdoptionDrivers: { consumers: ["A hook they can sing"], creators: ["An easy move"] }, facts });
@@ -122,6 +139,52 @@ test("Byte writes the Audience DNA segments, each citing real facts", async () =
   const d = await api("/api/dna/audience/artist%3Ainna");
   assert.equal(d.profile.by, "byte"); assert.deepEqual(d.segments.map((s: any) => s.type), ["core", "adjacent", "potential"]);
   assert.equal(d.segments[0].evidence[0].id, f); assert.deepEqual(d.profile.gaps, ["No TikTok sound data"]);
+});
+
+test("Dots think from the wiki: articles link, revise safely and keep their evidence behind them; research questions loop", async () => {
+  const inna = await api("/api/kb/get?id=artist:inna"), fact = (Object.values(inna.topics)[0] as any)[0];
+  const prose = (more: string) => `${more} Romanian listeners in their twenties met INNA as the soundtrack of their first nights out, so for them her music is less a current release than a memory of a whole era. That reading is an interpretation of what fans write under her old videos, not a measured fact. ${"It shows in how they talk about the late 2000s, in the pride of a Romanian act charting abroad, and in a nostalgia that is half joke and half sincere. ".repeat(3)}`;
+  const one = await turn("byte", [
+    { name: "wiki_write", args: { title: "INNA across her audiences", scope: "artist", about: ["artist:inna"], summary: "What INNA means differs by audience: a memory of a whole era at home, a current club name abroad.", body: prose(`At home she is a memory {f${fact.id}}; see [[romanian-2000s-club-nostalgia]] and [[club-kids-abroad]].`) } },
+    { name: "wiki_write", args: { title: "INNA across her audiences", scope: "artist", summary: "A second writer who did not read the first one at all.", body: prose("Overwrite.") } },
+    { name: "wiki_write", args: { title: "Romanian 2000s club nostalgia", scope: "culture", summary: "Why the late-2000s Romanian club era is a shared, half-ironic memory for people now in their late twenties.", body: prose("The era is back as a joke and a feeling, see [[inna-across-her-audiences]].") } },
+    { name: "wiki_write", args: { title: "Nobody", scope: "artist", about: ["artist:nobody-at-all"], summary: "An article about an entity that is not in the structured base.", body: prose("x") } },
+    { name: "wiki_read", args: { slug: "inna-across-her-audiences" } },
+    { name: "wiki_evidence", args: { slug: "inna-across-her-audiences" } },
+    { name: "wiki_append", args: { slug: "romanian-2000s-club-nostalgia", passage: "A counter-example: on TikTok the same era is also mocked by teenagers who never lived it, which is a different, outsider nostalgia." } },
+    { name: "wiki_search", args: { query: "nostalgia for the club era" } },
+    { name: "research_commission", args: { question: "Which Romanian internet communities keep the late-2000s club era alive, and how do they post about it?", why: "Followers aged 25-34 dominate and the nostalgia article has no communities in it yet.", about: ["artist:inna"] } },
+    { name: "research_agenda", args: {} },
+  ], { text: "", recipe: "deepen" });
+  const c = one.log.calls;
+  assert.match(one.log.prompt, /<job>[\s\S]*Deepen the team's understanding/); assert.match(one.log.prompt, /The wiki is empty/);
+  assert.ok(!c[0].isError, c[0].text); assert.match(c[0].text, /club-kids-abroad/, "a link to an unwritten article is a gap");
+  assert.ok(c[1].isError); assert.match(c[1].text, /already exists at revision 1/);
+  assert.ok(!c[2].isError, c[2].text); assert.ok(c[3].isError); assert.match(c[3].text, /do not exist/);
+  assert.match(c[4].text, /Linked from: \[\[romanian-2000s-club-nostalgia\]\]/); assert.match(c[4].text, /Rests on 1 facts/); assert.doesNotMatch(c[4].text, /\{f\d+\}/, "evidence markers stay out of the prose");
+  assert.ok(c[5].text.includes(fact.text.slice(0, 40)));
+  assert.match(c[6].text, /revision 2/); assert.match(c[7].text, /romanian-2000s-club-nostalgia/);
+  assert.match(c[8].text, /On the agenda as #(\d+)/); assert.match(c[9].text, /keep the late-2000s club era alive[\s\S]*because Followers/);
+  const q = Number(/#(\d+)/.exec(c[8].text)![1]);
+
+  // the next turn starts from the map, not from facts; ideas grow from articles that exist
+  const two = await turn("byte", [
+    { name: "research_close", args: { id: q, status: "done", outcome: "Found the communities; they are in the nostalgia article.", articles: ["romanian-2000s-club-nostalgia"] } },
+    { name: "idea_create", args: { title: "Back to 2009", summary: "A look from 2009 turns into tonight's on the chorus.", insight: "For this audience the song is a memory of their first nights out.", hook: "A 2009 photo held to the camera.", mechanic: "Old photo, then the same pose today.", why: "Everyone has the photo and wants to show how far they came.", friction: "low", draws_on: ["no-such-article"] } },
+    { name: "idea_create", args: { title: "Back to 2009", summary: "A look from 2009 turns into tonight's on the chorus.", insight: "For this audience the song is a memory of their first nights out.", hook: "A 2009 photo held to the camera.", mechanic: "Old photo, then the same pose today.", why: "Everyone has the photo and wants to show how far they came.", friction: "low", draws_on: ["romanian-2000s-club-nostalgia"] } },
+  ], { text: "One idea from the nostalgia article." });
+  assert.match(two.log.prompt, /<knowledge>[\s\S]*\[\[inna-across-her-audiences\]\] INNA across her audiences \(artist\)/);
+  assert.match(two.log.prompt, /Linked but not written yet: club-kids-abroad/);
+  assert.doesNotMatch(two.log.prompt.split("<board>")[0], /\{f\d+\}/, "no fact dumps in the turn's context");
+  assert.ok(!two.log.calls[0].isError); assert.ok(two.log.calls[1].isError); assert.ok(!two.log.calls[2].isError, two.log.calls[2].text);
+  const idea = (await board()).items.find((i: any) => i.id === two.reply.cards[0]);
+  assert.deepEqual(idea.wiki, ["romanian-2000s-club-nostalgia"]); assert.match(idea.blocks.find((b: any) => b.type === "pitch").insight, /first nights out/);
+
+  // what the page reads
+  const w = await api(`/api/wiki?board=${BOARD}`);
+  assert.ok(w.about.includes("artist:inna")); assert.equal(w.articles.length, 2); assert.equal(w.agenda.length, 0); assert.equal(w.closed[0].id, q);
+  const a = await api("/api/wiki/a/inna-across-her-audiences");
+  assert.doesNotMatch(a.body, /\{f\d+\}/); assert.equal(a.evidence.items.length, 1); assert.equal(a.backlinks[0].slug, "romanian-2000s-club-nostalgia");
 });
 
 test("Cut looks at footage (with frames) and builds and renders an edit", async () => {
@@ -168,7 +231,7 @@ test("a person's save keeps a Dot's newer cards, and a failed CLI shows as an er
   assert.ok(!moved.reply.error, moved.reply.text); assert.match(moved.reply.text, /Antigravity answered: board_read/); assert.equal(moved.reply.model, "antigravity");
   assert.equal(moved.log.model, "claude-opus-5-5-high"); assert.equal(moved.log.effort, "high"); assert.ok(moved.log.sandbox);
   assert.deepEqual(moved.log.settings.permissions.allow, ["mcp(hitlab/*)"]); assert.ok(moved.log.settings.permissions.deny.includes("command(*)"));
-  assert.deepEqual(moved.log.env, []); assert.match(moved.log.prompt, /^<system_instructions>\n[\s\S]*You are Byte/); assert.match(moved.log.prompt, /about twelve Idea cards/);
+  assert.deepEqual(moved.log.env, []); assert.match(moved.log.prompt, /^<system_instructions>\n[\s\S]*You are Byte/); assert.match(moved.log.prompt, /up to twelve Idea cards/);
   assert.ok(!moved.log.calls[0].isError);
   await restart({ FAKE_AGY_FAIL: "Quota exhausted for this week" });
   const { reply } = await turn("byte", [], { text: "hello" });

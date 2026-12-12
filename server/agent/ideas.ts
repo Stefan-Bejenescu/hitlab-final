@@ -8,7 +8,7 @@ const list = (n = 12, len = 300) => z.array(t(len)).max(n);
 
 export const Block = z.discriminatedUnion("type", [
   z.object({ type: z.literal("text"), style: z.enum(["body", "lead", "heading", "subheading", "quote", "callout"]).optional(), text: t(4000) }),
-  z.object({ type: z.literal("pitch"), hook: t(400), mechanic: t(400), moment: t(300).optional(), why: t(600).optional(), seeding: t(400).optional(), friction: z.enum(["low", "medium", "high"]).optional(), frictionNote: t(300).optional() })
+  z.object({ type: z.literal("pitch"), insight: t(600).optional(), hook: t(400), mechanic: t(400), feel: t(400).optional(), moment: t(300).optional(), why: t(600).optional(), seeding: t(400).optional(), friction: z.enum(["low", "medium", "high"]).optional(), frictionNote: t(300).optional() })
     .describe("The core of a UGC idea: the first-second hook, the repeatable mechanic, the song moment, why it fits, who seeds it and how hard it is to make."),
   z.object({ type: z.literal("snippet"), asset: t(40), start: z.number().min(0), end: z.number(), label: t(60).optional(), card: t(40).optional() })
     .describe("A stretch of the song (seconds into the audio asset) the idea is built on."),
@@ -49,7 +49,7 @@ export function describeIdea(i: any, full = false): string {
   const b: any[] = i.blocks ?? [], out: string[] = [];
   for (const x of b) {
     if (x.type === "text" && x.text) out.push(x.text);
-    else if (x.type === "pitch") out.push(`Hook: ${x.hook} | Mechanic: ${x.mechanic}${x.moment ? ` | Moment: ${x.moment}` : ""}${full && x.why ? ` | Why: ${x.why}` : ""}${full && x.seeding ? ` | Seeding: ${x.seeding}` : ""}${x.friction ? ` | Friction: ${x.friction}` : ""}`);
+    else if (x.type === "pitch") out.push(`${x.insight ? `Insight: ${x.insight} | ` : ""}Hook: ${x.hook} | Mechanic: ${x.mechanic}${x.feel ? ` | Feel: ${x.feel}` : ""}${x.moment ? ` | Moment: ${x.moment}` : ""}${full && x.why ? ` | Why: ${x.why}` : ""}${full && x.seeding ? ` | Seeding: ${x.seeding}` : ""}${x.friction ? ` | Friction: ${x.friction}` : ""}`);
     else if (x.type === "snippet") out.push(`Song ${x.start.toFixed(1)}–${x.end.toFixed(1)} s${x.label ? ` (${x.label})` : ""}`);
     else if (x.type === "format") out.push(full ? `Format: ${x.premise} Mechanic: ${x.mechanic}. Stages: ${x.stages.map((s: any) => `${s.name} (${s.desc})`).join("; ")}. Keep: ${x.keep.join(", ")}. Change: ${x.change.join(", ")}.` : `[format: ${x.mechanic}]`);
     else if (x.type === "script") out.push(full ? `Script (${x.duration}s from song ${x.songStart ?? 0}s): ${x.events.map((e: any) => `${e.start}-${e.end}s ${e.title}: ${e.visual}`).join(" / ")}` : `[script: ${x.events.length} events, ${x.duration}s]`);

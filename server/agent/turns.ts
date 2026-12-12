@@ -8,7 +8,7 @@ import { DATA, FILES } from "../env.ts";
 import { db, board as getBoard, uid } from "../store.ts";
 import { emit } from "../events.ts";
 import { system, RECIPES, CHAT_EFFORT } from "./dots.ts";
-import { describeBoard, describeCard, projectOf, type Dot, type Turn } from "./tools.ts";
+import { describeBoard, describeCard, projectOf, orientation, type Dot, type Turn } from "./tools.ts";
 import { openTurn } from "./mcp.ts";
 import { runTurn, CliError, MODEL, RUNTIME } from "./cli.ts";
 
@@ -89,6 +89,7 @@ function buildPrompt(j: Job) {
   const parts = [
     r ? `<job>\n${r.text}\n</job>` : "",
     `<project>\n${project}\n</project>`,
+    `<knowledge>\n${orientation(b)}\n</knowledge>`,
     `<board>\n${describeBoard(b) || "(empty)"}\n</board>`,
     selected.length ? `<selected>\n${selected.join("\n")}\n</selected>` : "",
     attached.length ? `<attached>\n${attached.join("\n")}\n</attached>` : "",

@@ -5,6 +5,7 @@ import { existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { DATA, FFMPEG, FFPROBE, FILES, PYTHON, ROOT } from "./env.ts";
 import { db, putAsset, uid, type Asset } from "./store.ts";
+import { songDna } from "./knowledge/dna.ts";
 
 function run(cmd: string, args: string[], o: { signal?: AbortSignal; onLine?: (l: string) => void; timeout?: number } = {}): Promise<string> {
   return new Promise((ok, no) => {
@@ -25,11 +26,30 @@ const fileOf = (a: Asset) => { const f = join(FILES, a.id); if (!existsSync(f)) 
 /** Tempo, beats, sections, energy, drops and hook candidates. Cached on the asset. */
 export async function analyzeSong(a: Asset, signal?: AbortSignal) {
   if (a.kind !== "audio") throw new Error(`${a.name} is not audio.`);
-  if (a.analysis?.v === 2) return a.analysis;
+  if (a.analysis?.v === 2) return withDnaTempo(a);
   const r = JSON.parse(await python("analyze_audio.py", [fileOf(a)], { signal }));
   const analysis = { v: 2, bpm: r.bpm, duration: r.duration, sections: r.sections, drops: r.drops, buildups: r.buildups, hooks: r.hooks, downbeats: r.downbeats, energy: r.energy, energyHop: r.energyHop, method: r.method };
   a.analysis = analysis; if (r.hooks?.[0]) a.hook = r.hooks[0].start; putAsset(a);
-  return analysis;
+  return withDnaTempo(a);
+}
+
+/** Tempo trackers often lock onto a related tempo (144 for a song at 108). When the song has a Song DNA, its beat tracking,
+ *  which agrees with how the song was heard, sets the tempo and the bar grid; section bounds and hook windows snap to it. */
+/** Applies it to every measured song, so the board and the song cards show the right tempo too. */
+export const fixTempos = () => { for (const a of Object.values(db.assets)) if (a.kind === "audio" && a.analysis?.v === 2) withDnaTempo(a); };
+function withDnaTempo(a: Asset) {
+  const x = a.analysis, T = (songDna(a.id) as any)?.temporal;
+  if (!x || x.tempoFrom === "song-dna" || !T?.bpm || !(T.downbeats?.length > 4) || Math.abs(T.bpm - x.bpm) / T.bpm < 0.03) return x;
+  const D: number[] = T.downbeats, bar = 240 / T.bpm, dur = x.duration, r = (t: number) => +t.toFixed(3);
+  const snap = (t: number) => D.reduce((b, d) => (Math.abs(d - t) < Math.abs(b - t) ? d : b), D[0]);
+  const fixed = {
+    ...x, bpm: +T.bpm.toFixed(2), downbeats: D, tempoFrom: "song-dna", measuredBpm: x.bpm,
+    sections: x.sections.map((q: any, i: number) => ({ ...q, start: i === 0 ? q.start : r(snap(q.start)), end: i === x.sections.length - 1 ? q.end : r(snap(q.end)) })).filter((q: any) => q.end - q.start > bar / 2),
+    hooks: x.hooks.map((h: any) => { const st = snap(h.start); return { ...h, start: r(st), end: r(Math.min(dur, st + 8 * bar)) }; }),
+    method: `${x.method}; tempo and bars from the Song DNA's beat tracking (the tracker had ${x.bpm} BPM)`,
+  };
+  a.analysis = fixed; if (fixed.hooks?.[0]) a.hook = fixed.hooks[0].start; putAsset(a);
+  return fixed;
 }
 
 /** Shots, motion, camera, light and sharpness for a video. Cached on the asset. */

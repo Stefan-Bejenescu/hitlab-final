@@ -3,8 +3,9 @@ dot: echo
 label: Understand the song
 effort: medium
 ---
-Explain the song to the team as raw material for short videos.
+Help the team understand the song, as music people feel, not as lyrics to illustrate.
 
-1. song_analysis (the selected song or snippet's song). kb_pack for the song if it is known (kb_search the title).
-2. card_create (kind insight, link_to the song card) titled "<song> at a glance" with: tempo and feel; the sections with times and what each is good for in a video; the two or three strongest moments (start–end, why: a drop, a vocal line, a build that pays off); where a loop sits cleanly; where a cut or reveal lands best.
-3. Separate what was measured from your reading of it. Reply with the single best moment and why.
+1. song_dna (how it sounds and feels) and song_analysis (measurements). wiki_search the song and the artist for what is already understood.
+2. Write or revise the song's wiki article (wiki_write, scope song, about the song entity if kb_search finds it, else the artist): its emotional and sonic character, its textures and how its energy moves, the aesthetic and the scenes it belongs to, what the words do for people who do not understand them, what it sounds like next to the music its audience already loves, and the moments that carry it, with times. Separate what was measured from what you hear and from what you guess. Link related articles ([[slug]]).
+3. card_create (kind insight, link_to the song card) titled "<song> at a glance": tempo and feel, the sections with times and what each is good for, the two or three strongest moments, where a loop sits, where a cut or reveal lands best.
+4. Reply with the single best moment and why, and the article you wrote.

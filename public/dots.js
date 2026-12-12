@@ -4,7 +4,7 @@ import { h, api } from './app.js';
 
 export const DOTS = {
   echo: { id: 'echo', name: 'Echo', role: 'Audio specialist', color: '#A8D7B3', ink: '#345E40', hi: 'I listen. Ask me what the song does, where the hook is, or to cut a snippet.' },
-  byte: { id: 'byte', name: 'Byte', role: 'Data and strategy', color: '#BCA7EA', ink: '#594276', hi: 'I know the label’s research. Ask me for opportunities, ideas, or to research something.' },
+  byte: { id: 'byte', name: 'Byte', role: 'Research and strategy', color: '#BCA7EA', ink: '#594276', hi: 'I research the audiences, their culture and the song. Ask me to dig into something, or for ideas.' },
   cut: { id: 'cut', name: 'Cut', role: 'Video specialist', color: '#F2AC95', ink: '#8B4938', hi: 'I make the videos. Ask me for a shot list, to look at footage, or to edit.' },
 };
 export const dotId = id => (id === 'dot' ? 'byte' : DOTS[id] ? id : 'byte');

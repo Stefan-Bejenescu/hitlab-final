@@ -9,6 +9,7 @@ import { DOTS, seats, subscribe, ask } from './dots.js';
 import { chatView } from './chat.js';
 import { ideaCard, openIdea, ideaChanged, closeIdea, blankIdea } from './idea.js';
 import { openSongDna } from './dnaview.js';
+import { openWiki } from './wiki.js';
 import { closeAllWorkspaces } from './nav.js';
 
 let B = null, V = { x: 0, y: 0, z: 1 }, sel = null, selLink = null, hoverLink = null, past = [], els = {}, world, links, endsEl, panel = null, tab = 'This board', timer, chat = null, flyout = null, menu = null;
@@ -221,7 +222,7 @@ const ptr = new Map(); let pinch = 0;
 root.addEventListener('pointermove', e => { if (!B || root.classList.contains('linking') || root.classList.contains('pan') || ptr.size) return; const g = e.target.closest?.('#links .lk-g, #ends .lk-end-hit'); setHoverLink(g ? g.dataset.id : null); });
 root.addEventListener('pointerdown', e => {
   const mid = e.button === 1; if (B && !e.target.closest('.tools,.fly')) pop();
-  if (!B || e.button > 1 || e.target.closest('.top,.zm,.tools,.fly,.panel,.menu,.ch-dock,.ed') || (!mid && e.target.closest('.play,.wr,.ct button,.k-ex,.ed-ft,video[controls]'))) return;
+  if (!B || e.button > 1 || e.target.closest('.top,.zm,.tools,.fly,.panel,.menu,.ch-dock,.ed') || (!mid && e.target.closest('.play,.wr,.ct button,.k-ex,.ed-ft,video[controls],.ix-play'))) return;
   document.activeElement?.blur?.();
   const endEl = !mid && e.target.closest('#ends .lk-end-hit');
   if (endEl) { const l = by(endEl.dataset.id); if (l) { pickLink(l); const end = endEl.dataset.end, [, , , , s1, s2] = ends(by(l.from), by(l.to), l); return dragLink(e, end === 'to' ? by(l.from) : by(l.to), end === 'to' ? s1 : s2, l, end); } }
@@ -243,6 +244,7 @@ root.addEventListener('pointerdown', e => {
     if (m.pointerId !== e.pointerId) return; ptr.delete(e.pointerId); root.classList.remove('pan');
     for (const [k, f] of [['pointermove', mv], ['pointerup', up], ['pointercancel', up]]) root.removeEventListener(k, f);
     if (moved && i) save();
+    else if (i?.t === 'idea' && !rs && !mid && ptr.size === 0 && Math.hypot(m.clientX - x0, m.clientY - y0) < 4) openIdea(i, IDEA); // the whole card opens it
   };
   for (const [k, f] of [['pointermove', mv], ['pointerup', up], ['pointercancel', up]]) root.addEventListener(k, f);
 });
@@ -371,6 +373,7 @@ const API = {
   note: () => blank(),
   upload: accept => pick(f => dropped(f, innerWidth / 2, innerHeight / 2), accept),
   recipe: (dot, recipe, { card, text } = {}) => runDot(dot, text || '', { recipe, cards: card ? [card.id] : sel ? [sel] : [] }),
+  wiki: () => openWiki({ board: B?.id }),
   question: (dot, recipe, q) => { const t = prompt(q); if (t?.trim()) runDot(dot, t.trim(), { recipe }); },
 };
 async function runDot(dot, text, extra) {
@@ -392,7 +395,7 @@ function snippetCard(sn, X, Y) {
 }
 addEventListener('hitlab:object', e => {
   if (!B) return; const { act, text, title, ask, x, y, snippet, target } = e.detail || {}, at = x != null && y != null ? toW(x, y) : null;
-  if (act === 'byte' && ask) { closeAllWorkspaces(); return runDot('byte', e.detail.recipe ? '' : ask, e.detail.recipe ? { recipe: e.detail.recipe } : {}); }
+  if (act === 'byte' && ask) { closeAllWorkspaces(); return runDot('byte', e.detail.recipe && !e.detail.keep ? '' : ask, e.detail.recipe ? { recipe: e.detail.recipe } : {}); }
   if (act === 'snippet-extract' || act === 'snippet-drop' || act === 'snippet-compose') {
     if (!snippet) return; const into = target && by(target.id);
     if (act !== 'snippet-extract') closeAllWorkspaces();

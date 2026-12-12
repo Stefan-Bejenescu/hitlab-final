@@ -52,6 +52,9 @@ export function putBoard(b: Board & { removed?: string[] }, from = "you") {
       merged = true;
     }
   }
+  // cards a Dot deleted after the revision this page last saw stay deleted
+  const gone = (old as any)?.gone ?? {}; if (b.rev != null) { const n = b.items.length; b.items = b.items.filter((i) => !(gone[i.id] > (b.rev as number))); if (b.items.length < n) merged = true; }
+  (b as any).gone = (old as any)?.gone;
   b.items = b.items.filter((i) => i.t !== "link" || (b.items.some((x) => x.id === i.from) && b.items.some((x) => x.id === i.to)));
   if (old) { const kept = new Set(b.items.map((i) => i.id)), gone = old.items.filter((o) => o.by && o.by !== "you" && !kept.has(o.id)); if (gone.length) console.log(`[save] ${from} removed ${gone.length} Dot card(s) from ${b.id} (page saw rev ${b.rev}, server at ${old.rev}; cards at ${gone.map((g) => g._r).join(",")})`); }
   b.ideaZone ??= old?.ideaZone; b.rev = old?.rev ?? 0; bump(b); db.boards[b.id] = b; save();
@@ -112,6 +115,18 @@ export function updateItem(boardId: string, id: string, patch: Record<string, an
   for (const k of ["id", "t", "x", "y"]) delete patch[k];
   Object.assign(it, patch); bump(b, it); save(); emit({ type: "board.changed", board: b.id, from });
   return it;
+}
+/** A Dot removes cards (and the links to them). Each removal is remembered with its revision, so a page that has not seen it
+ *  yet cannot bring the card back with its next save. */
+export function removeItems(boardId: string, ids: string[], from: string) {
+  const b = board(boardId), drop = new Set(ids);
+  const gone = b.items.filter((i) => drop.has(i.id) || (i.t === "link" && (drop.has((i as any).from) || drop.has((i as any).to))));
+  if (!gone.length) return [];
+  b.items = b.items.filter((i) => !gone.includes(i)); bump(b);
+  const g = (b as any).gone ??= {}; for (const i of gone) g[i.id] = b.rev;
+  const keys = Object.keys(g); if (keys.length > 500) for (const k of keys.slice(0, keys.length - 500)) delete g[k];
+  save(); emit({ type: "board.changed", board: b.id, from });
+  return gone;
 }
 export function linkItems(boardId: string, from: string, to: string, label: string, by: string) {
   const b = board(boardId);

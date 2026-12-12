@@ -10,10 +10,12 @@ import { allowed, address } from "./lan.ts";
 import * as cards from "./knowledge/cards.ts";
 import { search, get } from "./knowledge/retrieve.ts";
 import { stats } from "./knowledge/db.ts";
+import { fixTempos } from "./media.ts";
 import * as dna from "./knowledge/dna.ts";
 import { audienceDna } from "./knowledge/audience.ts";
+import * as wiki from "./knowledge/wiki.ts";
 import { ask, stop, messages, note, runningNote } from "./agent/turns.ts";
-import { renderCard } from "./agent/tools.ts";
+import { renderCard, projectOf } from "./agent/tools.ts";
 import { RECIPES } from "./agent/dots.ts";
 
 const TYPES: Record<string, string> = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".ico": "image/x-icon", ".json": "application/json" };
@@ -84,6 +86,15 @@ async function route(q: IncomingMessage, r: ServerResponse, u: URL) {
     throw new Http(404, "Unknown.");
   }
 
+  // the wiki: articles, one article with its neighbourhood, evidence and history, and the research agenda
+  if (p.startsWith("/api/wiki") && m === "GET") {
+    if (p === "/api/wiki") { const bid = u.searchParams.get("board"), pj = bid && ID.test(bid) ? projectOf(getBoard(bid)) : null; return send(r, 200, { about: pj ? [pj.artist?.id, pj.songEntity?.id].filter(Boolean) : [], articles: wiki.listArticles(), stats: wiki.wikiStats(), wanted: wiki.wikiMap().wanted, agenda: wiki.inquiries({ limit: 60 }), closed: wiki.inquiries({ status: "done", limit: 20 }) }); }
+    if (p === "/api/wiki/search") return send(r, 200, await wiki.searchWiki(u.searchParams.get("q") || "", { limit: 20 }));
+    const y = /^\/api\/wiki\/a\/([a-z0-9-]+)$/.exec(p);
+    if (y) { const a = wiki.readArticle(y[1]); if (!a) throw new Http(404, "No such article."); return send(r, 200, { ...a, body: wiki.clean(a.body), evidence: { ...a.evidence, items: wiki.evidence(a.slug) }, history: wiki.history(a.slug) }); }
+    throw new Http(404, "Unknown.");
+  }
+
   // the expanded Artist and Song DNA pages, and the pictures and previews they look up
   if (p.startsWith("/api/dna/") && m === "GET") {
     const k = p.slice(9), a = (n: string) => (u.searchParams.get(n) || "").slice(0, 160);
@@ -136,4 +147,5 @@ const server = createServer(async (q, r) => {
   try { await route(q, r, u); }
   catch (e: any) { if (r.headersSent) return r.end(); send(r, e instanceof Http ? e.code : /^There is no /.test(e?.message) ? 404 : 500, { error: String(e?.message || e) }); }
 });
+try { fixTempos(); } catch (e) { console.log("[tempo]", (e as Error).message); }
 server.listen(PORT, address, () => console.log(`Hitlab is running at http://localhost:${PORT}`));

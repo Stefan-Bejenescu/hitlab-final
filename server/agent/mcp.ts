@@ -5,7 +5,7 @@ import { randomBytes, timingSafeEqual } from "node:crypto";
 import { createServer, type IncomingMessage, type ServerResponse, type Server } from "node:http";
 import { callTool, mcpTools, type Turn } from "./tools.ts";
 
-const MAX_CALLS = 60;
+const MAX_CALLS = 120; // a research loop reads and writes a lot
 const turns = new Map<string, { t: Turn; calls: number }>();
 let server: Server | undefined, port = 0;
 const same = (a: string, b: string) => { const x = Buffer.from(a), y = Buffer.from(b); return x.length === y.length && timingSafeEqual(x, y); };

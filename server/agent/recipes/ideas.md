@@ -3,10 +3,9 @@ dot: byte
 label: Suggest ideas
 effort: high
 ---
-Suggest content ideas for this song that creators will want to copy.
+Suggest three content ideas for this song that creators will want to copy. Concepts, not productions.
 
-1. kb_pack (no entity) for the artist and song. board_read. song_analysis for the moments (or use snippet cards already on the board).
-2. kb_search for proven formats and precedents that fit: type "format", type "campaign", and posts about this artist or genre. Note which mechanics already worked for this audience.
-3. If a card is selected (a snippet, an opportunity, a note), build every idea on it.
-4. Write three ideas with three different mechanics, each with idea_create (link_to the selected card if one is selected): title, summary, hook (first second), mechanic (what every copy repeats, what each creator changes), song_start/song_end on bar lines with moment_label, why it fits (with fact ids in facts), seeding (creator types, roughly how many), friction.
-5. Reply in chat with one line per idea and the single biggest unknown, if any.
+1. song_dna for how the song sounds and feels, the wiki articles in <knowledge> about its audiences, their culture and the artist (wiki_read, follow what leads somewhere), and board_read. If a card is selected (a snippet, an opportunity, a note), build every idea on it.
+2. Think of at least ten premises, each where something in the song meets something in an audience's culture and a reason people make, watch or share. No literal lyric illustrations, no generic drop formats, no variations of one premise. Keep the three strongest on cultural authenticity, musical relevance, originality, creator motivation and replicability.
+3. idea_create each (link_to the selected card if one is selected): title, summary, insight, hook, mechanic, why, feel, the stretch of the song it lives in, seeding, friction, draws_on.
+4. Reply with one line per idea and the biggest gap in understanding, if any.

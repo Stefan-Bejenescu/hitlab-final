@@ -1,23 +1,22 @@
-// Idea cards. On the board: a white card with the idea's title and a preview of its blocks.
-// Opened: a notebook of blocks — text in several styles, the pitch, song moments, a format, a timed script,
-// a shot list, checklists, media and references — that the person and the Dots both write in.
-import { h, icon, db, src, wave, pick, take, api } from './app.js';
+// Idea cards, as creative objects. On the board: the title, the concept, the moment of the song to play and a filmstrip of
+// the shots; the whole card opens it. Opened: an editorial page — the idea told as prose (the pitch, edited in place), the
+// moment to hear with the shots marked on it, a storyboard of the shot list, then free notes. The facts an idea rests on,
+// its tags and effort stay in the data for the Dots; the page is for understanding, hearing and making the idea.
+import { h, icon, svg, db, src, wave, pick, take } from './app.js';
 import { time, uid } from './media.js';
 import { DOTS, avatar } from './dots.js';
 
 const STYLES = { body: 'Text', lead: 'Lead', heading: 'Heading', subheading: 'Subheading', quote: 'Quote', callout: 'Callout' };
-const KIND = { idea: 'Idea', opportunity: 'Opportunity' };
-const FRICTION = { low: 'Low effort', medium: 'Medium effort', high: 'High effort' };
 const fmt = s => time(Math.max(0, s || 0));
 const span = (a, b) => `${fmt(a)}–${fmt(b)}`;
 
-// ---- one player for song moments on cards and in notebooks
+// ---- one player for song moments on cards and on the open idea
 const audio = new Audio(); let playing = null, raf = 0;
-function play(key, asset, start, end, onTick) {
-  if (playing?.key === key) return stop();
+function play(key, asset, start, end, onTick, from = start) {
+  if (playing?.key === key && from === start) return stop();
   stop(); playing = { key, onTick, start, end };
   if (audio.dataset.a !== asset) { audio.src = src(asset); audio.dataset.a = asset; }
-  const go = () => { audio.currentTime = start; audio.play().catch(stop); tick(); };
+  const go = () => { audio.currentTime = from; audio.play().catch(stop); tick(); };
   audio.readyState >= 1 ? go() : audio.addEventListener('loadedmetadata', go, { once: true });
   paintPlaying();
 }
@@ -25,48 +24,41 @@ function tick() {
   cancelAnimationFrame(raf); if (!playing) return;
   const { start, end, onTick } = playing;
   if (audio.currentTime >= end - 0.02) return stop();
-  onTick?.((audio.currentTime - start) / (end - start)); raf = requestAnimationFrame(tick);
+  onTick?.((audio.currentTime - start) / (end - start), audio.currentTime); raf = requestAnimationFrame(tick);
 }
-function stop() { cancelAnimationFrame(raf); const p = playing; playing = null; audio.pause(); p?.onTick?.(0); paintPlaying(); }
+function stop() { cancelAnimationFrame(raf); const p = playing; playing = null; audio.pause(); p?.onTick?.(0, p?.start); paintPlaying(); }
 const paintPlaying = () => document.querySelectorAll('[data-play]').forEach(b => b.classList.toggle('on', b.dataset.play === playing?.key));
-const playBtn = (key, asset, start, end, bar) => h('button.ic-play', { 'data-play': key, ariaLabel: 'Play this part of the song', onclick: e => { e.stopPropagation(); play(key, asset, start, end, p => bar?.style.setProperty('--p', p * 100 + '%')); } }, icon('play'), icon('pause'));
-function miniWave(asset, start, end, n = 48) {
-  const a = db.assets[asset], k = a?.peaks?.length || 0, d = a?.dur || 1, from = Math.floor(start / d * k), to = Math.max(from + 4, Math.ceil(end / d * k));
-  return h('span.ic-wave', null, wave(a?.peaks?.slice(from, to), n, () => 'currentColor'), h('i.ic-ph'));
-}
+const playBtn = (key, asset, start, end, onTick, cls = 'ix-play') => h('button.' + cls, { 'data-play': key, ariaLabel: 'Play this part of the song', onclick: e => { e.stopPropagation(); play(key, asset, start, end, onTick); } }, icon('play'), icon('pause'));
+// the moment's waveform twice: grey underneath, and the played part on top, clipped at the playhead (--p)
+const bars = (asset, start, end, n) => { const a = db.assets[asset], k = a?.peaks?.length || 0, d = a?.dur || 1, from = Math.floor(start / d * k), to = Math.max(from + 4, Math.ceil(end / d * k)), pk = a?.peaks?.slice(from, to), top = wave(pk, n, () => 'currentColor'); top.classList.add('wv-top'); return [wave(pk, n, () => 'currentColor'), top]; };
 
-// ---- what a card shows by default: the summary, the song moment, the hook, and a line for each developed block
-const defaultPreview = blocks => {
-  const out = [], lead = blocks.find(b => b.type === 'text' && b.text?.trim());
-  if (lead) out.push(lead.id);
-  for (const t of ['snippet', 'pitch', 'format', 'script', 'shots', 'checklist', 'image']) { const b = blocks.find(x => x.type === t); if (b) out.push(b.id); }
-  return out;
-};
-export const previewIds = i => (Array.isArray(i.preview) ? i.preview : defaultPreview(i.blocks || []));
+// ---- what an idea holds, read the same way by the card and the open idea
+const lead = i => (i.blocks || []).find(b => b.type === 'text' && b.text?.trim());
+const moment = i => (i.blocks || []).find(b => b.type === 'snippet');
+const pitchOf = i => (i.blocks || []).find(b => b.type === 'pitch');
+/** The storyboard: the shot list's shots, with timing and on-screen text from the script's matching beat; or the script's beats. */
+function frames(i) {
+  const sh = (i.blocks || []).find(b => b.type === 'shots'), sc = (i.blocks || []).find(b => b.type === 'script'), ev = sc?.events || [];
+  if (sh?.shots?.length) return { list: sh.shots.map((s, k) => ({ obj: s, src: 'shot', beat: ev[k], title: s.title, action: s.action, framing: s.framing, movement: s.movement, text: s.text ?? ev[k]?.text, start: ev[k]?.start, end: ev[k]?.end, seconds: s.seconds, sync: s.sync || ev[k]?.sync, done: s.done })), block: sh, script: sc };
+  if (ev.length) return { list: ev.map(e => ({ obj: e, src: 'beat', title: e.title, action: e.visual, framing: e.framing, movement: e.camera, text: e.text, start: e.start, end: e.end, sync: e.sync })), block: sc, script: sc };
+  return { list: [], block: null, script: sc };
+}
+export const previewIds = () => []; // kept for older callers: the card's content is fixed now
 
 // =====================================================================  the card on the board
+// A creative object: the title, the concept in a few lines, the moment of the song to play, and how far the shots are.
 export function ideaCard(i, e, ctx) {
-  const blocks = i.blocks || [], show = new Set(previewIds(i)), by = DOTS[i.by];
-  e.append(h('header.ic-hd', null, h('span.ic-k', null, icon('bulb'), KIND[i.kind] || 'Idea'), by ? avatar(by.id, { size: 20 }) : ''));
-  e.append(h('b.ic-ti' + (i.title ? '' : '.empty'), null, i.title || 'Untitled idea'));
-  const body = h('div.ic-pv');
-  for (const b of blocks.filter(b => show.has(b.id))) {
-    if (b.type === 'text' && b.text) body.append(h('p.ic-tx.' + (b.style || 'body'), null, b.text));
-    else if (b.type === 'snippet') { const w = miniWave(b.asset, b.start, b.end, 40); body.append(h('div.ic-sn', null, playBtn(`c${i.id}${b.id}`, b.asset, b.start, b.end, w), w, h('span', null, span(b.start, b.end), b.label ? h('em', null, ' · ' + b.label) : ''))); }
-    else if (b.type === 'pitch') body.append(h('div.ic-pi', null, h('span', null, 'Hook'), h('p', null, b.hook)));
-    else if (b.type === 'format') body.append(h('div.ic-chip', null, icon('columns'), `Format · ${b.stages?.length || 0} stages`));
-    else if (b.type === 'script') body.append(h('div.ic-chip', null, icon('doc'), `Script · ${Math.round(b.duration || 0)} s · ${b.events?.length || 0} beats`));
-    else if (b.type === 'shots') body.append(h('div.ic-chip', null, icon('video'), `Shot list · ${(b.shots || []).filter(s => s.done).length}/${b.shots?.length || 0} filmed`));
-    else if (b.type === 'checklist') body.append(h('div.ic-chip', null, icon('check'), `${b.title || 'Checklist'} · ${(b.items || []).filter(x => x.done).length}/${b.items?.length || 0}`));
-    else if (b.type === 'image' && db.assets[b.asset]) body.append(h('img.ic-img', { src: src(b.asset), alt: '' }));
+  const by = DOTS[i.by], m = moment(i), d = lead(i)?.text || pitchOf(i)?.hook || '', f = frames(i).list;
+  e.append(h('div.ix-top', null, h('b.ix-ti' + (i.title ? '' : '.empty'), null, i.title || 'Untitled idea'), by ? h('span.ix-by', { title: `By ${by.name}` }, avatar(by.id, { size: 22 })) : ''));
+  e.append(h('p.ix-d' + (d ? '' : '.empty'), null, d || 'Open it to write the idea.'));
+  if (m) {
+    const w = h('span.ix-w', null, bars(m.asset, m.start, m.end, 44), h('i.ix-ph'));
+    e.append(h('div.ix-au', null, playBtn(`c${i.id}`, m.asset, m.start, m.end, p => w.style.setProperty('--p', p * 100 + '%')), h('div.ix-wc', null, w, h('div.ix-ts', null, h('span', null, fmt(m.start)), h('span', null, fmt(m.end))))));
   }
-  if (!body.children.length) body.append(h('p.ic-tx.empty', null, 'Open to write the idea.'));
-  e.append(body);
-  const friction = blocks.find(b => b.type === 'pitch')?.friction;
-  e.append(h('footer.ic-ft', null,
-    (i.tags || []).slice(0, 2).map(t => h('span.ic-tag', null, t)), friction ? h('span.ic-tag.' + friction, null, FRICTION[friction]) : '',
-    i.facts?.length ? h('span.ic-src', { title: 'Knowledge-base facts this idea rests on' }, `${i.facts.length} sources`) : '',
-    h('button.ic-open', { onclick: ev => { ev.stopPropagation(); ctx.open(i); } }, 'Open')));
+  if (f.length) {
+    const secs = f.reduce((s, x) => s + (x.end != null ? x.end - x.start : 0), 0), done = f.filter(x => x.done).length;
+    e.append(h('div.ix-sl', { title: 'Shot list' }, h('span.ix-strip', null, f.slice(0, 8).map(x => h('i' + (x.done ? '.on' : '')))), `${f.length} shot${f.length === 1 ? '' : 's'}${secs ? ` · ${Math.round(secs)} s` : ''}${done ? ` · ${done} filmed` : ''}`));
+  }
 }
 
 // =====================================================================  the notebook
@@ -83,7 +75,7 @@ export function openIdea(i, ctx) {
   closeIdea(); i.blocks ||= [];
   let timer = 0; const save = (repaintCard = true) => { clearTimeout(timer); timer = setTimeout(() => ctx.save(i, repaintCard), 350); };
   const changed = () => save();
-  const panel = h('div.nb', { role: 'dialog', ariaLabel: 'Idea' });
+  const panel = h('div.nb.iv-panel', { role: 'dialog', ariaLabel: 'Idea' });
   const layer = h('div.nb-layer', { onpointerdown: e => { if (e.target === layer) closeIdea(); } }, panel);
   const keys = e => { if (e.key === 'Escape' && !document.querySelector('.nb-pop')) { e.stopPropagation(); if (panel.contains(document.activeElement)) document.activeElement.blur(); else closeIdea(); } };
   addEventListener('keydown', keys, true);
@@ -94,8 +86,8 @@ export function openIdea(i, ctx) {
   panel.addEventListener('drop', e => { if (e.target.isContentEditable) e.preventDefault(); });
 
   // ---- small editable pieces bound to a field
-  const edit = (obj, key, { ph = '', cls = '', multi = true, onEnter } = {}) => {
-    const e = h('div.nb-ed' + (cls ? '.' + cls : ''), { contentEditable: 'true', 'data-ph': ph, spellcheck: true }, obj[key] ?? '');
+  const edit = (obj, key, { ph = '', cls = '', multi = true, onEnter, tag = 'div' } = {}) => {
+    const e = h(tag + '.nb-ed' + (cls ? '.' + cls : ''), { contentEditable: 'true', 'data-ph': ph, spellcheck: true }, obj[key] ?? '');
     e.oninput = () => { obj[key] = e.innerText.replace(/\n$/, ''); changed(); };
     e.onkeydown = k => { if (k.key === 'Enter' && (!multi || onEnter) && !k.shiftKey) { k.preventDefault(); onEnter ? onEnter(e) : e.blur(); } };
     return e;
@@ -121,17 +113,9 @@ export function openIdea(i, ctx) {
       e.oninput = ev => { if (e.innerText.trim() === '/' && !(b.text || '').trim()) { e.textContent = ''; insertMenu(e, i.blocks.indexOf(b), b.id); return; } typed(ev); };
       return e;
     },
-    pitch(b) {
-      const row = (label, key, ph) => h('div.nb-pr', null, h('span', null, label), edit(b, key, { ph }));
-      const fr = h('select.nb-sel', { onchange: e => { b.friction = e.target.value || undefined; changed(); } }, h('option', { value: '' }, '—'), Object.entries(FRICTION).map(([k, v]) => h('option', { value: k, selected: b.friction === k }, v)));
-      return h('div.nb-pitch', null, row('Hook', 'hook', 'What the first second looks and sounds like'), row('Mechanic', 'mechanic', 'What every copy repeats, and what each creator changes'),
-        row('Song moment', 'moment', 'Which part of the song, and why'), row('Why it fits', 'why', 'The audience and artist reasons'), row('Seeding', 'seeding', 'Which creators, how many'),
-        h('div.nb-pr', null, h('span', null, 'Effort'), h('div.nb-fr', null, fr, edit(b, 'frictionNote', { ph: 'What a creator needs' }))));
-    },
-    snippet(b) {
-      const a = db.assets[b.asset], w = miniWave(b.asset, b.start, b.end, 90);
-      return h('div.nb-snip', null, playBtn(`n${i.id}${b.id}`, b.asset, b.start, b.end, w), h('div.nb-snip-m', null, h('div.nb-snip-t', null, h('b', null, b.label || 'Song moment'), h('span', null, `${a?.name || 'Song'} · ${span(b.start, b.end)} · ${(b.end - b.start).toFixed(1)} s`)), w),
-        h('span.nb-snip-n', null, num(b, 'start', { step: 0.1 }), '–', num(b, 'end', { step: 0.1 })));
+    snippet(b) { // a second moment, among the notes
+      const w = h('span.ix-w', null, bars(b.asset, b.start, b.end, 70), h('i.ix-ph'));
+      return h('div.iv-snip', null, playBtn(`n${i.id}${b.id}`, b.asset, b.start, b.end, p => w.style.setProperty('--p', p * 100 + '%')), h('div', null, edit(b, 'label', { cls: 'iv-sl', ph: 'Song moment', multi: false }), w), h('span.iv-sr', null, span(b.start, b.end)));
     },
     checklist(b) {
       b.items ||= [];
@@ -160,39 +144,6 @@ export function openIdea(i, ctx) {
         h('div.nb-cols', null, h('div', null, h('div.nb-sub', null, 'Every copy keeps'), lines(b, 'keep', 'One per line')), h('div', null, h('div.nb-sub', null, 'Each creator changes'), lines(b, 'change', 'One per line'))),
         h('div.nb-cols', null, h('div', null, h('div.nb-sub', null, 'Why people join in'), lines(b, 'why', 'One per line')), h('div', null, h('div.nb-sub', null, 'Variations'), lines(b, 'variations', 'One per line'))));
     },
-    script(b) {
-      b.events ||= []; b.duration ||= 15;
-      const song = ctx.song(), from = b.songStart ?? 0, dur = b.duration;
-      // the timeline: the song under the video's length, with each beat of the script laid over it
-      const tl = h('div.nb-tl', null, song ? miniWave(song.id, from, from + dur, 120) : '', ...b.events.map((ev, k) => h('span.nb-ev' + (ev.sync ? '.sync' : ''), { style: `left:${Math.min(100, ev.start / dur * 100)}%;width:${Math.max(1.5, Math.min(100, (ev.end - ev.start) / dur * 100))}%`, title: `${ev.title} ${ev.start}–${ev.end} s`, onclick: () => panel.querySelector(`[data-ev="${b.id}-${k}"] .nb-ed`)?.focus() }, k + 1)));
-      const ticks = h('div.nb-ticks', null, ...Array.from({ length: Math.floor(dur) + 1 }, (_, s) => s % Math.max(1, Math.round(dur / 6)) ? '' : h('span', { style: `left:${s / dur * 100}%` }, s + 's')));
-      const rows = b.events.map((ev, k) => h('div.nb-evr', { 'data-ev': `${b.id}-${k}` },
-        h('div.nb-evt', null, h('span.nb-sn', null, k + 1), num(ev, 'start'), '–', num(ev, 'end'), ev.sync ? h('em.nb-sync', null, 'on the beat') : ''),
-        h('div.nb-evb', null, edit(ev, 'title', { cls: 'nb-bt', ph: 'Beat', multi: false }), edit(ev, 'visual', { ph: 'What we see' }),
-          h('div.nb-evm', null, edit(ev, 'text', { ph: 'On-screen text', multi: false }), edit(ev, 'framing', { ph: 'Framing', multi: false }), edit(ev, 'camera', { ph: 'Camera', multi: false }), edit(ev, 'transition', { ph: 'Transition', multi: false }),
-            h('label.nb-tog', null, h('input', { type: 'checkbox', checked: !!ev.sync, onchange: e => { ev.sync = e.target.checked; changed(); render(); } }), 'Sync'))),
-        h('button.nb-x', { ariaLabel: 'Remove beat', onclick: () => { b.events.splice(k, 1); changed(); render(); } }, icon('x'))));
-      return h('div.nb-struct', null,
-        h('header', null, icon('doc'), edit(b, 'title', { cls: 'nb-bt', ph: 'Script', multi: false }), h('span.nb-meta', null, num(b, 'duration', { step: 0.5, min: 1 }), 's from song ', num(b, 'songStart', { step: 0.1 }), 's'),
-          h('select.nb-sel', { onchange: e => { b.aspect = e.target.value; changed(); } }, ['9:16', '1:1', '16:9'].map(r => h('option', { selected: (b.aspect || '9:16') === r }, r))),
-          song ? playBtn(`s${i.id}${b.id}`, song.id, from, from + dur, tl) : '', askBtn('byte', 'develop', b.events.length ? 'Rework with Byte' : 'Write it with Byte')),
-        h('div.nb-pr', null, h('span', null, 'Objective'), edit(b, 'objective', { ph: 'What this video must make people feel or do' })),
-        h('div.nb-tlw', null, tl, ticks), h('div.nb-evs', null, rows),
-        h('button.nb-add', { onclick: () => { const last = b.events.at(-1); b.events.push({ start: last ? last.end : 0, end: Math.min(dur, (last ? last.end : 0) + 2), title: '', visual: '' }); changed(); render(); } }, icon('plus'), 'Add beat'));
-    },
-    shots(b) {
-      b.shots ||= [];
-      const done = b.shots.filter(s => s.done).length;
-      return h('div.nb-struct', null,
-        h('header', null, icon('video'), edit(b, 'title', { cls: 'nb-bt', ph: 'Shot list', multi: false }), h('span.nb-meta', null, `${done}/${b.shots.length} filmed`), askBtn('cut', 'shoot', b.shots.length ? 'Rework with Cut' : 'Plan it with Cut')),
-        h('div.nb-shots', null, b.shots.map((s, k) => h('div.nb-shot' + (s.done ? '.done' : ''), null,
-          h('input', { type: 'checkbox', checked: !!s.done, ariaLabel: 'Filmed', onchange: e => { s.done = e.target.checked; changed(); render(); } }),
-          h('div', null, h('div.nb-shot-t', null, edit(s, 'title', { cls: 'nb-bt', ph: 'Shot', multi: false }), s.required === false ? h('em', null, 'nice to have') : ''), edit(s, 'action', { ph: 'What happens' }),
-            h('div.nb-evm', null, edit(s, 'framing', { ph: 'Framing', multi: false }), edit(s, 'movement', { ph: 'Movement', multi: false }), edit(s, 'location', { ph: 'Location', multi: false }),
-              h('span.nb-meta', null, num(s, 'seconds', { step: 1 }), 's ·', num(s, 'takes', { step: 1, min: 1 }), 'takes')), s.sync ? h('div.nb-cue', null, '♪ ' + s.sync) : ''),
-          h('button.nb-x', { ariaLabel: 'Remove shot', onclick: () => { b.shots.splice(k, 1); changed(); render(); } }, icon('x'))))),
-        h('button.nb-add', { onclick: () => { b.shots.push({ title: '', action: '', takes: 2, seconds: 6 }); changed(); render(); } }, icon('plus'), 'Add shot'));
-    },
   };
 
   // ---- inserting blocks
@@ -211,7 +162,6 @@ export function openIdea(i, ctx) {
     document.querySelector('.nb-pop')?.remove();
     const items = [
       ...Object.entries(STYLES).map(([k, v]) => ({ k: 'text-' + k, label: v, icon: k === 'heading' || k === 'subheading' ? 'h' : k === 'quote' ? 'quote' : 'doc', make: () => ({ type: 'text', style: k, text: '' }) })),
-      { k: 'pitch', label: 'Pitch', sub: 'Hook, mechanic, moment, why', icon: 'bulb', make: () => ({ type: 'pitch', hook: '', mechanic: '' }) },
       { k: 'snippet', label: 'Song moment', sub: 'A part of the song to play', icon: 'music', sub2: momentChoices },
       { k: 'checklist', label: 'Checklist', icon: 'check', make: () => ({ type: 'checklist', items: [{ text: '' }] }) },
       { k: 'image', label: 'Image', icon: 'image', upload: 'image/*' }, { k: 'video', label: 'Video', icon: 'video', upload: 'video/*' }, { k: 'audio', label: 'Audio', icon: 'music', upload: 'audio/*' },
@@ -247,25 +197,9 @@ export function openIdea(i, ctx) {
     const up = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); line.remove(); row.classList.remove('dragging'); const from = i.blocks.indexOf(b); if (to > from) to--; if (to !== from) { i.blocks.splice(from, 1); i.blocks.splice(to, 0, b); changed(); } render(); };
     addEventListener('pointermove', mv); addEventListener('pointerup', up);
   }
-  const togglePreview = b => { const s = new Set(previewIds(i)); s.has(b.id) ? s.delete(b.id) : s.add(b.id); i.preview = i.blocks.map(x => x.id).filter(id => s.has(id)); changed(); render(); };
-
-  // ---- the sources an idea rests on, read from the knowledge base when opened
-  function sources() {
-    const box = h('div.nb-srcs');
-    if (!i.facts?.length) return '';
-    const btn = h('button.nb-srcb', { onclick: async () => {
-      if (box.childElementCount) { box.replaceChildren(); return; }
-      box.append(h('p.nb-none', null, 'Reading the knowledge base…'));
-      const got = await Promise.all(i.facts.map(f => api('/api/kb/get?id=' + f).catch(() => null)));
-      box.replaceChildren(...got.filter(Boolean).map(g => h('div.nb-src', null, h('p', null, g.fact.text), h('small', null, `${g.fact.name} · ${g.fact.topic.replace(/[._]/g, ' ')} · ${g.fact.basis}`, g.fact.url ? h('a', { href: g.fact.url, target: '_blank', rel: 'noopener noreferrer' }, ' · ' + new URL(g.fact.url).hostname.replace(/^www\./, '')) : ''))));
-    } }, icon('info'), `Rests on ${i.facts.length} ${i.facts.length === 1 ? 'fact' : 'facts'} from the knowledge base`);
-    return h('div', null, btn, box);
-  }
-
   function menu(anchor) {
     document.querySelector('.nb-pop')?.remove();
     const pop = h('div.nb-pop.nb-menu', { onpointerdown: e => e.stopPropagation() },
-      h('button.nb-pi', { onclick: () => { pop.remove(); i.preview = null; changed(); render(); } }, icon('eye'), h('span', null, h('b', null, 'Reset board preview'))),
       h('button.nb-pi', { onclick: () => { pop.remove(); closeIdea(); ctx.duplicate(i); } }, icon('copy'), h('span', null, h('b', null, 'Duplicate idea'))),
       h('button.nb-pi', { onclick: () => { pop.remove(); closeIdea(); ctx.focus(i); } }, icon('open'), h('span', null, h('b', null, 'Show on the board'))),
       h('hr'), h('button.nb-pi.danger', { onclick: () => { pop.remove(); if (confirm('Delete this idea from the board?')) { closeIdea(); ctx.remove(i); } } }, icon('x'), h('span', null, h('b', null, 'Delete idea'))));
@@ -273,29 +207,90 @@ export function openIdea(i, ctx) {
     setTimeout(() => addEventListener('pointerdown', function off(e) { if (!pop.contains(e.target)) { pop.remove(); removeEventListener('pointerdown', off); } }), 0);
   }
 
-  function render(focusId, toEnd) {
-    const scroll = panel.scrollTop, by = DOTS[i.by], shown = new Set(previewIds(i));
-    const title = h('h1.nb-ti', { contentEditable: 'true', 'data-ph': 'Untitled idea' }, i.title || '');
+  // ---- the open idea: the narrative, the moment to hear, the storyboard, then free notes
+  const FRAMING = [[/extreme close|ecu|macro/i, 2.5], [/close|cu\b|face/i, 1.6], [/medium close|mcu/i, 1.2], [/medium|mid|waist|half/i, 0.9], [/wide|full|long|ws\b|establish/i, 0.42]];
+  function figure(framing) {
+    const k = (FRAMING.find(([r]) => r.test(framing || '')) || [, 0.7])[1], s = svg('svg', { viewBox: '0 0 90 160', class: 'iv-fig', 'aria-hidden': 'true', preserveAspectRatio: 'xMidYMax slice' });
+    if (k < 0.6) s.append(svg('line', { x1: 0, y1: 128, x2: 90, y2: 128, class: 'iv-hz' }));
+    const g = svg('g', { transform: `translate(45 160) scale(${k}) translate(-45 -160)` });
+    g.append(svg('circle', { cx: 45, cy: 74, r: 15 }), svg('path', { d: 'M13 160C13 114 28 97 45 97S77 114 77 160Z' })); s.append(g); return s;
+  }
+  const para = (label, obj, key, ph) => h('div.iv-p', null, h('span.iv-ri', null, label), ' ', edit(obj, key, { tag: 'span', cls: 'iv-pe', ph }));
+  function story() {
+    const p = pitchOf(i), sc = frames(i).script, out = [];
+    let L = lead(i); if (!L) { L = { id: uid(), type: 'text', style: 'lead', text: '' }; i.blocks.unshift(L); }
+    out.push(edit(L, 'text', { cls: 'iv-lead', ph: 'The idea in a sentence or two' }));
+    if (p?.insight) out.push(para('Where it comes from.', p, 'insight', 'The understanding it grows from'));
+    if (p) out.push(para('The first second.', p, 'hook', 'What it looks and sounds like'), para('How it spreads.', p, 'mechanic', 'What every copy repeats, and what each creator makes their own'), para('With the music.', p, 'feel', 'How the video moves with the song, and what lands on its hits'), para('Who starts it.', p, 'seeding', 'The first creators'));
+    if (p?.insight && p.why) out.push(para('Why people join in.', p, 'why', 'Why they would make it, watch it and share it'));
+    else out.push(h('button.iv-more', { onclick: () => { i.blocks.splice(1, 0, { id: uid(), type: 'pitch', hook: '', mechanic: '' }); changed(); render(); } }, icon('plus'), 'Write the pitch'));
+    if (sc?.objective) out.push(para('The goal.', sc, 'objective', 'What the video must make people feel or do'));
+    return h('section.iv-story', null, ...out);
+  }
+  const stamp = (m, key) => { // a time that becomes a field when clicked
+    const t = h('button.iv-tt', { title: 'Change', onclick: () => { const f = num(m, key, { cls: 'iv-n' }); t.replaceWith(f); f.focus(); f.select(); f.onblur = () => render(); f.onkeydown = e => { if (e.key === 'Enter') f.blur(); }; } }, fmt(m[key]));
+    return t;
+  };
+  function player() {
+    const m = moment(i), F = frames(i);
+    if (!m) { const l = momentChoices(); return h('section.iv-pl.iv-none', null, h('p', null, 'No moment of the song yet.'), l.length ? h('div.iv-picks', null, l.map(c => h('button', { onclick: () => { i.blocks.splice(1, 0, { id: uid(), ...c.block }); changed(); render(); } }, icon('music'), c.label, h('small', null, c.sub)))) : ''); }
+    const len = Math.max(0.5, m.end - m.start), song = db.assets[m.asset], cur = h('span.iv-cur', null, fmt(m.start));
+    const ph = h('i.iv-ph'), hov = h('i.iv-hov', null, h('em'));
+    const wv = h('div.iv-wave', { role: 'slider', ariaLabel: 'Play from', 'aria-valuemin': m.start, 'aria-valuemax': m.end }, bars(m.asset, m.start, m.end, 120), ph, hov);
+    const tick = (p, t) => { ph.style.left = p * 100 + '%'; wv.style.setProperty('--p', p * 100 + '%'); cur.textContent = fmt(t ?? m.start); };
+    wv.onpointermove = e => { const r = wv.getBoundingClientRect(), x = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)); hov.style.left = x * 100 + '%'; hov.firstChild.textContent = fmt(m.start + x * len); };
+    wv.onclick = e => { const r = wv.getBoundingClientRect(), x = Math.max(0, Math.min(.99, (e.clientX - r.left) / r.width)); play(`v${i.id}`, m.asset, m.start, m.end, tick, m.start + x * len); };
+    const base = F.script?.songStart ?? m.start;
+    const marks = h('div.iv-marks', null, F.list.map((x, k) => x.start == null ? '' : (() => { const t = base + x.start, q = (t - m.start) / len; return q < 0 || q > 1 ? '' : h('span' + (x.sync ? '.sync' : ''), { style: `left:${q * 100}%`, title: x.title || `Shot ${k + 1}`, onclick: () => panel.querySelector(`[data-fr="${k}"] .iv-ac`)?.focus() }, k + 1); })()));
+    return h('section.iv-pl', null,
+      h('div.iv-plh', null, edit(m, 'label', { cls: 'iv-ml', ph: 'Song moment', multi: false }), h('span', null, `${song?.name || 'Song'} · ${len.toFixed(1)} s`)),
+      h('div.iv-plb', null, playBtn(`v${i.id}`, m.asset, m.start, m.end, tick, 'iv-play'), h('div.iv-wv', null, marks, wv, h('div.iv-ts', null, stamp(m, 'start'), cur, stamp(m, 'end')))));
+  }
+  function storyboard() {
+    const F = frames(i), list = F.list, aspect = (F.script?.aspect || '9:16').replace(':', ' / ');
+    const total = list.reduce((s, x) => s + (x.end != null ? x.end - x.start : 0), 0);
+    const add = () => {
+      if (F.block?.type === 'shots') F.block.shots.push({ title: '', action: '', takes: 2, seconds: 4 });
+      else if (F.block?.type === 'script') { const last = F.block.events.at(-1); F.block.events.push({ start: last ? last.end : 0, end: (last ? last.end : 0) + 2, title: '', visual: '' }); }
+      else i.blocks.push({ id: uid(), type: 'shots', shots: [{ title: '', action: '', takes: 2, seconds: 4 }] });
+      changed(); render(); requestAnimationFrame(() => panel.querySelector('.iv-fr:last-of-type .iv-ac')?.focus());
+    };
+    const frame = (x, k) => {
+      const o = x.obj, actKey = x.src === 'shot' ? 'action' : 'visual', moveKey = x.src === 'shot' ? 'movement' : 'camera';
+      const when = x.start != null ? `${fmt(x.start)}–${fmt(x.end)}` : x.seconds ? `${x.seconds} s` : '';
+      return h('figure.iv-fr' + (x.done ? '.done' : ''), { 'data-fr': k },
+        h('div.iv-shot', { style: `aspect-ratio:${aspect}` }, figure(x.framing), h('span.iv-no', null, String(k + 1).padStart(2, '0')), when ? h('span.iv-tm', null, when) : '',
+          edit(o.text == null && x.beat?.text ? x.beat : o, 'text', { cls: 'iv-ost', ph: 'On-screen text', multi: false }), x.sync ? h('i.iv-sync', { title: typeof x.sync === 'string' ? x.sync : 'On the beat' }, icon('music')) : '',
+          x.src === 'shot' ? h('button.iv-done', { ariaLabel: x.done ? 'Filmed' : 'Mark as filmed', title: x.done ? 'Filmed' : 'Mark as filmed', onclick: () => { o.done = !o.done; changed(); render(); } }, icon('check')) : '',
+          h('button.iv-x', { ariaLabel: 'Remove shot', title: 'Remove shot', onclick: () => { const l = x.src === 'shot' ? F.block.shots : F.block.events; l.splice(l.indexOf(o), 1); changed(); render(); } }, icon('x'))),
+        h('figcaption', null, edit(o, actKey, { cls: 'iv-ac', ph: 'What happens' }), h('div.iv-fm', null, edit(o, 'framing', { tag: 'span', ph: 'Framing', multi: false }), h('span.iv-dot', null, '·'), edit(o, moveKey, { tag: 'span', ph: 'Camera', multi: false }))));
+    };
+    return h('section.iv-sb', null,
+      h('header.iv-sbh', null, h('h2', null, 'Shot list'), list.length ? h('span', null, `${list.length} shots${total ? ` · ${Math.round(total)} s` : ''}`) : '', h('span.sp'),
+        F.script ? '' : askBtn('byte', 'develop', 'Script it with Byte'), askBtn('cut', 'shoot', list.length ? 'Rework with Cut' : 'Plan it with Cut')),
+      list.length ? h('div.iv-frames', null, list.map(frame), h('button.iv-addf', { style: `aspect-ratio:${aspect}`, onclick: add, ariaLabel: 'Add a shot' }, icon('plus'), 'Add a shot'))
+        : h('div.iv-frames.iv-empty', null, [0, 1, 2].map(k => h('div.iv-fr.ghost', null, h('div.iv-shot', { style: `aspect-ratio:${aspect}` }, figure(['wide', 'medium', 'close'][k])))), h('p', null, 'No shots yet. Ask Cut to plan them from the idea, or ', h('button.iv-link', { onclick: add }, 'add the first one'), '.')));
+  }
+  function render(focusId) {
+    const scroll = panel.scrollTop, by = DOTS[i.by], used = new Set([lead(i), pitchOf(i), moment(i)].filter(Boolean));
+    const title = h('h1.iv-ti', { contentEditable: 'true', 'data-ph': 'Untitled idea' }, i.title || '');
     title.oninput = () => { i.title = title.innerText.trim(); changed(); };
-    title.onkeydown = k => { if (k.key === 'Enter') { k.preventDefault(); panel.querySelector('.nb-row .nb-ed')?.focus(); } };
-    const kind = h('select.nb-kind', { onchange: e => { i.kind = e.target.value; changed(); } }, Object.entries(KIND).map(([k, v]) => h('option', { value: k, selected: (i.kind || 'idea') === k }, v)));
-    const blocks = h('div.nb-blocks', null, i.blocks.map(b => h('div.nb-row', { 'data-b': b.id },
+    title.onkeydown = k => { if (k.key === 'Enter') { k.preventDefault(); panel.querySelector('.iv-lead')?.focus(); } };
+    const rest = i.blocks.filter(b => !used.has(b) && b.type !== 'script' && b.type !== 'shots' && b.type !== 'pitch');
+    const notes = h('div.nb-blocks.iv-notes', null, rest.map(b => h('div.nb-row', { 'data-b': b.id },
       h('div.nb-gut', null, h('button.nb-grip', { ariaLabel: 'Drag to move', title: 'Drag to move', onpointerdown: e => drag(e, b) }, icon('grip')),
-        h('button.nb-eye' + (shown.has(b.id) ? '.on' : ''), { ariaLabel: 'Show on the board card', title: shown.has(b.id) ? 'Shown on the board card' : 'Show on the board card', onclick: () => togglePreview(b) }, icon('eye')),
         h('button.nb-del', { ariaLabel: 'Delete block', title: 'Delete block', onclick: () => { i.blocks.splice(i.blocks.indexOf(b), 1); changed(); render(); } }, icon('x'))),
       h('div.nb-c', null, (R[b.type] || (() => h('p.nb-none', null, `A ${b.type} block`)))(b)))));
-    const adder = h('button.nb-adder', { onclick: e => insertMenu(e.currentTarget, i.blocks.length) }, icon('plus'), 'Add a block, or type / in an empty line');
+    const adder = h('button.nb-adder', { onclick: e => insertMenu(e.currentTarget, i.blocks.length) }, icon('plus'), 'Add a note, an image, a reference… or type / in an empty line');
     panel.replaceChildren(
-      h('header.nb-hd', null, h('span.nb-k', null, icon('bulb'), kind), by ? h('span.nb-by', null, avatar(by.id, { size: 18 }), `Written by ${by.name}`) : '', h('span.sp'),
+      h('header.iv-hd', null, by ? h('span.iv-by', null, avatar(by.id, { size: 26 }), h('span', null, h('b', null, by.name), ' had this idea')) : h('span.iv-by', null, 'Idea'), h('span.sp'),
+        h('button.iv-ask', { title: 'Talk to Byte about this idea', onclick: () => { closeIdea(); ctx.chat('byte', i); } }, avatar('byte', { size: 22 }), 'Ask Byte'),
         h('button.nb-icon', { ariaLabel: 'More', onclick: e => menu(e.currentTarget) }, icon('more')),
-        h('button.nb-icon.nb-chat', { ariaLabel: 'Talk to Byte about this idea', title: 'Talk to Byte about this idea', onclick: () => { closeIdea(); ctx.chat('byte', i); } }, avatar('byte', { size: 24 })),
         h('button.nb-icon', { ariaLabel: 'Close', onclick: closeIdea }, icon('x'))),
-      title, h('div.nb-sub-hd', null, (i.tags || []).map(t => h('span.ic-tag', null, t)), sources()),
-      blocks, adder,
-      h('div.nb-next', null, h('span', null, 'Develop it'), askBtn('byte', 'develop', 'Script and format'), askBtn('cut', 'shoot', 'Shot list'), askBtn('cut', 'edit', 'Edit to the song')));
+      h('article.iv', null, title, story(), player(), storyboard(), h('section.iv-nt', null, rest.length ? h('h2', null, 'Notes') : '', notes, adder)));
     panel.scrollTop = scroll;
     if (focusId) focusLast(`[data-b="${focusId}"] .nb-ed`);
-    else if (!i.title && !i.blocks.some(b => b.text)) requestAnimationFrame(() => title.focus());
+    else if (!i.title && !lead(i)?.text) requestAnimationFrame(() => title.focus());
   }
   render();
 }
