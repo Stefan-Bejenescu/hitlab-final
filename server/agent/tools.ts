@@ -7,11 +7,18 @@ import { kb, addFact, upsertEntity, upsertSource, addRelation, now } from "../kn
 import { embedFacts } from "../knowledge/embed.ts";
 import { search as webSearch, read as webRead, quoteOnPage } from "../providers/web.ts";
 import { reach, songNow, searchSong, soundchartsOn } from "../providers/soundcharts.ts";
-import { analyzeSong, analyzeFootage, frameSheet, syncOffset, planEdit, render } from "../media.ts";
+import { analyzeSong, analyzeFootage, frameSheet, syncOffset } from "../media.ts";
+import { makePlan, describe as describePlan, fromOld, TRANSITIONS, MOVES, GRADES, STYLES, type Plan } from "../edit/plan.ts";
+import { renderPlan, reviewSheet } from "../edit/render.ts";
+import { editBrief } from "../edit/brief.ts";
 import { emit } from "../events.ts";
 import { Block, withIds, describeIdea, IDEA_SIZE } from "./ideas.ts";
 import { Profile, writeProfile } from "../knowledge/audience.ts";
-import { songBrief } from "../knowledge/dna.ts";
+import { songBrief, songLyrics } from "../knowledge/dna.ts";
+import { listenSong, songStatus } from "../song/pipeline.ts";
+import { hearClip } from "../song/hear.ts";
+import { FILES } from "../env.ts";
+import { join } from "node:path";
 import { audience as liveAudience } from "../knowledge/cards.ts";
 import { SCOPES, searchWiki, readArticle, writeArticle, appendToArticle, evidence as wikiEvidence, wikiMap, addInquiry, closeInquiry, inquiries, clean as prose, article } from "../knowledge/wiki.ts";
 
@@ -40,7 +47,7 @@ export function describeCard(i: Item, full = false): string {
     case "note": { const t = (i.title ? `${i.title}\n` : "") + (i.text || ""); return `idea${by}${i.kind ? ` [${i.kind}]` : ""}: ${full ? t : t.slice(0, 220).replace(/\n/g, " / ")}${!full && t.length > 220 ? "…" : ""}`; }
     case "vid": return `video "${a?.name}" asset=${a?.id} ${a?.dur ? a.dur.toFixed(1) + " s" : ""} ${a?.w ? `${a.w}x${a.h}` : ""}${i.note ? ` — ${full ? i.note : i.note.slice(0, 160)}` : ""}`;
     case "img": return `image "${a?.name}" asset=${a?.id}${i.note ? ` — ${i.note.slice(0, 160)}` : ""}`;
-    case "edit": return `edit "${i.title}"${i.plan ? `: ${i.plan.clips.length} clips, ${i.plan.duration.toFixed(1)} s from ${i.plan.start.toFixed(1)} s of the song` : ""}${i.output ? `, rendered as asset=${i.output}` : ", not rendered"}`;
+    case "edit": return `edit "${i.title}"${i.plan ? `: ${(i.plan.shots ?? i.plan.clips ?? []).length} shots${i.plan.captions?.length ? `, ${i.plan.captions.length} captions` : ""}, ${i.plan.duration.toFixed(1)} s from ${i.plan.start.toFixed(1)} s of the song` : ""}${i.output ? `, rendered as asset=${i.output}` : i.status === "failed" ? `, render failed: ${i.error}` : ", not rendered"}${full && i.plan?.v === 2 ? `\n${describePlan(i.plan)}` : ""}`;
     default: return i.t;
   }
 }
@@ -374,18 +381,52 @@ export const TOOLS: Tool[] = [
     input: z.object({ song: z.string().optional().describe("Song card id or audio asset id. Default: the project's song.") }),
     async run(t, a) {
       const b = getBoard(t.board), id = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!id) throw new Error("There is no song on this board.");
-      const x = songBrief(id); if (!x) return "This song has no Song DNA yet. Use song_analysis for its measurements, and say in your reply that ideas would be better with a Song DNA (Echo can write the listening notes).";
+      const st = songStatus(id);
+      if (st.state === "running") return `The song is being processed right now (${st.step}). Wait for it or work from song_analysis for now; say so in your reply.`;
+      const x = songBrief(id); if (!x) return "This song has not been listened to yet. song_process starts it (about two minutes); song_analysis gives measurements meanwhile.";
       return JSON.stringify(x);
     },
   }),
   tool({
+    name: "song_lyrics", dots: "all", say: () => "Reading the lyrics",
+    description: "The song's lyrics as heard: every line with its time, an English translation and how clearly it was heard, the hook lines and whether they land without translation, what the words mean, and who understands them. Quote only 'clear' lines as the lyrics.",
+    input: z.object({ song: z.string().optional() }),
+    async run(t, a) {
+      const b = getBoard(t.board), id = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!id) throw new Error("There is no song on this board.");
+      const x = songLyrics(id); return x ? JSON.stringify(x) : "This song has not been listened to yet (song_process).";
+    },
+  }),
+  tool({
+    name: "song_listen", dots: "all", say: (a) => `Listening to ${a.start.toFixed(1)}–${a.end.toFixed(1)} s`,
+    description: "Plays one stretch of the song (up to 45 s) to an audio model with your question and returns what it hears: a texture, a word, where exactly something lands, whether a loop is clean, how two moments differ. Use it when the Song DNA does not answer something specific about the sound.",
+    input: z.object({ start: z.number().min(0), end: z.number(), question: z.string().min(8).max(500), song: z.string().optional() }),
+    async run(t, a) {
+      const b = getBoard(t.board), id = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!id) throw new Error("There is no song on this board.");
+      const s = asset(id, ["audio"]); if (!(a.end > a.start)) throw new Error("end must be after start."); if (a.end - a.start > 45) throw new Error("Listen to 45 seconds or less at a time."); if (s.dur && a.end > s.dur + 0.05) throw new Error(`The song is ${s.dur.toFixed(1)} s long.`);
+      const brief: any = songBrief(id), here = (brief?.sections ?? []).filter((x: any) => x.end > a.start && x.start < a.end).map((x: any) => `${x.label} ${x.start}–${x.end}`).join(", ");
+      return await hearClip(join(FILES, id), a.start, a.end, a.question, { title: s.name, context: here ? `Sections here: ${here}.` : undefined, signal: t.signal });
+    },
+  }),
+  tool({
+    name: "song_process", dots: ["echo"], say: () => "Processing the song",
+    description: "Runs the song pipeline: measures it (beat, bars, energy, sections, vocals, a transcript), has an audio model listen to all of it, and files what it learns in the record. Takes a few minutes and runs in the background; when it is done you are asked to write the song's wiki article. again: listen afresh even if it has been listened to.",
+    input: z.object({ song: z.string().optional(), again: z.boolean().optional() }),
+    async run(t, a) {
+      const b = getBoard(t.board), id = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!id) throw new Error("There is no song on this board.");
+      asset(id, ["audio"]); const st = songStatus(id);
+      if (st.state === "running") return `Already running (${st.step}).`;
+      if (st.state === "done" && st.heard && !a.again) return "This song has already been listened to; song_dna and song_lyrics have it. Pass again to listen afresh.";
+      void listenSong(id, { board: t.board, force: !!a.again, quiet: false }); return "Started. It takes a few minutes; the team sees the progress on the song card.";
+    },
+  }),
+  tool({
     name: "song_analysis", dots: ["echo", "byte", "cut"], say: () => "Listening to the song",
-    description: "Measures the song: tempo, sections with energy, drops, build-ups and the strongest 8-bar hook windows, with times in seconds. Measured by software (librosa), so the numbers are facts; what they mean is yours to say.",
+    description: "The song's measurements: tempo, the bar grid, named sections with energy (and feel, when listened to), drops, build-ups and hook windows, in seconds. Measured by software (Beat This!, librosa), so the times are facts; cut on these bar lines.",
     input: z.object({ song: z.string().optional().describe("Song card id or audio asset id. Default: the project's song.") }),
     async run(t, a) {
       const b = getBoard(t.board), id = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!id) throw new Error("There is no song on this board.");
       const s = asset(id, ["audio"]), x = await analyzeSong(s, t.signal);
-      return JSON.stringify({ asset: s.id, name: s.name, bpm: x.bpm, duration: x.duration, sections: x.sections.map((q: any) => ({ label: q.label, start: q.start, end: q.end, energy: q.energy })), drops: x.drops, buildups: x.buildups, hooks: x.hooks, barSeconds: +(240 / x.bpm).toFixed(3), method: x.method });
+      return JSON.stringify({ asset: s.id, name: s.name, bpm: x.bpm, duration: x.duration, sections: x.sections.map((q: any) => ({ label: q.label, start: q.start, end: q.end, energy: q.energy, feel: q.feel })), drops: x.drops, buildups: x.buildups, hooks: x.hooks, barSeconds: +(240 / x.bpm).toFixed(3), bars: x.downbeats, method: x.method });
     },
   }),
   tool({
@@ -424,34 +465,73 @@ export const TOOLS: Tool[] = [
     },
   }),
   tool({
-    name: "edit_build", dots: ["cut"], say: (a) => `Building the edit “${a.title}”`,
-    description: "Lays out a cut list as an edit card: clips (video or image assets with in/out seconds) placed end to end over the song from `start`. Cut on beats (song_analysis gives barSeconds). Checked against the files; fix and retry on errors. Render it with render_edit.",
-    input: z.object({ title: z.string().min(2).max(80), song: z.string().optional(), start: z.number().min(0), aspect: z.enum(["9:16", "1:1", "16:9"]).optional(), clips: z.array(z.object({ asset: z.string(), in: z.number().min(0), out: z.number(), note: z.string().max(120).optional() })).min(1).max(40), idea: z.string().optional().describe("The idea card this edit makes.") }),
+    name: "edit_brief", dots: ["cut"], say: () => "Reading the script, the song and the footage",
+    description: "Everything for an edit in one read: the idea's script (timed events with on-screen text, framing, camera, transitions), its shot list, the song stretch it uses with the beat and bar grid, sections, moments with cut points and lyric lines (all as seconds into the video), and every clip on the board with its note, size and measured shots. Read it first.",
+    input: z.object({ idea: z.string().optional().describe("The Idea card the edit makes; default: the selected or only idea with a script.") }),
     async run(t, a) {
-      const b = getBoard(t.board), sid = a.song ? cardOrAsset(b, a.song) : projectOf(b).song?.id; if (!sid) throw new Error("There is no song on this board.");
-      const plan = planEdit({ song: sid, start: a.start, aspect: a.aspect, clips: a.clips.map((c) => ({ ...c, asset: cardOrAsset(b, c.asset) })) });
-      const it = addItem(t.board, { t: "edit", title: a.title, plan, w: 300, h: 330 }, t.dot, a.idea);
-      if (a.idea && b.items.some((i) => i.id === a.idea)) linkItems(t.board, a.idea, it.id, "becomes", t.dot);
-      t.made.add(it.id); return `Edit card ${it.id}: ${plan.clips.length} clips, ${plan.duration.toFixed(2)} s.`;
+      const b = getBoard(t.board), sid = projectOf(b).song?.id; if (!sid) throw new Error("There is no song on this board.");
+      const idea = ideaFor(b, a.idea); return JSON.stringify(editBrief(b, idea, sid));
+    },
+  }),
+  tool({
+    name: "edit_build", dots: ["cut"], say: (a) => `Editing “${a.title}”`,
+    description: `Makes (or, with card, revises) an edit card from your edit decisions. The song plays from start for duration seconds; times are seconds into the video.
+shots: in order; each plays from \`in\` seconds of its clip until \`until\` seconds into the video (cuts snap to the nearest beat; the last shot runs to the end). speed 0.25–2 (slow motion below 1). focus {x,y} 0–1: where in the frame to keep when a clip is cropped to fit (a horizontal clip in a vertical video keeps 56% of its width). move: still, push (slow push in), pull (slow pull out), punch (cut in tight), drift (slow pan). transition into the shot: cut, flash (white flash on the cut: drops, reveals), dip (through black: a change of time or place), dissolve (soft, emotional), whip (fast slide: energy). sound 0–1: mix the clip's own sound under the song (speech, a reaction).
+captions: on-screen text, short and timed to the music. style hook (the big opening line, centre), caption (a line of story, bottom), label (small caps tag, top), lyric. animate pop, fade, words (word by word), none. They sit in the platforms' safe zones.
+lyrics: show the song's heard lyric lines as captions: original, translated (English), both, or off.
+look: grade natural, warm, cool, punchy, film or mono; grain and vignette.
+Checked against the files and the beat; fix and retry when it reports a problem. Then render_edit.`,
+    input: z.object({
+      title: z.string().min(2).max(80), idea: z.string().optional(), card: z.string().optional().describe("An edit card to revise instead of making a new one."),
+      start: z.number().min(0).optional().describe("Seconds into the song; default the script's songStart."), duration: z.number().min(1).max(180).optional().describe("Default: the script's duration."),
+      aspect: z.enum(["9:16", "1:1", "16:9"]).optional(), snap: z.enum(["beat", "bar", "off"]).optional(),
+      look: z.object({ grade: z.enum(GRADES).optional(), grain: z.boolean().optional(), vignette: z.boolean().optional() }).optional(),
+      lyrics: z.enum(["off", "original", "translated", "both"]).optional(),
+      shots: z.array(z.object({ asset: z.string(), in: z.number().min(0), until: z.number().min(0), speed: z.number().optional(), focus: z.object({ x: z.number(), y: z.number() }).optional(), move: z.enum(MOVES).optional(), transition: z.enum(TRANSITIONS).optional(), sound: z.number().min(0).max(1).optional(), note: z.string().max(160).optional() })).min(1).max(60),
+      captions: z.array(z.object({ text: z.string().min(1).max(90), start: z.number().min(0), end: z.number(), style: z.enum(STYLES).optional(), position: z.enum(["top", "middle", "bottom"]).optional(), animate: z.enum(["pop", "fade", "words", "none"]).optional() })).max(30).optional(),
+    }),
+    async run(t, a) {
+      const b = getBoard(t.board), sid = projectOf(b).song?.id; if (!sid) throw new Error("There is no song on this board.");
+      const idea = a.card ? null : ideaFor(b, a.idea, true), script = (idea?.blocks ?? []).find((x: any) => x.type === "script"), snip = (idea?.blocks ?? []).find((x: any) => x.type === "snippet");
+      const prev = a.card ? b.items.find((i) => i.id === a.card && i.t === "edit") : null; if (a.card && !prev) throw new Error(`${a.card} is not an edit card.`);
+      const start = a.start ?? prev?.plan?.start ?? script?.songStart ?? snip?.start, duration = a.duration ?? prev?.plan?.duration ?? script?.duration ?? (snip ? snip.end - snip.start : undefined);
+      if (start == null || duration == null) throw new Error("Give start and duration (the idea has no script or moment of the song to take them from).");
+      const plan = makePlan({ song: sid, start, duration, aspect: a.aspect ?? script?.aspect, snap: a.snap, look: a.look, lyrics: a.lyrics, shots: a.shots.map((s) => ({ ...s, asset: cardOrAsset(b, s.asset) })), captions: a.captions });
+      if (prev) { updateItem(t.board, prev.id, { title: a.title, plan, status: null, error: null, output: null }, t.dot); t.made.add(prev.id); return `Edit card ${prev.id} revised:\n${describePlan(plan)}`; }
+      const it = addItem(t.board, { t: "edit", title: a.title, plan, w: 300, h: 420 }, t.dot, idea?.id);
+      if (idea) linkItems(t.board, idea.id, it.id, "becomes", t.dot);
+      t.made.add(it.id); return `Edit card ${it.id}:\n${describePlan(plan)}`;
     },
   }),
   tool({
     name: "render_edit", dots: ["cut"], say: () => "Rendering the video",
-    description: "Renders an edit card to an MP4 (1080p, song underneath) and shows it on the card. Takes a while for long edits.",
+    description: "Renders an edit card to an MP4 (1080p, 30 fps, graded, captions burned in, sound levelled for the platforms), shows it on the card, and shows you frames from the result: the middle of each shot and each caption on screen. Look at them: framing, faces cropped, captions over faces or hard to read, a shot that does not belong. Fix with edit_build(card) and render again.",
     input: z.object({ card: z.string() }),
-    async run(t, a) { const it = await renderCard(t.board, a.card, t.dot, t.signal); return `Rendered asset ${it.output} (${db.assets[it.output]?.dur?.toFixed(1)} s).`; },
+    async run(t, a) {
+      const it = await renderCard(t.board, a.card, t.dot, t.signal), v = db.assets[it.output], plan = it.plan as Plan;
+      const sheet = await reviewSheet(v, plan, t.signal);
+      return { text: `Rendered asset ${v.id} (${v.dur?.toFixed(2)} s). Frames shown: ${sheet.marks.map((m) => `${m.t.toFixed(2)} s ${m.what}`).join("; ")}.${plan.warnings.length ? `\nNotes: ${plan.warnings.join(" ")}` : ""}`, image: { data: sheet.jpeg.toString("base64"), mimeType: "image/jpeg" } };
+    },
   }),
 ];
+
+/** The Idea card an edit is for: the one named, else the only idea with a script (or any idea when there is one). */
+function ideaFor(b: Board, id?: string, optional = false): Item | null {
+  if (id) { const i = b.items.find((x) => x.id === id); if (!i || i.t !== "idea") throw new Error(`${id} is not an Idea card.`); return i; }
+  const ideas = b.items.filter((x) => x.t === "idea"), scripted = ideas.filter((x) => (x.blocks ?? []).some((k: any) => k.type === "script"));
+  return scripted.length === 1 ? scripted[0] : ideas.length === 1 ? ideas[0] : optional || !ideas.length ? null : (() => { throw new Error(`Name the idea: ${scripted.map((x) => `${x.id} "${x.title}"`).join(", ") || "none has a script"}.`); })();
+}
 
 /** Renders an edit card; used by Cut and by the Render button. */
 export async function renderCard(boardId: string, cardId: string, by: string, signal?: AbortSignal) {
   const b = getBoard(boardId), i = b.items.find((x) => x.id === cardId); if (!i || i.t !== "edit" || !i.plan) throw new Error("That is not an edit card.");
-  updateItem(boardId, cardId, { status: "rendering", error: null }, by);
+  const plan: Plan = i.plan.v === 2 ? i.plan : fromOld(i.plan);
+  updateItem(boardId, cardId, { status: "rendering", step: "Starting", error: null }, by);
   try {
-    const a = await render(i.plan, i.title || "Edit", signal);
+    const a = await renderPlan(plan, i.title || "Edit", { signal, onStep: (s) => emit({ type: "edit.progress", board: boardId, card: cardId, step: s }) });
     if (!b.assets.includes(a.id)) b.assets.push(a.id);
-    return updateItem(boardId, cardId, { status: "done", output: a.id }, by);
-  } catch (e: any) { updateItem(boardId, cardId, { status: "failed", error: `Render failed: ${e.message}` }, by); throw e; }
+    return updateItem(boardId, cardId, { status: "done", step: null, output: a.id, plan }, by);
+  } catch (e: any) { updateItem(boardId, cardId, { status: "failed", step: null, error: `Render failed: ${e.message}` }, by); throw e; }
 }
 
 export const toolsFor = (dot: Dot) => TOOLS.filter((t) => t.dots === "all" || t.dots.includes(dot));

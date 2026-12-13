@@ -32,8 +32,16 @@ before(async () => {
   mkdirSync(join(DATA, "files"), { recursive: true });
   cpSync(join(ROOT, "data", "db.json"), join(DATA, "db.json"));
   cpSync(join(ROOT, "data", "knowledge.db"), join(DATA, "knowledge.db"));
+  { // the wiki test starts from an empty wiki and no research agenda, whatever the live wiki holds
+    const { DatabaseSync } = await import("node:sqlite"); const k = new DatabaseSync(join(DATA, "knowledge.db"));
+    for (const t of ["article", "article_rev", "article_about", "article_link", "article_evidence", "article_vec", "article_fts", "inquiry"]) { try { k.exec(`DELETE FROM ${t}`); } catch { /* not created yet */ } }
+    k.close();
+  }
   cpSync(join(ROOT, "data", "files", SONG), join(DATA, "files", SONG));
   cpSync(join(ROOT, "data", "dna", "song-dna"), join(DATA, "dna", "song-dna"), { recursive: true });
+  // the song's measurements, if this computer has made them (otherwise the test measures it: Beat This!, Demucs, Whisper)
+  const measured = join(ROOT, "data", "dna", "listen", `${SONG}.measure.json`);
+  if (existsSync(measured)) { mkdirSync(join(DATA, "dna", "listen"), { recursive: true }); cpSync(measured, join(DATA, "dna", "listen", `${SONG}.measure.json`)); }
   // a 6-second test video with a tone, registered as an asset on the board
   execFileSync(FFMPEG, ["-y", "-v", "error", "-f", "lavfi", "-i", "testsrc2=size=640x360:rate=30:duration=6", "-f", "lavfi", "-i", "sine=frequency=440:duration=6", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", "-f", "mp4", join(DATA, "files", "testclip-0001")]);
   const db = JSON.parse(readFileSync(join(DATA, "db.json"), "utf8"));
@@ -44,7 +52,7 @@ before(async () => {
   db.boards[BOARD].assets.push("testclip-0001");
   db.boards[BOARD].items.push({ id: "clipcard-0001", t: "vid", a: "testclip-0001", x: 0, y: 600, w: 260, h: 146 });
   writeFileSync(join(DATA, "db.json"), JSON.stringify(db));
-  server = spawn(process.execPath, [join(ROOT, "server", "main.ts")], { env: { ...process.env, HITLAB_DATA: DATA, PORT: String(PORT), HITLAB_CLAUDE: join(ROOT, "tests", "fake-claude.ts"), HITLAB_AGY: join(ROOT, "tests", "fake-agy.ts"), FAKE_CLAUDE_SCRIPT_FILE: SCRIPT, FAKE_CLAUDE_LOG: LOG, ANTHROPIC_BASE_URL: "http://should-not-leak" }, stdio: ["ignore", "pipe", "inherit"] });
+  server = spawn(process.execPath, [join(ROOT, "server", "main.ts")], { env: { ...process.env, HITLAB_DATA: DATA, PORT: String(PORT), HITLAB_CLAUDE: join(ROOT, "tests", "fake-claude.ts"), HITLAB_AGY: join(ROOT, "tests", "fake-agy.ts"), FAKE_CLAUDE_SCRIPT_FILE: SCRIPT, FAKE_CLAUDE_LOG: LOG, FAKE_LISTEN_LOG: join(DATA, "listen.json"), ANTHROPIC_BASE_URL: "http://should-not-leak" }, stdio: ["ignore", "pipe", "inherit"] });
   await new Promise<void>((ok) => server.stdout!.on("data", (d) => String(d).includes("running") && ok()));
 });
 after(() => { server?.kill(); });
@@ -114,7 +122,7 @@ test("Byte fills the board with grounded Idea cards in a grid; invented facts an
 test("Dots read the song's feel from its Song DNA, and remove cards only when asked, for good", async () => {
   const { reply, log } = await turn("byte", [{ name: "song_dna", args: {} }, { name: "board_read", args: {} }], { text: "How does the song feel?" });
   assert.ok(!reply.error, reply.text);
-  const brief = JSON.stringify(log); assert.match(brief, /confident and bold/); assert.match(brief, /verifiedLines/); assert.doesNotMatch(brief, /waveformPeaks|embedding/);
+  const brief = JSON.stringify(log); assert.match(brief, /\\"signature\\":/); assert.match(brief, /\\"emotions\\":\[/); assert.doesNotMatch(brief, /waveformPeaks|embedding/);
   // a stale page: it loaded the board before the Dot deleted anything
   const stale = await board(); delete stale.assetData;
   const ideas = stale.items.filter((i: any) => i.t === "idea"), two = ideas.slice(0, 2).map((i: any) => i.id), song = stale.items.find((i: any) => i.t === "song").id;
@@ -187,24 +195,78 @@ test("Dots think from the wiki: articles link, revise safely and keep their evid
   assert.doesNotMatch(a.body, /\{f\d+\}/); assert.equal(a.evidence.items.length, 1); assert.equal(a.backlinks[0].slug, "romanian-2000s-club-nostalgia");
 });
 
-test("Cut looks at footage (with frames) and builds and renders an edit", async () => {
+test("Cut edits a script, the song and the clips into a finished video, and checks the render", async () => {
+  const before = await board(), idea = before.items.find((i: any) => i.t === "idea"); assert.ok(idea, "the ideation test leaves ideas");
+  const scripted = await turn("byte", [{ name: "idea_update", args: { id: idea.id, add: [{ type: "script", objective: "Stop the scroll on the balcony line", duration: 6, songStart: 40, aspect: "9:16", events: [{ start: 0, end: 2.2, title: "Hook", visual: "A face, close", text: "POV: you saw him from the balcony" }, { start: 2.2, end: 6, title: "Payoff", visual: "The reveal on the drop", sync: true, transition: "flash" }] }] } }], { text: "Script it." });
+  assert.ok(scripted.log, JSON.stringify(scripted.reply)); assert.ok(!scripted.log.calls[0].isError, scripted.log.calls[0].text);
+  const shots = (until2: number) => [{ asset: "clipcard-0001", in: 0.5, until: 2.2, move: "push" }, { asset: "testclip-0001", in: 1, until: until2, transition: "flash", move: "punch", focus: { x: 0.3, y: 0.5 } }, { asset: "testclip-0001", in: 3.5, until: 6, transition: "dissolve", sound: 0.3 }];
   const { reply, log } = await turn("cut", [
     { name: "footage_look", args: { asset: "clipcard-0001" } },
     { name: "card_update", args: { id: "clipcard-0001", note: "Colour bars, static camera." } },
-    { name: "edit_build", args: { title: "Test edit", start: 40, clips: [{ asset: "clipcard-0001", in: 0, out: 2 }, { asset: "testclip-0001", in: 3, out: 9 }] } },
-    { name: "edit_build", args: { title: "Test edit", start: 40, clips: [{ asset: "clipcard-0001", in: 0, out: 2 }, { asset: "testclip-0001", in: 3, out: 5.5 }] } },
-  ], { recipe: "edit" });
+    { name: "edit_brief", args: { idea: idea.id } },
+    { name: "edit_build", args: { title: "Too long", idea: idea.id, start: 40, duration: 12, shots: [{ asset: "testclip-0001", in: 0, until: 12 }] } },
+    { name: "edit_build", args: { title: "Clash", idea: idea.id, start: 40, duration: 6, shots: shots(4.4), captions: [{ text: "One", start: 0, end: 2, style: "caption" }, { text: "Two", start: 1, end: 3, style: "caption" }] } },
+    { name: "edit_build", args: { title: "Test edit", idea: idea.id, start: 40, duration: 6, look: { grade: "warm", vignette: true }, lyrics: "translated", shots: shots(4.3), captions: [{ text: "POV: you saw him from the balcony", start: 0.1, end: 2.2, style: "hook", animate: "words" }, { text: "summer 2026", start: 0.2, end: 3, style: "label" }] } },
+  ], { recipe: "edit", cards: [idea.id] });
   assert.ok(!log.calls[0].isError, log.calls[0].text); assert.ok(log.calls[0].image, "Cut sees the frames");
   assert.ok(JSON.parse(log.calls[0].text).measured.shots.length >= 1);
-  assert.ok(log.calls[2].isError); assert.match(log.calls[2].text, /only 6\.00 s long/);
-  assert.ok(!log.calls[3].isError, log.calls[3].text);
+  assert.match(log.prompt, /<job>[\s\S]*Open strong/);
+  const brief = JSON.parse(log.calls[2].text);
+  assert.equal(brief.idea.card, idea.id); assert.ok(brief.script.events.length >= 1); assert.ok(brief.song.bars.length >= 2 && brief.song.bars.every((x: number) => x >= -0.01));
+  assert.ok(brief.footage.some((f: any) => f.card === "clipcard-0001" && f.note === "Colour bars, static camera."));
+  assert.ok(log.calls[3].isError); assert.match(log.calls[3].text, /clip is 6\.00 s long/);
+  assert.ok(log.calls[4].isError); assert.match(log.calls[4].text, /overlap/);
+  assert.ok(!log.calls[5].isError, log.calls[5].text); assert.match(log.calls[5].text, /in by flash/); assert.match(log.calls[5].text, /Text .* hook\/middle: "POV/);
   const editId = reply.cards.find((id: string) => id !== "clipcard-0001");
   let b = await board(); assert.equal(b.items.find((i: any) => i.id === "clipcard-0001").note, "Colour bars, static camera.");
-  await api("/api/render", { board: BOARD, card: editId });
-  for (let k = 0; k < 300; k++) { b = await board(); const e = b.items.find((i: any) => i.id === editId); if (e.status === "done" || e.status === "failed") break; await new Promise((r) => setTimeout(r, 200)); }
-  const e = b.items.find((i: any) => i.id === editId); assert.equal(e.status, "done", e.error);
+  const card = b.items.find((i: any) => i.id === editId); assert.equal(card.plan.v, 2);
+  const beats = new Set(b.assetData[SONG].analysis.beats.map((x: number) => (x - card.plan.start).toFixed(2)));
+  assert.ok(beats.has(card.plan.shots[0].end.toFixed(2)), `the first cut (${card.plan.shots[0].end}) lands on a beat`);
+  assert.ok(b.items.some((i: any) => i.t === "link" && i.from === idea.id && i.to === editId));
+  // Cut renders and sees the result
+  const r1 = await turn("cut", [{ name: "render_edit", args: { card: editId } }], { text: "Render it." });
+  assert.ok(r1.log, JSON.stringify(r1.reply)); assert.ok(!r1.log.calls[0].isError, r1.log.calls[0].text); assert.ok(r1.log.calls[0].image, "Cut sees frames of its render"); assert.match(r1.log.calls[0].text, /shot 1/);
+  b = await board(); const e = b.items.find((i: any) => i.id === editId); assert.equal(e.status, "done", e.error);
   const r = await fetch(`${BASE}/files/${e.output}`, { headers: { range: "bytes=0-99" } }); assert.equal(r.status, 206);
-  assert.ok(b.assetData[e.output].dur > 4);
+  const info = JSON.parse(execFileSync(FFMPEG.replace("ffmpeg.exe", "ffprobe.exe"), ["-v", "error", "-print_format", "json", "-show_streams", "-show_format", join(DATA, "files", e.output)], { encoding: "utf8" }));
+  const v = info.streams.find((x: any) => x.codec_type === "video"); assert.equal(v.width, 1080); assert.equal(v.height, 1920);
+  assert.ok(info.streams.some((x: any) => x.codec_type === "audio")); assert.ok(Math.abs(Number(info.format.duration) - 6) < 0.15, `duration ${info.format.duration}`);
+  // the Render button still renders an edit card from before (clips end to end)
+  const old = await api(`/api/boards/${BOARD}`); delete old.assetData;
+  old.items.push({ id: "oldedit-0001", t: "edit", title: "Old edit", x: 0, y: 900, w: 300, h: 330, plan: { song: SONG, start: 40, duration: 4, width: 1080, height: 1920, clips: [{ asset: "testclip-0001", in: 0, out: 2, at: 0 }, { asset: "testclip-0001", in: 3, out: 5, at: 2 }] } });
+  await fetch(`${BASE}/api/boards/${BOARD}`, { method: "PUT", body: JSON.stringify(old) });
+  await api("/api/render", { board: BOARD, card: "oldedit-0001" });
+  for (let k = 0; k < 300; k++) { b = await board(); const o = b.items.find((i: any) => i.id === "oldedit-0001"); if (o.status === "done" || o.status === "failed") break; await new Promise((r) => setTimeout(r, 200)); }
+  const o = b.items.find((i: any) => i.id === "oldedit-0001"); assert.equal(o.status, "done", o.error);
+});
+
+test("the song pipeline measures and listens to a song, and the team can read, quote and hear it", async () => {
+  writeFileSync(SCRIPT, "[]");
+  const st0 = await api(`/api/songs/${SONG}/listen`, { board: BOARD, again: true }); assert.equal(st0.state, "running");
+  let st: any; for (let k = 0; k < 3000; k++) { st = await api(`/api/songs/${SONG}`); if (st.state !== "running") break; await new Promise((r) => setTimeout(r, 200)); }
+  assert.equal(st.state, "done", st.error); assert.equal(st.heard, true);
+  const L = JSON.parse(readFileSync(join(DATA, "listen.json"), "utf8"));
+  assert.ok(L.sandbox && L.schema); assert.deepEqual(L.env, [], "no secrets reach the listening CLI");
+  assert.deepEqual(L.settings.permissions.allow, ["read_file(*)"]); assert.ok(L.settings.permissions.deny.includes("command(*)") && L.settings.permissions.deny.includes("write_file(*)"));
+  assert.deepEqual(L.files.sort(), ["schema.json", "track.mp3"], "the listener's folder holds only the song");
+  assert.match(L.prompt, /Bar lines \(seconds\): 0\.\d+/); assert.match(L.prompt, /Tempo 10[67]\.\d BPM/);
+  const d = await api(`/api/dna/song/${SONG}`);
+  assert.equal(d.version, 7); assert.equal(d.signature.label, "Sunlit Latin-pop flirt"); assert.ok(Math.abs(d.temporal.bpm - 107.5) < 1.5, `tempo ${d.temporal.bpm}`);
+  const S = d.temporal.sections; assert.equal(S[0].start, 0); assert.equal(S.at(-1).end, d.temporal.duration);
+  for (let k = 1; k < S.length; k++) assert.equal(S[k].start, S[k - 1].end, "sections are contiguous");
+  const bars = new Set(d.temporal.downbeats.map((x: number) => Math.round(x * 100) / 100));
+  const drop = d.temporal.recommendedSnippets[0]; assert.ok(bars.has(drop.start), `the moment starts on a bar line (${drop.start})`); assert.equal(drop.syncCues[0].time, 44.5);
+  assert.equal(S.find((x: any) => x.kind === "chorus").label, "Chorus 1");
+  // the team reads it, quotes the lyrics and listens to a stretch itself
+  for (let k = 0; k < 600 && (await api(`/api/thread?board=${BOARD}&dot=echo`)).running; k++) await new Promise((r) => setTimeout(r, 100));
+  const { reply, log } = await turn("echo", [{ name: "song_dna" }, { name: "song_lyrics" }, { name: "song_listen", args: { start: 40, end: 52, question: "What lands on the downbeat at 44.5 s?" } }, { name: "song_listen", args: { start: 0, end: 90, question: "Too long a stretch to hear" } }, { name: "song_analysis" }, { name: "kb_search", args: { query: "Pídeme lo que quieras" } }], { text: "How does the song feel, and what does it say?" });
+  assert.ok(!reply.error, reply.text);
+  assert.match(log.calls[0].text, /Sunlit Latin-pop flirt/); assert.match(log.calls[0].text, /song_lyrics has every line/);
+  const ly = JSON.parse(log.calls[1].text); assert.equal(ly.lines.length, 3); assert.equal(ly.hookLines[1].landsWithoutTranslation, true);
+  assert.match(log.calls[2].text, /kick and bass land together/); assert.ok(log.calls[3].isError, "45 seconds at most");
+  const an = JSON.parse(log.calls[4].text); assert.ok(an.sections.some((x: any) => x.label === "Chorus 1" && x.feel)); assert.ok(an.bars.length > 40);
+  assert.match(log.calls[5].text, /Pídeme lo que quieras/, "the lyric lines are in the record");
+  const lis = JSON.parse(readFileSync(join(DATA, "listen.json"), "utf8")); assert.deepEqual(lis.files, ["clip.mp3"]); assert.match(lis.prompt, /0:40\.0–0:52\.0/);
 });
 
 test("a person's save keeps a Dot's newer cards, and a failed CLI shows as an error", async () => {

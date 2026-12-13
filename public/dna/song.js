@@ -762,15 +762,24 @@ export function songDnaView(a, box, { artistId, artistData, explore, initialTab,
     if (['songdna.started', 'songdna.stage', 'songdna.completed', 'songdna.failed'].includes(ev.type)) {
       applyProgressEvent(ev.data);
     }
+    if (ev.asset !== a.id) return;
+    if (ev.type === 'song.progress') applyProgressEvent({ songId: a.id, status: 'running', stage: 'analysis', message: ev.step + '…' });
+    else if (ev.type === 'song.done') load();
+    else if (ev.type === 'song.failed') applyProgressEvent({ songId: a.id, status: 'failed', error: ev.error });
   });
 
-  // The Song DNA is read from the knowledge base's saved analysis of this audio. (Writing a new one is Echo's job.)
+  // The Song DNA is what the song pipeline (server/song) measured and heard. A song that has not been through it yet starts it here.
   const load = async () => {
     updateInspector(currentDna, true);
+    const st = await fetch(`/api/songs/${encodeURIComponent(a.id)}`).then(r => r.ok ? r.json() : null, () => null);
+    if (!page.isConnected) return;
+    if (st?.state === 'running') return applyProgressEvent({ songId: a.id, status: 'running', stage: 'analysis', message: (st.step || 'Listening') + '…' });
     const d = await fetch(`/api/dna/song/${encodeURIComponent(a.id)}`).then(r => r.ok ? r.json() : null, () => null);
     if (!page.isConnected) return;
-    if (d) applyProgressEvent({ songId: a.id, status: 'ready', partial: d });
-    else applyProgressEvent({ songId: a.id, status: 'failed', error: 'This song has no Song DNA yet. Ask Echo to listen to it ("Understand the song") for its sections, moments and hooks.' });
+    if (d) return applyProgressEvent({ songId: a.id, status: 'ready', partial: d });
+    const go = await fetch(`/api/songs/${encodeURIComponent(a.id)}/listen`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ board: session?.board ?? new URLSearchParams(location.search).get("board") ?? undefined }) }).then(r => r.json(), () => null);
+    if (go?.error) applyProgressEvent({ songId: a.id, status: 'failed', error: go.error });
+    else applyProgressEvent({ songId: a.id, status: 'running', stage: 'analysis', message: 'Measuring and listening to the song. This takes a few minutes…' });
   };
 
   paintTab();

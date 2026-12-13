@@ -10,10 +10,10 @@ import { allowed, address } from "./lan.ts";
 import * as cards from "./knowledge/cards.ts";
 import { search, get } from "./knowledge/retrieve.ts";
 import { stats } from "./knowledge/db.ts";
-import { fixTempos } from "./media.ts";
 import * as dna from "./knowledge/dna.ts";
 import { audienceDna } from "./knowledge/audience.ts";
 import * as wiki from "./knowledge/wiki.ts";
+import { listenSong, songStatus } from "./song/pipeline.ts";
 import { ask, stop, messages, note, runningNote } from "./agent/turns.ts";
 import { renderCard, projectOf } from "./agent/tools.ts";
 import { RECIPES } from "./agent/dots.ts";
@@ -57,8 +57,22 @@ async function route(q: IncomingMessage, r: ServerResponse, u: URL) {
     if (m !== "PUT") throw new Http(405, "PUT, GET or DELETE.");
     if (kind === "files") { await upload(q, id); return send(r, 200, { ok: true }); }
     const v = await body(q); if (v.id !== id) throw new Http(400, "The id does not match.");
-    if (kind === "boards") { if (!Array.isArray(v.items)) throw new Http(400, "A board needs items."); v.assets ||= []; v.made ||= Date.now(); return send(r, 200, putBoard(v)); }
+    if (kind === "boards") {
+      if (!Array.isArray(v.items)) throw new Http(400, "A board needs items."); v.assets ||= []; v.made ||= Date.now();
+      const out = putBoard(v);
+      // a song just added to a board goes through the song pipeline on its own (older songs start from their Song DNA page)
+      for (const k of v.assets) { const a = db.assets[k]; if (a?.kind === "audio" && Date.now() - (a.made || 0) < 30 * 60000 && songStatus(k).state === "idle" && existsSync(join(FILES, k))) void listenSong(k, { board: id }); }
+      return send(r, 200, out);
+    }
     putAsset(v); return send(r, 200, { ok: true });
+  }
+  // the song pipeline: status, and starting it (again: listen afresh)
+  x = /^\/api\/songs\/([a-z0-9-]+)(\/listen)?$/.exec(p);
+  if (x) {
+    if (!db.assets[x[1]] || db.assets[x[1]].kind !== "audio") throw new Http(404, "There is no such song.");
+    if (!x[2] && m === "GET") return send(r, 200, songStatus(x[1]));
+    if (x[2] && m === "POST") { const v = await body(q).catch(() => ({})); void listenSong(x[1], { board: typeof v.board === "string" && db.boards[v.board] ? v.board : undefined, force: !!v.again }); return send(r, 200, songStatus(x[1])); }
+    throw new Http(405, "GET, or POST …/listen.");
   }
   // a file attached in chat: one request, the asset comes back
   if (p === "/api/upload" && m === "PUT") {
@@ -147,5 +161,4 @@ const server = createServer(async (q, r) => {
   try { await route(q, r, u); }
   catch (e: any) { if (r.headersSent) return r.end(); send(r, e instanceof Http ? e.code : /^There is no /.test(e?.message) ? 404 : 500, { error: String(e?.message || e) }); }
 });
-try { fixTempos(); } catch (e) { console.log("[tempo]", (e as Error).message); }
 server.listen(PORT, address, () => console.log(`Hitlab is running at http://localhost:${PORT}`));

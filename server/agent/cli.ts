@@ -75,12 +75,12 @@ export function runCli(i: TurnInput, on: TurnEvents = {}): Promise<string> {
 export const RUNTIME = (env("DOT_RUNTIME") || "auto").toLowerCase() as "auto" | "claude" | "agy";
 const AGY_MODEL = env("AGY_MODEL") || "claude-opus-5-5";
 
-function agyBin() {
+export function agyBin() {
   if (env("HITLAB_AGY")) return env("HITLAB_AGY")!;
   const local = process.env.LOCALAPPDATA ? join(process.env.LOCALAPPDATA, "agy", "bin", "agy.exe") : "";
   return local && existsSync(local) ? local : "agy";
 }
-function agyEnv(): NodeJS.ProcessEnv {
+export function agyEnv(): NodeJS.ProcessEnv {
   const out: NodeJS.ProcessEnv = {};
   for (const [k, v] of Object.entries(process.env)) if (!/^(ANTHROPIC|CLAUDE|GEMINI_API|GOOGLE_API)/i.test(k) && !/KEY|SECRET|TOKEN|PASSWORD/i.test(k)) out[k] = v;
   return out;

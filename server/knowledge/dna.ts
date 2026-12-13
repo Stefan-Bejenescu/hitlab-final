@@ -186,13 +186,27 @@ export function songBrief(asset: string) {
     heardAs: { mood: top(P.mood), pace: top(P.pace), contexts: top(P.contexts, 4) },
     emotions: [...(E.dominantEmotions ?? []), ...(E.secondaryEmotions ?? [])].map((e: any) => `${e.word}: ${e.meaning}`),
     theme: T.statement, perspective: T.perspective,
-    language: { languages: d.foundational?.languages, whoUnderstands: T.languageAccessibility, verifiedLines: T.lyricEvidence, note: "The automatic transcript is unreliable; quote only the verified lines." },
-    sections: (d.temporal?.sections ?? []).map((s: any) => ({ label: s.label, start: s.start, end: s.end, energy: s.energy, feel: s.summary })),
+    language: d.version >= 7
+      ? { languages: d.lyrics?.languages, whoUnderstands: T.languageAccessibility, meaning: d.lyrics?.meaning, hookLines: d.lyrics?.hookLines, lines: "song_lyrics has every line with times and translations." }
+      : { languages: d.foundational?.languages, whoUnderstands: T.languageAccessibility, verifiedLines: T.lyricEvidence, note: "The automatic transcript is unreliable; quote only the verified lines." },
+    sections: (d.temporal?.sections ?? []).map((s: any) => ({ label: s.label, start: s.start, end: s.end, energy: s.energy, feel: s.summary, ...(s.goodFor ? { delivery: s.delivery, instruments: s.instrumentation, contrast: s.contrast, goodFor: s.goodFor } : {}) })),
     moments: (d.temporal?.recommendedSnippets ?? []).map((s: any) => ({ title: s.title, start: s.start, end: s.end, contour: s.contour, sound: s.musicalCharacter, feeling: s.emotionMeaning, cutOn: (s.syncCues ?? []).map(cue), suits: s.affordances, participation: s.participationMechanism, effort: s.participationFriction?.level, loopable: s.usability?.loopable })),
     scenes: (d.contexts ?? []).map((c: any) => `${c.name}: ${c.why}`),
     lifeMoments: (E.experiences ?? []).map((x: any) => `${x.title} (${x.timestampStart}-${x.timestampEnd}s): ${x.description} ${x.mechanism ?? ""}`.trim()),
     visualWorlds: (d.creativeWorlds ?? []).map((w: any) => ({ name: w.name, look: w.aesthetic, codes: w.culturalCodes, places: w.environments, forms: w.expressionForms })),
     soundsLike: (d.comparable?.sound ?? []).map((c: any) => `${c.title} (${c.artist}): ${c.reason}`),
     forTheArtist: d.artistPositioning && `${d.artistPositioning.headline}. ${d.artistPositioning.summary}`,
+    unsure: d.unknowns?.length ? d.unknowns : undefined,
+    how: d.methodology?.note,
   };
+}
+
+/** The lyrics as heard: every line with its time, translation and how clearly it was heard (Song DNA version 7). */
+export function songLyrics(asset: string) {
+  const d: any = songDna(asset); if (!d) return null;
+  if (!(d.version >= 7)) return { note: "This Song DNA is from the old pipeline: only verified lines are known.", verifiedLines: d.emotionAndNarrative?.centralTheme?.lyricEvidence ?? [], languages: d.foundational?.languages };
+  const L = d.lyrics ?? {};
+  return { languages: L.languages, meaning: L.meaning, whoUnderstands: d.emotionAndNarrative?.centralTheme?.languageAccessibility, hookLines: L.hookLines,
+    lines: (L.lines ?? []).map((l: any) => ({ start: l.start, end: l.end, text: l.text, translation: l.translation, clarity: l.clarity })),
+    note: "Lines are as an audio model heard them, corrected from a machine transcript of the separated vocals. 'probable' and 'unclear' lines are not certain; quote 'clear' ones." };
 }

@@ -267,7 +267,7 @@ export function openIdea(i, ctx) {
     };
     return h('section.iv-sb', null,
       h('header.iv-sbh', null, h('h2', null, 'Shot list'), list.length ? h('span', null, `${list.length} shots${total ? ` · ${Math.round(total)} s` : ''}`) : '', h('span.sp'),
-        F.script ? '' : askBtn('byte', 'develop', 'Script it with Byte'), askBtn('cut', 'shoot', list.length ? 'Rework with Cut' : 'Plan it with Cut')),
+        F.script ? '' : askBtn('byte', 'develop', 'Script it with Byte'), askBtn('cut', 'shoot', list.length ? 'Rework with Cut' : 'Plan it with Cut'), F.script ? askBtn('cut', 'edit', 'Edit the video with Cut') : ''),
       list.length ? h('div.iv-frames', null, list.map(frame), h('button.iv-addf', { style: `aspect-ratio:${aspect}`, onclick: add, ariaLabel: 'Add a shot' }, icon('plus'), 'Add a shot'))
         : h('div.iv-frames.iv-empty', null, [0, 1, 2].map(k => h('div.iv-fr.ghost', null, h('div.iv-shot', { style: `aspect-ratio:${aspect}` }, figure(['wide', 'medium', 'close'][k])))), h('p', null, 'No shots yet. Ask Cut to plan them from the idea, or ', h('button.iv-link', { onclick: add }, 'add the first one'), '.')));
   }

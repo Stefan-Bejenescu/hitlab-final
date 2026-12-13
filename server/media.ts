@@ -5,12 +5,13 @@ import { existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { DATA, FFMPEG, FFPROBE, FILES, PYTHON, ROOT } from "./env.ts";
 import { db, putAsset, uid, type Asset } from "./store.ts";
-import { songDna } from "./knowledge/dna.ts";
+import { measure, heardOf } from "./song/pipeline.ts";
+import { analysisOf } from "./song/build.ts";
 
-function run(cmd: string, args: string[], o: { signal?: AbortSignal; onLine?: (l: string) => void; timeout?: number } = {}): Promise<string> {
+export function run(cmd: string, args: string[], o: { signal?: AbortSignal; onLine?: (l: string) => void; timeout?: number; cwd?: string } = {}): Promise<string> {
   return new Promise((ok, no) => {
     if (!existsSync(cmd)) return no(new Error(`${cmd.split(/[\\/]/).pop()} was not found at ${cmd}. Set its path in .env.`));
-    const p = spawn(cmd, args, { windowsHide: true, signal: o.signal });
+    const p = spawn(cmd, args, { windowsHide: true, signal: o.signal, cwd: o.cwd });
     let out = "", err = "", buf = "";
     const t = setTimeout(() => p.kill(), o.timeout ?? 10 * 60000);
     p.stdout.setEncoding("utf8").on("data", (d: string) => { out += d; if (o.onLine) { buf += d; for (let k = buf.indexOf("\n"); k >= 0; k = buf.indexOf("\n")) { o.onLine(buf.slice(0, k)); buf = buf.slice(k + 1); } } });
@@ -21,35 +22,16 @@ function run(cmd: string, args: string[], o: { signal?: AbortSignal; onLine?: (l
 }
 const python = (script: string, args: string[], o: Parameters<typeof run>[2] = {}) => run(PYTHON, [join(ROOT, "python", script), ...args], o);
 const lastJson = (out: string) => { const l = out.trim().split("\n").filter(Boolean); for (let i = l.length - 1; i >= 0; i--) { try { return JSON.parse(l[i]); } catch { /* not json */ } } throw new Error("The analysis gave no result."); };
-const fileOf = (a: Asset) => { const f = join(FILES, a.id); if (!existsSync(f)) throw new Error(`The file for ${a.name} is not on this computer yet.`); return f; };
+export const fileOf = (a: Asset) => { const f = join(FILES, a.id); if (!existsSync(f)) throw new Error(`The file for ${a.name} is not on this computer yet.`); return f; };
 
-/** Tempo, beats, sections, energy, drops and hook candidates. Cached on the asset. */
+/** Tempo, bars, named sections, drops, builds and hook windows. Measured by the song pipeline (server/song), with the
+ *  listening's section names and moments when the song has been listened to. Cached on the asset. */
 export async function analyzeSong(a: Asset, signal?: AbortSignal) {
   if (a.kind !== "audio") throw new Error(`${a.name} is not audio.`);
-  if (a.analysis?.v === 2) return withDnaTempo(a);
-  const r = JSON.parse(await python("analyze_audio.py", [fileOf(a)], { signal }));
-  const analysis = { v: 2, bpm: r.bpm, duration: r.duration, sections: r.sections, drops: r.drops, buildups: r.buildups, hooks: r.hooks, downbeats: r.downbeats, energy: r.energy, energyHop: r.energyHop, method: r.method };
-  a.analysis = analysis; if (r.hooks?.[0]) a.hook = r.hooks[0].start; putAsset(a);
-  return withDnaTempo(a);
-}
-
-/** Tempo trackers often lock onto a related tempo (144 for a song at 108). When the song has a Song DNA, its beat tracking,
- *  which agrees with how the song was heard, sets the tempo and the bar grid; section bounds and hook windows snap to it. */
-/** Applies it to every measured song, so the board and the song cards show the right tempo too. */
-export const fixTempos = () => { for (const a of Object.values(db.assets)) if (a.kind === "audio" && a.analysis?.v === 2) withDnaTempo(a); };
-function withDnaTempo(a: Asset) {
-  const x = a.analysis, T = (songDna(a.id) as any)?.temporal;
-  if (!x || x.tempoFrom === "song-dna" || !T?.bpm || !(T.downbeats?.length > 4) || Math.abs(T.bpm - x.bpm) / T.bpm < 0.03) return x;
-  const D: number[] = T.downbeats, bar = 240 / T.bpm, dur = x.duration, r = (t: number) => +t.toFixed(3);
-  const snap = (t: number) => D.reduce((b, d) => (Math.abs(d - t) < Math.abs(b - t) ? d : b), D[0]);
-  const fixed = {
-    ...x, bpm: +T.bpm.toFixed(2), downbeats: D, tempoFrom: "song-dna", measuredBpm: x.bpm,
-    sections: x.sections.map((q: any, i: number) => ({ ...q, start: i === 0 ? q.start : r(snap(q.start)), end: i === x.sections.length - 1 ? q.end : r(snap(q.end)) })).filter((q: any) => q.end - q.start > bar / 2),
-    hooks: x.hooks.map((h: any) => { const st = snap(h.start); return { ...h, start: r(st), end: r(Math.min(dur, st + 8 * bar)) }; }),
-    method: `${x.method}; tempo and bars from the Song DNA's beat tracking (the tracker had ${x.bpm} BPM)`,
-  };
-  a.analysis = fixed; if (fixed.hooks?.[0]) a.hook = fixed.hooks[0].start; putAsset(a);
-  return fixed;
+  if (a.analysis?.v === 3) return a.analysis;
+  const m = await measure(a, signal), heard = heardOf(a.id);
+  a.analysis = analysisOf(m, heard); a.dur ||= m.duration; if (a.analysis.hooks?.[0]) a.hook = a.analysis.hooks[0].start; putAsset(a);
+  return a.analysis;
 }
 
 /** Shots, motion, camera, light and sharpness for a video. Cached on the asset. */
@@ -83,7 +65,9 @@ async function scaled(f: string, signal?: AbortSignal) {
 export async function probe(f: string) {
   const j = JSON.parse(await run(FFPROBE, ["-v", "error", "-print_format", "json", "-show_format", "-show_streams", f], { timeout: 30000 }));
   const v = j.streams?.find((s: any) => s.codec_type === "video"), au = j.streams?.find((s: any) => s.codec_type === "audio");
-  return { duration: Number(j.format?.duration) || 0, width: v?.width, height: v?.height, hasAudio: !!au };
+  // phones store portrait video as landscape plus a rotation; FFmpeg turns it upright, so report the upright size
+  const rot = Math.abs(Number(v?.side_data_list?.find((d: any) => d.rotation != null)?.rotation ?? v?.tags?.rotate ?? 0)) % 180 === 90;
+  return { duration: Number(j.format?.duration) || 0, width: rot ? v?.height : v?.width, height: rot ? v?.width : v?.height, hasAudio: !!au };
 }
 
 /** Where in the song a take filmed to playback starts, from the take's own audio. */
@@ -91,41 +75,4 @@ export async function syncOffset(song: Asset, video: Asset, signal?: AbortSignal
   const key = `sync:${song.id}`; if (video[key]) return video[key];
   const r = lastJson(await python("sync_offset.py", [fileOf(song), fileOf(video), FFMPEG, FFPROBE], { signal })).result;
   video[key] = r; putAsset(video); return r;
-}
-
-export interface Clip { asset: string; in: number; out: number; note?: string }
-export interface EditPlan { song: string; start: number; duration: number; clips: (Clip & { at: number })[]; width: number; height: number }
-/** Checks a cut list against the files and lays the clips end to end. Throws with a reason the Dot can fix. */
-export function planEdit(o: { song: string; start: number; clips: Clip[]; aspect?: "9:16" | "1:1" | "16:9" }): EditPlan {
-  const song = db.assets[o.song]; if (!song || song.kind !== "audio") throw new Error("song must be the id of an audio asset on this board.");
-  if (!o.clips.length) throw new Error("An edit needs at least one clip.");
-  let at = 0; const clips = o.clips.map((c, k) => {
-    const a = db.assets[c.asset]; if (!a || (a.kind !== "video" && a.kind !== "image")) throw new Error(`Clip ${k + 1}: ${c.asset} is not a video or image asset.`);
-    const len = c.out - c.in; if (!(len >= 0.2)) throw new Error(`Clip ${k + 1}: out must be at least 0.2 s after in.`);
-    if (a.kind === "video" && a.dur && c.out > a.dur + 0.05) throw new Error(`Clip ${k + 1}: ${a.name} is only ${a.dur.toFixed(2)} s long.`);
-    const r = { ...c, at: +at.toFixed(3) }; at += len; return r;
-  });
-  if (o.start < 0 || (song.dur && o.start + at > song.dur + 0.05)) throw new Error(`The edit runs past the end of the song (${song.dur?.toFixed(1)} s).`);
-  const [w, h] = { "9:16": [1080, 1920], "1:1": [1080, 1080], "16:9": [1920, 1080] }[o.aspect ?? "9:16"];
-  return { song: o.song, start: o.start, duration: +at.toFixed(3), clips, width: w, height: h };
-}
-
-/** Renders an edit: every clip cropped to fill the frame, joined, with the song underneath. Returns the new video asset. */
-export async function render(plan: EditPlan, title: string, signal?: AbortSignal): Promise<Asset> {
-  const { width: W, height: H } = plan, inputs: string[] = [], chains: string[] = [];
-  plan.clips.forEach((c, k) => {
-    const a = db.assets[c.asset], len = (c.out - c.in).toFixed(3);
-    if (a.kind === "image") inputs.push("-loop", "1", "-t", len, "-i", fileOf(a));
-    else inputs.push("-ss", c.in.toFixed(3), "-t", len, "-i", fileOf(a));
-    chains.push(`[${k}:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=30,format=yuv420p,setsar=1,trim=duration=${len},setpts=PTS-STARTPTS[v${k}]`);
-  });
-  const song = db.assets[plan.song], n = plan.clips.length;
-  inputs.push("-ss", plan.start.toFixed(3), "-t", plan.duration.toFixed(3), "-i", fileOf(song));
-  const filter = `${chains.join(";")};${plan.clips.map((_, k) => `[v${k}]`).join("")}concat=n=${n}:v=1:a=0[v];[${n}:a]afade=t=out:st=${Math.max(0, plan.duration - 0.4).toFixed(3)}:d=0.4[a]`;
-  const id = uid(), out = join(FILES, id);
-  await run(FFMPEG, ["-y", "-v", "error", ...inputs, "-filter_complex", filter, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-f", "mp4", out], { signal, timeout: 15 * 60000 });
-  const asset: Asset = { id, kind: "video", name: title, type: "video/mp4", made: Date.now(), dur: plan.duration, w: W, h: H, rendered: true };
-  // a poster frame for the card
-  try { const th = join(DATA, "cache", `${id}.jpg`); await run(FFMPEG, ["-y", "-v", "error", "-ss", "0.5", "-i", out, "-frames:v", "1", "-vf", "scale=360:-2", th], { timeout: 30000 }); asset.thumb = "data:image/jpeg;base64," + readFileSync(th).toString("base64"); } catch { /* no poster */ }
-  putAsset(asset); return asset;
 }

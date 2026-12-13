@@ -87,10 +87,11 @@ function noteCard(i, e) {
 // An edit: the cut list, and the rendered video once it exists.
 function editCard(i, e) {
   const out = i.output && db.assets[i.output];
-  e.append(h('header', null, icon('video'), h('b', null, i.title || 'Edit'), h('span.s', null, i.plan ? `${i.plan.clips?.length || 0} clips · ${(i.plan.duration || 0).toFixed(1)} s` : '')));
+  const P = i.plan || {}, shots = P.shots || P.clips || [], caps = (P.captions || []).length;
+  e.append(h('header', null, icon('video'), h('b', null, i.title || 'Edit'), h('span.s', null, i.plan ? `${shots.length} shots${caps ? ` · ${caps} captions` : ''} · ${(P.duration || 0).toFixed(1)} s` : '')));
   if (out) e.append(h('video', { src: src(out.id), controls: true, playsInline: true, preload: 'metadata', poster: out.thumb || '' }));
-  else e.append(h('ol.ed-cl', null, (i.plan?.clips || []).slice(0, 8).map(c => h('li', null, `${time(c.at)} · ${db.assets[c.asset]?.name || 'clip'} ${c.in?.toFixed?.(1) ?? 0}–${c.out?.toFixed?.(1) ?? ''} s${c.note ? ' · ' + c.note : ''}`))));
-  e.append(h('div.ed-ft', null, h('span.s', null, i.status === 'rendering' ? 'Rendering…' : i.error ? i.error : out ? 'Rendered' : 'Not rendered yet'),
+  else e.append(h('ol.ed-cl', null, shots.slice(0, 8).map(c => h('li', null, `${time(c.at)} · ${db.assets[c.asset]?.name || 'clip'} ${c.in?.toFixed?.(1) ?? 0}–${c.out?.toFixed?.(1) ?? ''} s${c.transition && c.transition !== 'cut' ? ' · ' + c.transition : ''}${c.note ? ' · ' + c.note : ''}`))));
+  e.append(h('div.ed-ft', null, h('span.s.ed-st', null, i.status === 'rendering' ? (i.step || 'Rendering') + '…' : i.error ? i.error : out ? `Rendered · ${P.look?.grade || ''} look`.replace(/ · $/, '') : 'Not rendered yet'),
     h('button.btn', { disabled: i.status === 'rendering', onclick: async ev => { ev.stopPropagation(); try { await api('/api/render', { board: B.id, card: i.id }); } catch (err) { alert(err.message); } } }, out ? 'Render again' : 'Render')));
 }
 
@@ -322,6 +323,7 @@ function player(i, e, a, c) {
   const [s, z] = span(i), d = z - s, song = i.t === 'song', J = jump(i), rest = c.mark.toLowerCase() === '#0a0a0a' ? '#a8a8a8' : c.mark, n = a.peaks?.length || 1, f = s / (a.dur || 1) * n | 0;
   const art = song && h('span.ca', a.thumb ? { style: `background-image:url("${a.thumb}")` } : null, a.thumb ? '' : icon('music'));
   const info = song ? [a.analysis?.bpm && Math.round(a.analysis.bpm) + ' BPM', a.analysis?.key].filter(Boolean).join(' · ') : i.kind || '';
+  if (song) e.dataset.song = a.id;
   e.append(h('header', null, art, h('span.cn', null, h('b', null, song ? a.name : i.n || 'Snippet'), info ? h('span.s', null, info) : ''), song ? h('button.k-ex.k-ex-song', { ariaLabel: 'Song DNA', 'data-tip': 'Song DNA', onclick: ev => { ev.stopPropagation(); songDna(i); } }, icon('open')) : h('span.s', null, i.lp ? `${d.toFixed(1)} s loop` : `${time(s)} to ${time(z)}`)));
   const hook = a.hook ?? 0, hl = 15;
   const w = h('div.wr', { role: 'slider', ariaLabel: 'Position', 'aria-valuemin': 0, 'aria-valuemax': 100 }, song ? wave(a.peaks, 110, p => a.dur && p >= hook / a.dur && p < (hook + hl) / a.dur ? rest : '#cfcfcf') : wave(a.peaks?.slice(f, f + Math.max(6, d / (a.dur || 1) * n)), 44, () => rest), h('i.ph'), h('i.gh'));
@@ -461,6 +463,14 @@ async function refresh() {
   if (born.length && !inView(born)) fit(320);
 }
 subscribe(e => { if (B && e.type === 'board.changed' && e.board === B.id && e.from !== 'you') refresh(); });
+// an edit's render progress shows on its card
+subscribe(e => { if (B && e.type === 'edit.progress' && e.board === B.id) for (const c of document.querySelectorAll(`[data-id="${e.card}"] .ed-st`)) c.textContent = e.step + '…'; });
+// the song pipeline's progress shows on the song's card; when it is done the board picks up the new tempo, sections and hook
+subscribe(e => {
+  if (!B || !/^song\.(progress|done|failed)$/.test(e.type) || !B.assets?.includes(e.asset)) return;
+  for (const c of document.querySelectorAll(`[data-song="${e.asset}"] .cn .s`)) c.textContent = e.type === 'song.progress' ? e.step + '…' : e.type === 'song.failed' ? 'Could not process the song' : '';
+  if (e.type === 'song.done') refresh();
+});
 
 // ---- the library
 function library(on = !panel) {
